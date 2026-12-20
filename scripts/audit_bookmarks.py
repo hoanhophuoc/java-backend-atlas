@@ -16,7 +16,7 @@ from common import stable_id, write_json, write_text  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_SOURCE = Path(
-    "/home/phuochoan/Downloads/Bookmark/bookmarks_organized.html"
+    "/home/phuochoan/Projects/Bookmark/bookmarks.html"
 )
 
 TOPIC_BY_FOLDER = {
@@ -160,8 +160,9 @@ def render_audit(
     lines = [
         "# Bookmarks Audit Report",
         "",
-        "- Source: `/home/phuochoan/Downloads/Bookmark/bookmarks_organized.html` (read-only; "
-        "the owner's bookmark repo is canonical and owns sync, classification and link status)",
+        "- Source: `/home/phuochoan/Projects/Bookmark/bookmarks.html` (read-only latest "
+        "Chrome export; the owner's bookmark repo in `Projects/Bookmark` owns sync, "
+        "classification and link status)",
         f"- Parsed anchors: **{total}** = **{real}** real bookmarks + **{suggested}** `_Review/Suggested` candidates",
         f"- Unique URLs: **{unique_urls}** | unique titles: {unique_titles}",
         f"- Folders used: **{folders}**",
@@ -269,7 +270,7 @@ def render_proposal(
     lines = [
         "# Bookmark Cleanup Proposal (DRAFT — requires explicit approval)",
         "",
-        "The canonical `Downloads/Bookmark/bookmarks_organized.html` is **never modified** by this repository.",
+        "The canonical `/home/phuochoan/Projects/Bookmark/bookmarks.html` is **never modified** by this repository.",
         "This proposal lists groups that could be split/cleaned into a new export after approval.",
         "",
         f"## 1. Personal links to move out of the technical export ({len(personal)})",

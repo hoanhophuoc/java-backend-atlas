@@ -1,36 +1,36 @@
 # Bookmarks Audit Report
 
-- Source: `/home/phuochoan/Downloads/Bookmark/bookmarks_organized.html` (read-only; the owner's bookmark repo is canonical and owns sync, classification and link status)
-- Parsed anchors: **2094** = **2047** real bookmarks + **47** `_Review/Suggested` candidates
-- Unique URLs: **2094** | unique titles: 2065
-- Folders used: **236**
-- Personal links (`Cá nhân (Life & Media)`): **296** | `_Review`: **47** (suggested 47 + dead archive 0)
-- YouTube links: 250 | GitHub links: 212
+- Source: `/home/phuochoan/Projects/Bookmark/bookmarks.html` (read-only latest Chrome export; the owner's bookmark repo in `Projects/Bookmark` owns sync, classification and link status)
+- Parsed anchors: **2112** = **2065** real bookmarks + **47** `_Review/Suggested` candidates
+- Unique URLs: **2112** | unique titles: 2083
+- Folders used: **237**
+- Personal links (`Cá nhân (Life & Media)`): **296** | `_Review`: **65** (suggested 47 + dead archive 0)
+- YouTube links: 253 | GitHub links: 217
 
 ## By topic
 
 | Topic | Links | Share |
 |---|---:|---:|
-| architecture-cs | 447 | 21.3% |
-| other-languages | 352 | 16.8% |
-| personal | 296 | 14.1% |
-| dev-tools | 229 | 10.9% |
-| java-spring | 218 | 10.4% |
-| devops-cloud | 210 | 10.0% |
-| learning | 119 | 5.7% |
-| career | 108 | 5.2% |
+| architecture-cs | 447 | 21.2% |
+| other-languages | 352 | 16.7% |
+| personal | 296 | 14.0% |
+| dev-tools | 229 | 10.8% |
+| java-spring | 218 | 10.3% |
+| devops-cloud | 210 | 9.9% |
+| learning | 119 | 5.6% |
+| career | 108 | 5.1% |
 | database | 68 | 3.2% |
-| review | 47 | 2.2% |
+| review | 65 | 3.1% |
 
 ## Top 25 domains
 
 | Domain | Links |
 |---|---:|
-| www.youtube.com | 250 |
-| github.com | 211 |
+| www.youtube.com | 253 |
+| github.com | 216 |
 | www.google.com | 103 |
-| mydramalist.com | 80 |
-| en.wikipedia.org | 67 |
+| mydramalist.com | 85 |
+| en.wikipedia.org | 70 |
 | learn.microsoft.com | 35 |
 | go.dev | 22 |
 | docs.oracle.com | 16 |
@@ -62,6 +62,7 @@
 | Architecture & CS/AI & LLM/AI Coding Agents & IDEs | 18 |
 | Career & Interview/Job Search/Company Career Pages | 18 |
 | Other Languages/C & C++/C Programming & Fundamentals | 18 |
+| _Review | 18 |
 | Dev Tools & Repos/Community/Engineering & Company Blogs | 17 |
 | Cloud & DevOps/AWS/Core Infrastructure | 17 |
 | Career & Interview/Technology & Skill Roadmaps | 17 |
@@ -85,7 +86,6 @@
 | Architecture & CS/Security & Cryptography/Application Security & Vulnerabilities | 15 |
 | Architecture & CS/System Design/Real-world Case Studies | 15 |
 | Career & Interview/Job Search/Job Portals & Aggregators | 15 |
-| Other Languages/.NET & C#/.NET Platform & Tooling | 15 |
 
 ## Topic notes
 
@@ -97,7 +97,7 @@
 
 ## Link health (cached)
 
-- Checked URLs: **2094** of 2094
+- Checked URLs: **2094** of 2112
 - Per-link specific issues: `audits/bookmarks/link-issues.md` (`scripts/diagnose_links.py`; bot/WAF challenges, local DNS block, TLS, 404…).
 | Status class | Count |
 |---|---:|

@@ -9,52 +9,52 @@ versions:
     name: Java (OpenJDK)
     current_lts: "25"
     latest_non_lts: "27"
-    verified_at: "2026-12-19"
-    source_url: "https://openjdk.org/projects/jdk/25/"
-    note: "Java 25 is the LTS baseline (Java 17-27 supported by Spring Boot 4.2). Java 27 is non-LTS."
+    verified_at: "2026-12-20"
+    source_url: "https://jdk.java.net/27/"
+    note: "Java 25 is the LTS baseline (Java 17-27 supported by Spring Boot 4.2). Java 27 is non-LTS; JDK 27.0.1.1 GA builds published at jdk.java.net/27 (verified 2026-12-20)."
     affects: ["01-java-25-lts"]
 
   - key: spring-framework
     name: Spring Framework
-    current: "7.1.0"
-    verified_at: "2026-12-17"
+    current: "7.1.1"
+    verified_at: "2026-12-20"
     source_url: "https://repo1.maven.org/maven2/org/springframework/spring-core/maven-metadata.xml"
-    note: "Maven Central metadata release=7.1.0 (published 2026-11-19)."
+    note: "Maven Central release=7.1.1 (verified 2026-12-20; 7.1.0 was published 2026-11-19)."
     affects: ["02-spring-boot-4-2"]
 
   - key: spring-boot
     name: Spring Boot
-    current: "4.2.0"
-    verified_at: "2026-12-17"
+    current: "4.2.1"
+    verified_at: "2026-12-20"
     source_url: "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-starter-parent/maven-metadata.xml"
-    note: "Maven Central release=4.2.0 (2026-11-19). Requires Spring Framework 7.1+, Java 17-27."
+    note: "Maven Central release=4.2.1 (metadata lastUpdated 2026-12-17; 4.2.0 was published 2026-11-19). Requires Spring Framework 7.1+, Java 17-27. Verified chapters were drafted against 4.2.0 and need a 4.2.1 refresh in Phase 1."
     affects: ["02-spring-boot-4-2"]
 
   - key: spring-data-jpa
     name: Spring Data JPA
-    current: "4.2.0"
-    verified_at: "2026-12-17"
+    current: "4.2.1"
+    verified_at: "2026-12-20"
     source_url: "https://repo1.maven.org/maven2/org/springframework/data/spring-data-jpa/maven-metadata.xml"
     affects: ["03-persistence"]
 
   - key: spring-security
     name: Spring Security
-    current: "7.2.0"
-    verified_at: "2026-12-17"
+    current: "7.2.1"
+    verified_at: "2026-12-20"
     source_url: "https://repo1.maven.org/maven2/org/springframework/security/spring-security-core/maven-metadata.xml"
     affects: ["07-security"]
 
   - key: spring-kafka
     name: Spring for Apache Kafka
-    current: "4.2.0"
-    verified_at: "2026-12-17"
+    current: "4.2.1"
+    verified_at: "2026-12-20"
     source_url: "https://repo1.maven.org/maven2/org/springframework/kafka/spring-kafka/maven-metadata.xml"
     affects: ["05-messaging-eda"]
 
   - key: spring-ai
     name: Spring AI (BOM)
-    current: "2.1.0"
-    verified_at: "2026-12-17"
+    current: "2.1.1"
+    verified_at: "2026-12-20"
     source_url: "https://repo1.maven.org/maven2/org/springframework/ai/spring-ai-bom/maven-metadata.xml"
     affects: ["13-spring-ai"]
 

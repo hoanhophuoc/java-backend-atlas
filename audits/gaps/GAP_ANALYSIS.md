@@ -1,12 +1,12 @@
 # Gap Analysis (Books + Bookmarks vs. Java Backend Bible)
 
 **Generated:** 2026-12-17
-**Updated:** 2026-12-19 (synced with active ledger after archive and Compilers addition,
-after the Hindi bookmark deletion, and with the 2026-12-17 bookmark crawl)
+**Updated:** 2026-12-20 (bookmark canonical source moved to `Projects/Bookmark/bookmarks.html`;
+registry refreshed to 2,112 anchors)
 **Scope:** Java 25 LTS + Spring Boot 4.2 backend engineering, foundational CS for backend,
 plus adjacent areas already present in the library.
 **Evidence:** `sources/registry/books.json` (262 records: 220 active, 42 archived),
-`sources/registry/bookmarks.json` (2,094 anchors), `audits/books/BOOKS_AUDIT.md`,
+`sources/registry/bookmarks.json` (2,112 anchors), `audits/books/BOOKS_AUDIT.md`,
 `audits/bookmarks/BOOKMARKS_AUDIT.md`, and the prior blueprint
 `BOOKS_MASTER_AUDIT_AND_BLUEPRINT.md` (2026-12-16).
 
@@ -95,19 +95,20 @@ in-scope books.
 
 ### 3.3 Bookmarks coverage
 
-- 2,047 real bookmarks + 47 `_Review/Suggested` candidates (2,094 parsed anchors);
-  topics: `architecture-cs` 447, `other-languages` 352, `personal` 296,
-  `dev-tools` 229, `java-spring` 218, `devops-cloud` 210, `learning` 119,
-  `career` 108, `database` 68, `review` 47.
+- 2,047 categorized bookmarks + 47 `_Review/Suggested` + 18 new `_Review` items
+  (2,112 parsed anchors); topics: `architecture-cs` 447, `other-languages` 352,
+  `personal` 296, `dev-tools` 229, `java-spring` 218, `devops-cloud` 210,
+  `learning` 119, `career` 108, `database` 68, `review` 65.
 - `java-spring` (218) + `database` (68) are directly usable as tier-3 sources; the
-  `_Review` folder (47 suggested + 0 dead archive) is the owner's triage queue.
+  `_Review` folder (47 suggested + 18 new items + 0 dead archive) is the owner's triage queue.
 - Personal folder (296) stays out of the Bible index.
 - Link health (2026-12-17 crawl, `sources/bookmarks/link-status.jsonl` local cache):
-  2,094 URLs checked — 1,931 ok, 113 blocked (403/bot walls), 32 error (19 connection
+  2,094 URLs checked (2026-12-17 crawl; the 18 new 2026-12-20 export links are not
+  crawled yet) — 1,931 ok, 113 blocked (403/bot walls), 32 error (19 connection
   errors, 10 timeouts, 3 TLS), 9 dead (404), 5 client_error (3×400, 2×405),
   4 server_error (2×523, 1×500, 1×517). Per-link detail:
-  `audits/bookmarks/link-issues.md`. Upstream v4 pipeline (owner's
-  `/home/phuochoan/Downloads/Bookmark/`) owns canonical link status.
+  `audits/bookmarks/link-issues.md`. The owner's pipeline in
+  `/home/phuochoan/Projects/Bookmark/` owns canonical link status.
 
 ## 4. Verification queue
 

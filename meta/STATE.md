@@ -1,16 +1,20 @@
 # STATE
 
-**Last updated:** 2026-12-19
+**Last updated:** 2026-12-20
 **Branch:** `phase-0-foundation`
 **Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (7 verified chapters).
 
 ## Verified snapshot (2026-12-19)
 
 See `sources/registry/versions.yaml` for the full matrix and source URLs (most rows
-verified 2026-12-17; Java and Maven rows re-verified 2026-12-18).
+verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
+2026-12-18).
 
-- Java 25 LTS (Java 27 non-LTS); Spring Boot 4.2.0; Spring Framework 7.1.0
-- Spring Data JPA 4.2.0; Spring Security 7.2.0; Spring Kafka 4.2.0; Spring AI 2.1.0
+- Java 25 LTS (Java 27 non-LTS; JDK 27.0.1.1 GA verified 2026-12-20)
+- Spring Boot 4.2.1; Spring Framework 7.1.1; Spring Data JPA 4.2.1
+- Spring Security 7.2.1; Spring Kafka 4.2.1; Spring AI 2.1.1
+  (all re-verified 2026-12-20 from Maven Central metadata; verified chapters were
+  drafted against Boot 4.2.0 / Framework 7.1.0 and need a 4.2.1 refresh)
 - Hibernate ORM 7.4.18.Final; JUnit Jupiter 6.1.3; Testcontainers 2.0.5
 - PostgreSQL 19.0; Redis 8.12.2; MongoDB 9.0.9; MongoDB Java Driver 5.17.0; Kafka clients 4.4.0
 - Gradle 9.9.4; qmd 2.9.0; Zensical 0.1.6; Node.js 26.15.0; Python 3.14.10
@@ -45,14 +49,16 @@ verified 2026-12-17; Java and Maven rows re-verified 2026-12-18).
   core/foundational books were moved out and are not extracted. One scanned Vietnamese
   book (`df094931c3c3`, Tài liệu giáo khoa chuyên tin - Quyển 3) was OCR'd locally with
   Tesseract `vie+eng`: 172 pages -> 301,367 chars (`audits/books/BOOK_TEXT_EXTRACTION.md`).
-- **Bookmark audit:** canonical source is `/home/phuochoan/Downloads/Bookmark/bookmarks_organized.html`
-  (read-only); repo `Downloads/Bookmark/` committed and pushed (`20e2282` on `main`);
-  backup in `Downloads/Bookmark/.backup/` (gitignored).
-  Registry: 2,094 anchors = **2,047 real bookmarks + 47 `_Review/Suggested`**;
-  `_Review/Dead links (Archive)` is empty.
-  Deleted 2026-12-19: bookmark ID 2026 (Hindi YouTube course, KB id `b5fd75050733`)
-  via `Downloads/Bookmark/deletions.csv`; pipeline re-run (53/53 pass), audit and
-  registry regenerated, stale link-status/transcript rows pruned.
+- **Bookmark audit:** canonical source is `/home/phuochoan/Projects/Bookmark/bookmarks.html`
+  (read-only latest Chrome export, 2026-12-20; dated copy `bookmarks_12_20_26.html`).
+  The owner's bookmark pipeline lives in `/home/phuochoan/Projects/Bookmark/` (own git
+  repo; `git log` at `22a6a30`), synced 2,112 export links on 2026-12-20 (65 added).
+  KB registry: **2,112 anchors = 2,047 categorized + 47 `_Review/Suggested` +
+  18 new `_Review` triage items**; 237 folders; `_Review/Dead links (Archive)` empty.
+  Superseded path `/home/phuochoan/Downloads/Bookmark/` no longer exists.
+  2026-12-19: Hindi YouTube course (KB id `b5fd75050733`) removed via the pipeline.
+  Link-health cache still covers the earlier 2,094-anchor export (the 18 new links
+  are pending crawl).
   **Full link crawl (2026-12-17):** 2,094 URLs checked, cache compacted to 2,094 rows:
   1,931 ok, 113 blocked (403/bot walls), 32 error (19 connection errors, 10 timeouts,
   3 TLS), 9 dead (404), 5 client_error (3×400, 2×405), 4 server_error (2×523, 1×500,
@@ -155,3 +161,11 @@ python3 -m unittest discover -s tests -v
 npx qmd update && npx qmd search "Java 25 LTS" --json -n 3
 npx qmd search "virtual threads" -c booktexts -n 3
 ```
+
+## Active roadmap (2026-12-20)
+
+Owner decisions: order A -> D -> F first, then B -> C. Baseline commit `161637d` on
+`phase-0-foundation` (no push). Unstar only via approved manifest. Bookmarks: move only
+off-stack technical links to `Archive`; leave personal/IELTS/non-programming as-is.
+Memory: global AGENTS.md + Basic Memory MCP. Tools approved: Vale, markdownlint, lychee,
+and a small Graphify trial.

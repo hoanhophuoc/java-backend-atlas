@@ -22,7 +22,8 @@ source and, for code, when it compiles and tests pass.
 6. **Code must run.** Examples in chapters mirror files in `code/` that compile and
    are tested with the pinned toolchain (Java 25, Spring Boot 4.2.0, Gradle wrapper).
    Do not invent APIs.
-7. **Never touch originals.** `/home/phuochoan/BOOKS` and
+7. **Never touch originals.** `/home/phuochoan/BOOKS`, the latest Chrome bookmark
+   export `/home/phuochoan/Projects/Bookmark/bookmarks.html` (and dated copies), and
    `/home/phuochoan/Centralized Knowledge/bookmarks_organized_v4.html` are read-only.
    Archive moves only via an approved manifest and `scripts/apply_archive.py`.
 8. **No copyrighted bulk text in git.** Store metadata, short excerpts with locators,

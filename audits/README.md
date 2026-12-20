@@ -8,7 +8,7 @@ modified or moved by the audit scripts.**
 | `books/BOOKS_AUDIT.md` | `scripts/audit_books.py` | Inventory and keep/archive verdicts for all 262 PDF/EPUB books |
 | `books/archive-proposal.md` | `scripts/audit_books.py` | Proposed archive groups with reasons; nothing moved |
 | `books/archive-manifest.json` | manual from audit | Approved-by-owner manifest consumed by `scripts/apply_archive.py` |
-| `bookmarks/BOOKMARKS_AUDIT.md` | `scripts/audit_bookmarks.py` | Topic/domain/folder breakdown of 2,095 parsed anchors (2,048 real + 47 suggested) + link health |
+| `bookmarks/BOOKMARKS_AUDIT.md` | `scripts/audit_bookmarks.py` | Topic/domain/folder breakdown of 2,112 parsed anchors (2,065 non-suggested + 47 suggested) + link health |
 | `bookmarks/link-issues.md` | `scripts/diagnose_links.py` | Per-link specific issue for non-OK bookmark links (bot/WAF challenge, DNS, TLS, 404…) |
 | `bookmarks/link-issues.json` | `scripts/diagnose_links.py` | Machine-readable diagnosis records behind `link-issues.md` |
 | `bookmarks/archive-proposal.md` | `scripts/audit_bookmarks.py` | Personal split, `_Review` queue, dead-link proposals |
@@ -19,15 +19,16 @@ modified or moved by the audit scripts.**
 
 ## Bookmark source
 
-Canonical source is `/home/phuochoan/Downloads/Bookmark/bookmarks_organized.html`
-(the owner's bookmark repo, committed and pushed 2026-12-17). That repo owns sync,
-classification and its own link recheck; audits here are read-only and never modify
-it. Current export: 2,095 anchors = 2,048 real bookmarks + 47 `_Review/Suggested`;
-`_Review/Dead links (Archive)` is empty. Earlier confirmed-dead links were deleted
-through `deletions.csv` in the owner's repo; the 2026-12-17 crawl still reports
-1,932 ok and 163 non-OK links (113 blocked, 32 error, 9 dead, 5 client_error,
-4 server_error), with the 9 dead links pending owner action. The old KB copy
-`bookmarks_organized_v4.html` is stale; use the Downloads/Bookmark output.
+Canonical source is `/home/phuochoan/Projects/Bookmark/bookmarks.html`, the owner's
+latest Chrome export (read-only; dated copy `bookmarks_12_20_26.html`). The pipeline in
+`/home/phuochoan/Projects/Bookmark/` owns sync, classification, build and its own link
+recheck; audits here are read-only and never modify it. Current export (2026-12-20):
+2,112 anchors = 2,047 categorized bookmarks + 47 `_Review/Suggested` + 18 new
+`_Review` items to triage; `_Review/Dead links (Archive)` is empty. The 2026-12-17
+crawl covered the earlier 2,094-anchor export (1,931 ok, 163 non-OK; 9 dead links
+pending owner action); the 18 new links are not crawled yet.
+The older copy `bookmarks_organized_v4.html` is stale; use the `Projects/Bookmark`
+export and the owner's pipeline output.
 
 ## Ground rules
 
