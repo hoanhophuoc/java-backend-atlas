@@ -1,0 +1,30 @@
+# Generated / local-only
+node_modules/
+.venv/
+.qmd/
+.site/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Large extracted book text (copyright; keep local, not in git)
+sources/books/*/extracted/
+sources/books/*/original.*
+sources/books/*.pdf
+sources/books/*.epub
+sources/bookmarks/link-status.jsonl
+
+# Secrets
+.env
+*.token
+secrets/
+
+# Gradle outputs
+code/*/.gradle/
+code/*/build/
+
+# Local YouTube caption cache (copyright)
+sources/bookmarks/youtube-transcripts.jsonl
+
+# Local qmd source for extracted book text (copyright)
+sources/booktexts/

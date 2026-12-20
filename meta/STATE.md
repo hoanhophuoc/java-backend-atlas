@@ -1,0 +1,157 @@
+# STATE
+
+**Last updated:** 2026-12-19
+**Branch:** `phase-0-foundation`
+**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (7 verified chapters).
+
+## Verified snapshot (2026-12-19)
+
+See `sources/registry/versions.yaml` for the full matrix and source URLs (most rows
+verified 2026-12-17; Java and Maven rows re-verified 2026-12-18).
+
+- Java 25 LTS (Java 27 non-LTS); Spring Boot 4.2.0; Spring Framework 7.1.0
+- Spring Data JPA 4.2.0; Spring Security 7.2.0; Spring Kafka 4.2.0; Spring AI 2.1.0
+- Hibernate ORM 7.4.18.Final; JUnit Jupiter 6.1.3; Testcontainers 2.0.5
+- PostgreSQL 19.0; Redis 8.12.2; MongoDB 9.0.9; MongoDB Java Driver 5.17.0; Kafka clients 4.4.0
+- Gradle 9.9.4; qmd 2.9.0; Zensical 0.1.6; Node.js 26.15.0; Python 3.14.10
+- Local JDK: Temurin 25.0.5.1 (2026-11-17)
+
+## What exists
+
+- **Governance:** `AGENTS.md`, `meta/style-guide.md`, `meta/frontmatter-schema.md`,
+  `meta/authoring-protocol.md`, `meta/update-runbook.md`, `meta/cloud-runbook.md`,
+  `meta/decisions/0001-architecture.md`, templates in `meta/templates/`.
+- **Book audit:** `sources/registry/books.json` / `books.csv`; 262 PDF/EPUB
+  (255 PDF, 7 EPUB, ~3.55 GiB). Verdicts: KEEP 162, ARCHIVE_CANDIDATE 42,
+  KEEP_CLASSIC 21, KEEP_WITH_CAVEATS 6, PRESERVE 31.
+  **Applied 2026-12-17:** owner-approved 42 archive moves to
+  `/home/phuochoan/BOOKS/_Archive` (nothing deleted; 219 active books remained).
+  **Added 2026-12-18:** Compilers (Aho et al., 2nd ed., 2023, 2,219 pages) moved
+  to `2_CS-Fundamentals/Compilers/`; default KEEP (`foundational-se`), bringing the
+  ledger to 262 records and the active library to 220 books; record in
+  `audits/books/archive-applied.md`.
+  **Verified 2026-12-17:** all 69 non-default verdicts re-checked against live
+  publisher/author sources; see `audits/books/BOOK_VERIFICATION.md` and per-record
+  `verify_status: verified` + `verify_evidence` in `books.json` (synced to `books.csv`).
+  **Extended verification:** 101 adjacent + 42 archived books checked; 140 verified,
+  3 unverified (private The Forum handouts; exact titles have no public catalog record). Data
+  `sources/registry/book-verification-extra.json`; report
+  `audits/books/BOOK_VERIFICATION_EXTENDED.md`.
+  **Coverage sheet:** `audits/books/BOOK_COVERAGE.md` (115 active in-scope books mapped
+  to volumes).
+- **Book text extraction:** 115 active core-backend + foundational-se books
+  (110 PDF, 5 EPUB) have a symlink and local text extract under
+  `sources/books/<id>/extracted/text.txt` (138 MB, gitignored). The 15 archived
+  core/foundational books were moved out and are not extracted. One scanned Vietnamese
+  book (`df094931c3c3`, Tài liệu giáo khoa chuyên tin - Quyển 3) was OCR'd locally with
+  Tesseract `vie+eng`: 172 pages -> 301,367 chars (`audits/books/BOOK_TEXT_EXTRACTION.md`).
+- **Bookmark audit:** canonical source is `/home/phuochoan/Downloads/Bookmark/bookmarks_organized.html`
+  (read-only); repo `Downloads/Bookmark/` committed and pushed (`20e2282` on `main`);
+  backup in `Downloads/Bookmark/.backup/` (gitignored).
+  Registry: 2,094 anchors = **2,047 real bookmarks + 47 `_Review/Suggested`**;
+  `_Review/Dead links (Archive)` is empty.
+  Deleted 2026-12-19: bookmark ID 2026 (Hindi YouTube course, KB id `b5fd75050733`)
+  via `Downloads/Bookmark/deletions.csv`; pipeline re-run (53/53 pass), audit and
+  registry regenerated, stale link-status/transcript rows pruned.
+  **Full link crawl (2026-12-17):** 2,094 URLs checked, cache compacted to 2,094 rows:
+  1,931 ok, 113 blocked (403/bot walls), 32 error (19 connection errors, 10 timeouts,
+  3 TLS), 9 dead (404), 5 client_error (3×400, 2×405), 4 server_error (2×523, 1×500,
+  1×517). `audits/bookmarks/BOOKMARKS_AUDIT.md` regenerated;
+  `audits/bookmarks/link-issues.md` is from the morning diagnose pass.
+  **YouTube captions:** 250 YouTube bookmarks processed; 101 single videos fetched
+  (18,304,431 chars, local-only cache `sources/bookmarks/youtube-transcripts.jsonl`,
+  gitignored); 51 channel/playlist links; 98 errors (93 IP-rate-limited HTTP 429,
+  4 captions disabled, 1 unplayable). Retried 2026-12-18 over IPv4 (+46 transcripts);
+  report: `audits/bookmarks/YOUTUBE_TRANSCRIPTS.md`.
+- **Registries:**   `sources/registry/versions.yaml` (22 rows, all verified; Maven
+  3.10.3 verified 2026-12-18), `sources/registry/official-sources.yaml` (77 tier-1 sources).
+- **Book outline:** 16 volumes, 86 chapter stubs; **7 verified**
+  (`01.java-25-overview`, `01.language-features`, `01.virtual-threads`,
+  `01.structured-concurrency-scoped-values`, `01.collections-streams-generics`,
+  `01.jvm-memory-and-gc`, `02.spring-7-1-boot-4-2-overview`), 79 outline. Coverage
+  matrix and volume READMEs updated.
+- **Verified chapters and code:**
+  - `book/01-java-25-lts/01-java-25-overview.md` + packet `sources/excerpts/01-java-25-overview.md`
+    + verification `meta/verifications/01-java-25-overview.md`; code
+    `code/java25-overview/` (Gradle 9.9.4, Java 25, JUnit 6.1.3; 6 tests; compact
+    source example runs).
+  - `book/01-java-25-lts/02-language-features.md` + packet
+    `sources/excerpts/02-language-features.md` + verification
+    `meta/verifications/02-language-features.md`; code `code/java-language-features/`
+    (records, sealed types, record patterns, guards, `case null`, unnamed patterns;
+    5 tests).
+  - `book/01-java-25-lts/03-virtual-threads.md` + packet
+    `sources/excerpts/03-virtual-threads.md` + verification
+    `meta/verifications/03-virtual-threads.md`; code `code/java-virtual-threads/`
+    (virtual-thread fan-out, semaphore limiter, scoped values, named virtual thread;
+    6 tests).
+  - `book/01-java-25-lts/04-structured-concurrency-scoped-values.md` + packet
+    `sources/excerpts/04-structured-concurrency-scoped-values.md` + verification
+    `meta/verifications/04-structured-concurrency-scoped-values.md`; code
+    `code/java-structured-concurrency/` (final-API scoped request context plus preview
+    `StructuredTaskScope` fan-out, racing, custom joiner, timeout; 11 tests).
+  - `book/01-java-25-lts/05-collections-streams-generics.md` + packet
+    `sources/excerpts/05-collections-streams-generics.md` + verification
+    `meta/verifications/05-collections-streams-generics.md`; code
+    `code/java-collections-streams/` (sequenced collections, factories/copies/views,
+    PECS generics, lazy streams, `mapMulti`, collectors, gatherers; final APIs only;
+    34 tests).
+  - `book/01-java-25-lts/06-jvm-memory-and-gc.md` + packet
+    `sources/excerpts/06-jvm-memory-and-gc.md` + verification
+    `meta/verifications/06-jvm-memory-and-gc.md`; code
+    `code/java-jvm-memory-and-gc/` (JVM memory and GC facts via
+    `java.lang.management` MXBeans; deterministic tests only; 4 tests).
+  - `book/02-spring-boot-4-2/01-spring-7-1-boot-4-2-overview.md` + packet
+    `sources/excerpts/02-spring-7-1-boot-4-2-overview.md` + verification
+    `meta/verifications/02-spring-7-1-boot-4-2-overview.md`; code
+    `code/spring-boot-4-2-overview/` (Boot 4.2.0 BOM, `spring-boot-starter-webmvc`,
+    MockMvc test).
+- **Tooling:** `scripts/` — audit_books, audit_bookmarks, check_links, diagnose_links,
+  apply_archive, verify_sources, verify_kb, kb_search, build_book_index; 57 unit tests
+  in `tests/`.
+- **Search/site:** qmd 2.9.0 local install, collections in `.qmd/index.yml` (book,
+  excerpts, official, registry, booktexts); Zensical 0.1.6 in `.venv`, `.site/` builds.
+  **Book full-text index (updated 2026-12-19):** `scripts/build_book_index.py` builds 115
+  local docs in `sources/booktexts/` (59,667 pages, 1,712 chapter markers; gitignored);
+  qmd indexes 244 files (book, excerpts, booktexts 115, registry). BM25 search
+  (`qmd search -c booktexts`) works.
+  **Vector embeddings:** all 244 indexed documents are embedded (71,056 vectors in
+  total); the 2026-12-19 chapter 06 update embedded 45 chunks from 5 changed docs in
+  28s. Local
+  `.qmd/index.sqlite` is 579.3 MB. The original Kaggle T4 run embedded 68,214 chunks
+  from 110 documents in 59m 07s; Kaggle snapshot dataset and temporary kernels were
+  deleted after that run.
+- **Cloud:** Kaggle GPU embedding run completed 2026-12-18; no active cloud jobs.
+  Templates, runbooks, and the working setup in
+  `cloud/qmd-booktexts-embedding-gpu.md` remain for future approved jobs.
+
+## Pending / next
+
+1. **Phase 1 next chapter:** `01-java-25-lts/07-jvm-performance-profiling.md`
+   (`01.jvm-performance-profiling`) — JVM performance and profiling, then volume 02
+   Spring chapters. See `meta/sessions/NEXT-SESSION.md`.
+2. **79 outline chapters** remain to be researched, drafted, independently verified,
+   and given runnable Gradle examples.
+3. **YouTube retry (optional):** 93 videos remain IP-rate-limited (HTTP 429) after the
+   2026-12-18 IPv4 retry; fetch later or via a caption API. These are tier-3 sources only.
+4. **Dead bookmarks (optional):** 9 dead links can be moved to `_Review/Dead links`
+   in the bookmark repo after owner approval; 113 blocked links need manual/browser check.
+5. **Cloud uploads:** only with explicit approval per job; default local extraction.
+
+## Gates
+
+```bash
+python3 scripts/verify_kb.py
+python3 scripts/verify_sources.py
+python3 -m unittest discover -s tests -v
+.venv/bin/zensical build
+(cd code/java25-overview && ./gradlew build)
+(cd code/spring-boot-4-2-overview && ./gradlew build)
+(cd code/java-language-features && ./gradlew build)
+(cd code/java-virtual-threads && ./gradlew build)
+(cd code/java-structured-concurrency && ./gradlew build)
+(cd code/java-collections-streams && ./gradlew build)
+(cd code/java-jvm-memory-and-gc && ./gradlew build)
+npx qmd update && npx qmd search "Java 25 LTS" --json -n 3
+npx qmd search "virtual threads" -c booktexts -n 3
+```

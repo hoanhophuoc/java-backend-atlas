@@ -1,0 +1,205 @@
+# Coverage Matrix
+
+Chapter <-> sources <-> pinned versions. Regenerated manually (or via the snippet in
+`meta/sessions/2026-12-17-phase-0.md`) when chapters are added; `scripts/verify_kb.py`
+is the gate.
+
+Status legend: `outline` = structure only, no verified claims.
+
+## Orientation
+
+_No dedicated book; orientation authored from official docs/workflow rules._
+
+| Ch | Title | ID | Level | Versions | Sources | Status |
+|---:|---|---|---|---|---|---|
+| 1 | How to Use This Bible | `00.how-to-use-this-bible` | junior | — | — | outline |
+| 2 | Learning Paths: Junior to Staff | `00.learning-paths` | junior | — | — | outline |
+| 3 | Backend Mental Models | `00.backend-mental-models` | middle | — | — | outline |
+| 4 | Source Tiers and the Verification Workflow | `00.source-tiers-and-verification` | junior | — | — | outline |
+
+## Java 25 LTS
+
+_Books: Core Java 14e (2026), Effective Java 3e, Modern Concurrency (2025), Java Concurrency in Practice, Java Performance 2e, Troubleshooting Java 2e. Java 25 features: official JEPs/API docs only._
+
+| Ch | Title | ID | Level | Versions | Sources | Status |
+|---:|---|---|---|---|---|---|
+| 1 | Java 25 LTS: What's New and What Changed | `01.java-25-overview` | middle | `java=25`, `spring-boot=4.2.0` | `sources/excerpts/01-java-25-overview.md` (12 official source ids, 18 JEPs) | verified |
+| 2 | Modern Java Language: Records, Sealed Types, Pattern Matching, Switch | `01.language-features` | middle | `java=25` | `sources/excerpts/02-language-features.md` | verified |
+| 3 | Virtual Threads in Java 25 LTS | `01.virtual-threads` | middle | `java=25` | `sources/excerpts/03-virtual-threads.md` | verified |
+| 4 | Structured Concurrency and Scoped Values | `01.structured-concurrency-scoped-values` | senior | `java=25` | `sources/excerpts/04-structured-concurrency-scoped-values.md` | verified |
+| 5 | Collections, Generics, and Streams in Practice | `01.collections-streams-generics` | middle | `java=25` | `sources/excerpts/05-collections-streams-generics.md` | verified |
+| 6 | JVM Memory Model and Garbage Collection | `01.jvm-memory-and-gc` | senior | `java=25` | `sources/excerpts/06-jvm-memory-and-gc.md` | verified |
+| 7 | JVM Performance and Profiling | `01.jvm-performance-profiling` | senior | `java=25` | — | outline |
+
+## Spring Boot 4.2
+
+_Books: Pro Spring Boot 4 (2026), Learning Spring Boot 4 (2026), Spring Start Here, Cloud Native Spring in Action, Spring Security in Action 2e, Spring AI in Action (2026). Boot 4.2 / Framework 7.1 release notes are primary._
+
+| Ch | Title | ID | Level | Versions | Sources | Status |
+|---:|---|---|---|---|---|---|
+| 1 | Spring Framework 7.1 and Spring Boot 4.2: What's New | `02.spring-7-1-boot-4-2-overview` | middle | `java=25`, `spring-framework=7.1.0`, `spring-boot=4.2.0` | `sources/excerpts/02-spring-7-1-boot-4-2-overview.md` | verified |
+| 2 | IoC Container, Dependency Injection, and Bean Lifecycle | `02.ioc-container-and-beans` | junior | `java=25`, `spring-framework=7.1.0`, `spring-boot=4.2.0` | — | outline |
+| 3 | Auto-Configuration and Starters | `02.auto-configuration-and-starters` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 4 | Spring MVC and REST Controllers | `02.web-mvc-and-rest` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 5 | Configuration Properties, Profiles, and Validation | `02.configuration-and-profiles` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 6 | Spring Boot Testing Slices | `02.spring-boot-testing-overview` | middle | `java=25`, `spring-boot=4.2.0`, `junit=6.1.3`, `testcontainers=2.0.5` | — | outline |
+| 7 | Migrating from Spring Boot 3 to 4 | `02.migration-spring-boot-3-to-4` | senior | `java=25`, `spring-framework=7.1.0`, `spring-boot=4.2.0` | — | outline |
+
+## Persistence
+
+_Books: High-Performance Java Persistence, Java Persistence with Spring Data and Hibernate. Hibernate 7 / Spring Data 4: official docs + migration guide._
+
+| Ch | Title | ID | Level | Versions | Sources | Status |
+|---:|---|---|---|---|---|---|
+| 1 | JPA and Hibernate 7 Fundamentals | `03.jpa-hibernate-7-basics` | middle | `java=25`, `spring-boot=4.2.0`, `hibernate-orm=7.4.18.Final` | — | outline |
+| 2 | Spring Data JPA Repositories | `03.spring-data-jpa-repositories` | middle | `java=25`, `spring-boot=4.2.0`, `spring-data-jpa=4.2.0` | — | outline |
+| 3 | Transactions, Isolation Levels, and Locking | `03.transactions-and-locking` | senior | `java=25`, `spring-boot=4.2.0`, `hibernate-orm=7.4.18.Final` | — | outline |
+| 4 | Entity Mapping and Performance: N+1, Fetching, Batching | `03.entity-mapping-and-performance` | senior | `java=25`, `spring-boot=4.2.0`, `hibernate-orm=7.4.18.Final` | — | outline |
+| 5 | Migrating from Hibernate 6 to 7 | `03.hibernate-6-to-7-migration` | senior | `java=25`, `spring-boot=4.2.0`, `hibernate-orm=7.4.18.Final` | — | outline |
+
+## Data Stores
+
+_Books: PostgreSQL 14 Internals, Just Use Postgres (2026), SQL Performance Explained, High Performance MySQL, Relevant Search, Elasticsearch in Action 2e, SQL Antipatterns. PG 19, Redis 8.12, MongoDB 9: official docs._
+
+| Ch | Title | ID | Level | Versions | Sources | Status |
+|---:|---|---|---|---|---|---|
+| 1 | PostgreSQL 19 Essentials and New Features | `04.postgresql-19-essentials` | middle | `java=25`, `spring-boot=4.2.0`, `postgresql=19.0` | — | outline |
+| 2 | Indexing and EXPLAIN Analysis | `04.postgresql-indexing-and-explain` | senior | `postgresql=19.0` | — | outline |
+| 3 | Transactions, MVCC, and Vacuum | `04.postgresql-mvcc-and-vacuum` | senior | `postgresql=19.0` | — | outline |
+| 4 | Redis 8.12 Caching Patterns | `04.redis-8-caching-patterns` | middle | `java=25`, `spring-boot=4.2.0`, `redis=8.12.2` | — | outline |
+| 5 | MongoDB 9 Essentials and the Java Driver | `04.mongodb-9-essentials` | middle | `java=25`, `spring-boot=4.2.0`, `mongodb=9.0.9` | — | outline |
+| 6 | SQL vs NoSQL Decision Guide | `04.sql-vs-nosql-decision-guide` | senior | `postgresql=19.0`, `redis=8.12.2`, `mongodb=9.0.9` | — | outline |
+
+## Messaging & Event-Driven Architecture
+
+_Books: Kafka: The Definitive Guide 2e, Mastering Kafka Streams & ksqlDB, Enterprise Integration Patterns. Kafka 4 KRaft-only: official docs._
+
+| Ch | Title | ID | Level | Versions | Sources | Status |
+|---:|---|---|---|---|---|---|
+| 1 | Kafka 4 Fundamentals and KRaft | `05.kafka-4-fundamentals` | middle | `java=25`, `kafka-clients=4.4.0` | — | outline |
+| 2 | Spring Kafka Producers and Consumers | `05.spring-kafka` | middle | `java=25`, `spring-boot=4.2.0`, `spring-kafka=4.2.0`, `kafka-clients=4.4.0` | — | outline |
+| 3 | Kafka Streams and ksqlDB | `05.kafka-streams` | senior | `java=25`, `kafka-clients=4.4.0` | — | outline |
+| 4 | Outbox, Saga, Idempotency, and Delivery Semantics | `05.event-driven-patterns` | senior | `java=25`, `spring-boot=4.2.0`, `spring-kafka=4.2.0` | — | outline |
+| 5 | RabbitMQ, SQS, and Broker Trade-offs | `05.messaging-alternatives` | senior | `java=25`, `spring-boot=4.2.0` | — | outline |
+
+## API Design
+
+_Books: API Design Patterns, Designing Web APIs. RFC 9457 ProblemDetail, OpenAPI 3.1, Zalando guidelines: official sources._
+
+| Ch | Title | ID | Level | Versions | Sources | Status |
+|---:|---|---|---|---|---|---|
+| 1 | REST API Design Principles | `06.rest-api-design-principles` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 2 | Error Handling with ProblemDetail and RFC 9457 | `06.problem-detail-rfc9457` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 3 | Validation at the Boundary | `06.validation-at-the-boundary` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 4 | Versioning, Pagination, and Filtering | `06.versioning-pagination-filtering` | senior | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 5 | OpenAPI and Contract-First Design | `06.openapi-contract-first` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 6 | GraphQL, gRPC, and Alternatives | `06.graphql-grpc-alternatives` | senior | `java=25`, `spring-boot=4.2.0` | — | outline |
+
+## Security
+
+_Books: Spring Security in Action 2e, API Security in Action, OAuth 2 in Action, Alice and Bob, Designing Secure Software. Current: OWASP ASVS/Cheat Sheets + Spring Security 7.2 docs._
+
+| Ch | Title | ID | Level | Versions | Sources | Status |
+|---:|---|---|---|---|---|---|
+| 1 | Spring Security 7 Architecture | `07.spring-security-7-architecture` | middle | `java=25`, `spring-boot=4.2.0`, `spring-security=7.2.0` | — | outline |
+| 2 | Authentication: Sessions, JWT, OAuth2, and OIDC | `07.authentication-sessions-jwt-oidc` | middle | `java=25`, `spring-boot=4.2.0`, `spring-security=7.2.0` | — | outline |
+| 3 | Authorization: Roles, Scopes, and ABAC | `07.authorization-modeling` | senior | `java=25`, `spring-boot=4.2.0`, `spring-security=7.2.0` | — | outline |
+| 4 | OWASP Backend Security Checklist | `07.owasp-backend-checklist` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 5 | Cryptography and Secrets Management | `07.cryptography-and-secrets` | senior | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 6 | Threat Modeling for Backend Services | `07.threat-modeling` | senior | `java=25`, `spring-boot=4.2.0` | — | outline |
+
+## Testing
+
+_Books: Unit Testing (Khorikov), Effective Software Testing, GOOS, TDD by Example, Testing Spring Boot Applications Demystified. Current: JUnit 6, Testcontainers 2.0.5, Boot 4.2 test slices docs._
+
+| Ch | Title | ID | Level | Versions | Sources | Status |
+|---:|---|---|---|---|---|---|
+| 1 | Testing Strategy and the Test Pyramid | `08.testing-strategy` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 2 | JUnit 6 and AssertJ | `08.junit-6-and-assertj` | junior | `java=25`, `junit=6.1.3` | — | outline |
+| 3 | Testcontainers Integration Tests | `08.testcontainers-integration` | middle | `java=25`, `testcontainers=2.0.5` | — | outline |
+| 4 | Spring Boot Test Slices and Mocking | `08.spring-boot-test-slices` | middle | `java=25`, `spring-boot=4.2.0`, `junit=6.1.3` | — | outline |
+| 5 | Contract, E2E, and Performance Testing | `08.contract-and-e2e-testing` | senior | `java=25`, `spring-boot=4.2.0`, `testcontainers=2.0.5` | — | outline |
+
+## Architecture
+
+_Books: Fundamentals of Software Architecture 2e, Hard Parts, DDIA 2e, Microservices Patterns, Implementing DDD, Monolith to Microservices, Balancing Coupling. Spring Modulith: official docs._
+
+| Ch | Title | ID | Level | Versions | Sources | Status |
+|---:|---|---|---|---|---|---|
+| 1 | Modular Monolith and Spring Modulith | `09.modular-monolith-and-spring-modulith` | senior | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 2 | DDD: Strategic and Tactical Patterns | `09.ddd-strategic-and-tactical` | senior | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 3 | Hexagonal and Clean Architecture | `09.hexagonal-and-clean-architecture` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 4 | Architecture Trade-offs and ADRs | `09.architecture-tradeoffs-and-adrs` | senior | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 5 | Microservices Boundaries and Decomposition | `09.microservices-boundaries` | senior | `java=25`, `spring-boot=4.2.0` | — | outline |
+
+## Distributed Systems
+
+_Books: DDIA 2e (2026), Understanding Distributed Systems 2e, Microservices Patterns, Release It! 2e. Resilience4j/idempotency: official docs._
+
+| Ch | Title | ID | Level | Versions | Sources | Status |
+|---:|---|---|---|---|---|---|
+| 1 | Failure Modes and Partial Failure | `10.failure-modes-and-partial-failure` | senior | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 2 | Consistency Models and Consensus | `10.consistency-models-and-consensus` | staff | `java=25` | — | outline |
+| 3 | Resilience: Timeouts, Retries, Circuit Breakers, Bulkheads | `10.resilience-patterns` | senior | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 4 | Idempotency and Delivery Guarantees | `10.idempotency-and-delivery-guarantees` | senior | `java=25`, `spring-boot=4.2.0`, `spring-kafka=4.2.0` | — | outline |
+| 5 | Distributed Caching and Invalidation | `10.distributed-caching` | senior | `java=25`, `spring-boot=4.2.0`, `redis=8.12.2` | — | outline |
+
+## Observability & JVM Performance
+
+_Books: Observability Engineering 2e, SRE 2e, Release It! 2e, Java Performance 2e, Troubleshooting Java 2e. Micrometer/OpenTelemetry: official docs._
+
+| Ch | Title | ID | Level | Versions | Sources | Status |
+|---:|---|---|---|---|---|---|
+| 1 | Logs, Metrics, and Traces: Pillars of Observability | `11.observability-pillars` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 2 | Micrometer and OpenTelemetry in Spring Boot 4 | `11.micrometer-and-opentelemetry` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 3 | Garbage Collection Tuning: G1, ZGC, Generational ZGC | `11.jvm-gc-tuning` | senior | `java=25` | — | outline |
+| 4 | Profiling and Troubleshooting JVM Applications | `11.profiling-and-troubleshooting` | senior | `java=25` | — | outline |
+| 5 | SLOs, Alerting, and Runbooks | `11.slo-alerting-and-runbooks` | senior | `java=25`, `spring-boot=4.2.0` | — | outline |
+
+## Build & Delivery
+
+_Books: Docker Deep Dive, Kubernetes in Action 2e, IaC 3e, Terraform Up & Running 3e, Accelerate, DevOps Handbook 2e, Stratospheric. Gradle/AWS: official docs._
+
+| Ch | Title | ID | Level | Versions | Sources | Status |
+|---:|---|---|---|---|---|---|
+| 1 | Gradle Kotlin DSL and Dependency Management | `12.gradle-kotlin-dsl` | middle | `java=25`, `gradle=9.9.4` | — | outline |
+| 2 | Containerizing Java Applications | `12.docker-for-java` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 3 | Kubernetes for Backend Engineers | `12.kubernetes-for-backend` | senior | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 4 | CI/CD and Software Supply Chain Security | `12.ci-cd-and-supply-chain` | senior | `java=25`, `gradle=9.9.4` | — | outline |
+| 5 | Cloud Strategy and AWS for Java Backends | `12.cloud-strategy-aws` | senior | `java=25`, `spring-boot=4.2.0` | — | outline |
+| 6 | GraalVM Native Images with Spring Boot | `12.graalvm-native-images` | senior | `java=25`, `spring-boot=4.2.0` | — | outline |
+
+## Spring AI
+
+_Books: Spring AI in Action (2026), AI Engineering (2025). Spring AI 2.1 reference docs and MCP spec are primary._
+
+| Ch | Title | ID | Level | Versions | Sources | Status |
+|---:|---|---|---|---|---|---|
+| 1 | Spring AI 2.1 Fundamentals | `13.spring-ai-2-basics` | middle | `java=25`, `spring-boot=4.2.0`, `spring-ai=2.1.0` | — | outline |
+| 2 | Chat Clients and Model Configuration | `13.chat-clients-and-models` | middle | `java=25`, `spring-boot=4.2.0`, `spring-ai=2.1.0` | — | outline |
+| 3 | RAG and Vector Stores | `13.rag-and-vector-stores` | senior | `java=25`, `spring-boot=4.2.0`, `spring-ai=2.1.0`, `postgresql=19.0` | — | outline |
+| 4 | Tool Calling and MCP | `13.tool-calling-and-mcp` | senior | `java=25`, `spring-boot=4.2.0`, `spring-ai=2.1.0` | — | outline |
+| 5 | AI Observability and Evaluation | `13.ai-observability-and-evaluation` | senior | `java=25`, `spring-boot=4.2.0`, `spring-ai=2.1.0` | — | outline |
+
+## Engineering Craft
+
+_Books: Pragmatic Programmer, A Philosophy of Software Design 2e, Refactoring 2e, Clean Code 2e, Google SWE book. SonarQube rules / docs-as-code: official docs._
+
+| Ch | Title | ID | Level | Versions | Sources | Status |
+|---:|---|---|---|---|---|---|
+| 1 | Code Quality, Static Analysis, and SonarQube | `14.code-quality-and-sonarqube` | middle | `java=25`, `gradle=9.9.4` | — | outline |
+| 2 | Code Review and Git Workflow | `14.code-review-and-git-workflow` | junior | — | — | outline |
+| 3 | Technical Writing, API Docs, and ADRs | `14.technical-writing-and-adrs` | middle | — | — | outline |
+| 4 | Working with Legacy Code and Refactoring | `14.legacy-code-and-refactoring` | senior | `java=25` | — | outline |
+| 5 | Dependency Hygiene and Supply Chain Security | `14.dependency-and-security-hygiene` | senior | `java=25`, `gradle=9.9.4` | — | outline |
+
+## Career
+
+_Books: Software Engineer's Guidebook, Staff Engineer, Staff Engineer's Path, Missing README, Beyond CTCI, System Design Interview 1-2._
+
+| Ch | Title | ID | Level | Versions | Sources | Status |
+|---:|---|---|---|---|---|---|
+| 1 | Junior to Staff: Expectations at Each Level | `15.engineering-levels` | junior | — | — | outline |
+| 2 | System Design Interviews | `15.system-design-interviews` | senior | — | — | outline |
+| 3 | Portfolio, Writing, and Communication | `15.portfolio-and-communication` | middle | — | — | outline |
+| 4 | Continuous Learning and Staying Current | `15.continuous-learning` | junior | — | — | outline |

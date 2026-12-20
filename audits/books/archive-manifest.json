@@ -1,0 +1,305 @@
+{
+  "books_root": "/home/phuochoan/BOOKS",
+  "archive_dir": "/home/phuochoan/BOOKS/_Archive",
+  "approved": true,
+  "note": "Applied 2026-12-17 after owner approval: all 42 files moved to BOOKS/_Archive; verify_status synced with sources/registry/books.json. Never deletes; moves preserve relative paths.",
+  "items": [
+    {
+      "rel_path": "1_Programming/C-C++/Sams Teach Yourself C++ in One Hour a Day - Siddhartha Rao - 9th Edition (2022).pdf",
+      "title": "Sams Teach Yourself C++ in One Hour a Day",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Duplicates Programming: Principles and Practice Using C++ 3rd (2024).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/C-C++/Starting Out with C++ - From Control Structures through Objects - Tony Gaddis - 11th Edition (2026).pdf",
+      "title": "Starting Out with C++",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Duplicates Programming: Principles and Practice Using C++ 3rd (2024).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/C-C++/The C++ Programming Language - Bjarne Stroustrup - 4th Edition (2013).pdf",
+      "title": "The C++ Programming Language",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "4th ed stops at C++11; superseded by A Tour of C++ 3rd and Professional C++ 6th.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Go/Black Hat Go - Go Programming for Hackers and Pentesters - Tom Steele, Chris Patten, Dan Kottmann (2020).pdf",
+      "title": "Black Hat Go",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Niche pentest content outside backend SE (optional archive).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Go/Creative DIY Microcontroller Projects with TinyGo and WebAssembly - Tobias Theel (2021).pdf",
+      "title": "Creative DIY Microcontroller Projects with TinyGo and WebAssembly",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Niche IoT/TinyGo outside backend SE (optional archive).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Go/Know Go - John Arundel (2022).pdf",
+      "title": "Know Go",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Duplicate beginner/intermediate Go style; lower value than Learning Go 2nd.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Go/Language/Get Programming with Go - Nathan Youngman, Roger Peppe (2018).pdf",
+      "title": "Get Programming with Go",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Pre-generics Go; duplicate with Learning Go 2nd.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Go/Language/Head First Go - Jay McGavren (2019).pdf",
+      "title": "Head First Go",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Pre-generics Go; duplicate with Learning Go 2nd.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Go/Learn Go with Pocket-Sized Projects - Aliénor Latour, Donia Chaiehloudj, Pascal Bertrand (2025).pdf",
+      "title": "Learn Go with Pocket-Sized Projects",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Long and duplicates Learning Go 2nd + Go by Example.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Go/Networking/Networking with Go - Omar Flores Salazar (2026).pdf",
+      "title": "Networking with Go",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Self-compiled GitHub material; superseded by Network Programming with Go (Woodbeck).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Go/The Deeper Love of Go - John Arundel (2022).pdf",
+      "title": "The Deeper Love of Go",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Duplicate entry-level Go material.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Go/The Power of Go - Tools - John Arundel (2023).pdf",
+      "title": "The Power of Go",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Lower priority than The Power of Go - Tests; duplicate style.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Java/Cert/OCP Oracle Certified Professional Java SE 17 Developer Practice Tests - Exam 1Z0-829 - Jeanne Boyarsky, Scott Selikoff (2022).pdf",
+      "title": "OCP Oracle Certified Professional Java SE 17 Developer Practice Tests",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Java 17 target; Java 21 study guide present and Java 25 LTS is current.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Java/Core-and-Idioms/Java - A Beginner's Guide - Herbert Schildt - 9th Edition (2022).pdf",
+      "title": "Java",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Superseded by Head First Java 3rd and Core Java 14th (2026); outdated edition.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Java/Core-and-Idioms/Java - The Complete Reference - Herbert Schildt, Danny Coward - 13th Edition (2024).pdf",
+      "title": "Java",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Encyclopedic, weaker on best practices; superseded by Core Java Vol I/II 14th (2026).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Java/Spring/Cloud-Native-and-Microservices/Spring Microservices in Action - John Carnell, Illary Huaylupo Sánchez - 2nd Edition (2021).pdf",
+      "title": "Spring Microservices in Action",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "2nd ed targets Boot 2.x and legacy Sleuth; superseded by Cloud Native Spring in Action.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Java/Spring/Core-and-Boot/Spring in Action - Craig Walls - 6th Edition (2022).pdf",
+      "title": "Spring in Action",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "6th ed targets Spring Boot 2.x/Spring 5.3; superseded by Pro/Learning Spring Boot 4 (2026).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Others/Arduino/Build a Home Automation System for $100 - Rui Santos.pdf",
+      "title": "Build a Home Automation System for $100",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Niche outdated IoT project (optional archive).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Others/LaTeX/LaTeX Tutorials - A Primer - E. Krishnan (2003).pdf",
+      "title": "LaTeX Tutorials",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Superseded by LaTeX for Authors (2024).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Python/Beginner's Python Cheat Sheet - Eric Matthes.pdf",
+      "title": "Beginner's Python Cheat Sheet",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Cheat sheet redundant with Think Python (optional archive).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Python/Python Cheatsheet - Pocket Reference - Real Python.pdf",
+      "title": "Python Cheatsheet",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Cheat sheet redundant with Think Python (optional archive).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "1_Programming/Python/Python Notes for Professionals - GoalKicker.com.pdf",
+      "title": "Python Notes for Professionals",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Outdated StackOverflow compilation; superseded by Think Python 3rd and Fluent Python 2nd.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "2_CS-Fundamentals/DSA/Data Abstraction and Problem Solving with C++ - Frank M. Carrano, Timothy M. Henry - 7th Edition (2017).pdf",
+      "title": "Data Abstraction and Problem Solving with C++",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Pre-modern C++ textbook; superseded by CLRS 4th + Learning Algorithms.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "2_CS-Fundamentals/DSA/Data Structures and Algorithms in C++ - Adam Drozdek - 4th Edition (2013).pdf",
+      "title": "Data Structures and Algorithms in C++",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Pre-modern C++ textbook; superseded by CLRS 4th + Learning Algorithms.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "2_CS-Fundamentals/Intro-to-CS/Computer Science - An Overview - J. Glenn Brookshear, Dennis Brylow - 13th Edition (2019).pdf",
+      "title": "Computer Science",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Introductory overview below the target level of this library.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "2_CS-Fundamentals/Operating-Systems/Operating System Concepts - Abraham Silberschatz, Peter B. Galvin, Greg Gagne - 10th Edition (2018).pdf",
+      "title": "Operating System Concepts",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "University textbook superseded by OSTEP (2023) and Modern Operating Systems 5th (2023).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "3_Software-Engineering/Architecture/Fundamentals-and-Tradeoffs/Head First Software Architecture A Learners Guide to Architectural Thinking - Raju Gandhi, Mark Richards, Neal Ford - 1st Edition (2024).pdf",
+      "title": "Head First Software Architecture A Learners Guide to Architectural Thinking",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Weaker rating; superseded by Fundamentals of Software Architecture 2nd ed (2025).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "3_Software-Engineering/Design-Patterns/Dive Into Refactoring - Alexander Shvets (2019).pdf",
+      "title": "Dive Into Refactoring",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Shorter and shallower than Refactoring 2nd ed (Fowler).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "3_Software-Engineering/DevOps/Containers-Kubernetes/Docker - Up & Running - Shipping Reliable Containers in Production - Sean P. Kane, Karl Matthias - 3rd Edition (2023).pdf",
+      "title": "Docker",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Duplicate with Docker Deep Dive (2025).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "3_Software-Engineering/DevOps/Containers-Kubernetes/Kubernetes - Up and Running - Dive into the Future of Infrastructure - Brendan Burns, Joe Beda, Kelsey Hightower, Lachlan Evenson - 3rd Edition (2022).pdf",
+      "title": "Kubernetes",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Thinner and older than Kubernetes in Action 2nd ed.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "3_Software-Engineering/DevOps/The DevOps Adoption Playbook - A Guide to Adopting DevOps in a Multi-Speed IT Enterprise - Sanjeev Sharma (2017).pdf",
+      "title": "The DevOps Adoption Playbook",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "2017 enterprise transformation content superseded by DevOps Handbook 2nd + Accelerate.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "3_Software-Engineering/Software-Engineering/Software Engineering - Ian Sommerville - 10th Edition (2016).pdf",
+      "title": "Software Engineering",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "10th ed (2016) outdated; superseded by Software Engineering at Google + Modern Software Engineering.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "4_Data-AI/AI-Engineering/Patterns of Application Development Using AI - Obie Fernandez (2024).pdf",
+      "title": "Patterns of Application Development Using AI",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Fast-aging SDK content superseded by AI Engineering (2025).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "4_Data-AI/AI-Engineering/Prompting Best Practices.pdf",
+      "title": "Prompting Best Practices",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "8-page document; too short and volatile.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "4_Data-AI/Machine-Learning/Machine Learning cơ bản - Vũ Hữu Tiệp (2018).pdf",
+      "title": "Machine Learning cơ bản",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "2018 blog compilation superseded by Hands-On ML (2025).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "6_English-IELTS/Cambridge-Official/The Official Cambridge Guide to IELTS for Academic and General Training - Pauline Cullen, Amanda French, Vanessa Jakeman (2014).pdf",
+      "title": "The Official Cambridge Guide to IELTS for Academic and General Training",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "2014 edition superseded by updated official material and IELTS 21 (2026).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "6_English-IELTS/Pronunciation/English Pronunciation in Use - Advanced - Martin Hewings (2007).pdf",
+      "title": "English Pronunciation in Use",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "2007 edition; 2nd edition exists.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "6_English-IELTS/Skills/IELTS Advantage - Writing Skills - Richard Brown, Lewis Richards (2011).pdf",
+      "title": "IELTS Advantage",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "2011 material; outdated.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "6_English-IELTS/Vocabulary/Cambridge Vocabulary for IELTS Advanced with Answers - Pauline Cullen (2012).pdf",
+      "title": "Cambridge Vocabulary for IELTS Advanced with Answers",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "2012 material; outdated.",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "6_English-IELTS/Vocabulary/English Vocabulary in Use - Elementary - Michael McCarthy, Felicity O'Dell - 3rd Edition (2017).pdf",
+      "title": "English Vocabulary in Use",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Below current C1/C2 level (optional archive).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "6_English-IELTS/Vocabulary/English Vocabulary in Use - Pre-Intermediate and Intermediate - Stuart Redman - 4th Edition (2017).pdf",
+      "title": "English Vocabulary in Use",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Below current C1/C2 level (optional archive).",
+      "verify_status": "verified"
+    },
+    {
+      "rel_path": "7_Career-Selfdev/Career/The Complete Software Developer's Career Guide - John Sonmez (2017).pdf",
+      "title": "The Complete Software Developer's Career Guide",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "2017 content; superseded by The Software Engineer's Guidebook (2023).",
+      "verify_status": "verified"
+    }
+  ],
+  "approved_at": "2026-12-17",
+  "approved_by": "owner",
+  "approval_note": "Owner reviewed audits/books/archive-proposal.md and approved moving all 42 items to BOOKS/_Archive (chat, 2026-12-17)."
+}

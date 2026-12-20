@@ -1,0 +1,48 @@
+---
+id: 14.technical-writing-and-adrs
+title: Technical Writing, API Docs, and ADRs
+part: 14-engineering-craft
+chapter: 3
+level: middle
+status: outline
+verified_at: null
+versions: {}
+sources: []
+prerequisites: []
+related: []
+tags:
+- documentation
+---
+
+# Technical Writing, API Docs, and ADRs
+
+> **Status:** outline — structure only, no verified claims yet.
+> Author this chapter via `meta/authoring-protocol.md` (research packet → draft → independent verification).
+
+## 1. Why it matters / mental model
+
+## 2. How it works (deep dive)
+
+## 3. Modern usage (general engineering)
+
+## 4. What changed, deprecated, or removed
+
+## 5. Alternatives and trade-offs
+
+## 6. Decision guide
+
+## 7. Production checklist
+
+## 8. Pitfalls
+
+## 9. Verified example
+
+Path: `code/` — not written yet.
+
+## 10. Self-check
+
+## 11. Sources
+
+## 12. Changelog
+
+- 2026-12-17: created (outline).

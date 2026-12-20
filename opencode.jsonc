@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Project-local hybrid search over this repo's Markdown (qmd 2.9.0, installed locally).
+  // Start server: npx qmd mcp   (stdio)
+  "mcp": {
+    "servers": {
+      "qmd": {
+        "type": "local",
+        "cwd": ".",
+        "command": ["npx", "qmd", "mcp"]
+      }
+    }
+  }
+}

@@ -1,0 +1,3267 @@
+{
+  "checked_at": "2026-12-17",
+  "source": "Open Library Search API",
+  "items": [
+    {
+      "key": "75ee84367a39",
+      "kind": "adjacent",
+      "title": "A Tour of C++",
+      "authors": [
+        "Bjarne Stroustrup"
+      ],
+      "edition": "3rd",
+      "year": 2023,
+      "rel_path": "1_Programming/C-C++/A Tour of C++ - Bjarne Stroustrup - 3rd Edition (2023).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL16813319W",
+      "matched_title": "A Tour of C++",
+      "matched_authors": [
+        "Bjarne Stroustrup"
+      ],
+      "first_publish_year": 2013,
+      "publish_years": [
+        2013
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "3645b722c2b5",
+      "kind": "adjacent",
+      "title": "Professional CMake",
+      "authors": [
+        "Craig Scott"
+      ],
+      "edition": "21st",
+      "year": 2025,
+      "rel_path": "1_Programming/C-C++/CMake/Professional CMake - A Practical Guide - Craig Scott - 21st Edition (2025).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://crascit.com/professional-cmake/",
+      "note": "manual web check: Craig Scott; 21st ed May 2025; current 22nd ed Jan 2026 (covers CMake 4.2)",
+      "method": "manual-web"
+    },
+    {
+      "key": "e65105a51ff0",
+      "kind": "adjacent",
+      "title": "Effective C",
+      "authors": [
+        "Robert C. Seacord"
+      ],
+      "edition": "2nd",
+      "year": 2025,
+      "rel_path": "1_Programming/C-C++/Effective C - An Introduction to Professional C Programming - Robert C. Seacord - 2nd Edition (2025).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL25414289W",
+      "matched_title": "Effective C",
+      "matched_authors": [
+        "Robert C. Seacord"
+      ],
+      "first_publish_year": 2020,
+      "publish_years": [
+        2020
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "b857829501d7",
+      "kind": "adjacent",
+      "title": "Modern C",
+      "authors": [
+        "Jens Gustedt"
+      ],
+      "edition": "3rd",
+      "year": 2025,
+      "rel_path": "1_Programming/C-C++/Modern C - Covers the C23 Standard - Jens Gustedt - 3rd Edition (2025).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL20866176W",
+      "matched_title": "Modern C",
+      "matched_authors": [
+        "Jens Gustedt"
+      ],
+      "first_publish_year": 2019,
+      "publish_years": [
+        2019
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "c67ee1ef70d5",
+      "kind": "adjacent",
+      "title": "Professional C++",
+      "authors": [
+        "Marc Gregoire"
+      ],
+      "edition": "6th",
+      "year": 2024,
+      "rel_path": "1_Programming/C-C++/Professional C++ - Marc Gregoire - 6th Edition (2024).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL19547536W",
+      "matched_title": "Professional C++",
+      "matched_authors": [
+        "Marc Gregoire"
+      ],
+      "first_publish_year": 2011,
+      "publish_years": [
+        2014,
+        2018,
+        2021,
+        2023,
+        2024
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "6f63460c053d",
+      "kind": "adjacent",
+      "title": "Programming",
+      "authors": [
+        "Bjarne Stroustrup"
+      ],
+      "edition": "3rd",
+      "year": 2024,
+      "rel_path": "1_Programming/C-C++/Programming - Principles and Practice Using C++ - Bjarne Stroustrup - 3rd Edition (2024).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL53184W",
+      "matched_title": "The C++ programming language",
+      "matched_authors": [
+        "Bjarne Stroustrup"
+      ],
+      "first_publish_year": 1986,
+      "publish_years": [
+        1999,
+        2000,
+        2002,
+        2007,
+        2013
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "5c2c282e48c2",
+      "kind": "adjacent",
+      "title": "Sams Teach Yourself C++ in One Hour a Day",
+      "authors": [
+        "Siddhartha Rao"
+      ],
+      "edition": "9th",
+      "year": 2022,
+      "rel_path": "1_Programming/C-C++/Sams Teach Yourself C++ in One Hour a Day - Siddhartha Rao - 9th Edition (2022).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL16617582W",
+      "matched_title": "Sams teach yourself C++ in one hour a day",
+      "matched_authors": [
+        "Siddhartha Rao"
+      ],
+      "first_publish_year": 2000,
+      "publish_years": [
+        2000,
+        2012,
+        2022
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "ac9f76718b79",
+      "kind": "adjacent",
+      "title": "Starting Out with C++",
+      "authors": [
+        "Tony Gaddis"
+      ],
+      "edition": "11th",
+      "year": 2026,
+      "rel_path": "1_Programming/C-C++/Starting Out with C++ - From Control Structures through Objects - Tony Gaddis - 11th Edition (2026).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL5825095W",
+      "matched_title": "Starting out with C++",
+      "matched_authors": [
+        "Tony Gaddis"
+      ],
+      "first_publish_year": 2000,
+      "publish_years": [
+        2004,
+        2005,
+        2007,
+        2008,
+        2010
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "f942c5dd6c8e",
+      "kind": "adjacent",
+      "title": "The C Programming Language",
+      "authors": [
+        "Brian W. Kernighan",
+        "Dennis M. Ritchie"
+      ],
+      "edition": "2nd",
+      "year": 1988,
+      "rel_path": "1_Programming/C-C++/The C Programming Language - Brian W. Kernighan, Dennis M. Ritchie - 2nd Edition (1988).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL4617640W",
+      "matched_title": "The C Programming Language",
+      "matched_authors": [
+        "Brian W. Kernighan",
+        "Dennis MacAlistair Ritchie"
+      ],
+      "first_publish_year": 1978,
+      "publish_years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2021
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.83",
+      "method": "openlibrary"
+    },
+    {
+      "key": "61ed43ca0b48",
+      "kind": "adjacent",
+      "title": "The C++ Programming Language",
+      "authors": [
+        "Bjarne Stroustrup"
+      ],
+      "edition": "4th",
+      "year": 2013,
+      "rel_path": "1_Programming/C-C++/The C++ Programming Language - Bjarne Stroustrup - 4th Edition (2013).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL53184W",
+      "matched_title": "The C++ programming language",
+      "matched_authors": [
+        "Bjarne Stroustrup"
+      ],
+      "first_publish_year": 1986,
+      "publish_years": [
+        1999,
+        2000,
+        2002,
+        2007,
+        2013
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "2748e767b290",
+      "kind": "adjacent",
+      "title": "ASP.NET Core in Action",
+      "authors": [
+        "Andrew Lock"
+      ],
+      "edition": "3rd",
+      "year": 2023,
+      "rel_path": "1_Programming/Dotnet/ASP.NET Core in Action - Andrew Lock - 3rd Edition (2023).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL34060043W",
+      "matched_title": "ASP. NET Core in Action, Third Edition",
+      "matched_authors": [
+        "Andrew Lock"
+      ],
+      "first_publish_year": 2023,
+      "publish_years": [
+        2023
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "125b0a44db7d",
+      "kind": "adjacent",
+      "title": "Pro .NET Memory Management",
+      "authors": [
+        "Konrad Kokosa",
+        "Christophe Nasarre",
+        "Kevin Gosse"
+      ],
+      "edition": "2nd",
+      "year": 2024,
+      "rel_path": "1_Programming/Dotnet/Pro .NET Memory Management - For Better Code, Performance, and Scalability - Konrad Kokosa, Christophe Nasarre, Kevin Gosse - 2nd Edition (2024).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL38125771W",
+      "matched_title": "Pro . NET Memory Management",
+      "matched_authors": [
+        "Konrad Kokosa",
+        "Christophe Nasarre",
+        "Kevin Gosse"
+      ],
+      "first_publish_year": 2024,
+      "publish_years": [
+        2024
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "53d3263450d0",
+      "kind": "adjacent",
+      "title": "100 Go Mistakes and How to Avoid Them",
+      "authors": [
+        "Teiva Harsanyi"
+      ],
+      "edition": null,
+      "year": 2022,
+      "rel_path": "1_Programming/Go/100 Go Mistakes and How to Avoid Them - Teiva Harsanyi (2022).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://www.manning.com/books/100-go-mistakes-and-how-to-avoid-them",
+      "note": "manual web check: Teiva Harsanyi, Manning, August 2022",
+      "method": "manual-web"
+    },
+    {
+      "key": "c7fc1a16fb52",
+      "kind": "adjacent",
+      "title": "Black Hat Go",
+      "authors": [
+        "Tom Steele",
+        "Chris Patten",
+        "Dan Kottmann"
+      ],
+      "edition": null,
+      "year": 2020,
+      "rel_path": "1_Programming/Go/Black Hat Go - Go Programming for Hackers and Pentesters - Tom Steele, Chris Patten, Dan Kottmann (2020).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL20735351W",
+      "matched_title": "Black Hat Go",
+      "matched_authors": [
+        "Tom Steele",
+        "Chris Patten",
+        "Dan Kottmann"
+      ],
+      "first_publish_year": 2020,
+      "publish_years": [
+        2020
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "92e301f4b2b2",
+      "kind": "adjacent",
+      "title": "Build an Orchestrator in Go (From Scratch)",
+      "authors": [
+        "Tim Boring"
+      ],
+      "edition": null,
+      "year": 2024,
+      "rel_path": "1_Programming/Go/Build an Orchestrator in Go (From Scratch) - Tim Boring (2024).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://www.manning.com/books/build-an-orchestrator-in-go-from-scratch",
+      "note": "manual web check: Tim Boring, Manning, March 2024",
+      "method": "manual-web"
+    },
+    {
+      "key": "3d52755f1ff1",
+      "kind": "adjacent",
+      "title": "Cloud Native Go",
+      "authors": [
+        "Matthew A. Titmus"
+      ],
+      "edition": "2nd",
+      "year": 2025,
+      "rel_path": "1_Programming/Go/Cloud Native Go - Building Reliable Services in Unreliable Environments - Matthew A. Titmus - 2nd Edition (2025).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL25768319W",
+      "matched_title": "Cloud Native Go",
+      "matched_authors": [
+        "Matthew A. Titmus"
+      ],
+      "first_publish_year": 2021,
+      "publish_years": [
+        2021,
+        2024
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "502342d1805c",
+      "kind": "adjacent",
+      "title": "Creative DIY Microcontroller Projects with TinyGo and WebAssembly",
+      "authors": [
+        "Tobias Theel"
+      ],
+      "edition": null,
+      "year": 2021,
+      "rel_path": "1_Programming/Go/Creative DIY Microcontroller Projects with TinyGo and WebAssembly - Tobias Theel (2021).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL25326943W",
+      "matched_title": "Creative DIY Microcontroller Projects with TinyGo and WebAssembly",
+      "matched_authors": [
+        "Tobias Theel"
+      ],
+      "first_publish_year": 2021,
+      "publish_years": [
+        2021
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "9bb502f4ee83",
+      "kind": "adjacent",
+      "title": "Efficient Go",
+      "authors": [
+        "Bartłomiej Płotka"
+      ],
+      "edition": null,
+      "year": 2023,
+      "rel_path": "1_Programming/Go/Efficient Go - Data-Driven Performance Optimization - Bartłomiej Płotka (2023).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL28152168W",
+      "matched_title": "Efficient Go",
+      "matched_authors": [
+        "Bartlomiej Plotka"
+      ],
+      "first_publish_year": 2023,
+      "publish_years": [
+        2023
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "492af25b1c45",
+      "kind": "adjacent",
+      "title": "Go by Example",
+      "authors": [
+        "Inanc Gumus"
+      ],
+      "edition": null,
+      "year": 2025,
+      "rel_path": "1_Programming/Go/Go by Example - Inanc Gumus (2025).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL40044127W",
+      "matched_title": "More Go by Example",
+      "matched_authors": [
+        "Neil Moffatt"
+      ],
+      "first_publish_year": 2012,
+      "publish_years": [
+        2012
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "5302e6a9d464",
+      "kind": "adjacent",
+      "title": "Go in Practice",
+      "authors": [
+        "Nathan Kozyra",
+        "Matt Butcher",
+        "Matt Farina"
+      ],
+      "edition": "2nd",
+      "year": 2025,
+      "rel_path": "1_Programming/Go/Go in Practice - Nathan Kozyra, Matt Butcher, Matt Farina - 2nd Edition (2025).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL19546627W",
+      "matched_title": "Go in Practice: Includes 70 Techniques",
+      "matched_authors": [
+        "Matt Butcher",
+        "Matt Farina"
+      ],
+      "first_publish_year": 2016,
+      "publish_years": [
+        2016
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.60",
+      "method": "openlibrary"
+    },
+    {
+      "key": "a489b2d25b6e",
+      "kind": "adjacent",
+      "title": "Know Go",
+      "authors": [
+        "John Arundel"
+      ],
+      "edition": null,
+      "year": 2022,
+      "rel_path": "1_Programming/Go/Know Go - John Arundel (2022).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL16466755W",
+      "matched_title": "Everything you need to know to feel go(o)d",
+      "matched_authors": [
+        "Candace B. Pert"
+      ],
+      "first_publish_year": 2006,
+      "publish_years": [
+        2006
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "23c077bd12fd",
+      "kind": "adjacent",
+      "title": "Concurrency in Go",
+      "authors": [
+        "Katherine Cox-Buday"
+      ],
+      "edition": null,
+      "year": 2017,
+      "rel_path": "1_Programming/Go/Language/Concurrency in Go - Tools and Techniques for Developers - Katherine Cox-Buday (2017).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL19543768W",
+      "matched_title": "Concurrency in Go: Tools and Techniques for Developers",
+      "matched_authors": [
+        "Katherine Cox-Buday"
+      ],
+      "first_publish_year": 2017,
+      "publish_years": [
+        2017
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "20332e8f5624",
+      "kind": "adjacent",
+      "title": "Get Programming with Go",
+      "authors": [
+        "Nathan Youngman",
+        "Roger Peppe"
+      ],
+      "edition": null,
+      "year": 2018,
+      "rel_path": "1_Programming/Go/Language/Get Programming with Go - Nathan Youngman, Roger Peppe (2018).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL19542285W",
+      "matched_title": "Get Programming with Go",
+      "matched_authors": [
+        "Nathan Youngman",
+        "Roger Peppe"
+      ],
+      "first_publish_year": 2018,
+      "publish_years": [
+        2018
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "1b6c60988164",
+      "kind": "adjacent",
+      "title": "Head First Go",
+      "authors": [
+        "Jay McGavren"
+      ],
+      "edition": null,
+      "year": 2019,
+      "rel_path": "1_Programming/Go/Language/Head First Go - Jay McGavren (2019).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL19542587W",
+      "matched_title": "Head First Go",
+      "matched_authors": [
+        "Jay McGavren"
+      ],
+      "first_publish_year": 2019,
+      "publish_years": [
+        2019
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "aad42575b348",
+      "kind": "adjacent",
+      "title": "The Go Programming Language",
+      "authors": [
+        "Alan A. A. Donovan",
+        "Brian W. Kernighan"
+      ],
+      "edition": null,
+      "year": 2016,
+      "rel_path": "1_Programming/Go/Language/The Go Programming Language - Alan A. A. Donovan, Brian W. Kernighan (2016).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL17348524W",
+      "matched_title": "The Go Programming Language",
+      "matched_authors": [
+        "Alan A. A. Donovan",
+        "Brian W. Kernighan"
+      ],
+      "first_publish_year": 2015,
+      "publish_years": [
+        2015,
+        2016,
+        2017
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "2ee60cfac5ad",
+      "kind": "adjacent",
+      "title": "Learn Go with Pocket-Sized Projects",
+      "authors": [
+        "Aliénor Latour",
+        "Donia Chaiehloudj",
+        "Pascal Bertrand"
+      ],
+      "edition": null,
+      "year": 2025,
+      "rel_path": "1_Programming/Go/Learn Go with Pocket-Sized Projects - Aliénor Latour, Donia Chaiehloudj, Pascal Bertrand (2025).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL42437345W",
+      "matched_title": "Learn Go with Pocket-Sized Projects",
+      "matched_authors": [
+        "Aliénor Latour",
+        "Donia Chaiehloudj",
+        "Pascal Bertrand"
+      ],
+      "first_publish_year": 2025,
+      "publish_years": [
+        2025
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "ec73b7dd1d28",
+      "kind": "adjacent",
+      "title": "Learning Go",
+      "authors": [
+        "Jon Bodner"
+      ],
+      "edition": "2nd",
+      "year": 2024,
+      "rel_path": "1_Programming/Go/Learning Go - An Idiomatic Approach to Real-World Go Programming - Jon Bodner - 2nd Edition (2024).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL24950880W",
+      "matched_title": "Learning Go",
+      "matched_authors": [
+        "Jon Bodner"
+      ],
+      "first_publish_year": 2021,
+      "publish_years": [
+        2021,
+        2024
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "0d6e27ac86d1",
+      "kind": "adjacent",
+      "title": "Mastering Go",
+      "authors": [
+        "Mihalis Tsoukalos"
+      ],
+      "edition": "4th",
+      "year": 2024,
+      "rel_path": "1_Programming/Go/Mastering Go - Mihalis Tsoukalos - 4th Edition (2024).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL19542859W",
+      "matched_title": "Mastering Go",
+      "matched_authors": [
+        "Mihalis Tsoukalos"
+      ],
+      "first_publish_year": 2018,
+      "publish_years": [
+        2018,
+        2019,
+        2024
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "0b489006b516",
+      "kind": "adjacent",
+      "title": "Network Programming with Go",
+      "authors": [
+        "Adam Woodbeck"
+      ],
+      "edition": null,
+      "year": 2021,
+      "rel_path": "1_Programming/Go/Networking/Network Programming with Go - Learn to Code Secure and Reliable Network Services from Scratch - Adam Woodbeck (2021).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL21687456W",
+      "matched_title": "Network Programming with Go",
+      "matched_authors": [
+        "Adam Woodbeck"
+      ],
+      "first_publish_year": 2020,
+      "publish_years": [
+        2020
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "da2f3344cf46",
+      "kind": "adjacent",
+      "title": "Networking with Go",
+      "authors": [
+        "Omar Flores Salazar"
+      ],
+      "edition": null,
+      "year": 2026,
+      "rel_path": "1_Programming/Go/Networking/Networking with Go - Omar Flores Salazar (2026).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://sazardev.github.io/networking-with-go",
+      "matched_title": "Network Automation with Go",
+      "matched_authors": [
+        "Vinit Jain"
+      ],
+      "first_publish_year": 2023,
+      "publish_years": [
+        2023
+      ],
+      "note": "manual web check: Omar Flores Salazar; free living book, created 2025",
+      "method": "manual-web"
+    },
+    {
+      "key": "99af6c70e597",
+      "kind": "adjacent",
+      "title": "Powerful Command-Line Applications in Go",
+      "authors": [
+        "Ricardo Gerardi"
+      ],
+      "edition": null,
+      "year": 2022,
+      "rel_path": "1_Programming/Go/Powerful Command-Line Applications in Go - Build Fast and Maintainable Tools - Ricardo Gerardi (2022).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL24950859W",
+      "matched_title": "Powerful Command-Line Applications in Go",
+      "matched_authors": [
+        "Ricardo Gerardi"
+      ],
+      "first_publish_year": 2021,
+      "publish_years": [
+        2021
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "05a5fac5b47a",
+      "kind": "adjacent",
+      "title": "The Deeper Love of Go",
+      "authors": [
+        "John Arundel"
+      ],
+      "edition": null,
+      "year": 2022,
+      "rel_path": "1_Programming/Go/The Deeper Love of Go - John Arundel (2022).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://bitfieldconsulting.com/books/deeper",
+      "note": "manual web check: John Arundel, Bitfield Consulting; updated 2025",
+      "method": "manual-web"
+    },
+    {
+      "key": "452fac988917",
+      "kind": "adjacent",
+      "title": "The Power of Go",
+      "authors": [
+        "John Arundel"
+      ],
+      "edition": null,
+      "year": 2022,
+      "rel_path": "1_Programming/Go/The Power of Go - Tests - John Arundel (2022).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL24766834W",
+      "matched_title": "The Power Of GO!",
+      "matched_authors": [
+        "Torre a Stocker",
+        "Tarsha J Jefferson"
+      ],
+      "first_publish_year": 2021,
+      "publish_years": [
+        2021
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "881b779976fe",
+      "kind": "adjacent",
+      "title": "The Power of Go",
+      "authors": [
+        "John Arundel"
+      ],
+      "edition": null,
+      "year": 2023,
+      "rel_path": "1_Programming/Go/The Power of Go - Tools - John Arundel (2023).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL24766834W",
+      "matched_title": "The Power Of GO!",
+      "matched_authors": [
+        "Torre a Stocker",
+        "Tarsha J Jefferson"
+      ],
+      "first_publish_year": 2021,
+      "publish_years": [
+        2021
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "cce5d9f66b7d",
+      "kind": "adjacent",
+      "title": "Let's Go",
+      "authors": [
+        "Alex Edwards"
+      ],
+      "edition": null,
+      "year": 2025,
+      "rel_path": "1_Programming/Go/Web/Let's Go - Learn to Build Professional Web Applications with Go - Alex Edwards (2025).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL16518171W",
+      "matched_title": "Let's go for a drive!",
+      "matched_authors": [
+        "Mo Willems"
+      ],
+      "first_publish_year": 2012,
+      "publish_years": [
+        2012,
+        2016,
+        2018,
+        2020
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "93e779e4a058",
+      "kind": "adjacent",
+      "title": "Let's Go Further",
+      "authors": [
+        "Alex Edwards"
+      ],
+      "edition": null,
+      "year": 2026,
+      "rel_path": "1_Programming/Go/Web/Let's Go Further - Advanced Patterns for Building APIs and Web Applications in Go - Alex Edwards (2026).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://lets-go-further.alexedwards.net/",
+      "note": "manual web check: Alex Edwards; latest update Sep 17 2026, Go 1.27",
+      "method": "manual-web"
+    },
+    {
+      "key": "c7b8645f532f",
+      "kind": "adjacent",
+      "title": "Writing a Compiler in Go",
+      "authors": [
+        "Thorsten Ball"
+      ],
+      "edition": null,
+      "year": 2018,
+      "rel_path": "1_Programming/Go/Writing a Compiler in Go - Thorsten Ball (2018).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL24141622W",
+      "matched_title": "Writing A Compiler In Go",
+      "matched_authors": [
+        "Thorsten Ball"
+      ],
+      "first_publish_year": 2018,
+      "publish_years": [
+        2018
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "ce1fe45caddf",
+      "kind": "adjacent",
+      "title": "Writing an Interpreter in Go",
+      "authors": [
+        "Thorsten Ball"
+      ],
+      "edition": null,
+      "year": 2017,
+      "rel_path": "1_Programming/Go/Writing an Interpreter in Go - Thorsten Ball (2017).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL24141621W",
+      "matched_title": "Writing An Interpreter In Go",
+      "matched_authors": [
+        "Thorsten Ball"
+      ],
+      "first_publish_year": 2018,
+      "publish_years": [
+        2018
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "ff62f84f486c",
+      "kind": "adjacent",
+      "title": "gRPC Microservices in Go",
+      "authors": [
+        "Hüseyin Babal"
+      ],
+      "edition": null,
+      "year": 2024,
+      "rel_path": "1_Programming/Go/gRPC Microservices in Go - Hüseyin Babal (2024).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL29192920W",
+      "matched_title": "GRPC Microservices in Go",
+      "matched_authors": [
+        "Hüseyin Babal"
+      ],
+      "first_publish_year": 2023,
+      "publish_years": [
+        2023,
+        2024
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "ece2ea30df9a",
+      "kind": "adjacent",
+      "title": "Build a Home Automation System for $100",
+      "authors": [
+        "Rui Santos"
+      ],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Others/Arduino/Build a Home Automation System for $100 - Rui Santos.pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://rntlab.com/build-a-home-automation-system-for-100-course-updated",
+      "note": "manual web check: Rui Santos (RNT Lab / Random Nerd Tutorials); course + ebook v1.7",
+      "method": "manual-web"
+    },
+    {
+      "key": "13091c199eca",
+      "kind": "adjacent",
+      "title": "The Julia Language V1.10.4",
+      "authors": [
+        "The Julia Project"
+      ],
+      "edition": null,
+      "year": 2024,
+      "rel_path": "1_Programming/Others/Julia/The Julia Language V1.10.4 - The Julia Project (2024).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://docs.julialang.org/en/v1.10/",
+      "note": "manual web check: Julia 1.10 docs PDF; v1.10.4 released 2024-06-04",
+      "method": "manual-web"
+    },
+    {
+      "key": "e5365baf7cd2",
+      "kind": "adjacent",
+      "title": "LaTeX Tutorials",
+      "authors": [
+        "E. Krishnan"
+      ],
+      "edition": null,
+      "year": 2003,
+      "rel_path": "1_Programming/Others/LaTeX/LaTeX Tutorials - A Primer - E. Krishnan (2003).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://www.tug.org/twg/mactex/tutorials/ltxprimer-1.0.pdf",
+      "note": "manual web check: E. Krishnan, Indian TeX Users Group, 2003",
+      "method": "manual-web"
+    },
+    {
+      "key": "b6cd1cdf9e04",
+      "kind": "adjacent",
+      "title": "LaTeX for Authors",
+      "authors": [
+        "LaTeX Project Team"
+      ],
+      "edition": null,
+      "year": 2024,
+      "rel_path": "1_Programming/Others/LaTeX/LaTeX for Authors - LaTeX Project Team (2024).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://www.latex-project.org/help/documentation/usrguide.pdf",
+      "note": "manual web check: LaTeX Project Team, current usrguide (2026)",
+      "method": "manual-web"
+    },
+    {
+      "key": "e3051081e062",
+      "kind": "adjacent",
+      "title": "Beginner's Python Cheat Sheet",
+      "authors": [
+        "Eric Matthes"
+      ],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Python/Beginner's Python Cheat Sheet - Eric Matthes.pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://ehmatthes.github.io/pcc_3e/cheat_sheets",
+      "note": "manual web check: Eric Matthes, Python Crash Course 3e cheat sheets",
+      "method": "manual-web"
+    },
+    {
+      "key": "e8373b3896b0",
+      "kind": "adjacent",
+      "title": "Bí Kíp Luyện Lập Trình Nhập Môn với Python",
+      "authors": [
+        "Vũ Quốc Hoàng"
+      ],
+      "edition": null,
+      "year": 2020,
+      "rel_path": "1_Programming/Python/Bí Kíp Luyện Lập Trình Nhập Môn với Python - Phần I-II - Vũ Quốc Hoàng (2020).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://github.com/vqhBook/python",
+      "note": "manual web check: Vu Quoc Hoang, draft Part I-II dated 22/09/2020",
+      "method": "manual-web"
+    },
+    {
+      "key": "a865bd796dbf",
+      "kind": "adjacent",
+      "title": "Fluent Python",
+      "authors": [
+        "Luciano Ramalho"
+      ],
+      "edition": "2nd",
+      "year": 2022,
+      "rel_path": "1_Programming/Python/Fluent Python - Clear, Concise, and Effective Programming - Luciano Ramalho - 2nd Edition (2022).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL19932156W",
+      "matched_title": "Fluent Python",
+      "matched_authors": [
+        "Luciano Ramalho"
+      ],
+      "first_publish_year": 2015,
+      "publish_years": [
+        2015,
+        2021
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "df5288e9d464",
+      "kind": "adjacent",
+      "title": "Python Cheatsheet",
+      "authors": [
+        "Real Python"
+      ],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Python/Python Cheatsheet - Pocket Reference - Real Python.pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://realpython.com/cheatsheets/python/",
+      "note": "manual web check: Real Python Python Cheat Sheet / Pocket Reference PDF",
+      "method": "manual-web"
+    },
+    {
+      "key": "be1e14a54796",
+      "kind": "adjacent",
+      "title": "Python Notes for Professionals",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Python/Python Notes for Professionals - GoalKicker.com.pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://goalkicker.com/PythonBook/",
+      "note": "manual web check: GoalKicker.com, free book compiled from Stack Overflow docs",
+      "method": "manual-web"
+    },
+    {
+      "key": "75a9044a278d",
+      "kind": "adjacent",
+      "title": "Think Python",
+      "authors": [
+        "Allen B. Downey"
+      ],
+      "edition": "3rd",
+      "year": 2024,
+      "rel_path": "1_Programming/Python/Think Python - Allen B. Downey - 3rd Edition (2024).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL16976951W",
+      "matched_title": "Think Python",
+      "matched_authors": [
+        "Allen B. Downey",
+        "Allen Downey"
+      ],
+      "first_publish_year": 2009,
+      "publish_years": [
+        2009,
+        2011,
+        2012,
+        2015,
+        2024
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "732f36ac5785",
+      "kind": "adjacent",
+      "title": "Rust for Rustaceans",
+      "authors": [
+        "Jon Gjengset"
+      ],
+      "edition": null,
+      "year": 2022,
+      "rel_path": "1_Programming/Rust/Rust for Rustaceans - Idiomatic Programming for Experienced Developers - Jon Gjengset (2022).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL25331893W",
+      "matched_title": "Rust for Rustaceans",
+      "matched_authors": [
+        "Jon Gjengset"
+      ],
+      "first_publish_year": 2021,
+      "publish_years": [
+        2021
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "ebea88066434",
+      "kind": "adjacent",
+      "title": "The Rust Programming Language",
+      "authors": [
+        "Steve Klabnik",
+        "Carol Nichols",
+        "Chris Krycho"
+      ],
+      "edition": "3rd",
+      "year": 2026,
+      "rel_path": "1_Programming/Rust/The Rust Programming Language - Steve Klabnik, Carol Nichols, Chris Krycho - 3rd Edition (2026).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL19080231W",
+      "matched_title": "The Rust Programming Language",
+      "matched_authors": [
+        "Steve Klabnik",
+        "Carol Nichols",
+        "Carol Nichols"
+      ],
+      "first_publish_year": 2018,
+      "publish_years": [
+        2018,
+        2019,
+        2023
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.67",
+      "method": "openlibrary"
+    },
+    {
+      "key": "cf1f1e690e8c",
+      "kind": "adjacent",
+      "title": "AI Engineering",
+      "authors": [
+        "Chip Huyen"
+      ],
+      "edition": null,
+      "year": 2025,
+      "rel_path": "4_Data-AI/AI-Engineering/AI Engineering - Building Applications with Foundation Models - Chip Huyen (2025).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL39671094W",
+      "matched_title": "AI Engineering",
+      "matched_authors": [
+        "Chip Huyen"
+      ],
+      "first_publish_year": 2024,
+      "publish_years": [
+        2024,
+        2026
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "cc5f9e932bea",
+      "kind": "adjacent",
+      "title": "Build a Large Language Model (From Scratch)",
+      "authors": [
+        "Sebastian Raschka"
+      ],
+      "edition": null,
+      "year": 2025,
+      "rel_path": "4_Data-AI/AI-Engineering/Build a Large Language Model (From Scratch) - Sebastian Raschka (2025).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL38398010W",
+      "matched_title": "Build a Large Language Model (from Scratch)",
+      "matched_authors": [
+        "Sebastian Raschka"
+      ],
+      "first_publish_year": 2024,
+      "publish_years": [
+        2024
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "2699e857bb23",
+      "kind": "adjacent",
+      "title": "Designing Machine Learning Systems",
+      "authors": [
+        "Chip Huyen"
+      ],
+      "edition": null,
+      "year": 2022,
+      "rel_path": "4_Data-AI/AI-Engineering/Designing Machine Learning Systems - An Iterative Process for Production-Ready Applications - Chip Huyen (2022).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL26768541W",
+      "matched_title": "Designing Machine Learning Systems",
+      "matched_authors": [
+        "Chip Huyen"
+      ],
+      "first_publish_year": 2022,
+      "publish_years": [
+        2022
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "eb98d5223af4",
+      "kind": "adjacent",
+      "title": "Hands-On Large Language Models",
+      "authors": [
+        "Jay Alammar",
+        "Maarten Grootendorst"
+      ],
+      "edition": null,
+      "year": 2024,
+      "rel_path": "4_Data-AI/AI-Engineering/Hands-On Large Language Models - Language Understanding and Generation - Jay Alammar, Maarten Grootendorst (2024).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL39672255W",
+      "matched_title": "Hands-On Large Language Models",
+      "matched_authors": [
+        "Jay Alammar",
+        "Maarten Grootendorst"
+      ],
+      "first_publish_year": 2024,
+      "publish_years": [
+        2024
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "6e46a26aae3f",
+      "kind": "adjacent",
+      "title": "Patterns of Application Development Using AI",
+      "authors": [
+        "Obie Fernandez"
+      ],
+      "edition": null,
+      "year": 2024,
+      "rel_path": "4_Data-AI/AI-Engineering/Patterns of Application Development Using AI - Obie Fernandez (2024).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://leanpub.com/patterns-of-application-development-using-ai",
+      "note": "manual web check: Obie Fernandez, Leanpub, updated 2024-12-23",
+      "method": "manual-web"
+    },
+    {
+      "key": "9127b701973e",
+      "kind": "adjacent",
+      "title": "Prompting Best Practices",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "4_Data-AI/AI-Engineering/Prompting Best Practices.pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "note": "manual web check: Anthropic living docs; current guide",
+      "method": "manual-web"
+    },
+    {
+      "key": "216024307450",
+      "kind": "adjacent",
+      "title": "Python for Data Analysis",
+      "authors": [
+        "Wes McKinney"
+      ],
+      "edition": "3rd",
+      "year": 2022,
+      "rel_path": "4_Data-AI/Data-Science/Python for Data Analysis - Wes McKinney - 3rd Edition (2022).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL17422847W",
+      "matched_title": "Python For Data Analysis",
+      "matched_authors": [
+        "Wes McKinney"
+      ],
+      "first_publish_year": 2012,
+      "publish_years": [
+        2012,
+        2017,
+        2022
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "b4ae1913cfc7",
+      "kind": "adjacent",
+      "title": "Artificial Intelligence",
+      "authors": [
+        "Stuart Russell",
+        "Peter Norvig"
+      ],
+      "edition": "4th",
+      "year": 2021,
+      "rel_path": "4_Data-AI/Machine-Learning/Artificial Intelligence - A Modern Approach - Stuart Russell, Peter Norvig - 4th Edition (2021).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL2896994W",
+      "matched_title": "Artificial Intelligence",
+      "matched_authors": [
+        "Stuart J. Russell",
+        "Peter Norvig"
+      ],
+      "first_publish_year": 1994,
+      "publish_years": [
+        2016,
+        2019,
+        2020,
+        2021,
+        2024
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "b6bf58a2d939",
+      "kind": "adjacent",
+      "title": "Data Mining",
+      "authors": [
+        "Jiawei Han",
+        "Jian Pei",
+        "Hanghang Tong"
+      ],
+      "edition": "4th",
+      "year": 2023,
+      "rel_path": "4_Data-AI/Machine-Learning/Data Mining - Concepts and Techniques - Jiawei Han, Jian Pei, Hanghang Tong - 4th Edition (2023).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL8856081W",
+      "matched_title": "Data mining",
+      "matched_authors": [
+        "Jiawei Han",
+        "Micheline Kamber"
+      ],
+      "first_publish_year": 2000,
+      "publish_years": [
+        2006,
+        2011,
+        2012,
+        2021,
+        2022
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.33",
+      "method": "openlibrary"
+    },
+    {
+      "key": "556e13621753",
+      "kind": "adjacent",
+      "title": "Hands-On Machine Learning with Scikit-Learn and PyTorch",
+      "authors": [
+        "Aurélien Géron"
+      ],
+      "edition": null,
+      "year": 2025,
+      "rel_path": "4_Data-AI/Machine-Learning/Hands-On Machine Learning with Scikit-Learn and PyTorch - Concepts, Tools, and Techniques to Build Intelligent Systems - Aurélien Géron (2025).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL44325799W",
+      "matched_title": "Hands-On Machine Learning with Scikit-Learn and PyTorch",
+      "matched_authors": [
+        "Aurélien Géron"
+      ],
+      "first_publish_year": 2025,
+      "publish_years": [
+        2025
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "76af9aa6b0d8",
+      "kind": "adjacent",
+      "title": "Machine Learning cơ bản",
+      "authors": [
+        "Vũ Hữu Tiệp"
+      ],
+      "edition": null,
+      "year": 2018,
+      "rel_path": "4_Data-AI/Machine-Learning/Machine Learning cơ bản - Vũ Hữu Tiệp (2018).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://github.com/tiepvupsu/ebookMLCB",
+      "note": "manual web check: Vu Huu Tiep; ebook updated 2020; author blog machinelearningcoban.com",
+      "method": "manual-web"
+    },
+    {
+      "key": "a1f16ce17169",
+      "kind": "adjacent",
+      "title": "Probabilistic Machine Learning",
+      "authors": [
+        "Kevin P. Murphy"
+      ],
+      "edition": null,
+      "year": 2022,
+      "rel_path": "4_Data-AI/Machine-Learning/Probabilistic Machine Learning - An Introduction - Kevin P. Murphy (2022).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL25490741W",
+      "matched_title": "Probabilistic Machine Learning",
+      "matched_authors": [
+        "Kevin P. Murphy"
+      ],
+      "first_publish_year": 2022,
+      "publish_years": [
+        2022,
+        2023
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "1c984b1fb2d5",
+      "kind": "adjacent",
+      "title": "Understanding Deep Learning",
+      "authors": [
+        "Simon J.D. Prince"
+      ],
+      "edition": null,
+      "year": 2023,
+      "rel_path": "4_Data-AI/Machine-Learning/Understanding Deep Learning - Simon J.D. Prince (2023).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL36475079W",
+      "matched_title": "Understanding Deep Learning",
+      "matched_authors": [
+        "Simon J. D. Prince"
+      ],
+      "first_publish_year": 2023,
+      "publish_years": [
+        2023
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "258abc29afd7",
+      "kind": "adjacent",
+      "title": "Discrete Mathematics and Its Applications",
+      "authors": [
+        "Kenneth H. Rosen"
+      ],
+      "edition": "8th",
+      "year": 2019,
+      "rel_path": "5_Math-Science/Math/Discrete Mathematics and Its Applications - Kenneth H. Rosen - 8th Edition (2019).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL31821W",
+      "matched_title": "Discrete Mathematics and Its Applications",
+      "matched_authors": [
+        "Kenneth H. Rosen"
+      ],
+      "first_publish_year": 1988,
+      "publish_years": [
+        2003,
+        2006,
+        2011,
+        2012,
+        2018
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "a896b5640eaf",
+      "kind": "adjacent",
+      "title": "Discrete Mathematics for Computer Science",
+      "authors": [
+        "David Liben-Nowell"
+      ],
+      "edition": null,
+      "year": 2017,
+      "rel_path": "5_Math-Science/Math/Discrete Mathematics for Computer Science - David Liben-Nowell (2017).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL5373414W",
+      "matched_title": "Discrete mathematics for computer science",
+      "matched_authors": [
+        "Gary Haggard"
+      ],
+      "first_publish_year": 2006,
+      "publish_years": [
+        2006,
+        2020
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "dfcbf9975377",
+      "kind": "adjacent",
+      "title": "Mathematics for Machine Learning",
+      "authors": [
+        "Marc Peter Deisenroth",
+        "A. Aldo Faisal",
+        "Cheng Soon Ong"
+      ],
+      "edition": null,
+      "year": 2020,
+      "rel_path": "5_Math-Science/Math/Mathematics for Machine Learning - Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong (2020).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL20914440W",
+      "matched_title": "Mathematics for Machine Learning",
+      "matched_authors": [
+        "Marc Peter Deisenroth",
+        "A. Aldo Faisal",
+        "Cheng Soon Ong"
+      ],
+      "first_publish_year": 2019,
+      "publish_years": [
+        2019,
+        2020
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "3c814ea892bc",
+      "kind": "adjacent",
+      "title": "Physics for Scientists and Engineers with Modern Physics",
+      "authors": [
+        "Raymond A. Serway",
+        "John W. Jewett"
+      ],
+      "edition": "10th",
+      "year": 2019,
+      "rel_path": "5_Math-Science/Physics/Physics for Scientists and Engineers with Modern Physics - Raymond A. Serway, John W. Jewett - 10th Edition (2019).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL65069W",
+      "matched_title": "Physics for scientists and engineers, with modern physics",
+      "matched_authors": [
+        "Raymond A. Serway"
+      ],
+      "first_publish_year": 1983,
+      "publish_years": [
+        1990,
+        1993,
+        1996,
+        2000,
+        2004
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.50",
+      "method": "openlibrary"
+    },
+    {
+      "key": "80cb276dcb13",
+      "kind": "adjacent",
+      "title": "Bài tập Cơ nhiệt đại cương",
+      "authors": [
+        "Nguyễn Thành Vấn",
+        "Dương Hiếu Đẩu"
+      ],
+      "edition": null,
+      "year": null,
+      "rel_path": "5_Math-Science/Physics/Vietnamese/Bài tập Cơ nhiệt đại cương - Nguyễn Thành Vấn, Dương Hiếu Đẩu.pdf",
+      "checked_at": "2026-12-18",
+      "status": "verified",
+      "evidence_url": "https://vnuhcmpress.edu.vn/bai-tap-co-nhiet-dai-cuong-b38337.html",
+      "note": "manual web check 2026-12-18: NXB ĐH Quốc gia TP.HCM 2017, 214 tr., ISBN 978-604-73-5459-7; library catalogs list Nguyễn Thành Vấn & Dương Hiếu Đẩu",
+      "method": "manual-web"
+    },
+    {
+      "key": "aa6dd7954339",
+      "kind": "adjacent",
+      "title": "Cơ nhiệt đại cương",
+      "authors": [
+        "Nguyễn Thành Vấn",
+        "Dương Hiếu Đẩu"
+      ],
+      "edition": null,
+      "year": null,
+      "rel_path": "5_Math-Science/Physics/Vietnamese/Cơ nhiệt đại cương - Nguyễn Thành Vấn, Dương Hiếu Đẩu.pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://giaotrinh.edu.vn/k/co-nhiet-dai-cuong-nguyen-thanh-van-pdf",
+      "note": "manual web check: Nguyen Thanh Van & Duong Hieu Dau, NXB DHQG-HCM; cited in university reading lists; co-author CV lists title",
+      "method": "manual-web"
+    },
+    {
+      "key": "2ddd377987a9",
+      "kind": "adjacent",
+      "title": "The Official Cambridge Guide to IELTS for Academic and General Training",
+      "authors": [
+        "Pauline Cullen",
+        "Amanda French",
+        "Vanessa Jakeman"
+      ],
+      "edition": null,
+      "year": 2014,
+      "rel_path": "6_English-IELTS/Cambridge-Official/The Official Cambridge Guide to IELTS for Academic and General Training - Pauline Cullen, Amanda French, Vanessa Jakeman (2014).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://assets.cambridge.org/97811076/20698/frontmatter/9781107620698_frontmatter.pdf",
+      "note": "manual web check: Pauline Cullen, Amanda French, Vanessa Jakeman; Cambridge University Press 2014, ISBN 9781107620698",
+      "method": "manual-web"
+    },
+    {
+      "key": "8a01317230e4",
+      "kind": "adjacent",
+      "title": "Destination B2",
+      "authors": [
+        "Malcolm Mann",
+        "Steve Taylore-Knowles"
+      ],
+      "edition": null,
+      "year": 2008,
+      "rel_path": "6_English-IELTS/Grammar/Destination B2 - Grammar and Vocabulary - Malcolm Mann, Steve Taylore-Knowles (2008).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL20722744W",
+      "matched_title": "Destination B2",
+      "matched_authors": [
+        "Malcolm Mann",
+        "Steve Taylore-Knowles"
+      ],
+      "first_publish_year": 2006,
+      "publish_years": [
+        2006
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "07c7b4490838",
+      "kind": "adjacent",
+      "title": "Destination C1 & C2",
+      "authors": [
+        "Malcolm Mann",
+        "Steve Taylore-Knowles"
+      ],
+      "edition": null,
+      "year": 2008,
+      "rel_path": "6_English-IELTS/Grammar/Destination C1 & C2 - Grammar and Vocabulary - Malcolm Mann, Steve Taylore-Knowles (2008).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL37486591W",
+      "matched_title": "Destination C1 & C2 Grammar and Vocabulary. Student's Book with Key",
+      "matched_authors": [
+        "Malcolm Mann",
+        "Steve Taylore-Knowles"
+      ],
+      "first_publish_year": 2008,
+      "publish_years": [
+        2008
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "f8f3504ba6d8",
+      "kind": "adjacent",
+      "title": "English Grammar in Use",
+      "authors": [
+        "Raymond Murphy"
+      ],
+      "edition": "5th",
+      "year": 2019,
+      "rel_path": "6_English-IELTS/Grammar/English Grammar in Use - Raymond Murphy - 5th Edition (2019).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL19341462W",
+      "matched_title": "English Grammar in Use",
+      "matched_authors": [
+        "Raymond Murphy"
+      ],
+      "first_publish_year": 2012,
+      "publish_years": [
+        2012
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "ef46cd3a2306",
+      "kind": "adjacent",
+      "title": "IELTS 21 Academic",
+      "authors": [],
+      "edition": null,
+      "year": 2026,
+      "rel_path": "6_English-IELTS/Practice/IELTS 21 Academic - Student's Book with Answers (2026).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://www.cambridge.org/gb/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts-21-practice-tests/ielts-21-practice-tests-academic-students-book-answers-digital-pack",
+      "note": "manual web check: Cambridge IELTS 21 Academic, published July 2026, ISBN 9781009826723",
+      "method": "manual-web"
+    },
+    {
+      "key": "e424c8ae705b",
+      "kind": "adjacent",
+      "title": "English Pronunciation in Use",
+      "authors": [
+        "Martin Hewings"
+      ],
+      "edition": null,
+      "year": 2007,
+      "rel_path": "6_English-IELTS/Pronunciation/English Pronunciation in Use - Advanced - Martin Hewings (2007).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL1806948W",
+      "matched_title": "English Pronunciation in Use Advanced with Answers (English Pronunciation in Use)",
+      "matched_authors": [
+        "Martin Hewings"
+      ],
+      "first_publish_year": 2007,
+      "publish_years": [
+        2007
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "76e7dd56db21",
+      "kind": "adjacent",
+      "title": "IELTS Advantage",
+      "authors": [
+        "Richard Brown",
+        "Lewis Richards"
+      ],
+      "edition": null,
+      "year": 2011,
+      "rel_path": "6_English-IELTS/Skills/IELTS Advantage - Writing Skills - Richard Brown, Lewis Richards (2011).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL17537697W",
+      "matched_title": "Ielts Advantage Writing Skills",
+      "matched_authors": [
+        "Richard Brown"
+      ],
+      "first_publish_year": 2011,
+      "publish_years": [
+        2011
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.50",
+      "method": "openlibrary"
+    },
+    {
+      "key": "64a8da3caabd",
+      "kind": "adjacent",
+      "title": "Full Template Task 2",
+      "authors": [
+        "Nguyễn Hoàng Huy"
+      ],
+      "edition": null,
+      "year": null,
+      "rel_path": "6_English-IELTS/Skills/The-Forum/Full Template Task 2 - Nguyễn Hoàng Huy.pdf",
+      "checked_at": "2026-12-18",
+      "status": "unverified",
+      "evidence_url": "https://theforumcenter.com/",
+      "note": "manual web check 2026-12-18: primary PDF header confirms author Nguyen Hoang Huy and The Forum Education Vietnam footer; title 'Full Template Task 2' is filename-only and has no public catalog/publisher record",
+      "method": "manual-web"
+    },
+    {
+      "key": "4ea50f3b2cbe",
+      "kind": "adjacent",
+      "title": "IELTS Marathon",
+      "authors": [
+        "Nguyễn Hoàng Huy"
+      ],
+      "edition": null,
+      "year": null,
+      "rel_path": "6_English-IELTS/Skills/The-Forum/IELTS Marathon - 21-Day Companion 2026 - Student Learning Pack - Nguyễn Hoàng Huy.pdf",
+      "checked_at": "2026-12-18",
+      "status": "unverified",
+      "evidence_url": "https://theforumcenter.com/",
+      "note": "manual web check 2026-12-18: primary PDF cover (Jul 2026) confirms title, Nguyen Hoang Huy and The Forum Center; private course handout with no public catalog/publisher record",
+      "method": "manual-web"
+    },
+    {
+      "key": "69d9b51961aa",
+      "kind": "adjacent",
+      "title": "Nền Tảng",
+      "authors": [
+        "Nguyễn Hoàng Huy"
+      ],
+      "edition": null,
+      "year": null,
+      "rel_path": "6_English-IELTS/Skills/The-Forum/Nền Tảng - Lộ Trình 8 Tuần cho Người Học Sơ Cấp - Nguyễn Hoàng Huy.pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL43796386W",
+      "matched_title": "Móng nền của những tầng cao",
+      "matched_authors": [
+        "Khắc Phê Nguyễn"
+      ],
+      "first_publish_year": 1997,
+      "publish_years": [
+        1997
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.33",
+      "method": "openlibrary"
+    },
+    {
+      "key": "20fef12425d3",
+      "kind": "adjacent",
+      "title": "Writing Reference",
+      "authors": [
+        "Nguyễn Hoàng Huy"
+      ],
+      "edition": null,
+      "year": null,
+      "rel_path": "6_English-IELTS/Skills/The-Forum/Writing Reference - 10 Bài Mẫu Writing Có Phân Tích - Nguyễn Hoàng Huy.pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL8416587W",
+      "matched_title": "REA's Handbook of English Grammar, Writing & Style (Reference)",
+      "matched_authors": [
+        "Research and Education Association"
+      ],
+      "first_publish_year": 1984,
+      "publish_years": [
+        1992,
+        1995,
+        1998,
+        2001,
+        2003
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "fade2cb9dda0",
+      "kind": "adjacent",
+      "title": "Writing Skill",
+      "authors": [
+        "Nguyễn Hoàng Huy"
+      ],
+      "edition": null,
+      "year": null,
+      "rel_path": "6_English-IELTS/Skills/The-Forum/Writing Skill - Task 1 + Task 2 - Tổng Ôn IELTS Writing - Nguyễn Hoàng Huy.pdf",
+      "checked_at": "2026-12-18",
+      "status": "unverified",
+      "evidence_url": "https://theforumcenter.com/",
+      "note": "manual web check 2026-12-18: primary PDF cover (Aug 2026) confirms the writing-skill handout, Nguyen Hoang Huy and The Forum Center; private course handout with no public catalog/publisher record",
+      "method": "manual-web"
+    },
+    {
+      "key": "865d59282453",
+      "kind": "adjacent",
+      "title": "Docs for Developers",
+      "authors": [
+        "Jared Bhatti",
+        "Sarah Corleissen",
+        "Jen Lambourne",
+        "David Nunez",
+        "Heidi Waterhouse"
+      ],
+      "edition": "2nd",
+      "year": 2026,
+      "rel_path": "6_English-IELTS/Technical-Writing/Docs for Developers - An Engineer’s Field Guide to Technical Writing - Jared Bhatti, Sarah Corleissen, Jen Lambourne, David Nunez, Heidi Waterhouse - 2nd Edition (2026).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL24645251W",
+      "matched_title": "Docs for Developers",
+      "matched_authors": [
+        "Jared Bhatti",
+        "Heidi Waterhouse"
+      ],
+      "first_publish_year": 2021,
+      "publish_years": [
+        2021,
+        2026
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.40",
+      "method": "openlibrary"
+    },
+    {
+      "key": "a65900af94d9",
+      "kind": "adjacent",
+      "title": "Cambridge Vocabulary for IELTS Advanced with Answers",
+      "authors": [
+        "Pauline Cullen"
+      ],
+      "edition": null,
+      "year": 2012,
+      "rel_path": "6_English-IELTS/Vocabulary/Cambridge Vocabulary for IELTS Advanced with Answers - Pauline Cullen (2012).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL16808497W",
+      "matched_title": "CAMBRIDGE VOCABULARY FOR IELTS ADVANCED WITH ANSWERS",
+      "matched_authors": [
+        "Pauline Cullen"
+      ],
+      "first_publish_year": 2013,
+      "publish_years": [
+        2013
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "5fdc701f9fc8",
+      "kind": "adjacent",
+      "title": "English Collocations in Use",
+      "authors": [
+        "Michael McCarthy",
+        "Felicity O'Dell"
+      ],
+      "edition": "2nd",
+      "year": 2017,
+      "rel_path": "6_English-IELTS/Vocabulary/English Collocations in Use - Advanced - Michael McCarthy, Felicity O'Dell - 2nd Edition (2017).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL22534427W",
+      "matched_title": "English Collocations in Use Intermediate Book with Answers",
+      "matched_authors": [
+        "Michael McCarthy",
+        "Felicity O'Dell"
+      ],
+      "first_publish_year": 2017,
+      "publish_years": [
+        2017
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "30de44135c01",
+      "kind": "adjacent",
+      "title": "English Collocations in Use",
+      "authors": [
+        "Michael McCarthy",
+        "Felicity O'Dell"
+      ],
+      "edition": "2nd",
+      "year": 2017,
+      "rel_path": "6_English-IELTS/Vocabulary/English Collocations in Use - Intermediate - Michael McCarthy, Felicity O'Dell - 2nd Edition (2017).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL22534427W",
+      "matched_title": "English Collocations in Use Intermediate Book with Answers",
+      "matched_authors": [
+        "Michael McCarthy",
+        "Felicity O'Dell"
+      ],
+      "first_publish_year": 2017,
+      "publish_years": [
+        2017
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "b2c3490b29c6",
+      "kind": "adjacent",
+      "title": "English Vocabulary in Use",
+      "authors": [
+        "Michael McCarthy",
+        "Felicity O'Dell"
+      ],
+      "edition": "3rd",
+      "year": 2017,
+      "rel_path": "6_English-IELTS/Vocabulary/English Vocabulary in Use - Advanced - Michael McCarthy, Felicity O'Dell - 3rd Edition (2017).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL11385937W",
+      "matched_title": "English vocabulary in use",
+      "matched_authors": [
+        "Mike McCarthy",
+        "Michael McCarthy",
+        "Felicity O'Dell"
+      ],
+      "first_publish_year": 1999,
+      "publish_years": [
+        1999,
+        2000
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "05fe43a0ef54",
+      "kind": "adjacent",
+      "title": "English Vocabulary in Use",
+      "authors": [
+        "Michael McCarthy",
+        "Felicity O'Dell"
+      ],
+      "edition": "3rd",
+      "year": 2017,
+      "rel_path": "6_English-IELTS/Vocabulary/English Vocabulary in Use - Elementary - Michael McCarthy, Felicity O'Dell - 3rd Edition (2017).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL11385937W",
+      "matched_title": "English vocabulary in use",
+      "matched_authors": [
+        "Mike McCarthy",
+        "Michael McCarthy",
+        "Felicity O'Dell"
+      ],
+      "first_publish_year": 1999,
+      "publish_years": [
+        1999,
+        2000
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "692052e819c9",
+      "kind": "adjacent",
+      "title": "English Vocabulary in Use",
+      "authors": [
+        "Stuart Redman"
+      ],
+      "edition": "4th",
+      "year": 2017,
+      "rel_path": "6_English-IELTS/Vocabulary/English Vocabulary in Use - Pre-Intermediate and Intermediate - Stuart Redman - 4th Edition (2017).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL11385937W",
+      "matched_title": "English vocabulary in use",
+      "matched_authors": [
+        "Mike McCarthy",
+        "Michael McCarthy",
+        "Felicity O'Dell"
+      ],
+      "first_publish_year": 1999,
+      "publish_years": [
+        1999,
+        2000
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "f8ba46eb8627",
+      "kind": "adjacent",
+      "title": "English Vocabulary in Use",
+      "authors": [
+        "Michael McCarthy",
+        "Felicity O'Dell"
+      ],
+      "edition": "4th",
+      "year": 2017,
+      "rel_path": "6_English-IELTS/Vocabulary/English Vocabulary in Use - Upper-Intermediate - Michael McCarthy, Felicity O'Dell - 4th Edition (2017).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL11385937W",
+      "matched_title": "English vocabulary in use",
+      "matched_authors": [
+        "Mike McCarthy",
+        "Michael McCarthy",
+        "Felicity O'Dell"
+      ],
+      "first_publish_year": 1999,
+      "publish_years": [
+        1999,
+        2000
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "f043930a0b88",
+      "kind": "adjacent",
+      "title": "Staff Engineer",
+      "authors": [
+        "Will Larson"
+      ],
+      "edition": null,
+      "year": 2021,
+      "rel_path": "7_Career-Selfdev/Career/Staff Engineer - Leadership Beyond the Management Track - Will Larson (2021).epub",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL24199831W",
+      "matched_title": "Staff Engineer",
+      "matched_authors": [
+        "Will Larson",
+        "Tanya Reilly"
+      ],
+      "first_publish_year": 2021,
+      "publish_years": [
+        2021
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "93430cee20ef",
+      "kind": "adjacent",
+      "title": "The Complete Software Developer's Career Guide",
+      "authors": [
+        "John Sonmez"
+      ],
+      "edition": null,
+      "year": 2017,
+      "rel_path": "7_Career-Selfdev/Career/The Complete Software Developer's Career Guide - John Sonmez (2017).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL19730606W",
+      "matched_title": "The complete software developer's career guide",
+      "matched_authors": [
+        "John Z. Sonmez"
+      ],
+      "first_publish_year": 2017,
+      "publish_years": [
+        2017
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "01d86f567e98",
+      "kind": "adjacent",
+      "title": "The Missing README",
+      "authors": [
+        "Chris Riccomini",
+        "Dmitriy Ryaboy"
+      ],
+      "edition": null,
+      "year": 2021,
+      "rel_path": "7_Career-Selfdev/Career/The Missing README - A Guide for the New Software Engineer - Chris Riccomini, Dmitriy Ryaboy (2021).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL24507468W",
+      "matched_title": "The Missing README",
+      "matched_authors": [
+        "Chris Ricoomini",
+        "Dmitriy Ryaboy"
+      ],
+      "first_publish_year": 2021,
+      "publish_years": [
+        2021
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.75",
+      "method": "openlibrary"
+    },
+    {
+      "key": "71534dba254f",
+      "kind": "adjacent",
+      "title": "The Software Engineer's Guidebook",
+      "authors": [
+        "Gergely Orosz"
+      ],
+      "edition": null,
+      "year": 2023,
+      "rel_path": "7_Career-Selfdev/Career/The Software Engineer's Guidebook - Navigating Senior, Tech Lead, and Staff Engineer Positions at Tech Companies and Startups - Gergely Orosz (2023).epub",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL36893254W",
+      "matched_title": "The Software Engineer's Guidebook",
+      "matched_authors": [
+        "Gergely Orosz"
+      ],
+      "first_publish_year": 2023,
+      "publish_years": [
+        2023
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "07fbdfb21386",
+      "kind": "adjacent",
+      "title": "The Staff Engineer's Path",
+      "authors": [
+        "Tanya Reilly"
+      ],
+      "edition": null,
+      "year": 2022,
+      "rel_path": "7_Career-Selfdev/Career/The Staff Engineer's Path - A Guide for Individual Contributors Navigating Growth and Change - Tanya Reilly (2022).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL34229610W",
+      "matched_title": "Synopsis and Outline of the Staff Engineer's Path : ",
+      "matched_authors": [
+        "Grace G. Reed"
+      ],
+      "first_publish_year": 2022,
+      "publish_years": [
+        2022
+      ],
+      "note": "title_overlap=1.00, author_overlap=0.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "ca43e7d7abaf",
+      "kind": "adjacent",
+      "title": "Beyond Cracking the Coding Interview",
+      "authors": [
+        "Gayle Laakmann McDowell",
+        "Mike Mroczka",
+        "Aline Lerner",
+        "Nil Mamano"
+      ],
+      "edition": null,
+      "year": 2025,
+      "rel_path": "7_Career-Selfdev/Interview/Beyond Cracking the Coding Interview - Gayle Laakmann McDowell, Mike Mroczka, Aline Lerner, Nil Mamano (2025).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL42570617W",
+      "matched_title": "Beyond Cracking the Coding Interview",
+      "matched_authors": [
+        "Gayle Laakmann McDowell",
+        "Mike Mroczka",
+        "Aline Lerner"
+      ],
+      "first_publish_year": 2025,
+      "publish_years": [
+        2025
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "746baa343df2",
+      "kind": "adjacent",
+      "title": "System Design Interview",
+      "authors": [
+        "Alex Xu"
+      ],
+      "edition": null,
+      "year": 2020,
+      "rel_path": "7_Career-Selfdev/Interview/System Design Interview - An Insider's Guide - Alex Xu (2020).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL21947791W",
+      "matched_title": "System Design Interview - an Insider's Guide",
+      "matched_authors": [
+        "Alex Xu",
+        "Sahn Lam"
+      ],
+      "first_publish_year": 2020,
+      "publish_years": [
+        2020,
+        2022
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "e2ddb9d4f024",
+      "kind": "adjacent",
+      "title": "System Design Interview",
+      "authors": [
+        "Alex Xu",
+        "Sahn Lam"
+      ],
+      "edition": null,
+      "year": 2022,
+      "rel_path": "7_Career-Selfdev/Interview/System Design Interview - An Insider's Guide, Volume 2 - Alex Xu, Sahn Lam (2022).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL21947791W",
+      "matched_title": "System Design Interview - an Insider's Guide",
+      "matched_authors": [
+        "Alex Xu",
+        "Sahn Lam"
+      ],
+      "first_publish_year": 2020,
+      "publish_years": [
+        2020,
+        2022
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "6a3ffc37f144",
+      "kind": "adjacent",
+      "title": "Atomic Habits",
+      "authors": [
+        "James Clear"
+      ],
+      "edition": null,
+      "year": 2018,
+      "rel_path": "7_Career-Selfdev/Motivation/Atomic Habits - Tiny Changes, Remarkable Results - James Clear (2018).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL17930368W",
+      "matched_title": "Atomic Habits",
+      "matched_authors": [
+        "James Clear"
+      ],
+      "first_publish_year": 2016,
+      "publish_years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "28717be10430",
+      "kind": "adjacent",
+      "title": "Grit",
+      "authors": [
+        "Angela Duckworth"
+      ],
+      "edition": null,
+      "year": 2016,
+      "rel_path": "7_Career-Selfdev/Motivation/Grit - The Power of Passion and Perseverance - Angela Duckworth (2016).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL17361140W",
+      "matched_title": "Grit",
+      "matched_authors": [
+        "Angela Duckworth"
+      ],
+      "first_publish_year": 2016,
+      "publish_years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "4bbd2bcad587",
+      "kind": "adjacent",
+      "title": "The Lean Startup",
+      "authors": [
+        "Eric Ries"
+      ],
+      "edition": null,
+      "year": 2011,
+      "rel_path": "7_Career-Selfdev/Startup/The Lean Startup - Eric Ries (2011).pdf",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL16086010W",
+      "matched_title": "The Lean Startup",
+      "matched_authors": [
+        "Eric Ries"
+      ],
+      "first_publish_year": 2011,
+      "publish_years": [
+        2011,
+        2012,
+        2014,
+        2015
+      ],
+      "note": "title_overlap=1.00, author_overlap=1.00",
+      "method": "openlibrary"
+    },
+    {
+      "key": "1_Programming/Java/Core-and-Idioms/Java - A Beginner's Guide",
+      "kind": "archived",
+      "title": "Java - A Beginner's Guide",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Java/Core-and-Idioms/Java - A Beginner's Guide",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL19542167W",
+      "matched_title": "Java: A Beginner's Guide, Eighth Edition",
+      "matched_authors": [
+        "Herbert Schildt"
+      ],
+      "first_publish_year": 2018,
+      "publish_years": [
+        2018
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "1_Programming/Java/Core-and-Idioms/Java - The Complete Reference",
+      "kind": "archived",
+      "title": "Java - The Complete Reference",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Java/Core-and-Idioms/Java - The Complete Reference",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL25325957W",
+      "matched_title": "Java : the Complete Reference, Twelfth Edition",
+      "matched_authors": [
+        "Herbert Schildt"
+      ],
+      "first_publish_year": 2021,
+      "publish_years": [
+        2021
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "1_Programming/Java/Cert/OCP Oracle Certified Professional Java SE 17 Developer Practice Tests",
+      "kind": "archived",
+      "title": "OCP Oracle Certified Professional Java SE 17 Developer Practice Tests",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Java/Cert/OCP Oracle Certified Professional Java SE 17 Developer Practice Tests",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL26769588W",
+      "matched_title": "OCP Oracle Certified Professional Java SE 17 Developer Practice Tests",
+      "matched_authors": [
+        "Scott Selikoff",
+        "Jeanne Boyarsky"
+      ],
+      "first_publish_year": 2022,
+      "publish_years": [
+        2022
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "1_Programming/Java/Spring/Core-and-Boot/Spring in Action",
+      "kind": "archived",
+      "title": "Spring in Action",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Java/Spring/Core-and-Boot/Spring in Action",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL8955978W",
+      "matched_title": "Spring in action",
+      "matched_authors": [
+        "Craig Walls",
+        "Ryan Breidenbach"
+      ],
+      "first_publish_year": 2004,
+      "publish_years": [
+        2004,
+        2008,
+        2011,
+        2018,
+        2019
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "1_Programming/Java/Spring/Cloud-Native-and-Microservices/Spring Microservices in Action",
+      "kind": "archived",
+      "title": "Spring Microservices in Action",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Java/Spring/Cloud-Native-and-Microservices/Spring Microservices in Action",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL25763320W",
+      "matched_title": "Spring Microservices in Action, Second Edition",
+      "matched_authors": [
+        "John Carnell",
+        "Illary Huaylupo Sánchez"
+      ],
+      "first_publish_year": 2021,
+      "publish_years": [
+        2021
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "1_Programming/Go/Language/Get Programming with Go",
+      "kind": "archived",
+      "title": "Get Programming with Go",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Go/Language/Get Programming with Go",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL19542285W",
+      "matched_title": "Get Programming with Go",
+      "matched_authors": [
+        "Nathan Youngman",
+        "Roger Peppe"
+      ],
+      "first_publish_year": 2018,
+      "publish_years": [
+        2018
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "1_Programming/Go/Language/Head First Go",
+      "kind": "archived",
+      "title": "Head First Go",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Go/Language/Head First Go",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL19542587W",
+      "matched_title": "Head First Go",
+      "matched_authors": [
+        "Jay McGavren"
+      ],
+      "first_publish_year": 2019,
+      "publish_years": [
+        2019
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "1_Programming/Go/Learn Go with Pocket-Sized Projects",
+      "kind": "archived",
+      "title": "Learn Go with Pocket-Sized Projects",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Go/Learn Go with Pocket-Sized Projects",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL42437345W",
+      "matched_title": "Learn Go with Pocket-Sized Projects",
+      "matched_authors": [
+        "Aliénor Latour",
+        "Donia Chaiehloudj",
+        "Pascal Bertrand"
+      ],
+      "first_publish_year": 2025,
+      "publish_years": [
+        2025
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "1_Programming/Go/Know Go",
+      "kind": "archived",
+      "title": "Know Go",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Go/Know Go",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL16466755W",
+      "matched_title": "Everything you need to know to feel go(o)d",
+      "matched_authors": [
+        "Candace B. Pert"
+      ],
+      "first_publish_year": 2006,
+      "publish_years": [
+        2006
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "1_Programming/Go/The Deeper Love of Go",
+      "kind": "archived",
+      "title": "The Deeper Love of Go",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Go/The Deeper Love of Go",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://bitfieldconsulting.com/books/deeper",
+      "note": "manual web check: John Arundel, Bitfield Consulting; updated 2025",
+      "method": "manual-web"
+    },
+    {
+      "key": "1_Programming/Go/The Power of Go - Tools",
+      "kind": "archived",
+      "title": "The Power of Go - Tools",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Go/The Power of Go - Tools",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://bitfieldconsulting.com/books/tools",
+      "note": "manual web check: John Arundel, Bitfield Consulting; Goodreads 3.88",
+      "method": "manual-web"
+    },
+    {
+      "key": "1_Programming/Go/Networking/Networking with Go",
+      "kind": "archived",
+      "title": "Networking with Go",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Go/Networking/Networking with Go",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://sazardev.github.io/networking-with-go",
+      "matched_title": "Network Automation with Go",
+      "matched_authors": [
+        "Vinit Jain"
+      ],
+      "first_publish_year": 2023,
+      "publish_years": [
+        2023
+      ],
+      "note": "manual web check: Omar Flores Salazar; free living book, created 2025",
+      "method": "manual-web"
+    },
+    {
+      "key": "1_Programming/Go/Creative DIY Microcontroller Projects",
+      "kind": "archived",
+      "title": "Creative DIY Microcontroller Projects",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Go/Creative DIY Microcontroller Projects",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL25326943W",
+      "matched_title": "Creative DIY Microcontroller Projects with TinyGo and WebAssembly",
+      "matched_authors": [
+        "Tobias Theel"
+      ],
+      "first_publish_year": 2021,
+      "publish_years": [
+        2021
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "1_Programming/Go/Black Hat Go",
+      "kind": "archived",
+      "title": "Black Hat Go",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Go/Black Hat Go",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL20735351W",
+      "matched_title": "Black Hat Go",
+      "matched_authors": [
+        "Tom Steele",
+        "Chris Patten",
+        "Dan Kottmann"
+      ],
+      "first_publish_year": 2020,
+      "publish_years": [
+        2020
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "1_Programming/C-C++/The C++ Programming Language",
+      "kind": "archived",
+      "title": "The C++ Programming Language",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/C-C++/The C++ Programming Language",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL4617640W",
+      "matched_title": "The C Programming Language",
+      "matched_authors": [
+        "Brian W. Kernighan",
+        "Dennis MacAlistair Ritchie"
+      ],
+      "first_publish_year": 1978,
+      "publish_years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2021
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "1_Programming/C-C++/Sams Teach Yourself C++",
+      "kind": "archived",
+      "title": "Sams Teach Yourself C++",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/C-C++/Sams Teach Yourself C++",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL15833002W",
+      "matched_title": "Sams teach yourself C++ in 21 days",
+      "matched_authors": [
+        "Jesse Liberty"
+      ],
+      "first_publish_year": 1998,
+      "publish_years": [
+        1998,
+        2001,
+        2003,
+        2004,
+        2005
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "1_Programming/C-C++/Starting Out with C++",
+      "kind": "archived",
+      "title": "Starting Out with C++",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/C-C++/Starting Out with C++",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL5825095W",
+      "matched_title": "Starting out with C++",
+      "matched_authors": [
+        "Tony Gaddis"
+      ],
+      "first_publish_year": 2000,
+      "publish_years": [
+        2004,
+        2005,
+        2007,
+        2008,
+        2010
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "1_Programming/Python/Python Notes for Professionals",
+      "kind": "archived",
+      "title": "Python Notes for Professionals",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Python/Python Notes for Professionals",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://goalkicker.com/PythonBook/",
+      "note": "manual web check: GoalKicker.com, free book compiled from Stack Overflow docs",
+      "method": "manual-web"
+    },
+    {
+      "key": "1_Programming/Python/Beginner's Python Cheat Sheet",
+      "kind": "archived",
+      "title": "Beginner's Python Cheat Sheet",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Python/Beginner's Python Cheat Sheet",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://ehmatthes.github.io/pcc_3e/cheat_sheets",
+      "note": "manual web check: Eric Matthes, Python Crash Course 3e cheat sheets",
+      "method": "manual-web"
+    },
+    {
+      "key": "1_Programming/Python/Python Cheatsheet - Pocket Reference",
+      "kind": "archived",
+      "title": "Python Cheatsheet - Pocket Reference",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Python/Python Cheatsheet - Pocket Reference",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://realpython.com/cheatsheets/python/",
+      "note": "manual web check: Real Python Python Cheat Sheet / Pocket Reference PDF",
+      "method": "manual-web"
+    },
+    {
+      "key": "1_Programming/Others/LaTeX/LaTeX Tutorials - A Primer",
+      "kind": "archived",
+      "title": "LaTeX Tutorials - A Primer",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Others/LaTeX/LaTeX Tutorials - A Primer",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://www.tug.org/twg/mactex/tutorials/ltxprimer-1.0.pdf",
+      "note": "manual web check: E. Krishnan, Indian TeX Users Group, 2003",
+      "method": "manual-web"
+    },
+    {
+      "key": "1_Programming/Others/Arduino/Build a Home Automation System",
+      "kind": "archived",
+      "title": "Build a Home Automation System",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "1_Programming/Others/Arduino/Build a Home Automation System",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://rntlab.com/build-a-home-automation-system-for-100-course-updated",
+      "note": "manual web check: Rui Santos (RNT Lab/Random Nerd Tutorials), course + ebook v1.7",
+      "method": "manual-web"
+    },
+    {
+      "key": "2_CS-Fundamentals/Operating-Systems/Operating System Concepts",
+      "kind": "archived",
+      "title": "Operating System Concepts",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "2_CS-Fundamentals/Operating-Systems/Operating System Concepts",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL1854541W",
+      "matched_title": "Operating System Concepts",
+      "matched_authors": [
+        "Abraham Silberschatz"
+      ],
+      "first_publish_year": 1988,
+      "publish_years": [
+        2007,
+        2008,
+        2009,
+        2012,
+        2013
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "2_CS-Fundamentals/DSA/Data Structures and Algorithms in C++",
+      "kind": "archived",
+      "title": "Data Structures and Algorithms in C++",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "2_CS-Fundamentals/DSA/Data Structures and Algorithms in C++",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL2918197W",
+      "matched_title": "Data structures and algorithms in C++",
+      "matched_authors": [
+        "Adam Drozdek"
+      ],
+      "first_publish_year": 1995,
+      "publish_years": [
+        1995,
+        1996,
+        2004,
+        2005
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "2_CS-Fundamentals/DSA/Data Abstraction and Problem Solving with C++",
+      "kind": "archived",
+      "title": "Data Abstraction and Problem Solving with C++",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "2_CS-Fundamentals/DSA/Data Abstraction and Problem Solving with C++",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL2702248W",
+      "matched_title": "Data abstraction and problem solving with C++",
+      "matched_authors": [
+        "Frank M. Carrano",
+        "Paul Helman",
+        "Robert Veroff"
+      ],
+      "first_publish_year": 1995,
+      "publish_years": [
+        2005,
+        2006,
+        2012,
+        2013,
+        2016
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "2_CS-Fundamentals/Intro-to-CS/Computer Science - An Overview",
+      "kind": "archived",
+      "title": "Computer Science - An Overview",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "2_CS-Fundamentals/Intro-to-CS/Computer Science - An Overview",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL21082179W",
+      "matched_title": "Computer Science - An Overview",
+      "matched_authors": [
+        "Glenn Brookshear",
+        "Dennis Brylow"
+      ],
+      "first_publish_year": 2014,
+      "publish_years": [
+        2014
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "3_Software-Engineering/Design-Patterns/Dive Into Refactoring",
+      "kind": "archived",
+      "title": "Dive Into Refactoring",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "3_Software-Engineering/Design-Patterns/Dive Into Refactoring",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://refactoring.guru/refactoring/course",
+      "note": "manual web check: Alexander Shvets, Refactoring.Guru; 21 smells, 66 techniques",
+      "method": "manual-web"
+    },
+    {
+      "key": "3_Software-Engineering/Architecture/Fundamentals-and-Tradeoffs/Head First Software Architecture",
+      "kind": "archived",
+      "title": "Head First Software Architecture",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "3_Software-Engineering/Architecture/Fundamentals-and-Tradeoffs/Head First Software Architecture",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL36043225W",
+      "matched_title": "Head First Software Architecture",
+      "matched_authors": [
+        "Raju Gandhi",
+        "Mark Richards",
+        "Neal Ford"
+      ],
+      "first_publish_year": 2023,
+      "publish_years": [
+        2023
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "3_Software-Engineering/DevOps/Containers-Kubernetes/Docker - Up & Running",
+      "kind": "archived",
+      "title": "Docker - Up & Running",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "3_Software-Engineering/DevOps/Containers-Kubernetes/Docker - Up & Running",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL35929519W",
+      "matched_title": "DOCKER up and RUNNING",
+      "matched_authors": [
+        "jannat press house"
+      ],
+      "first_publish_year": 2021,
+      "publish_years": [
+        2021
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "3_Software-Engineering/DevOps/Containers-Kubernetes/Kubernetes - Up and Running",
+      "kind": "archived",
+      "title": "Kubernetes - Up and Running",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "3_Software-Engineering/DevOps/Containers-Kubernetes/Kubernetes - Up and Running",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://www.oreilly.com/library/view/kubernetes-up-and/9781098110192",
+      "note": "manual web check: 3rd ed, O'Reilly, August 2022; latest edition",
+      "method": "manual-web"
+    },
+    {
+      "key": "3_Software-Engineering/DevOps/The DevOps Adoption Playbook",
+      "kind": "archived",
+      "title": "The DevOps Adoption Playbook",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "3_Software-Engineering/DevOps/The DevOps Adoption Playbook",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL20050250W",
+      "matched_title": "The DevOps adoption playbook",
+      "matched_authors": [
+        "Sanjeev Sharma"
+      ],
+      "first_publish_year": 2017,
+      "publish_years": [
+        2017
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "3_Software-Engineering/Software-Engineering/Software Engineering - Ian Sommerville",
+      "kind": "archived",
+      "title": "Software Engineering - Ian Sommerville",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "3_Software-Engineering/Software-Engineering/Software Engineering - Ian Sommerville",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://www.pearson.com/en-us/subject-catalog/p/Sommerville-Software-Engineering-10th-Edition/P200000003258",
+      "note": "manual web check: Ian Sommerville, 10th ed, Pearson 2015 (c)2016; latest edition",
+      "method": "manual-web"
+    },
+    {
+      "key": "4_Data-AI/AI-Engineering/Patterns of Application Development Using AI",
+      "kind": "archived",
+      "title": "Patterns of Application Development Using AI",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "4_Data-AI/AI-Engineering/Patterns of Application Development Using AI",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://leanpub.com/patterns-of-application-development-using-ai",
+      "note": "manual web check: Obie Fernandez, Leanpub, updated 2024-12-23",
+      "method": "manual-web"
+    },
+    {
+      "key": "4_Data-AI/AI-Engineering/Prompting Best Practices",
+      "kind": "archived",
+      "title": "Prompting Best Practices",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "4_Data-AI/AI-Engineering/Prompting Best Practices",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "note": "manual web check: Anthropic living docs; current guide",
+      "method": "manual-web"
+    },
+    {
+      "key": "4_Data-AI/Machine-Learning/Machine Learning cơ bản",
+      "kind": "archived",
+      "title": "Machine Learning cơ bản",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "4_Data-AI/Machine-Learning/Machine Learning cơ bản",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://github.com/tiepvupsu/ebookMLCB",
+      "note": "manual web check: Vu Huu Tiep; ebook updated 2020; author blog machinelearningcoban.com",
+      "method": "manual-web"
+    },
+    {
+      "key": "6_English-IELTS/Cambridge-Official/The Official Cambridge Guide to IELTS",
+      "kind": "archived",
+      "title": "The Official Cambridge Guide to IELTS",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "6_English-IELTS/Cambridge-Official/The Official Cambridge Guide to IELTS",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL20905889W",
+      "matched_title": "The Official Cambridge Guide To Ielts Student's Book With Answers With Dvd Rom",
+      "matched_authors": [
+        "PAULINE"
+      ],
+      "first_publish_year": 2014,
+      "publish_years": [
+        2014
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "6_English-IELTS/Pronunciation/English Pronunciation in Use - Advanced",
+      "kind": "archived",
+      "title": "English Pronunciation in Use - Advanced",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "6_English-IELTS/Pronunciation/English Pronunciation in Use - Advanced",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL1806948W",
+      "matched_title": "English Pronunciation in Use Advanced with Answers (English Pronunciation in Use)",
+      "matched_authors": [
+        "Martin Hewings"
+      ],
+      "first_publish_year": 2007,
+      "publish_years": [
+        2007
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "6_English-IELTS/Skills/IELTS Advantage - Writing Skills",
+      "kind": "archived",
+      "title": "IELTS Advantage - Writing Skills",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "6_English-IELTS/Skills/IELTS Advantage - Writing Skills",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://www.deltapublishing.co.uk/book/ielts-advantage-writing-skills-9783125015760",
+      "matched_title": "Ielts Advantage Writing Skills",
+      "matched_authors": [
+        "Richard Brown"
+      ],
+      "first_publish_year": 2011,
+      "publish_years": [
+        2011
+      ],
+      "note": "manual web check: Richard Brown & Lewis Richards, DELTA Publishing / Ernst Klett Sprachen, ISBN 9783125015760 (2011/2017)",
+      "method": "manual-web"
+    },
+    {
+      "key": "6_English-IELTS/Vocabulary/Cambridge Vocabulary for IELTS Advanced",
+      "kind": "archived",
+      "title": "Cambridge Vocabulary for IELTS Advanced",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "6_English-IELTS/Vocabulary/Cambridge Vocabulary for IELTS Advanced",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL16808497W",
+      "matched_title": "CAMBRIDGE VOCABULARY FOR IELTS ADVANCED WITH ANSWERS",
+      "matched_authors": [
+        "Pauline Cullen"
+      ],
+      "first_publish_year": 2013,
+      "publish_years": [
+        2013
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "6_English-IELTS/Vocabulary/English Vocabulary in Use - Elementary",
+      "kind": "archived",
+      "title": "English Vocabulary in Use - Elementary",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "6_English-IELTS/Vocabulary/English Vocabulary in Use - Elementary",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL22534440W",
+      "matched_title": "English Vocabulary in Use Elementary Book with Answers",
+      "matched_authors": [
+        "Michael McCarthy",
+        "Michael Milanovic",
+        "Felicity O'Dell"
+      ],
+      "first_publish_year": 2017,
+      "publish_years": [
+        2017
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "6_English-IELTS/Vocabulary/English Vocabulary in Use - Pre-Intermediate",
+      "kind": "archived",
+      "title": "English Vocabulary in Use - Pre-Intermediate",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "6_English-IELTS/Vocabulary/English Vocabulary in Use - Pre-Intermediate",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL1957382W",
+      "matched_title": "English Vocabulary in Use Pre-intermediate and Intermediate (Vocabulary in Use)",
+      "matched_authors": [
+        "Stuart Redman"
+      ],
+      "first_publish_year": 2003,
+      "publish_years": [
+        2003
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    },
+    {
+      "key": "7_Career-Selfdev/Career/The Complete Software Developer's Career Guide",
+      "kind": "archived",
+      "title": "The Complete Software Developer's Career Guide",
+      "authors": [],
+      "edition": null,
+      "year": null,
+      "rel_path": "7_Career-Selfdev/Career/The Complete Software Developer's Career Guide",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "evidence_url": "https://openlibrary.org/works/OL19730606W",
+      "matched_title": "The complete software developer's career guide",
+      "matched_authors": [
+        "John Z. Sonmez"
+      ],
+      "first_publish_year": 2017,
+      "publish_years": [
+        2017
+      ],
+      "note": "title_overlap=1.00, author_unavailable",
+      "method": "openlibrary"
+    }
+  ],
+  "manual_checked_at": "2026-12-18"
+}

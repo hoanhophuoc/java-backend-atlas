@@ -1,0 +1,525 @@
+{
+  "policy": "Verdicts verified against live publisher/author sources on 2026-12-17 (see audits/books/BOOK_VERIFICATION.md). Classifications (KEEP_CLASSIC/KEEP_WITH_CAVEATS/ARCHIVE) are editorial judgments; bibliographic facts are source-backed.",
+  "verdicts": [
+    {
+      "match": "1_Programming/Java/Core-and-Idioms/Java - A Beginner's Guide",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Superseded by Head First Java 3rd and Core Java 14th (2026); outdated edition.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.mheducation.com/highered/mhp/product/java-beginner-s-guide-tenth-edition.html",
+      "verify_note": "10th ed 2024 exists; archived 9th (2022) is outdated"
+    },
+    {
+      "match": "1_Programming/Java/Core-and-Idioms/Java - The Complete Reference",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Most recent edition (13th, 2024, Java 21); archived to focus on Java 25-current books.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.mheducation.com/highered/mhp/product/java-complete-reference-thirteenth-edition.html",
+      "verify_note": "13th ed 2024 is most recent (Java 21); archived to keep only Java 25-current books"
+    },
+    {
+      "match": "1_Programming/Java/Cert/OCP Oracle Certified Professional Java SE 17 Developer Practice Tests",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Java 17 target; Java 21 study guide present and Java 25 LTS is current.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.oreilly.com/library/view/ocp-oracle-certified/9781119864615",
+      "verify_note": "Java 17 practice tests 2022; Java 21 study guide 2024 exists"
+    },
+    {
+      "match": "1_Programming/Java/Spring/Core-and-Boot/Spring in Action",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "6th ed targets Spring Boot 2.x/Spring 5.3; superseded by Pro/Learning Spring Boot 4 (2026).",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.manning.com/books/spring-in-action-sixth-edition",
+      "verify_note": "6th ed 2022 targets Spring 5.3; sample uses Boot 2.5.3"
+    },
+    {
+      "match": "1_Programming/Java/Spring/Cloud-Native-and-Microservices/Spring Microservices in Action",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "2021 edition targets the Spring Boot 2.x era stack (Sleuth); superseded by Cloud Native Spring in Action (2023).",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.manning.com/books/spring-microservices-in-action-second-edition",
+      "verify_note": "2nd ed 2021 targets Boot 2.x era stack; publisher page does not state version"
+    },
+    {
+      "match": "1_Programming/Go/Language/Get Programming with Go",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Pre-generics Go; duplicate with Learning Go 2nd.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.manning.com/books/get-programming-with-go",
+      "verify_note": "2018, pre-generics; duplicates Learning Go 2nd"
+    },
+    {
+      "match": "1_Programming/Go/Language/Head First Go",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Pre-generics Go; duplicate with Learning Go 2nd.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.oreilly.com/library/view/head-first-go/9781491969540",
+      "verify_note": "2019, pre-generics; duplicates Learning Go 2nd"
+    },
+    {
+      "match": "1_Programming/Go/Learn Go with Pocket-Sized Projects",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "2025 beginner Go book; archived to reduce duplicates with Learning Go 2nd.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.manning.com/books/learn-go-with-pocket-sized-projects",
+      "verify_note": "May 2025, current; archived to reduce Go beginner duplicates"
+    },
+    {
+      "match": "1_Programming/Go/Know Go",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Living Go book; archived to reduce duplicates with Learning Go 2nd.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://bitfieldconsulting.com/books/generics",
+      "verify_note": "living book updated for Go releases; archived to reduce Go duplicates"
+    },
+    {
+      "match": "1_Programming/Go/The Deeper Love of Go",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Entry-level living Go book; archived to reduce duplicates with Learning Go 2nd.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://bitfieldconsulting.com/books/deeper",
+      "verify_note": "living book with updates; publication year unverified; archived to reduce Go duplicates"
+    },
+    {
+      "match": "1_Programming/Go/The Power of Go - Tools",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Living Go book; archived to reduce duplicates with Learning Go 2nd.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://go.dev/wiki/Books",
+      "verify_note": "living book; 2023 single-edition year unverified; archived to reduce Go duplicates"
+    },
+    {
+      "match": "1_Programming/Go/Networking/Networking with Go",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Self-published evolving Go networking book; keep one networking-Go title.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://sazardev.github.io/networking-with-go",
+      "verify_note": "evolving open-source book, 2026 publisher edition unverified"
+    },
+    {
+      "match": "1_Programming/Go/Creative DIY Microcontroller Projects",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Niche IoT/TinyGo outside backend SE (optional archive).",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.packtpub.com/en-us/product/creative-diy-microcontroller-projects-with-tinygo-and-webassembly-9781800560208",
+      "verify_note": "2021 niche TinyGo/IoT book"
+    },
+    {
+      "match": "1_Programming/Go/Black Hat Go",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Niche pentest content outside backend SE (optional archive).",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://nostarch.com/blackhatgo",
+      "verify_note": "2020 niche pentest Go book"
+    },
+    {
+      "match": "1_Programming/C-C++/The C++ Programming Language",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "4th ed stops at C++11; superseded by A Tour of C++ 3rd and Professional C++ 6th.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://stroustrup.com/4th.html",
+      "verify_note": "4th ed 2013 (C++11); superseded by A Tour of C++ 3rd and Professional C++ 6th"
+    },
+    {
+      "match": "1_Programming/C-C++/Sams Teach Yourself C++",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Overlaps with Programming: Principles and Practice Using C++ 3rd (2024).",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.pearson.com/en-us/subject-catalog/p/Rao-Sams-Teach-Yourself-C-in-One-Hour-a-Day-9th-Edition/P200000000559",
+      "verify_note": "9th ed 2022 (no newer found); overlaps with Stroustrup, not a duplicate"
+    },
+    {
+      "match": "1_Programming/C-C++/Starting Out with C++",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Introductory C++ textbook; archived because the library keeps Stroustrup and A Tour of C++ for C++.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.pearson.com/en-us/subject-catalog/p/starting-out-with-c-from-control-structures-through-objects-11-e/P200000014503/9780135477991",
+      "verify_note": "11th ed 2026 is current (C++20); archived as introductory C++ overlap"
+    },
+    {
+      "match": "1_Programming/Python/Python Notes for Professionals",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Outdated StackOverflow compilation; superseded by Think Python 3rd and Fluent Python 2nd.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://goalkicker.com/PythonBook/",
+      "verify_note": "outdated compilation; superseded by Think Python 3rd and Fluent Python 2nd"
+    },
+    {
+      "match": "1_Programming/Python/Beginner's Python Cheat Sheet",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Cheat sheet redundant with Think Python (optional archive).",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://ehmatthes.github.io/pcc_3e/cheat_sheets/",
+      "verify_note": "cheat sheet redundant with Think Python"
+    },
+    {
+      "match": "1_Programming/Python/Python Cheatsheet - Pocket Reference",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Cheat sheet redundant with Think Python (optional archive).",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.pythoncheatsheet.org/",
+      "verify_note": "cheat sheet redundant with Think Python"
+    },
+    {
+      "match": "1_Programming/Others/LaTeX/LaTeX Tutorials - A Primer",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Superseded by LaTeX for Authors (2024).",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.ctan.org/pkg/latex-primer",
+      "verify_note": "2003 primer superseded by LaTeX for Authors (2024)"
+    },
+    {
+      "match": "1_Programming/Others/Arduino/Build a Home Automation System",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Niche outdated IoT project (optional archive).",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.oreilly.com/library/view/build-a-home/9781785280267/",
+      "verify_note": "niche outdated IoT project"
+    },
+    {
+      "match": "2_CS-Fundamentals/Operating-Systems/Operating System Concepts",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "University textbook (10th ed 2018); archived because OSTEP (2023) and Modern Operating Systems 5th cover the need.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.wiley.com/en-us/Operating+System+Concepts%2C+10th+Edition-p-9781119320913",
+      "verify_note": "10th ed 2018; no 11th ed found; archived because OSTEP and Modern OS 5th cover the need"
+    },
+    {
+      "match": "2_CS-Fundamentals/DSA/Data Structures and Algorithms in C++",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Pre-modern C++ textbook; superseded by CLRS 4th + Learning Algorithms.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.pearson.com/en-us/subject-catalog/p/data-structures-and-algorithms-in-c/P200000003123",
+      "verify_note": "pre-modern C++ textbook; use CLRS 4th + Learning Algorithms"
+    },
+    {
+      "match": "2_CS-Fundamentals/DSA/Data Abstraction and Problem Solving with C++",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Pre-modern C++ textbook; superseded by CLRS 4th + Learning Algorithms.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.pearson.com/en-us/subject-catalog/p/data-abstraction-and-problem-solving-with-c-wall-of-code/P200000003105",
+      "verify_note": "pre-modern C++ textbook; use CLRS 4th + Learning Algorithms"
+    },
+    {
+      "match": "2_CS-Fundamentals/Intro-to-CS/Computer Science - An Overview",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Introductory overview below the target level of this library.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.pearson.com/en-us/subject-catalog/p/computer-science-an-overview/P200000003351",
+      "verify_note": "13th ed 2019; introductory overview below target level"
+    },
+    {
+      "match": "3_Software-Engineering/Design-Patterns/Dive Into Refactoring",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Course-style book; Refactoring 2nd (Fowler) is the deeper reference.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://refactoring.guru/refactoring/course",
+      "verify_note": "interactive course-style book; 2019 year unverified; Refactoring 2nd is deeper"
+    },
+    {
+      "match": "3_Software-Engineering/Architecture/Fundamentals-and-Tradeoffs/Head First Software Architecture",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Beginner-level 2024 book; archived because Fundamentals of Software Architecture 2nd (2025) is the library reference.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.oreilly.com/library/view/head-first-software/9781098134341",
+      "verify_note": "1st ed 2024 beginner-level; Fundamentals of Software Architecture 2nd (2025) is deeper; 'weaker rating' unverified"
+    },
+    {
+      "match": "3_Software-Engineering/DevOps/Containers-Kubernetes/Docker - Up & Running",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Overlaps with Docker Deep Dive (2025); keep one current Docker book.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.oreilly.com/library/view/docker-up/9781098131814",
+      "verify_note": "3rd ed 2023; overlaps with Docker Deep Dive 5th (2025), not a duplicate"
+    },
+    {
+      "match": "3_Software-Engineering/DevOps/Containers-Kubernetes/Kubernetes - Up and Running",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Thinner and older than Kubernetes in Action 2nd ed.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.oreilly.com/library/view/kubernetes-up-and/9781098110192",
+      "verify_note": "3rd ed 2022, 328p; Kubernetes in Action 2nd (2026) is 688p"
+    },
+    {
+      "match": "3_Software-Engineering/DevOps/The DevOps Adoption Playbook",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "2017 enterprise transformation content; covered by DevOps Handbook 2nd + Accelerate.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119310778",
+      "verify_note": "2017 enterprise adoption book; DevOps Handbook 2nd + Accelerate cover need"
+    },
+    {
+      "match": "3_Software-Engineering/Software-Engineering/Software Engineering - Ian Sommerville",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "10th ed (2016) outdated; superseded by Software Engineering at Google + Modern Software Engineering.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://iansommerville.com/books",
+      "verify_note": "10th ed 2015/2016; author site says textbook retired; no 11th ed"
+    },
+    {
+      "match": "4_Data-AI/AI-Engineering/Patterns of Application Development Using AI",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Fast-aging SDK content superseded by AI Engineering (2025).",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://leanpub.com/patterns-of-application-development-using-ai",
+      "verify_note": "Leanpub edition updated 2024; fast-aging SDK content"
+    },
+    {
+      "match": "4_Data-AI/AI-Engineering/Prompting Best Practices",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Short (8-page) volatile document; bibliographic record unverifiable.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "verify_note": "title too generic to verify; 8-page volatile doc; keep archived"
+    },
+    {
+      "match": "4_Data-AI/Machine-Learning/Machine Learning cơ bản",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "2018 blog compilation superseded by Hands-On ML (2025).",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://github.com/tiepvupsu/ebookMLCB",
+      "verify_note": "author ebook repo; 2020 last update per PDF, 2018 year unverified"
+    },
+    {
+      "match": "6_English-IELTS/Cambridge-Official/The Official Cambridge Guide to IELTS",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "2014 edition superseded by updated official material and IELTS 21 (2026).",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.cambridge.org/ca/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts",
+      "verify_note": "2014 edition verified; newer Cambridge product listed 2024"
+    },
+    {
+      "match": "6_English-IELTS/Pronunciation/English Pronunciation in Use - Advanced",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "2007 edition; 2nd edition exists.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.cambridge.org/cambridgeenglish/catalog/grammar-vocabulary-and-pronunciation/english-pronunciation-use-advanced",
+      "verify_note": "2007 first publication verified; 2017 product list exists"
+    },
+    {
+      "match": "6_English-IELTS/Skills/IELTS Advantage - Writing Skills",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "2011 material; outdated.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.cambridge.org/ca/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts",
+      "verify_note": "title not specific enough to verify 2011 independently; keep archived as dated IELTS prep"
+    },
+    {
+      "match": "6_English-IELTS/Vocabulary/Cambridge Vocabulary for IELTS Advanced",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "2012 material; outdated.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://assets.cambridge.org/97805211/79218/frontmatter/9780521179218_frontmatter.pdf",
+      "verify_note": "first published 2012 verified; no later edition found"
+    },
+    {
+      "match": "6_English-IELTS/Vocabulary/English Vocabulary in Use - Elementary",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Below current C1/C2 level (optional archive).",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.cambridge.org/bi/cambridgeenglish/catalog/grammar-vocabulary-and-pronunciation/english-vocabulary-use-advanced-3rd-edition/english-vocabulary-use-advanced-vocabulary-reference-and-practice-3rd-edition-book-answers-and-enhanced-ebook",
+      "verify_note": "McCarthy/O'Dell 3rd ed 2017 (Advanced volume); below current level"
+    },
+    {
+      "match": "6_English-IELTS/Vocabulary/English Vocabulary in Use - Pre-Intermediate",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "Below current C1/C2 level (optional archive).",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.cambridge.org/gb/cambridgeenglish/catalog/grammar-vocabulary-and-pronunciation/english-vocabulary-use-pre-intermediate-and-intermediate-4th-edition/english-vocabulary-use-pre-intermediate-and-intermediate-vocabulary-reference-and-practice-4th-edition-book-answers",
+      "verify_note": "Redman 4th ed 2017 verified; below current level"
+    },
+    {
+      "match": "7_Career-Selfdev/Career/The Complete Software Developer's Career Guide",
+      "verdict": "ARCHIVE_CANDIDATE",
+      "reason": "2017 content; superseded by The Software Engineer's Guidebook (2023).",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://simpleprogrammer.com/complete-software-developers-career-guide-get-now",
+      "verify_note": "2017 verified; no later edition found; superseded by Software Engineer's Guidebook (2023)"
+    },
+    {
+      "match": "1_Programming/Java/Core-and-Idioms/Effective Java",
+      "verdict": "KEEP_CLASSIC",
+      "reason": "Classic API design; covers up to Java 9, pair with Core Java 14th / Modern Concurrency.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.pearson.com/en-us/subject-catalog/p/Bloch-Effective-Java-3rd-Edition/P200000000138/9780134686042",
+      "verify_note": "3rd ed 2017/2018 updated for Java 9; no newer edition"
+    },
+    {
+      "match": "1_Programming/Java/Concurrency-and-Virtual-Threads/Java Concurrency in Practice",
+      "verdict": "KEEP_CLASSIC",
+      "reason": "Java Memory Model classic (Java 5/6); pair with Modern Concurrency in Java (2025).",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.pearson.com/en-us/subject-catalog/p/Goetz-Java-Concurrency-in-Practice/P200000009374/9780321349606",
+      "verify_note": "2006, no newer edition"
+    },
+    {
+      "match": "3_Software-Engineering/Architecture/DDD/Domain-Driven Design",
+      "verdict": "KEEP_CLASSIC",
+      "reason": "Original DDD vocabulary; tactical patterns covered by Vernon 2013 and Khononov 2021.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.oreilly.com/library/view/domain-driven-design-tackling/0321125215",
+      "verify_note": "2003 publication (2004 copyright); one edition"
+    },
+    {
+      "match": "3_Software-Engineering/Design-Patterns/Design Patterns - Elements",
+      "verdict": "KEEP_CLASSIC",
+      "reason": "GoF academic original; use Head First / Shvets for modern practice.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780201633610",
+      "verify_note": "1994 publication (1995 copyright)"
+    },
+    {
+      "match": "3_Software-Engineering/Design-Patterns/Patterns of Enterprise Application Architecture",
+      "verdict": "KEEP_CLASSIC",
+      "reason": "Origin of Repository/Unit of Work/DTO terms; web-era technology dated.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.informit.com/store/patterns-of-enterprise-application-architecture-9780321127426",
+      "verify_note": "2002 publication (2003 copyright)"
+    },
+    {
+      "match": "3_Software-Engineering/Design-Patterns/Refactoring to Patterns",
+      "verdict": "KEEP_CLASSIC",
+      "reason": "Classic bridge between refactoring and patterns; older Java examples.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.informit.com/store/refactoring-to-patterns-9780321213358",
+      "verify_note": "2004 verified"
+    },
+    {
+      "match": "3_Software-Engineering/Clean-Code/Code Complete",
+      "verdict": "KEEP_CLASSIC",
+      "reason": "Classic software construction reference; 2004 tooling dated.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.microsoftpressstore.com/store/code-complete-second-edition-9780735619678",
+      "verify_note": "2nd ed 2004; no newer edition"
+    },
+    {
+      "match": "3_Software-Engineering/Clean-Code/Working Effectively with Legacy Code",
+      "verdict": "KEEP_CLASSIC",
+      "reason": "Classic seam/legacy testing techniques still unmatched.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.pearson.com/en-us/subject-catalog/p/Feathers-Working-Effectively-with-Legacy-Code/P200000008984",
+      "verify_note": "1st ed 2004/2005; no newer edition"
+    },
+    {
+      "match": "3_Software-Engineering/Clean-Code/Clean Code",
+      "verdict": "KEEP_WITH_CAVEATS",
+      "reason": "Useful shared vocabulary, but read critically alongside A Philosophy of Software Design.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.pearson.com/en-us/subject-catalog/p/clean-code-a-handbook-of-agile-software-craftsmanship-2nd-edition/P200000013239/9780135398548",
+      "verify_note": "2nd ed published 2025 (copyright 2026) verified"
+    },
+    {
+      "match": "3_Software-Engineering/Architecture/Fundamentals-and-Tradeoffs/Clean Architecture",
+      "verdict": "KEEP_WITH_CAVEATS",
+      "reason": "Good Dependency Rule mindset; avoid mechanical over-engineering.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.pearson.com/en-us/subject-catalog/p/clean-architecture-a-craftsmans-guide-to-software-structure-and-design/P200000009528/9780134494166",
+      "verify_note": "1st ed published 2017 (copyright 2018)"
+    },
+    {
+      "match": "1_Programming/Java/JVM-Performance-and-Troubleshooting/Optimizing Cloud Native Java",
+      "verdict": "KEEP_WITH_CAVEATS",
+      "reason": "Good for cloud-native tuning; pair with Java Performance 2nd for JVM internals.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.oreilly.com/library/view/optimizing-cloud-native/9781098149338",
+      "verify_note": "2nd ed 2024 verified; latest edition"
+    },
+    {
+      "match": "3_Software-Engineering/Security/Securing DevOps",
+      "verdict": "KEEP_WITH_CAVEATS",
+      "reason": "Good pipeline security principles; 2018 cloud tooling dated.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.manning.com/books/securing-devops",
+      "verify_note": "1st ed 2018 verified; cloud tooling dated"
+    },
+    {
+      "match": "3_Software-Engineering/Security/Real-World Bug Hunting",
+      "verdict": "KEEP_WITH_CAVEATS",
+      "reason": "Bug-bounty oriented; optional for backend focus.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://nostarch.com/bughunting",
+      "verify_note": "2019 verified; bug-bounty oriented"
+    },
+    {
+      "match": "3_Software-Engineering/Testing-QA/Test-Driven Development",
+      "verdict": "KEEP_CLASSIC",
+      "reason": "Short classic on Red-Green-Refactor rhythm.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.oreilly.com/library/view/test-driven-development/0321146530/",
+      "verify_note": "2002/2003 original edition; no newer edition"
+    },
+    {
+      "match": "2_CS-Fundamentals/Operating-Systems/Linux/The Linux Programming Interface",
+      "verdict": "KEEP_CLASSIC",
+      "reason": "Definitive Linux syscall reference; lacks io_uring/eBPF.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://man7.org/tlpi/",
+      "verify_note": "2010; definitive Linux syscall reference; lacks io_uring/eBPF"
+    },
+    {
+      "match": "2_CS-Fundamentals/Databases/Core-and-Internals/Fundamentals of Database Systems",
+      "verdict": "KEEP_CLASSIC",
+      "reason": "Relational theory/normalization reference; 2016 edition.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.pearson.com/en-us/subject-catalog/p/Elmasri-Fundamentals-of-Database-Systems-7th-Edition/P200000003546",
+      "verify_note": "7th ed 2015 publication (copyright 2016)"
+    },
+    {
+      "match": "2_CS-Fundamentals/Databases/SQL-and-Data-Modeling/SQL Performance Explained",
+      "verdict": "KEEP_CLASSIC",
+      "reason": "B-tree indexing classic (2012); still applicable.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://sql-performance-explained.com/",
+      "verify_note": "2012; no later edition; B-tree indexing still relevant"
+    },
+    {
+      "match": "3_Software-Engineering/DevOps/Git/Pro Git",
+      "verdict": "KEEP_CLASSIC",
+      "reason": "Stable 2nd edition reference.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://git-scm.com/book/en/v2",
+      "verify_note": "2nd ed 2014; official site still lists it"
+    },
+    {
+      "match": "2_CS-Fundamentals/DSA/TAOCP",
+      "verdict": "KEEP_CLASSIC",
+      "reason": "Reference encyclopedia.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://cs.stanford.edu/~knuth/taocp.html",
+      "verify_note": "Vol 2 3rd ed 1997 publication (1998 copyright); other volumes verified"
+    },
+    {
+      "match": "1_Programming/C-C++/The C Programming Language",
+      "verdict": "KEEP_CLASSIC",
+      "reason": "Historical classic (K&R); use Modern C 3rd for modern C.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.pearson.com/en-us/subject-catalog/p/Kernighan-C-Programming-Language-2nd-Edition/P200000000368",
+      "verify_note": "2nd ed 1988; no later edition"
+    },
+    {
+      "match": "1_Programming/Go/Language/The Go Programming Language",
+      "verdict": "KEEP_CLASSIC",
+      "reason": "Excellent language thinking; pre-generics/modules.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.gopl.io/",
+      "verify_note": "2015 publication (2016 copyright); pre-generics"
+    },
+    {
+      "match": "1_Programming/Go/Language/Concurrency in Go",
+      "verdict": "KEEP_CLASSIC",
+      "reason": "Goroutine/channel foundations.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://www.oreilly.com/library/view/concurrency-in-go/9781491941294",
+      "verify_note": "1st ed 2017; no later edition"
+    },
+    {
+      "match": "2_CS-Fundamentals/DSA/Vietnamese/Một số vấn đề đáng chú ý trong môn Tin học",
+      "verdict": "KEEP_WITH_CAVEATS",
+      "reason": "Vietnamese olympiad notes; optional archive if decluttering.",
+      "verified_at": "2026-12-17",
+      "evidence_url": "https://wiki.vnoi.info/algo/basic/Tai-Lieu-Thuat-Toan",
+      "verify_note": "content corroborated; 2009 publication year not verified online"
+    }
+  ]
+}

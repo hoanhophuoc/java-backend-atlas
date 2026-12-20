@@ -1,0 +1,14 @@
+# Data Stores
+
+PostgreSQL 19, Redis 8.12, MongoDB 9, SQL modeling, indexing, and when to choose each store.
+
+## Chapters
+
+1. [PostgreSQL 19 Essentials and New Features](01-postgresql-19-essentials.md) — *middle*
+2. [Indexing and EXPLAIN Analysis](02-postgresql-indexing-and-explain.md) — *senior*
+3. [Transactions, MVCC, and Vacuum](03-postgresql-mvcc-and-vacuum.md) — *senior*
+4. [Redis 8.12 Caching Patterns](04-redis-8-caching-patterns.md) — *middle*
+5. [MongoDB 9 Essentials and the Java Driver](05-mongodb-9-essentials.md) — *middle*
+6. [SQL vs NoSQL Decision Guide](06-sql-vs-nosql-decision-guide.md) — *senior*
+
+> Each chapter starts as `status: outline` and is promoted only through the research/verify pipeline.

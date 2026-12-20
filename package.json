@@ -1,0 +1,9 @@
+{
+  "name": "java-backend-bible-tools",
+  "private": true,
+  "type": "module",
+  "description": "Local tooling for the Java Backend Bible (qmd hybrid search)",
+  "devDependencies": {
+    "@tobilu/qmd": "2.9.0"
+  }
+}

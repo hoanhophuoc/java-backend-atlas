@@ -1,0 +1,545 @@
+# Official sources catalog (tier 1). Checked by scripts/verify_sources.py.
+# Add entries only with a verified_at date. status: verified | pending
+schema_version: 1
+verified_at: "2026-12-17"
+
+sources:
+  - id: openjdk-jdk25
+    name: OpenJDK JDK 25 project page (LTS)
+    url: "https://openjdk.org/projects/jdk/25/"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jeps
+    name: OpenJDK JEP index
+    url: "https://openjdk.org/jeps/0"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: java25-api
+    name: Java 25 API documentation
+    url: "https://docs.oracle.com/en/java/javase/25/docs/api/"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: jls25
+    name: Java Language Specification, Java SE 25 Edition
+    url: "https://docs.oracle.com/javase/specs/jls/se25/html/index.html"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-19"
+    status: verified
+  - id: spring-boot-docs
+    name: Spring Boot Reference Documentation
+    url: "https://docs.spring.io/spring-boot/index.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: spring-boot-releases
+    name: Spring Boot releases (GitHub)
+    url: "https://github.com/spring-projects/spring-boot/releases"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: spring-framework-docs
+    name: Spring Framework Reference Documentation
+    url: "https://docs.spring.io/spring-framework/reference/index.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: spring-boot-testing-docs
+    name: Spring Boot Testing reference
+    url: "https://docs.spring.io/spring-boot/reference/testing/index.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: spring-data-jpa-docs
+    name: Spring Data JPA Reference Documentation
+    url: "https://docs.spring.io/spring-data/jpa/reference/index.html"
+    topic: persistence
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: spring-security-docs
+    name: Spring Security Reference Documentation
+    url: "https://docs.spring.io/spring-security/reference/index.html"
+    topic: security
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: spring-kafka-docs
+    name: Spring for Apache Kafka Reference Documentation
+    url: "https://docs.spring.io/spring-kafka/reference/index.html"
+    topic: messaging
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: spring-ai-docs
+    name: Spring AI Reference Documentation
+    url: "https://docs.spring.io/spring-ai/reference/index.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: spring-modulith-docs
+    name: Spring Modulith Reference Documentation
+    url: "https://docs.spring.io/spring-modulith/reference/index.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: hibernate-orm-docs
+    name: Hibernate ORM documentation
+    url: "https://hibernate.org/orm/documentation/"
+    topic: persistence
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: junit-docs
+    name: JUnit documentation
+    url: "https://junit.org/"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: testcontainers-java
+    name: Testcontainers for Java documentation
+    url: "https://java.testcontainers.org/"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: postgresql-docs
+    name: PostgreSQL 19 Documentation
+    url: "https://www.postgresql.org/docs/19/index.html"
+    topic: databases
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: redis-docs
+    name: Redis Documentation
+    url: "https://redis.io/docs/latest/"
+    topic: databases
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: mongodb-docs
+    name: MongoDB Manual
+    url: "https://www.mongodb.com/docs/manual/"
+    topic: databases
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: kafka-docs
+    name: Apache Kafka Documentation
+    url: "https://kafka.apache.org/documentation/"
+    topic: messaging
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: docker-docs
+    name: Docker Documentation
+    url: "https://docs.docker.com/"
+    topic: containers
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: kubernetes-docs
+    name: Kubernetes Documentation
+    url: "https://kubernetes.io/docs/home/"
+    topic: containers
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: gradle-docs
+    name: Gradle User Manual
+    url: "https://docs.gradle.org/current/userguide/userguide.html"
+    topic: build
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: micrometer-docs
+    name: Micrometer Documentation
+    url: "https://docs.micrometer.io/micrometer/reference/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: opentelemetry-java
+    name: OpenTelemetry Java documentation
+    url: "https://opentelemetry.io/docs/languages/java/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: rfc9457
+    name: RFC 9457 Problem Details for HTTP APIs
+    url: "https://www.rfc-editor.org/rfc/rfc9457.html"
+    topic: api-design
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openapi-spec
+    name: OpenAPI Specification (latest)
+    url: "https://spec.openapis.org/oas/latest.html"
+    topic: api-design
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: owasp-asvs
+    name: OWASP Application Security Verification Standard
+    url: "https://owasp.org/www-project-application-security-verification-standard/"
+    topic: security
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: owasp-cheatsheets
+    name: OWASP Cheat Sheet Series
+    url: "https://cheatsheetseries.owasp.org/"
+    topic: security
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: zalando-api-guidelines
+    name: Zalando RESTful API Guidelines
+    url: "https://opensource.zalando.com/restful-api-guidelines/"
+    topic: api-design
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep394
+    name: JEP 394 Pattern Matching for instanceof
+    url: "https://openjdk.org/jeps/394"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep395
+    name: JEP 395 Records
+    url: "https://openjdk.org/jeps/395"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep409
+    name: JEP 409 Sealed Classes
+    url: "https://openjdk.org/jeps/409"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep431
+    name: JEP 431 Sequenced Collections
+    url: "https://openjdk.org/jeps/431"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-19"
+    status: verified
+  - id: openjdk-jep440
+    name: JEP 440 Record Patterns
+    url: "https://openjdk.org/jeps/440"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep441
+    name: JEP 441 Pattern Matching for switch
+    url: "https://openjdk.org/jeps/441"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep456
+    name: JEP 456 Unnamed Variables and Patterns
+    url: "https://openjdk.org/jeps/456"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep444
+    name: JEP 444 Virtual Threads
+    url: "https://openjdk.org/jeps/444"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep491
+    name: JEP 491 Synchronize Virtual Threads without Pinning
+    url: "https://openjdk.org/jeps/491"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep470
+    name: JEP 470 PEM Encodings of Cryptographic Objects (Preview)
+    url: "https://openjdk.org/jeps/470"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep485
+    name: JEP 485 Stream Gatherers
+    url: "https://openjdk.org/jeps/485"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-19"
+    status: verified
+  - id: openjdk-jep502
+    name: JEP 502 Stable Values (Preview)
+    url: "https://openjdk.org/jeps/502"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep503
+    name: JEP 503 Remove the 32-bit x86 Port
+    url: "https://openjdk.org/jeps/503"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep505
+    name: JEP 505 Structured Concurrency (Fifth Preview)
+    url: "https://openjdk.org/jeps/505"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep506
+    name: JEP 506 Scoped Values
+    url: "https://openjdk.org/jeps/506"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep507
+    name: JEP 507 Primitive Types in Patterns, instanceof, and switch (Third Preview)
+    url: "https://openjdk.org/jeps/507"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep508
+    name: JEP 508 Vector API (Tenth Incubator)
+    url: "https://openjdk.org/jeps/508"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep509
+    name: JEP 509 JFR CPU-Time Profiling (Experimental)
+    url: "https://openjdk.org/jeps/509"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep510
+    name: JEP 510 Key Derivation Function API
+    url: "https://openjdk.org/jeps/510"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep511
+    name: JEP 511 Module Import Declarations
+    url: "https://openjdk.org/jeps/511"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep512
+    name: JEP 512 Compact Source Files and Instance Main Methods
+    url: "https://openjdk.org/jeps/512"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep513
+    name: JEP 513 Flexible Constructor Bodies
+    url: "https://openjdk.org/jeps/513"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep514
+    name: JEP 514 Ahead-of-Time Command-Line Ergonomics
+    url: "https://openjdk.org/jeps/514"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep515
+    name: JEP 515 Ahead-of-Time Method Profiling
+    url: "https://openjdk.org/jeps/515"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep518
+    name: JEP 518 JFR Cooperative Sampling
+    url: "https://openjdk.org/jeps/518"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep519
+    name: JEP 519 Compact Object Headers
+    url: "https://openjdk.org/jeps/519"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep520
+    name: JEP 520 JFR Method Timing & Tracing
+    url: "https://openjdk.org/jeps/520"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep521
+    name: JEP 521 Generational Shenandoah
+    url: "https://openjdk.org/jeps/521"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: openjdk-jep248
+    name: JEP 248 Make G1 the Default Garbage Collector
+    url: "https://openjdk.org/jeps/248"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-19"
+    status: verified
+  - id: openjdk-jep333
+    name: JEP 333 ZGC A Scalable Low-Latency Garbage Collector (Experimental)
+    url: "https://openjdk.org/jeps/333"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-19"
+    status: verified
+  - id: openjdk-jep189
+    name: JEP 189 Shenandoah A Low-Pause-Time Garbage Collector (Experimental)
+    url: "https://openjdk.org/jeps/189"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-19"
+    status: verified
+  - id: openjdk-jep439
+    name: JEP 439 Generational ZGC
+    url: "https://openjdk.org/jeps/439"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-19"
+    status: verified
+  - id: openjdk-jep474
+    name: JEP 474 ZGC Generational Mode by Default
+    url: "https://openjdk.org/jeps/474"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-19"
+    status: verified
+  - id: openjdk-jep490
+    name: JEP 490 ZGC Remove the Non-Generational Mode
+    url: "https://openjdk.org/jeps/490"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-19"
+    status: verified
+  - id: openjdk-jep363
+    name: JEP 363 Remove the Concurrent Mark Sweep (CMS) Garbage Collector
+    url: "https://openjdk.org/jeps/363"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-19"
+    status: verified
+  - id: jdk25-gc-tuning
+    name: Oracle HotSpot Garbage Collection Tuning Guide, Java SE 25
+    url: "https://docs.oracle.com/en/java/javase/25/gctuning/"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-19"
+    status: verified
+  - id: jdk25-java-man
+    name: Java SE 25 java Command Reference
+    url: "https://docs.oracle.com/en/java/javase/25/docs/specs/man/java.html"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-19"
+    status: verified
+  - id: jdk25-release-notes
+    name: Consolidated JDK 25 Release Notes (Oracle)
+    url: "https://www.oracle.com/java/technologies/javase/25all-relnotes.html"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: jdk25-migration-guide
+    name: Oracle JDK 25 Migration Guide
+    url: "https://docs.oracle.com/en/java/javase/25/migrate/index.html"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: jdk25-migration-removed-apis
+    name: Oracle JDK 25 Migration Guide - Removed APIs
+    url: "https://docs.oracle.com/en/java/javase/25/migrate/removed-apis.html"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: spring-boot-system-requirements
+    name: Spring Boot System Requirements (4.2.0)
+    url: "https://docs.spring.io/spring-boot/system-requirements.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: spring-boot-4-2-release-notes
+    name: Spring Boot 4.2 Release Notes (GitHub wiki)
+    url: "https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: spring-boot-4-2-announcement
+    name: Spring Boot 4.2.0 available now (Spring blog)
+    url: "https://spring.io/blog/2026/11/19/spring-boot-4-2-0-available-now"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: spring-framework-7-1-release-notes
+    name: Spring Framework 7.1 Release Notes (GitHub wiki)
+    url: "https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: spring-boot-4-2-build-systems
+    name: Spring Boot 4.2 Build Systems reference
+    url: "https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: spring-boot-modularizing-blog
+    name: Modularizing Spring Boot (Spring blog)
+    url: "https://spring.io/blog/2025/10/28/modularizing-spring-boot"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified
+  - id: spring-framework-error-responses
+    name: Spring Framework 7.1 Error Responses (RFC 9457)
+    url: "https://docs.spring.io/spring/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html"
+    topic: api-design
+    tier: 1
+    verified_at: "2026-12-17"
+    status: verified

@@ -1,0 +1,173 @@
+# Verified version matrix for the living Bible.
+# Rule: never state a version from memory. Update a row only after checking its source_url;
+# bump verified_at, and list affected chapter ids (or volume dirs) under `affects`.
+schema_version: 1
+verified_at: "2026-12-17"
+
+versions:
+  - key: java
+    name: Java (OpenJDK)
+    current_lts: "25"
+    latest_non_lts: "27"
+    verified_at: "2026-12-19"
+    source_url: "https://openjdk.org/projects/jdk/25/"
+    note: "Java 25 is the LTS baseline (Java 17-27 supported by Spring Boot 4.2). Java 27 is non-LTS."
+    affects: ["01-java-25-lts"]
+
+  - key: spring-framework
+    name: Spring Framework
+    current: "7.1.0"
+    verified_at: "2026-12-17"
+    source_url: "https://repo1.maven.org/maven2/org/springframework/spring-core/maven-metadata.xml"
+    note: "Maven Central metadata release=7.1.0 (published 2026-11-19)."
+    affects: ["02-spring-boot-4-2"]
+
+  - key: spring-boot
+    name: Spring Boot
+    current: "4.2.0"
+    verified_at: "2026-12-17"
+    source_url: "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-starter-parent/maven-metadata.xml"
+    note: "Maven Central release=4.2.0 (2026-11-19). Requires Spring Framework 7.1+, Java 17-27."
+    affects: ["02-spring-boot-4-2"]
+
+  - key: spring-data-jpa
+    name: Spring Data JPA
+    current: "4.2.0"
+    verified_at: "2026-12-17"
+    source_url: "https://repo1.maven.org/maven2/org/springframework/data/spring-data-jpa/maven-metadata.xml"
+    affects: ["03-persistence"]
+
+  - key: spring-security
+    name: Spring Security
+    current: "7.2.0"
+    verified_at: "2026-12-17"
+    source_url: "https://repo1.maven.org/maven2/org/springframework/security/spring-security-core/maven-metadata.xml"
+    affects: ["07-security"]
+
+  - key: spring-kafka
+    name: Spring for Apache Kafka
+    current: "4.2.0"
+    verified_at: "2026-12-17"
+    source_url: "https://repo1.maven.org/maven2/org/springframework/kafka/spring-kafka/maven-metadata.xml"
+    affects: ["05-messaging-eda"]
+
+  - key: spring-ai
+    name: Spring AI (BOM)
+    current: "2.1.0"
+    verified_at: "2026-12-17"
+    source_url: "https://repo1.maven.org/maven2/org/springframework/ai/spring-ai-bom/maven-metadata.xml"
+    affects: ["13-spring-ai"]
+
+  - key: hibernate-orm
+    name: Hibernate ORM
+    current: "7.4.18.Final"
+    verified_at: "2026-12-17"
+    source_url: "https://repo1.maven.org/maven2/org/hibernate/orm/hibernate-core/maven-metadata.xml"
+    note: "Latest GA 7.4.18.Final; metadata latest is 8.0.0.CR3 (pre-release, not GA)."
+    affects: ["03-persistence"]
+
+  - key: junit
+    name: JUnit Jupiter
+    current: "6.1.3"
+    verified_at: "2026-12-17"
+    source_url: "https://repo1.maven.org/maven2/org/junit/jupiter/junit-jupiter/maven-metadata.xml"
+    note: "Latest GA 6.1.3; metadata latest is 6.2.0-M1 (milestone)."
+    affects: ["08-testing"]
+
+  - key: testcontainers
+    name: Testcontainers for Java
+    current: "2.0.5"
+    verified_at: "2026-12-17"
+    source_url: "https://repo1.maven.org/maven2/org/testcontainers/testcontainers/maven-metadata.xml"
+    affects: ["08-testing"]
+
+  - key: postgresql
+    name: PostgreSQL
+    current: "19.0"
+    verified_at: "2026-12-17"
+    source_url: "https://endoflife.date/api/postgresql.json"
+    note: "Released 2026-11-19; 18.7 and 17.12 also listed."
+    affects: ["04-data-stores"]
+
+  - key: postgresql-jdbc
+    name: PostgreSQL JDBC Driver
+    current: "42.7.15"
+    verified_at: "2026-12-17"
+    source_url: "https://repo1.maven.org/maven2/org/postgresql/postgresql/maven-metadata.xml"
+    affects: ["04-data-stores"]
+
+  - key: redis
+    name: Redis
+    current: "8.12.2"
+    verified_at: "2026-12-17"
+    source_url: "https://github.com/redis/redis/releases"
+    note: "Redis 8.12 GA 2026-11-22; latest patch 8.12.2 (2026-12-08) per release notes."
+    affects: ["04-data-stores"]
+
+  - key: mongodb
+    name: MongoDB
+    current: "9.0.9"
+    verified_at: "2026-12-17"
+    source_url: "https://www.mongodb.com/docs/manual/release-notes/"
+    note: "MongoDB 9.0 GA 2026-09-30; latest patch 9.0.9."
+    affects: ["04-data-stores"]
+
+  - key: mongodb-java-driver
+    name: MongoDB Java Driver (sync)
+    current: "5.17.0"
+    verified_at: "2026-12-17"
+    source_url: "https://repo1.maven.org/maven2/org/mongodb/mongodb-driver-sync/maven-metadata.xml"
+    affects: ["04-data-stores"]
+
+  - key: kafka-clients
+    name: Apache Kafka clients
+    current: "4.4.0"
+    verified_at: "2026-12-17"
+    source_url: "https://repo1.maven.org/maven2/org/apache/kafka/kafka-clients/maven-metadata.xml"
+    affects: ["05-messaging-eda"]
+
+  - key: gradle
+    name: Gradle
+    current: "9.9.4"
+    verified_at: "2026-12-17"
+    source_url: "https://services.gradle.org/versions/current"
+    affects: ["12-build-delivery"]
+
+  - key: node
+    name: Node.js (local LTS)
+    current: "26.15.0"
+    verified_at: "2026-12-17"
+    source_url: "local: node -v"
+    note: "Verified from local environment (mise)."
+    affects: ["meta"]
+
+  - key: python
+    name: Python (local)
+    current: "3.14.10"
+    verified_at: "2026-12-17"
+    source_url: "local: python3 --version"
+    affects: ["meta"]
+
+  - key: qmd
+    name: qmd (@tobilu/qmd)
+    current: "2.9.0"
+    verified_at: "2026-12-17"
+    source_url: "https://github.com/tobi/qmd/releases"
+    note: "v2.9.0 released 2026-11-18; MIT; local BM25+vector+rerank search over Markdown."
+    affects: ["meta"]
+
+  - key: zensical
+    name: Zensical
+    current: "0.1.6"
+    verified_at: "2026-12-17"
+    source_url: "https://zensical.org/"
+    note: "Successor to MkDocs Material; 0.1.6 is the 0.x release current at this date."
+    affects: ["meta"]
+
+  - key: maven
+    name: Apache Maven
+    current: "3.10.3"
+    verified_at: "2026-12-18"
+    source_url: "https://maven.apache.org/download.cgi"
+    note: "Latest stable (released 2026-12-07; Maven 4.0.0-rc-7 is preview); Gradle remains the default build tool for code/."
+    affects: ["12-build-delivery"]
