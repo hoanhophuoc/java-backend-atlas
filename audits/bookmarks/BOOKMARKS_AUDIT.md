@@ -1,21 +1,21 @@
 # Bookmarks Audit Report
 
 - Source: `/home/phuochoan/Projects/Bookmark/bookmarks_organized.html` (read-only curated pipeline output; the owner's bookmark repo in `Projects/Bookmark` owns sync, classification and link status; the original Chrome export is never modified by this repository)
-- Parsed anchors: **2116** = **2069** real bookmarks + **47** `_Review/Suggested` candidates
-- Unique URLs: **2116** | unique titles: 2086
+- Parsed anchors: **2115** = **2068** real bookmarks + **47** `_Review/Suggested` candidates
+- Unique URLs: **2115** | unique titles: 2085
 - Folders used: **237**
-- Personal links (`Cá nhân (Life & Media)`): **303** | `_Review`: **48** (suggested 47 + archive 1 + dead archive 0)
+- Personal links (`Cá nhân (Life & Media)`): **302** | `_Review`: **48** (suggested 47 + archive 1 + dead archive 0)
 - YouTube links: 252 | GitHub links: 220
 
 ## By topic
 
 | Topic | Links | Share |
 |---|---:|---:|
-| architecture-cs | 458 | 21.6% |
+| architecture-cs | 458 | 21.7% |
 | other-languages | 352 | 16.6% |
-| personal | 303 | 14.3% |
+| personal | 302 | 14.3% |
 | dev-tools | 229 | 10.8% |
-| java-spring | 219 | 10.3% |
+| java-spring | 219 | 10.4% |
 | devops-cloud | 210 | 9.9% |
 | learning | 120 | 5.7% |
 | career | 108 | 5.1% |
@@ -97,18 +97,17 @@
 
 ## Link health (cached)
 
-- Checked URLs: **2116** of 2116
+- Checked URLs: **2115** of 2115
 - Per-link specific issues: `audits/bookmarks/link-issues.md` (`scripts/diagnose_links.py`; bot/WAF challenges, local DNS block, TLS, 404…).
 | Status class | Count |
 |---|---:|
 | blocked | 96 |
 | client_error | 3 |
-| dead | 1 |
 | error | 32 |
 | ok | 1981 |
 | server_error | 3 |
 
-### Non-OK links (135; first 100) — full detail in `link-issues.md`
+### Non-OK links (134; first 100) — full detail in `link-issues.md`
 
 | Title | URL | Status | Specific issue |
 |---|---|---|---|

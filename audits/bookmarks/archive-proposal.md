@@ -3,7 +3,7 @@
 The canonical `/home/phuochoan/Projects/Bookmark/bookmarks.html` is **never modified** by this repository.
 This proposal lists groups that could be split/cleaned into a new export after approval.
 
-## 1. Personal links to move out of the technical export (303)
+## 1. Personal links to move out of the technical export (302)
 
 Folder: `Cá nhân (Life & Media)`. Keep in a separate personal export; exclude from the Bible index.
 
@@ -61,7 +61,7 @@ Owner decides keep/delete/recategorize; nothing done automatically.
 - Neo4j Cypher Manual — https://neo4j.com/docs/cypher-manual/current/introduction/
 - SQLite Documentation — https://www.sqlite.org/docs.html
 
-## 3. Dead or errored links (33)
+## 3. Dead or errored links (32)
 
 Only populated after `python3 scripts/check_links.py` has checked links.
 
@@ -91,7 +91,6 @@ Only populated after `python3 scripts/check_links.py` has checked links.
 - [None] Free IELTS familiarisation test | Take IELTS — https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests/ielts-on-computer/familiarisation-test
 - [None] Free Online IELTS Practice & Sample Tests | Take IELTS — https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests
 - [None] Piracy: ꜱᴀɪʟ ᴛʜᴇ ʜɪɢʜ ꜱᴇᴀꜱ — https://www.reddit.com/r/Piracy/wiki/megathread/games/
-- [404] Thiên Long Bát Bộ - Bản Tân Tu (mới nhất) - Truyện Kim Dung — https://truyenkimdung.net/truyen/thien-long-bat-bo-ban-tan-tu-moi-nhat
 - [None] Chợ Phim - Trăm phim một chợ — https://chophim.fit/
 - [None] RoPhim (Rổ Phim) - Trang xem phim mới, phim hay Vietsub chất lượng cao - RoPhim — https://rophimz.id/trang-chu
 - [None] Cakhia TV - Xem Trực Tiếp Bóng Đá, Link Trực Tuyến hôm nay — https://cakhiavv.cc/

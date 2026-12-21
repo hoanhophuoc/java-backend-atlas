@@ -58,29 +58,33 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
   anchors = 22 `_Review` links + 47 `_Review/Suggested`); older `bookmarks.html`
   (2026-12-20, 2,112 anchors) and dated copies are untouched. KB registry/report audit
   the curated pipeline output `/home/phuochoan/Projects/Bookmark/bookmarks_organized.html`
-  (read-only; pipeline repo commit `d968f74`, Track C committed locally).
+  (read-only; pipeline repo commit `4db7ea4`, Track C committed locally).
   **Track C 2026-12-21:** 23 new `_Review` links from the 20/12 and 21/12 exports
   triaged (all verified live: HTTP 200; 3 Wikipedia pages crawler 429 but REST
   summary 200). 1 off-stack technical video stays in `_Review/Archive` (C++
   concurrency); personal/IELTS stayed unchanged; the 5 links from 21/12 were placed
   in topic leaves (none archived), and `My beginners roadmap` (ID 3375) left the
   export. No `_Review` triage items remain in the curated tree. KB registry:
-  **2,116 anchors = 2,068 categorized + 1 `_Review/Archive` + 47
-  `_Review/Suggested`**; 237 folders; personal 303;
-  `_Review/Dead links (Archive)` empty. Topics: `architecture-cs` 458,
-  `other-languages` 352, `personal` 303, `dev-tools` 229, `java-spring` 219,
+  **2,115 anchors = 2,067 categorized + 1 `_Review/Archive` + 47
+  `_Review/Suggested`**; 237 folders; personal 302;
+  `_Review/Dead links (Archive)` empty. Dead personal 404 bookmark ID 312 was
+  removed via `deletions.csv` on 2026-12-21 (Bookmark repo commit `4db7ea4`); raw
+  export unchanged. Topics: `architecture-cs` 458,
+  `other-languages` 352, `personal` 302, `dev-tools` 229, `java-spring` 219,
   `devops-cloud` 210, `learning` 120, `career` 108, `database` 69, `review` 48.
   Superseded path `/home/phuochoan/Downloads/Bookmark/` no longer exists.
   2026-12-19: Hindi YouTube course (KB id `b5fd75050733`) removed via the pipeline.
   Link-health cache refreshed 2026-12-21 for the 22 new registry links (all ok; the
   23rd new link left the export first), then `scripts/diagnose_links.py
-  --update-status` re-probed all 163 non-OK URLs: 2,116/2,116 registry URLs cached
-  — 1,981 ok and 135 non-OK. Non-OK breakdown: 96 blocked (71 bot challenges,
-  23 WAF blocks, 1 auth required, 1 rate limited), 32 error (19 local DNS blocks,
-  9 connection errors, 3 TLS, 1 timeout), 3 client_error (400), 3 server_error
-  (2×523, 1×500), 1 dead (404). 28 links passed on recheck.
-  `audits/bookmarks/BOOKMARKS_AUDIT.md`, `archive-proposal.md`, and
-  `audits/bookmarks/link-issues.md` were regenerated from this cache.
+  --update-status` re-probed all 163 non-OK URLs. After deleting dead ID 312 and
+  pruning its cache row: 2,115/2,115 registry URLs cached — 1,981 ok and 134
+  non-OK. Non-OK breakdown: 96 blocked (71 bot challenges, 23 WAF blocks, 1 auth
+  required, 1 rate limited), 32 error (19 local DNS blocks, 9 connection errors,
+  3 TLS, 1 timeout), 3 client_error (400), 3 server_error (2×523, 1×500), 0 dead.
+  28 links passed on recheck. `audits/bookmarks/BOOKMARKS_AUDIT.md` and
+  `archive-proposal.md` were regenerated from this cache;
+  `audits/bookmarks/link-issues.md` is the 163-URL diagnosis snapshot from the
+  same day.
   **YouTube captions:** 250 YouTube bookmarks processed; 101 single videos fetched
   (18,304,431 chars, local-only cache `sources/bookmarks/youtube-transcripts.jsonl`,
   gitignored); 51 channel/playlist links; 98 errors (93 IP-rate-limited HTTP 429,
@@ -179,8 +183,8 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
    and given runnable Gradle examples.
 3. **YouTube retry (optional):** 93 videos remain IP-rate-limited (HTTP 429) after the
    2026-12-18 IPv4 retry; fetch later or via a caption API. These are tier-3 sources only.
-4. **Dead bookmarks (optional):** 1 dead 404 link can be moved to `_Review/Dead links`
-   in the bookmark repo after owner approval; 96 blocked links need manual/browser check.
+4. **Blocked bookmarks (optional):** 96 blocked links need manual/browser check;
+   the single dead 404 bookmark (ID 312) was removed via `deletions.csv` on 2026-12-21.
 5. **Cloud uploads:** only with explicit approval per job; default local extraction.
 
 ## Gates

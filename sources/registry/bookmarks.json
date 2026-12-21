@@ -1,6 +1,6 @@
 {
   "source": "/home/phuochoan/Projects/Bookmark/bookmarks_organized.html",
-  "count": 2116,
+  "count": 2115,
   "bookmarks": [
     {
       "id": "3e6186e4ae29",
@@ -34159,24 +34159,6 @@
       "subfolder": "Phim & TV",
       "topic": "personal",
       "added": "2026-12-03",
-      "is_personal": true,
-      "is_review": false,
-      "is_suggested": false,
-      "is_dead_archive": false,
-      "is_youtube": false,
-      "is_github": false
-    },
-    {
-      "id": "ddd07414e1a1",
-      "url": "https://truyenkimdung.net/truyen/thien-long-bat-bo-ban-tan-tu-moi-nhat",
-      "title": "Thiên Long Bát Bộ - Bản Tân Tu (mới nhất) - Truyện Kim Dung",
-      "domain": "truyenkimdung.net",
-      "scheme": "https",
-      "folder": "Cá nhân (Life & Media)/Phim & TV/Phim Trung Quốc (Kiếm hiệp & Võ hiệp)",
-      "top_folder": "Cá nhân (Life & Media)",
-      "subfolder": "Phim & TV",
-      "topic": "personal",
-      "added": "2026-11-09",
       "is_personal": true,
       "is_review": false,
       "is_suggested": false,
