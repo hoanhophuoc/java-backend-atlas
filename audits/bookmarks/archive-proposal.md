@@ -3,15 +3,16 @@
 The canonical `/home/phuochoan/Projects/Bookmark/bookmarks.html` is **never modified** by this repository.
 This proposal lists groups that could be split/cleaned into a new export after approval.
 
-## 1. Personal links to move out of the technical export (296)
+## 1. Personal links to move out of the technical export (303)
 
 Folder: `Cá nhân (Life & Media)`. Keep in a separate personal export; exclude from the Bible index.
 
-## 2. `_Review` triage queue (65)
+## 2. `_Review` triage queue (48)
 
-Contains 47 `_Suggested` candidates (not imported) and 0 quarantined dead links.
+Contains 47 `_Suggested` candidates (not imported), 1 off-stack technical links in `_Review/Archive`, and 0 quarantined dead links.
 Owner decides keep/delete/recategorize; nothing done automatically.
 
+- C++ Multithreading & Concurrency: Beginner to Advanced — https://www.youtube.com/watch?v=HDLnfhe_g_g
 - Amazon Bedrock User Guide — https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html
 - Anthropic — Prompt Engineering — https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
 - Apache Airflow Documentation — https://airflow.apache.org/docs/
@@ -59,24 +60,6 @@ Owner decides keep/delete/recategorize; nothing done automatically.
 - MongoDB Manual — https://www.mongodb.com/docs/manual/
 - Neo4j Cypher Manual — https://neo4j.com/docs/cypher-manual/current/introduction/
 - SQLite Documentation — https://www.sqlite.org/docs.html
-- Call stack - Wikipedia — https://en.wikipedia.org/wiki/Call_stack
-- CRaC — Coordinated Restore at Checkpoint — https://crac.org/
-- First Love (1996) - MyDramaList — https://mydramalist.com/1452-first-love-1996
-- Love Story in Harvard (2004) - MyDramaList — https://mydramalist.com/789-love-story-in-harvard
-- Lovers in Paris (2004) - MyDramaList — https://mydramalist.com/1922-lovers-in-paris
-- My Sassy Girl (2001) - MyDramaList — https://mydramalist.com/139-my-sassy-girl
-- openai/plugins: OpenAI Plugins — https://github.com/openai/plugins
-- The Lament of Autumn (2026) - MyDramaList — https://mydramalist.com/776525-yu-dian-qiu
-- Rewind your League of Legends 2026 season with YearIn.LoL! — https://yearin.lol/
-- browser-use/browser-use: Stealth browser infrastructure for AI agents. 90.5% through bot walls on St — https://github.com/browser-use/browser-use
-- walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + — https://github.com/walidboulanouar/freefall
-- Big O notation - Wikipedia — https://en.wikipedia.org/wiki/Big_O_notation
-- Upper and lower bounds - Wikipedia — https://en.wikipedia.org/wiki/Upper_and_lower_bounds
-- metabase/metabase: The easy-to-use open source Business Intelligence and Embedded Analytics tool tha — https://github.com/metabase/metabase
-- Give Me 27 Minutes, I’ll Make Backend System Design Click Forever - YouTube — https://www.youtube.com/watch?v=7uTGxYXR2ZU
-- stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, — https://github.com/stablyai/orca
-- C++ Multithreading & Concurrency: Beginner to Advanced - YouTube — https://www.youtube.com/watch?v=HDLnfhe_g_g
-- My beginners roadmap for programming - YouTube — https://www.youtube.com/watch?v=vaGWCNw39MI
 
 ## 3. Dead or errored links (41)
 
@@ -127,7 +110,7 @@ Only populated after `python3 scripts/check_links.py` has checked links.
 ## 4. Duplicate / near-duplicate checks
 
 - Duplicate URLs in source: 0
-- Exact duplicate titles (case-insensitive): 29
+- Exact duplicate titles (case-insensitive): 30
 
 ## Approval workflow
 

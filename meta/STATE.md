@@ -1,6 +1,6 @@
 # STATE
 
-**Last updated:** 2026-12-20
+**Last updated:** 2026-12-21
 **Branch:** `phase-0-foundation`
 **Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (7 verified chapters).
 
@@ -52,16 +52,28 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
   Vietnamese book (`df094931c3c3`, Tài liệu giáo khoa chuyên tin - Quyển 3) was OCR'd
   locally with Tesseract `vie+eng`: 172 pages -> 301,367 chars
   (`audits/books/BOOK_TEXT_EXTRACTION.md`).
-- **Bookmark audit:** canonical source is `/home/phuochoan/Projects/Bookmark/bookmarks.html`
-  (read-only latest Chrome export, 2026-12-20; dated copy `bookmarks_12_20_26.html`).
-  The owner's bookmark pipeline lives in `/home/phuochoan/Projects/Bookmark/` (own git
-  repo; `git log` at `22a6a30`), synced 2,112 export links on 2026-12-20 (65 added).
-  KB registry: **2,112 anchors = 2,047 categorized + 47 `_Review/Suggested` +
-  18 new `_Review` triage items**; 237 folders; `_Review/Dead links (Archive)` empty.
+- **Bookmark audit:** raw canonical Chrome exports are read-only; latest synced export
+  is `/home/phuochoan/Projects/Bookmark/bookmarks_12_21_26.html` (2026-12-21, 2,116
+  anchors = 22 `_Review` links + 47 `_Review/Suggested`); older `bookmarks.html`
+  (2026-12-20, 2,112 anchors) and dated copies are untouched. KB registry/report audit
+  the curated pipeline output `/home/phuochoan/Projects/Bookmark/bookmarks_organized.html`
+  (read-only; pipeline repo commit `d968f74`, Track C committed locally).
+  **Track C 2026-12-21:** 23 new `_Review` links from the 20/12 and 21/12 exports
+  triaged (all verified live: HTTP 200; 3 Wikipedia pages crawler 429 but REST
+  summary 200). 1 off-stack technical video stays in `_Review/Archive` (C++
+  concurrency); personal/IELTS stayed unchanged; the 5 links from 21/12 were placed
+  in topic leaves (none archived), and `My beginners roadmap` (ID 3375) left the
+  export. No `_Review` triage items remain in the curated tree. KB registry:
+  **2,116 anchors = 2,068 categorized + 1 `_Review/Archive` + 47
+  `_Review/Suggested`**; 237 folders; personal 303;
+  `_Review/Dead links (Archive)` empty. Topics: `architecture-cs` 458,
+  `other-languages` 352, `personal` 303, `dev-tools` 229, `java-spring` 219,
+  `devops-cloud` 210, `learning` 120, `career` 108, `database` 69, `review` 48.
   Superseded path `/home/phuochoan/Downloads/Bookmark/` no longer exists.
   2026-12-19: Hindi YouTube course (KB id `b5fd75050733`) removed via the pipeline.
-  Link-health cache still covers the earlier 2,094-anchor export (the 18 new links
-  are pending crawl).
+  Link-health cache refreshed 2026-12-21 for the 22 new registry links (all ok; the
+  23rd new link left the export first): 2,116/2,116 registry URLs cached, 1,953 ok
+  and 163 non-OK.
   **Full link crawl (2026-12-17):** 2,094 URLs checked, cache compacted to 2,094 rows:
   1,931 ok, 113 blocked (403/bot walls), 32 error (19 connection errors, 10 timeouts,
   3 TLS), 9 dead (404), 5 client_error (3×400, 2×405), 4 server_error (2×523, 1×500,
@@ -153,8 +165,11 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
    configured for OpenCode/Codex/Freebuff, global AGENTS updated). Tools are installed
    and smoke-tested: Vale 3.32.0, lychee 0.24.2 (mise), markdownlint-cli2 0.25.0
    (devDependency), graphifyy CLI (code graph trial passed; docs graph needs a model
-   backend). Track B book rating audit and Track C bookmark curation pending; 2 new
-   books need text extraction. See `meta/sessions/2026-12-20-audit-refresh-stars-memory.md`.
+   backend). Track B book rating audit pending; Track C bookmark triage done 2026-12-21 (23
+   new `_Review` links triaged across the 20/12 and 21/12 exports, 53/53 pipeline
+   verify); 2 new books need text extraction. See
+   `meta/sessions/2026-12-20-audit-refresh-stars-memory.md` and
+   `meta/sessions/2026-12-21-bookmark-triage.md`.
 1. **Phase 1 next chapter:** `01-java-25-lts/07-jvm-performance-profiling.md`
    (`01.jvm-performance-profiling`) — JVM performance and profiling, then volume 02
    Spring chapters. See `meta/sessions/NEXT-SESSION.md`.

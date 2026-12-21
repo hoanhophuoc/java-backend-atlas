@@ -16,7 +16,7 @@ from common import stable_id, write_json, write_text  # noqa: E402
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_SOURCE = Path(
-    "/home/phuochoan/Projects/Bookmark/bookmarks.html"
+    "/home/phuochoan/Projects/Bookmark/bookmarks_organized.html"
 )
 
 TOPIC_BY_FOLDER = {
@@ -139,7 +139,9 @@ def build_registry(links: list[dict]) -> list[dict]:
 
 
 def render_audit(
-    records: list[dict], link_status: dict[str, dict] | None = None
+    records: list[dict],
+    link_status: dict[str, dict] | None = None,
+    source: Path | str | None = None,
 ) -> str:
     total = len(records)
     by_topic = Counter(r["topic"] for r in records)
@@ -151,23 +153,25 @@ def render_audit(
     personal = sum(1 for r in records if r["is_personal"])
     review = sum(1 for r in records if r["is_review"])
     suggested = sum(1 for r in records if r["is_suggested"])
+    archive = sum(1 for r in records if r["folder"].startswith("_Review/Archive"))
     dead_archive = sum(1 for r in records if r["is_dead_archive"])
     real = total - suggested
     youtube = sum(1 for r in records if r["is_youtube"])
     github = sum(1 for r in records if r["is_github"])
     folders = len({r["folder"] for r in records})
 
+    source_path = source or DEFAULT_SOURCE
     lines = [
         "# Bookmarks Audit Report",
         "",
-        "- Source: `/home/phuochoan/Projects/Bookmark/bookmarks.html` (read-only latest "
-        "Chrome export; the owner's bookmark repo in `Projects/Bookmark` owns sync, "
-        "classification and link status)",
+        f"- Source: `{source_path}` (read-only curated pipeline output; the owner's "
+        "bookmark repo in `Projects/Bookmark` owns sync, classification and link status; "
+        "the original Chrome export is never modified by this repository)",
         f"- Parsed anchors: **{total}** = **{real}** real bookmarks + **{suggested}** `_Review/Suggested` candidates",
         f"- Unique URLs: **{unique_urls}** | unique titles: {unique_titles}",
         f"- Folders used: **{folders}**",
         f"- Personal links (`Cá nhân (Life & Media)`): **{personal}** | `_Review`: **{review}** "
-        f"(suggested {suggested} + dead archive {dead_archive})",
+        f"(suggested {suggested} + archive {archive} + dead archive {dead_archive})",
         f"- YouTube links: {youtube} | GitHub links: {github}",
         "",
         "## By topic",
@@ -259,6 +263,7 @@ def render_proposal(
     personal = [r for r in records if r["is_personal"]]
     review = [r for r in records if r["is_review"]]
     suggested = sum(1 for r in records if r["is_suggested"])
+    archive = sum(1 for r in records if r["folder"].startswith("_Review/Archive"))
     dead_archive = sum(1 for r in records if r["is_dead_archive"])
     dead = []
     if link_status:
@@ -279,7 +284,8 @@ def render_proposal(
         "",
         f"## 2. `_Review` triage queue ({len(review)})",
         "",
-        f"Contains {suggested} `_Suggested` candidates (not imported) and {dead_archive} quarantined dead links.",
+        f"Contains {suggested} `_Suggested` candidates (not imported), {archive} off-stack "
+        f"technical links in `_Review/Archive`, and {dead_archive} quarantined dead links.",
         "Owner decides keep/delete/recategorize; nothing done automatically.",
         "",
     ]
@@ -365,7 +371,7 @@ def main(argv: list[str] | None = None) -> int:
         args.out,
         {"source": str(args.source), "count": len(records), "bookmarks": records},
     )
-    write_text(args.md, render_audit(records, status))
+    write_text(args.md, render_audit(records, status, args.source))
     write_text(args.proposal, render_proposal(records, status))
     print(
         f"Bookmarks parsed: {len(records)} | unique URLs: {len({r['url'] for r in records})}"

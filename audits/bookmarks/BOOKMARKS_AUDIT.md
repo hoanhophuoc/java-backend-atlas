@@ -1,35 +1,35 @@
 # Bookmarks Audit Report
 
-- Source: `/home/phuochoan/Projects/Bookmark/bookmarks.html` (read-only latest Chrome export; the owner's bookmark repo in `Projects/Bookmark` owns sync, classification and link status)
-- Parsed anchors: **2112** = **2065** real bookmarks + **47** `_Review/Suggested` candidates
-- Unique URLs: **2112** | unique titles: 2083
+- Source: `/home/phuochoan/Projects/Bookmark/bookmarks_organized.html` (read-only curated pipeline output; the owner's bookmark repo in `Projects/Bookmark` owns sync, classification and link status; the original Chrome export is never modified by this repository)
+- Parsed anchors: **2116** = **2069** real bookmarks + **47** `_Review/Suggested` candidates
+- Unique URLs: **2116** | unique titles: 2086
 - Folders used: **237**
-- Personal links (`Cá nhân (Life & Media)`): **296** | `_Review`: **65** (suggested 47 + dead archive 0)
-- YouTube links: 253 | GitHub links: 217
+- Personal links (`Cá nhân (Life & Media)`): **303** | `_Review`: **48** (suggested 47 + archive 1 + dead archive 0)
+- YouTube links: 252 | GitHub links: 220
 
 ## By topic
 
 | Topic | Links | Share |
 |---|---:|---:|
-| architecture-cs | 447 | 21.2% |
-| other-languages | 352 | 16.7% |
-| personal | 296 | 14.0% |
+| architecture-cs | 458 | 21.6% |
+| other-languages | 352 | 16.6% |
+| personal | 303 | 14.3% |
 | dev-tools | 229 | 10.8% |
-| java-spring | 218 | 10.3% |
+| java-spring | 219 | 10.3% |
 | devops-cloud | 210 | 9.9% |
-| learning | 119 | 5.6% |
+| learning | 120 | 5.7% |
 | career | 108 | 5.1% |
-| database | 68 | 3.2% |
-| review | 65 | 3.1% |
+| database | 69 | 3.3% |
+| review | 48 | 2.3% |
 
 ## Top 25 domains
 
 | Domain | Links |
 |---|---:|
-| www.youtube.com | 253 |
-| github.com | 216 |
+| www.youtube.com | 252 |
+| github.com | 219 |
 | www.google.com | 103 |
-| mydramalist.com | 85 |
+| mydramalist.com | 86 |
 | en.wikipedia.org | 70 |
 | learn.microsoft.com | 35 |
 | go.dev | 22 |
@@ -62,13 +62,15 @@
 | Architecture & CS/AI & LLM/AI Coding Agents & IDEs | 18 |
 | Career & Interview/Job Search/Company Career Pages | 18 |
 | Other Languages/C & C++/C Programming & Fundamentals | 18 |
-| _Review | 18 |
 | Dev Tools & Repos/Community/Engineering & Company Blogs | 17 |
 | Cloud & DevOps/AWS/Core Infrastructure | 17 |
+| Architecture & CS/AI & LLM/Agent Frameworks & Tooling | 17 |
+| Architecture & CS/CS Fundamentals/Data Structures & Visualizations | 17 |
 | Career & Interview/Technology & Skill Roadmaps | 17 |
 | Other Languages/Go/Docs, Blog & Reference | 17 |
 | Other Languages/Go/Talks, Videos & Courses | 17 |
 | Learning/English & IELTS/Video bài giảng & Live | 17 |
+| Cá nhân (Life & Media)/Phim & TV/Phim Trung Quốc (Cổ trang & Lịch sử) | 17 |
 | Cá nhân (Life & Media)/Phim & TV/Truy vấn phim lẻ Âu Mỹ | 17 |
 | Architecture & CS/CS Fundamentals/Problem Solving & LeetCode | 16 |
 | Architecture & CS/Security & Cryptography/Authentication & Auth Protocols | 16 |
@@ -79,13 +81,11 @@
 | Dev Tools & Repos/Collaboration & Issue Trackers/Project Management | 15 |
 | Dev Tools & Repos/Community/Tech News & Portals | 15 |
 | Dev Tools & Repos/GitHub & Open Source Repos | 15 |
-| Architecture & CS/AI & LLM/Agent Frameworks & Tooling | 15 |
+| Architecture & CS/AI & LLM/Agent Skills & Prompt Packs | 15 |
 | Architecture & CS/AI & LLM/ML & DL Courses | 15 |
-| Architecture & CS/CS Fundamentals/Data Structures & Visualizations | 15 |
 | Architecture & CS/Learning/MOOC Catalogs & Provider Portals | 15 |
 | Architecture & CS/Security & Cryptography/Application Security & Vulnerabilities | 15 |
 | Architecture & CS/System Design/Real-world Case Studies | 15 |
-| Career & Interview/Job Search/Job Portals & Aggregators | 15 |
 
 ## Topic notes
 
@@ -97,7 +97,7 @@
 
 ## Link health (cached)
 
-- Checked URLs: **2094** of 2112
+- Checked URLs: **2116** of 2116
 - Per-link specific issues: `audits/bookmarks/link-issues.md` (`scripts/diagnose_links.py`; bot/WAF challenges, local DNS block, TLS, 404…).
 | Status class | Count |
 |---|---:|
@@ -105,7 +105,7 @@
 | client_error | 5 |
 | dead | 9 |
 | error | 32 |
-| ok | 1931 |
+| ok | 1953 |
 | server_error | 4 |
 
 ### Non-OK links (163; first 100) — full detail in `link-issues.md`

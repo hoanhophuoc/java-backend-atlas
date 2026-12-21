@@ -100,18 +100,20 @@ in-scope books.
 
 ### 3.3 Bookmarks coverage
 
-- 2,047 categorized bookmarks + 47 `_Review/Suggested` + 18 new `_Review` items
-  (2,112 parsed anchors); topics: `architecture-cs` 447, `other-languages` 352,
-  `personal` 296, `dev-tools` 229, `java-spring` 218, `devops-cloud` 210,
-  `learning` 119, `career` 108, `database` 68, `review` 65.
-- `java-spring` (218) + `database` (68) are directly usable as tier-3 sources; the
-  `_Review` folder (47 suggested + 18 new items + 0 dead archive) is the owner's triage queue.
-- Personal folder (296) stays out of the Bible index.
-- Link health (2026-12-17 crawl, `sources/bookmarks/link-status.jsonl` local cache):
-  2,094 URLs checked (2026-12-17 crawl; the 18 new 2026-12-20 export links are not
-  crawled yet) — 1,931 ok, 113 blocked (403/bot walls), 32 error (19 connection
-  errors, 10 timeouts, 3 TLS), 9 dead (404), 5 client_error (3×400, 2×405),
-  4 server_error (2×523, 1×500, 1×517). Per-link detail:
+- 2,068 categorized bookmarks + 1 `_Review/Archive` + 47 `_Review/Suggested`
+  (2,116 parsed anchors; curated pipeline output after the 2026-12-21 export update);
+  topics: `architecture-cs` 458, `other-languages` 352, `personal` 303, `dev-tools` 229,
+  `java-spring` 219, `devops-cloud` 210, `learning` 120, `career` 108,
+  `database` 69, `review` 48.
+- `java-spring` (219) + `database` (69) are directly usable as tier-3 sources; the
+  `_Review` folder (47 suggested + 1 off-stack archive + 0 dead archive) is the owner's
+  triage queue; no `_Review` triage items remain.
+- Personal folder (303) stays out of the Bible index.
+- Link health (2026-12-17 crawl + 2026-12-21 refresh for 22 new links;
+  `sources/bookmarks/link-status.jsonl` local cache): 2,116 URLs checked — 1,953 ok,
+  113 blocked (403/bot walls), 32 error (19 connection errors, 10 timeouts, 3 TLS),
+  9 dead (404), 5 client_error (3×400, 2×405), 4 server_error (2×523, 1×500, 1×517).
+  The 23rd new link left the export before the refresh. Per-link detail:
   `audits/bookmarks/link-issues.md`. The owner's pipeline in
   `/home/phuochoan/Projects/Bookmark/` owns canonical link status.
 
@@ -122,6 +124,6 @@ in-scope books.
 | Re-verify 42 archive candidate reasons (editions/replacements) | Phase 0/1 | **done 2026-12-17** — `audits/books/BOOK_VERIFICATION.md`; archived via `archive-applied.md` |
 | Verify candidate purchase ratings/editions (P1/P2) | before buying | **done 2026-12-17** for listed candidates (§3.2); re-check prices at purchase |
 | Refresh `sources/registry/versions.yaml` at every release | monthly | automated check (`scripts/verify_sources.py`); Java and Maven rows re-verified 2026-12-18 |
-| Check dead bookmark links | `scripts/check_links.py` + `scripts/diagnose_links.py` | **done 2026-12-17** — 2,094 checked, 9 dead (404); dead links still in export pending owner action |
+| Check dead bookmark links | `scripts/check_links.py` + `scripts/diagnose_links.py` | **done 2026-12-17; cache refreshed 2026-12-21** — 2,116 checked, 9 dead (404); dead links still in export pending owner action |
 | Book verdict re-verification (69 non-default verdicts) | Phase 0/1 | **done 2026-12-17** — `audits/books/BOOK_VERIFICATION.md` |
 | Book coverage sheets for in-scope books mapped to chapters | Phase 1+ | **done 2026-12-17** — `audits/books/BOOK_COVERAGE.md`; mappings corrected 2026-12-19 |

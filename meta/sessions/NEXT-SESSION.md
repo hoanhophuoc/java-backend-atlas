@@ -16,7 +16,9 @@ Baseline commits 161637d and 23d8f44 on branch phase-0-foundation (no push).
 
 Done already: Track A refresh, book registry reconciled (177 active + 87 archived),
 tools installed/smoke-tested (Vale, lychee, markdownlint-cli2, graphifyy), Track F
-memory configured. All gates pass.
+memory configured, and Track C bookmark triage done 2026-12-21 (23 new `_Review`
+items across the 20/12 and 21/12 exports; 1 off-stack archived; see
+`meta/sessions/2026-12-21-bookmark-triage.md`). All gates pass.
 
 Tasks this session, in order:
 1. Track D step 2 (read-only): review audits/stars/STARS_AUDIT.md, other category,
@@ -29,9 +31,9 @@ Tasks this session, in order:
    manifest (never delete originals), and verify missing-book recommendations for
    Java 27 / Spring Boot 4.2.1 / backend gaps from primary sources. Extract text for
    the 2 new books (SICP 2e, Computer Architecture 7e) if they are used as sources.
-3. Track C (after B): curate bookmarks from /home/phuochoan/Projects/Bookmark/bookmarks.html
-   (2,112 anchors): triage 18 new _Review items, verify links for new items, apply the
-   owner's archive rule for off-stack technical links only, regenerate audit and tests.
+3. Bookmark follow-up: owner imports curated `/home/phuochoan/Projects/Bookmark/bookmarks_organized.html`
+   before the next Chrome export; KB link-health cache refreshed 2026-12-21 for all
+   2,116 registry URLs.
 4. Update meta/STATE.md, coverage matrix, session log, NEXT-SESSION; run
    `python3 scripts/verify_kb.py`, `python3 scripts/verify_sources.py`,
    `python3 -m unittest discover -s tests -v`, and `.venv/bin/zensical build`.
