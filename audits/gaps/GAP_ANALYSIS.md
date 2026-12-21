@@ -1,13 +1,14 @@
 # Gap Analysis (Books + Bookmarks vs. Java Backend Bible)
 
 **Generated:** 2026-12-17
-**Updated:** 2026-12-20 (book registry reconciled to 177 active + 87 archived;
-bookmark canonical source moved to `Projects/Bookmark/bookmarks.html`; registry
-refreshed to 2,112 anchors)
+**Updated:** 2026-12-21 (book registry 177 active + 87 archived; bookmark canonical
+source in `Projects/Bookmark`; KB registry refreshed to 2,109 anchors after the
+2026-12-21 bookmark cleanup)
 **Scope:** Java 25 LTS + Spring Boot 4.2 backend engineering, foundational CS for backend,
 plus adjacent areas already present in the library.
-**Evidence:** `sources/registry/books.json` (262 records: 220 active, 42 archived),
-`sources/registry/bookmarks.json` (2,112 anchors), `audits/books/BOOKS_AUDIT.md`,
+**Evidence:** `sources/registry/books.json` (177 active) +
+`sources/registry/books-archived.json` (87 archived),
+`sources/registry/bookmarks.json` (2,109 anchors), `audits/books/BOOKS_AUDIT.md`,
 `audits/bookmarks/BOOKMARKS_AUDIT.md`, and the prior blueprint
 `BOOKS_MASTER_AUDIT_AND_BLUEPRINT.md` (2026-12-16).
 
@@ -100,24 +101,26 @@ in-scope books.
 
 ### 3.3 Bookmarks coverage
 
-- 2,063 categorized bookmarks + 1 `_Review/Archive` + 47 `_Review/Suggested`
-  (2,111 parsed anchors; curated pipeline output after the 2026-12-21 cleanup);
+- 2,061 categorized bookmarks + 1 `_Review/Archive` + 47 `_Review/Suggested`
+  (2,109 parsed anchors; curated pipeline output after the 2026-12-21 cleanup);
   topics: `architecture-cs` 458, `other-languages` 351, `personal` 302, `dev-tools` 229,
-  `java-spring` 217, `devops-cloud` 210, `learning` 120, `career` 107,
+  `java-spring` 217, `devops-cloud` 210, `learning` 119, `career` 106,
   `database` 69, `review` 48.
 - `java-spring` (217) + `database` (69) are directly usable as tier-3 sources; the
   `_Review` folder (47 suggested + 1 off-stack archive + 0 dead archive) is the owner's
   triage queue; no `_Review` triage items remain.
 - Personal folder (302) stays out of the Bible index.
 - Link health (2026-12-21 cache refresh + `diagnose_links.py --update-status`;
-  `sources/bookmarks/link-status.jsonl` local cache): 2,111 URLs checked — 1,981 ok,
-  130 non-OK: 96 blocked (71 bot challenges, 23 WAF blocks, 1 auth required, 1 rate
-  limited), 31 error (19 local DNS blocks, 9 connection errors, 2 TLS, 1 timeout),
-  3 client_error (400), 0 server_error, 0 dead. 28 links passed on recheck; dead
-  404 ID 312 and broken IDs 531, 600, 1164, 1637 were removed via `deletions.csv`
-  on 2026-12-21. The 23rd new link left the export before the refresh. Per-link detail:
-  `audits/bookmarks/link-issues.md`. The owner's pipeline in
-  `/home/phuochoan/Projects/Bookmark/` owns canonical link status.
+  `sources/bookmarks/link-status.jsonl` local cache): 2,109 URLs checked — 1,981 ok,
+  128 non-OK: 96 blocked (71 bot challenges, 23 WAF blocks, 1 auth required, 1 rate
+  limited), 29 error (19 local DNS blocks, 8 connection errors, 2 TLS), 3
+  client_error (400), 0 server_error, 0 dead. 28 links passed on recheck; dead 404
+  ID 312, broken IDs 531, 600, 1164, 1637, and browser-confirmed stale IDs 1184
+  (Cloudflare 524) and 83 (IELTS PDF redirect) were removed via `deletions.csv` on
+  2026-12-21. The 23rd new link left the export before the refresh. Per-link detail:
+  `audits/bookmarks/link-issues.md` (156 diagnosed entries: 128 non-OK + 28 resolved
+  on recheck). The owner's pipeline in `/home/phuochoan/Projects/Bookmark/` owns
+  canonical link status; Chrome keeps the 6 deleted links until the next import.
 
 ## 4. Verification queue
 
@@ -126,6 +129,6 @@ in-scope books.
 | Re-verify 42 archive candidate reasons (editions/replacements) | Phase 0/1 | **done 2026-12-17** — `audits/books/BOOK_VERIFICATION.md`; archived via `archive-applied.md` |
 | Verify candidate purchase ratings/editions (P1/P2) | before buying | **done 2026-12-17** for listed candidates (§3.2); re-check prices at purchase |
 | Refresh `sources/registry/versions.yaml` at every release | monthly | automated check (`scripts/verify_sources.py`); Java and Maven rows re-verified 2026-12-18 |
-| Check dead bookmark links | `scripts/check_links.py` + `scripts/diagnose_links.py` | **done 2026-12-17; diagnosis refreshed 2026-12-21** — 2,111 checked, 130 non-OK, 0 dead (404); IDs 312, 531, 600, 1164, 1637 removed via `deletions.csv` on 2026-12-21 |
+| Check dead bookmark links | `scripts/check_links.py` + `scripts/diagnose_links.py` | **done 2026-12-17; diagnosis refreshed 2026-12-21** — 2,109 checked, 128 non-OK, 0 dead (404); IDs 312, 531, 600, 1164, 1637, 1184, 83 removed via `deletions.csv` on 2026-12-21 |
 | Book verdict re-verification (69 non-default verdicts) | Phase 0/1 | **done 2026-12-17** — `audits/books/BOOK_VERIFICATION.md` |
 | Book coverage sheets for in-scope books mapped to chapters | Phase 1+ | **done 2026-12-17** — `audits/books/BOOK_COVERAGE.md`; mappings corrected 2026-12-19 |

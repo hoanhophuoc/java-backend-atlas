@@ -59,34 +59,38 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
   `_Review/Suggested`); older `bookmarks.html` (2026-12-20, 2,112 anchors) and dated
   copies are untouched. KB registry/report audit the curated pipeline output
   `/home/phuochoan/Projects/Bookmark/bookmarks_organized.html`
-  (read-only; pipeline repo commit `7c12552`, Track C committed locally).
+  (read-only; pipeline repo commit `89cc506`).
   **Track C 2026-12-21:** 23 new `_Review` links from the 20/12 and 21/12 exports
   triaged (all verified live: HTTP 200; 3 Wikipedia pages crawler 429 but REST
   summary 200). 1 off-stack technical video stays in `_Review/Archive` (C++
   concurrency); personal/IELTS stayed unchanged; the 5 links from 21/12 were placed
   in topic leaves (none archived), and `My beginners roadmap` (ID 3375) left the
   export. No `_Review` triage items remain in the curated tree. KB registry:
-  **2,111 anchors = 2,063 categorized + 1 `_Review/Archive` + 47
+  **2,109 anchors = 2,061 categorized + 1 `_Review/Archive` + 47
   `_Review/Suggested`**; 237 folders; personal 302;
-  `_Review/Dead links (Archive)` empty. Dead personal 404 bookmark ID 312 and
-  four broken links (IDs 531, 600, 1164, 1637) were removed via `deletions.csv`
-  on 2026-12-21 (Bookmark repo commits `4db7ea4`, `7c12552`). Topics:
+  `_Review/Dead links (Archive)` empty. Removed via `deletions.csv` on 2026-12-21:
+  dead personal 404 ID 312, broken IDs 531, 600, 1164, 1637, and browser-confirmed
+  stale IDs 1184 (Cloudflare 524 timeout) and 83 (IELTS PDF redirects to a generic
+  page) (Bookmark repo commits `4db7ea4`, `7c12552`, `89cc506`). Topics:
   `architecture-cs` 458, `other-languages` 351, `personal` 302, `dev-tools` 229,
-  `java-spring` 217, `devops-cloud` 210, `learning` 120, `career` 107,
+  `java-spring` 217, `devops-cloud` 210, `learning` 119, `career` 106,
   `database` 69, `review` 48.
   Superseded path `/home/phuochoan/Downloads/Bookmark/` no longer exists.
   2026-12-19: Hindi YouTube course (KB id `b5fd75050733`) removed via the pipeline.
   Link-health cache refreshed 2026-12-21 for the 22 new registry links (all ok; the
   23rd new link left the export first), then `scripts/diagnose_links.py
-  --update-status` re-probed all 163 non-OK URLs. After deleting dead ID 312 and
-  broken IDs 531, 600, 1164, 1637 and pruning their cache rows: 2,111/2,111
-  registry URLs cached — 1,981 ok and 130 non-OK. Non-OK breakdown: 96 blocked
-  (71 bot challenges, 23 WAF blocks, 1 auth required, 1 rate limited), 31 error
-  (19 local DNS blocks, 9 connection errors, 2 TLS, 1 timeout), 3 client_error
-  (400), 0 server_error, 0 dead. 28 links passed on recheck.
+  --update-status` re-probed all 163 non-OK URLs. A browser check of the 17
+  non-(bot/WAF/local DNS) links found 14 load normally, `polymarket.com` is a local
+  DNS intercept, and IDs 1184/83 were removed after owner approval. After pruning
+  the deleted rows from the cache: 2,109/2,109 registry URLs cached — 1,981 ok and
+  128 non-OK. Non-OK breakdown: 96 blocked (71 bot challenges, 23 WAF blocks, 1 auth
+  required, 1 rate limited), 29 error (19 local DNS blocks, 8 connection errors,
+  2 TLS), 3 client_error (400), 0 server_error, 0 dead. 28 links passed on recheck.
   `audits/bookmarks/BOOKMARKS_AUDIT.md` and `archive-proposal.md` were regenerated
-  from this cache; `audits/bookmarks/link-issues.md` and `.json` were filtered to
-  the remaining 158 diagnosed URLs (IDs 312, 531, 600, 1164, 1637 removed).
+  from this cache; `audits/bookmarks/link-issues.md` and `.json` hold the 156
+  diagnosed URLs (128 non-OK + 28 resolved on recheck). Raw Chrome export still
+  contains the 6 deleted links (IDs 531, 600, 1164, 1637, 1184, 83) until the owner
+  re-imports the curated file.
   **YouTube captions:** 250 YouTube bookmarks processed; 101 single videos fetched
   (18,304,431 chars, local-only cache `sources/bookmarks/youtube-transcripts.jsonl`,
   gitignored); 51 channel/playlist links; 98 errors (93 IP-rate-limited HTTP 429,
@@ -185,9 +189,13 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
    and given runnable Gradle examples.
 3. **YouTube retry (optional):** 93 videos remain IP-rate-limited (HTTP 429) after the
    2026-12-18 IPv4 retry; fetch later or via a caption API. These are tier-3 sources only.
-4. **Blocked bookmarks (optional):** 96 blocked links need manual/browser check;
-   dead 404 ID 312 and broken IDs 531, 600, 1164, 1637 were removed via
-   `deletions.csv` on 2026-12-21.
+4. **Bookmark link follow-up (optional):** 17 non-(bot/WAF/local DNS) links were
+   browser-checked on 2026-12-21: 14 load in Chromium; `polymarket.com` is a local
+   DNS intercept (public DNS works; keep); NodeFlair salary URL (ID 1184) and IELTS
+   speaking band descriptors PDF (ID 83) were approved for removal and added to
+   `deletions.csv` on 2026-12-21 alongside dead 404 ID 312 and broken IDs 531, 600,
+   1164, 1637. 94 bot/WAF-blocked links remain unverified. Chrome still holds the 6
+   deleted links until the owner re-imports `bookmarks_organized.html`.
 5. **Cloud uploads:** only with explicit approval per job; default local extraction.
 
 ## Gates

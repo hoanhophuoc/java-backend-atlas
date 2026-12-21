@@ -1,8 +1,8 @@
 # Bookmarks Audit Report
 
 - Source: `/home/phuochoan/Projects/Bookmark/bookmarks_organized.html` (read-only curated pipeline output; the owner's bookmark repo in `Projects/Bookmark` owns sync, classification and link status; the original Chrome export is never modified by this repository)
-- Parsed anchors: **2111** = **2064** real bookmarks + **47** `_Review/Suggested` candidates
-- Unique URLs: **2111** | unique titles: 2081
+- Parsed anchors: **2109** = **2062** real bookmarks + **47** `_Review/Suggested` candidates
+- Unique URLs: **2109** | unique titles: 2080
 - Folders used: **237**
 - Personal links (`Cá nhân (Life & Media)`): **302** | `_Review`: **48** (suggested 47 + archive 1 + dead archive 0)
 - YouTube links: 252 | GitHub links: 220
@@ -14,11 +14,11 @@
 | architecture-cs | 458 | 21.7% |
 | other-languages | 351 | 16.6% |
 | personal | 302 | 14.3% |
-| dev-tools | 229 | 10.8% |
+| dev-tools | 229 | 10.9% |
 | java-spring | 217 | 10.3% |
-| devops-cloud | 210 | 9.9% |
-| learning | 120 | 5.7% |
-| career | 107 | 5.1% |
+| devops-cloud | 210 | 10.0% |
+| learning | 119 | 5.6% |
+| career | 106 | 5.0% |
 | database | 69 | 3.3% |
 | review | 48 | 2.3% |
 
@@ -97,16 +97,16 @@
 
 ## Link health (cached)
 
-- Checked URLs: **2111** of 2111
+- Checked URLs: **2109** of 2109
 - Per-link specific issues: `audits/bookmarks/link-issues.md` (`scripts/diagnose_links.py`; bot/WAF challenges, local DNS block, TLS, 404…).
 | Status class | Count |
 |---|---:|
 | blocked | 96 |
 | client_error | 3 |
-| error | 31 |
+| error | 29 |
 | ok | 1981 |
 
-### Non-OK links (130; first 100) — full detail in `link-issues.md`
+### Non-OK links (128; first 100) — full detail in `link-issues.md`
 
 | Title | URL | Status | Specific issue |
 |---|---|---|---|
@@ -185,7 +185,6 @@
 | Job Search & Recruitment | https://jobs.vn.indeed.com/?from=gnav-jobsearch--indeedmobile&vjk=65fb070166f344ec | blocked (403) | bot_challenge |
 | Recommended Jobs For You / Glassdoor Job Search | https://www.glassdoor.com/Job/index.htm | blocked (403) | bot_challenge |
 | Remote Jobs / Work from Home jobs | https://www.remoterocketship.com/?page=1&sort=DateAdded | blocked (403) | bot_challenge |
-| The #1 Comprehensive and Reliable Tech Salaries In Asia / NodeFlair | https://nodeflair.com/salaries?page=3&user_submitted_only=false&seniorities%5B%5D=junior&seniorities%5B%5D=intern&countries%5B%5D=Vietnam | error (103) | timeout |
 | Harvard – CV Templates & ATS Guides | https://hwpi.harvard.edu/files/ocs/files/gsas-cvs-and-cover-letters.pdf | blocked (403) | waf_block |
 | The Modern Java Developer Roadmap You Need in the AI Era | https://medium.com/@harrymarkjava/the-modern-java-developer-roadmap-you-need-in-the-ai-era-bac60aa24608 | error (None) | local_dns_block |
 | FAQ · Wiki · CMake / Community · GitLab | https://gitlab.kitware.com/cmake/community/-/wikis/FAQ | blocked (403) | bot_challenge |
@@ -207,6 +206,7 @@
 | Sci-Hub | https://sci-hub.ru/ | blocked (403) | bot_challenge |
 | WeLib - 43 million books, 98 million papers. All free. All yours. | https://welib.st/ | blocked (403) | bot_challenge |
 | Z-library Project - eBook Library Z. Download free Books | https://z-library.sk/ | blocked (517) | waf_block |
-| IELTS Speaking Band Descriptors | https://takeielts.britishcouncil.org/sites/default/files/ielts_speaking_band_descriptors.pdf | error (None) | connection_error |
 | Cancellations or Deferments | https://www.britishcouncil.vn/sites/default/files/ielts_id_policy_-_vie_20241219.pdf | error (None) | connection_error |
 | IELTS Academic or IELTS General Training: transfer, cancellation and refund… | https://www.britishcouncil.vn/en/exam/ielts/cancellation-refund-policy | error (None) | connection_error |
+| IELTS Test Taker Portal | https://ieltsregistration.britishcouncil.org/ttp/ors/test-details/14766603/date-location | blocked (403) | waf_block |
+| Course: IELTS 7 Plus: Complete IELTS Preparation / Udemy | https://www.udemy.com/course/ielts-7-plus-ielts-preparation/learn/lecture/10300598#overview | blocked (403) | bot_challenge |

@@ -80,17 +80,17 @@ class BookmarkParserTests(unittest.TestCase):
         self.assertEqual(r2["added"], "2023-11-14")
 
     def test_real_export_counts(self):
-        real = Path("/home/phuochoan/Projects/Bookmark/bookmarks.html")
+        real = Path("/home/phuochoan/Projects/Bookmark/bookmarks_organized.html")
         if not real.exists():
-            self.skipTest("real bookmark export not present")
+            self.skipTest("curated bookmark export not present")
         links = parse_bookmarks(real)
-        self.assertEqual(len(links), 2112)
-        self.assertEqual(len({l["url"] for l in links}), 2112)
-        self.assertEqual(sum(1 for l in links if l["top_folder"] == "_Review"), 65)
+        self.assertEqual(len(links), 2109)
+        self.assertEqual(len({l["url"] for l in links}), 2109)
+        self.assertEqual(sum(1 for l in links if l["top_folder"] == "_Review"), 48)
         records = build_registry(links)
         self.assertEqual(sum(1 for r in records if r["is_suggested"]), 47)
         self.assertEqual(sum(1 for r in records if r["is_dead_archive"]), 0)
-        self.assertEqual(sum(1 for r in records if not r["is_suggested"]), 2065)
+        self.assertEqual(sum(1 for r in records if not r["is_suggested"]), 2062)
 
 
 if __name__ == "__main__":

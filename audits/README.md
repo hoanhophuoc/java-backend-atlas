@@ -8,7 +8,7 @@ modified or moved by the audit scripts.**
 | `books/BOOKS_AUDIT.md` | `scripts/audit_books.py` | Inventory and verdicts for the 177 active PDF/EPUB books (87 archived under `_Archive` reported separately) |
 | `books/archive-proposal.md` | `scripts/audit_books.py` | Proposed archive groups with reasons; nothing moved |
 | `books/archive-manifest.json` | manual from audit | Approved-by-owner manifest consumed by `scripts/apply_archive.py` |
-| `bookmarks/BOOKMARKS_AUDIT.md` | `scripts/audit_bookmarks.py` | Topic/domain/folder breakdown of 2,111 parsed anchors (2,063 categorized + 1 archive + 47 suggested) + link health |
+| `bookmarks/BOOKMARKS_AUDIT.md` | `scripts/audit_bookmarks.py` | Topic/domain/folder breakdown of 2,109 parsed anchors (2,061 categorized + 1 archive + 47 suggested) + link health |
 | `bookmarks/link-issues.md` | `scripts/diagnose_links.py` | Per-link specific issue for non-OK bookmark links (bot/WAF challenge, DNS, TLS, 404…) |
 | `bookmarks/link-issues.json` | `scripts/diagnose_links.py` | Machine-readable diagnosis records behind `link-issues.md` |
 | `bookmarks/archive-proposal.md` | `scripts/audit_bookmarks.py` | Personal split, `_Review` queue, dead-link proposals |
@@ -27,15 +27,18 @@ older `bookmarks.html` (2026-12-20) and dated copies are untouched. The pipeline
 `/home/phuochoan/Projects/Bookmark/` owns sync, classification, build and its own
 link recheck; audits here are read-only and never modify it. KB registry/report read
 the curated pipeline output `/home/phuochoan/Projects/Bookmark/bookmarks_organized.html`
-(read-only). Current curated output (2026-12-21): 2,111 anchors = 2,064 real bookmarks
-(2,063 categorized + 1 `_Review/Archive`) + 47 `_Review/Suggested` candidates;
-personal 302; `_Review/Archive` holds 1 off-stack technical link (C++ concurrency)
-and `_Review/Dead links (Archive)` is empty. Dead personal 404 bookmark ID 312 and
-four broken links (IDs 531, 600, 1164, 1637) were removed via the Bookmark pipeline
-`deletions.csv`. The link-health cache covers all 2,111 registry URLs: **1,981 ok,
-130 non-OK** (96 blocked, 31 error, 3 client_error, 0 server_error, 0 dead); 28
-links passed on recheck. The 23rd new link (`My beginners roadmap`) left the export
-before the refresh.
+(read-only). Current curated output (2026-12-21): **2,109 anchors = 2,062 real
+bookmarks (2,061 categorized + 1 `_Review/Archive`) + 47 `_Review/Suggested`
+candidates**; personal 302; `_Review/Archive` holds 1 off-stack technical link (C++
+concurrency) and `_Review/Dead links (Archive)` is empty. Dead personal 404
+bookmark ID 312, four broken links (IDs 531, 600, 1164, 1637), and browser-confirmed
+stale links ID 1184 (Cloudflare 524 timeout) and ID 83 (IELTS PDF redirect) were
+removed via the Bookmark pipeline `deletions.csv`. The link-health cache covers all
+2,109 registry URLs: **1,981 ok, 128 non-OK** (96 blocked, 29 error, 3 client_error,
+0 server_error, 0 dead); 28 links passed on recheck; `link-issues.md`/`.json` hold
+156 diagnosed entries (128 non-OK + 28 resolved on recheck). The 23rd new link (`My
+beginners roadmap`) left the export before the refresh. Chrome still contains the 6
+deleted links until the owner re-imports `bookmarks_organized.html`.
 The older copy `bookmarks_organized_v4.html` is stale; use the `Projects/Bookmark`
 export and the owner's pipeline output.
 

@@ -61,7 +61,7 @@ Owner decides keep/delete/recategorize; nothing done automatically.
 - Neo4j Cypher Manual — https://neo4j.com/docs/cypher-manual/current/introduction/
 - SQLite Documentation — https://www.sqlite.org/docs.html
 
-## 3. Dead or errored links (31)
+## 3. Dead or errored links (29)
 
 Only populated after `python3 scripts/check_links.py` has checked links.
 
@@ -75,12 +75,10 @@ Only populated after `python3 scripts/check_links.py` has checked links.
 - [None] Apache Hadoop vs Spark. “In a world drowning in data, how do… — https://medium.com/@heyamit10/apache-hadoop-vs-spark-f846060931c8
 - [None] Medium – Clean Architecture & SOLID — https://medium.com/@rudrakshnanavaty/clean-architecture-7c1b3b4cb181
 - [None] Rate limiting in Golang HTTP client | by Melchi Salins | MFloW | Medium — https://medium.com/mflow/rate-limiting-in-golang-http-client-a22fba15861a
-- [103] The #1 Comprehensive and Reliable Tech Salaries In Asia | NodeFlair — https://nodeflair.com/salaries?page=3&user_submitted_only=false&seniorities%5B%5D=junior&seniorities%5B%5D=intern&countries%5B%5D=Vietnam
 - [None] The Modern Java Developer Roadmap You Need in the AI Era — https://medium.com/@harrymarkjava/the-modern-java-developer-roadmap-you-need-in-the-ai-era-bac60aa24608
 - [None] Best resources to learn C++ : r/cpp_questions — https://www.reddit.com/r/cpp_questions/comments/rxx0z5/best_resources_to_learn_c/
 - [None] r/golang FAQ: Frequently Asked Questions — https://www.reddit.com/r/golang/wiki/r_golang_faqs/
 - [None] One Billion Row Challenge in Golang - From 95s to 1.96s : r/golang — https://www.reddit.com/r/golang/comments/1bhn2bd/one_billion_row_challenge_in_golang_from_95s_to/
-- [None] IELTS Speaking Band Descriptors — https://takeielts.britishcouncil.org/sites/default/files/ielts_speaking_band_descriptors.pdf
 - [None] Cancellations or Deferments — https://www.britishcouncil.vn/sites/default/files/ielts_id_policy_-_vie_20241219.pdf
 - [None] IELTS Academic or IELTS General Training: transfer, cancellation and refund… — https://www.britishcouncil.vn/en/exam/ielts/cancellation-refund-policy
 - [None] English grammar reference | LearnEnglish — https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference
@@ -100,7 +98,7 @@ Only populated after `python3 scripts/check_links.py` has checked links.
 ## 4. Duplicate / near-duplicate checks
 
 - Duplicate URLs in source: 0
-- Exact duplicate titles (case-insensitive): 30
+- Exact duplicate titles (case-insensitive): 29
 
 ## Approval workflow
 

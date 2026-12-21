@@ -1,6 +1,6 @@
 # Bookmark Link Issues — Detailed Diagnosis
 
-Diagnosed: **158** links previously marked non-OK. Each URL was re-probed server-side with a browser User-Agent and redirects followed; DNS, TLS, response headers and body/title were inspected (Cloudflare DoH used to confirm public DNS).
+Diagnosed: **156** links previously marked non-OK. Each URL was re-probed server-side with a browser User-Agent and redirects followed; DNS, TLS, response headers and body/title were inspected (Cloudflare DoH used to confirm public DNS).
 
 **How to read:** `ok_on_recheck` and `local_dns_block` were checker/network false alarms;
 `bot_challenge`, `waf_block` and most `rate_limited` links usually open in a normal browser;
@@ -14,9 +14,8 @@ or server-side fix.
 |---|---:|---|
 | `ok_on_recheck` | 28 | Reachable on recheck (previous check was a false alarm/transient) |
 | `local_dns_block` | 19 | Local DNS resolves to loopback (network/ISP block) — URL not broken |
-| `timeout` | 1 | Timeout from this network (slow/unreachable; retry later) |
 | `tls_error` | 2 | TLS/certificate error (expired, self-signed, chain issue) |
-| `connection_error` | 9 | Connection error (reset/refused/unreachable) |
+| `connection_error` | 8 | Connection error (reset/refused/unreachable) |
 | `bot_challenge` | 71 | Bot/JS challenge (Cloudflare/captcha/human check) — opens in a browser |
 | `waf_block` | 23 | WAF/bot block (403/517 Access Denied) — browser may work |
 | `auth_required` | 1 | HTTP 401 — login/authentication required |
@@ -80,12 +79,6 @@ or server-side fix.
 | Java help/tutorials/questions | https://www.reddit.com/r/javahelp/ | error (None) | Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 151.101.65.140, 151.101.129.140, 151.101.193.140, 151.101.1.140. |
 | Learn Java | https://www.reddit.com/r/learnjava/ | error (None) | Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 151.101.65.140, 151.101.129.140, 151.101.193.140, 151.101.1.140. |
 
-## Timeout from this network (slow/unreachable; retry later) (`timeout`) — 1
-
-| Title | URL | Previous check | Specific issue |
-|---|---|---|---|
-| The #1 Comprehensive and Reliable Tech Salaries In Asia / NodeFlair | https://nodeflair.com/salaries?page=3&user_submitted_only=false&seniorities%5B%5D=junior&seniorities%5B%5D=intern&countries%5B%5D=Vietnam | error (None) | Timed out from this network; curl exit 28: curl: (28) Operation timed out after 18005 milliseconds with 0 bytes received |
-
 ## TLS/certificate error (expired, self-signed, chain issue) (`tls_error`) — 2
 
 | Title | URL | Previous check | Specific issue |
@@ -93,14 +86,13 @@ or server-side fix.
 | DB-Engines Ranking - popularity ranking of database management systems | https://db-engines.com/en/ranking | error (None) | TLS/certificate failure; curl exit 60: curl: (60) SSL certificate problem: unable to get local issuer certificate More details here: https://curl.se/docs/sslcerts.html  curl failed to verify the legitimacy of the server and therefore could not establish a secure connection to it Server answers HTTP 200 when TLS verific |
 | Polymarket / The World's Largest Prediction Market™ | https://polymarket.com/ | error (None) | TLS/certificate failure; curl exit 60: curl: (60) SSL certificate problem: self-signed certificate More details here: https://curl.se/docs/sslcerts.html  curl failed to verify the legitimacy of the server and therefore could not establish a secure connection to it. To learn more Server answers HTTP 200 when TLS verific |
 
-## Connection error (reset/refused/unreachable) (`connection_error`) — 9
+## Connection error (reset/refused/unreachable) (`connection_error`) — 8
 
 | Title | URL | Previous check | Specific issue |
 |---|---|---|---|
 | Free resources / LearnEnglish | https://learnenglish.britishcouncil.org/free-resources | error (None) | HTTP/2 stream reset by server (curl exit 92): curl: (92) HTTP/2 stream 1 reset by server (error 0x2 INTERNAL_ERROR) |
 | English grammar reference / LearnEnglish | https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference | error (None) | HTTP/2 stream reset by server (curl exit 92): curl: (92) HTTP/2 stream 1 reset by server (error 0x2 INTERNAL_ERROR) |
 | Practise English Writing Skills / LearnEnglish | https://learnenglish.britishcouncil.org/skills/writing | error (None) | HTTP/2 stream reset by server (curl exit 92): curl: (92) HTTP/2 stream 1 reset by server (error 0x2 INTERNAL_ERROR) |
-| IELTS Speaking Band Descriptors | https://takeielts.britishcouncil.org/sites/default/files/ielts_speaking_band_descriptors.pdf | error (None) | HTTP/2 stream reset by server (curl exit 92): curl: (92) HTTP/2 stream 1 reset by server (error 0x2 INTERNAL_ERROR) |
 | Free Online IELTS Practice & Sample Tests / Take IELTS | https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests | error (None) | HTTP/2 stream reset by server (curl exit 92): curl: (92) HTTP/2 stream 1 reset by server (error 0x2 INTERNAL_ERROR) |
 | Free IELTS familiarisation test / Take IELTS | https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests/ielts-on-computer/familiarisation-test | error (None) | HTTP/2 stream reset by server (curl exit 92): curl: (92) HTTP/2 stream 1 reset by server (error 0x2 INTERNAL_ERROR) |
 | IELTS Academic or IELTS General Training: transfer, cancellation and refund… | https://www.britishcouncil.vn/en/exam/ielts/cancellation-refund-policy | error (None) | HTTP/2 stream reset by server (curl exit 92): curl: (92) HTTP/2 stream 1 reset by server (error 0x2 INTERNAL_ERROR) |

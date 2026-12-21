@@ -1,6 +1,6 @@
 {
   "source": "/home/phuochoan/Projects/Bookmark/bookmarks_organized.html",
-  "count": 2111,
+  "count": 2109,
   "bookmarks": [
     {
       "id": "3e6186e4ae29",
@@ -22521,24 +22521,6 @@
       "is_github": false
     },
     {
-      "id": "dbd938b14556",
-      "url": "https://nodeflair.com/salaries?page=3&user_submitted_only=false&seniorities%5B%5D=junior&seniorities%5B%5D=intern&countries%5B%5D=Vietnam",
-      "title": "The #1 Comprehensive and Reliable Tech Salaries In Asia | NodeFlair",
-      "domain": "nodeflair.com",
-      "scheme": "https",
-      "folder": "Career & Interview/Job Search/Job Portals & Aggregators",
-      "top_folder": "Career & Interview",
-      "subfolder": "Job Search",
-      "topic": "career",
-      "added": "2026-02-10",
-      "is_personal": false,
-      "is_review": false,
-      "is_suggested": false,
-      "is_dead_archive": false,
-      "is_youtube": false,
-      "is_github": false
-    },
-    {
       "id": "1a83caaf1b53",
       "url": "https://www.topcv.vn/",
       "title": "TopCV - CV xịn việc làm chất - Tạo CV & Tìm việc miễn phí",
@@ -30091,24 +30073,6 @@
       "subfolder": "English & IELTS",
       "topic": "learning",
       "added": "2026-07-22",
-      "is_personal": false,
-      "is_review": false,
-      "is_suggested": false,
-      "is_dead_archive": false,
-      "is_youtube": false,
-      "is_github": false
-    },
-    {
-      "id": "1ad968cf24fd",
-      "url": "https://takeielts.britishcouncil.org/sites/default/files/ielts_speaking_band_descriptors.pdf",
-      "title": "IELTS Speaking Band Descriptors",
-      "domain": "takeielts.britishcouncil.org",
-      "scheme": "https",
-      "folder": "Learning/English & IELTS/Band Descriptors & Marking Criteria",
-      "top_folder": "Learning",
-      "subfolder": "English & IELTS",
-      "topic": "learning",
-      "added": "2026-02-02",
       "is_personal": false,
       "is_review": false,
       "is_suggested": false,
