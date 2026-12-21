@@ -30,6 +30,12 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
   KEEP_CLASSIC 21, KEEP_WITH_CAVEATS 6, PRESERVE 31.
   **Applied 2026-12-17:** owner-approved 42 archive moves to
   `/home/phuochoan/BOOKS/_Archive` (nothing deleted; 219 active books remained).
+  **External change observed 2026-12-20:** the active library now has 177 PDF/EPUB
+  files: 45 books were moved by the owner to `_Archive/off-stack/` and 2 books were
+  added (`Structure and Interpretation of Computer Programs` 2e and `Computer
+  Architecture: A Quantitative Approach` 7e, 2027). The ledger and
+  `tests/test_audit_books.py` still expect 220 active books, so that one test fails
+  until Track B reconciles the registry and coverage sheet.
   **Added 2026-12-18:** Compilers (Aho et al., 2nd ed., 2023, 2,219 pages) moved
   to `2_CS-Fundamentals/Compilers/`; default KEEP (`foundational-se`), bringing the
   ledger to 262 records and the active library to 220 books; record in
@@ -146,8 +152,10 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
    bookmark source moved to `Projects/Bookmark`). Track D first pass done (2,381 stars
    audited read-only; proposals need owner approval; manual duplicate/`other` review
    pending). Track F memory done (Basic Memory project `central` at `~/.agents/memory`,
-   MCP configured for OpenCode/Codex/Freebuff, global AGENTS updated). Tools (Vale,
-   markdownlint, lychee, Graphify trial) approved but install pending. Track B book
+   MCP configured for OpenCode/Codex/Freebuff, global AGENTS updated). Tools are
+   installed and smoke-tested: Vale 3.32.0, lychee 0.24.2 (mise), markdownlint-cli2
+   0.25.0 (devDependency), graphifyy CLI (code graph trial passed; docs graph needs a
+   model backend). Track B book
    rating audit and Track C bookmark curation pending. See
    `meta/sessions/2026-12-20-audit-refresh-stars-memory.md`.
 1. **Phase 1 next chapter:** `01-java-25-lts/07-jvm-performance-profiling.md`
@@ -175,6 +183,9 @@ python3 -m unittest discover -s tests -v
 (cd code/java-structured-concurrency && ./gradlew build)
 (cd code/java-collections-streams && ./gradlew build)
 (cd code/java-jvm-memory-and-gc && ./gradlew build)
+vale book/01-java-25-lts/01-java-25-overview.md          # smoke
+./node_modules/.bin/markdownlint-cli2 'book/01-java-25-lts/*.md'  # smoke
+lychee --config lychee.toml book/00-orientation/README.md # smoke
 npx qmd update && npx qmd search "Java 25 LTS" --json -n 3
 npx qmd search "virtual threads" -c booktexts -n 3
 ```

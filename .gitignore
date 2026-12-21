@@ -31,3 +31,6 @@ sources/booktexts/
 
 # Local GitHub star dump (public metadata, large)
 sources/stars/starred.json
+
+# lychee link cache
+.lycheecache

@@ -4,6 +4,7 @@
   "type": "module",
   "description": "Local tooling for the Java Backend Bible (qmd hybrid search)",
   "devDependencies": {
-    "@tobilu/qmd": "2.9.0"
+    "@tobilu/qmd": "2.9.0",
+    "markdownlint-cli2": "^0.25.0"
   }
 }

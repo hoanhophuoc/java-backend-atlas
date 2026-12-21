@@ -1,0 +1,14 @@
+# Link checker config for the knowledge base.
+cache = true
+max_retries = 1
+timeout = 15
+accept = ["200..=299", "429"]
+exclude_path = [
+  "node_modules",
+  ".venv",
+  ".site",
+  ".qmd",
+  "sources/books",
+  "sources/booktexts",
+  "code",
+]

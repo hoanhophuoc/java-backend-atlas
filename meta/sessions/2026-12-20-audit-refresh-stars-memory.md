@@ -32,15 +32,30 @@
   (`~/.agents/mcp.json`). Appended a shared "Personal knowledge hub" section to
   `~/.agents/AGENTS.md` (Codex/Freebuff) and `~/.config/opencode/AGENTS.md`. Backups
   `*.bak-2026-12-20`. Verified MCP server starts and CLI search returns notes.
-- **Tools research:** Graphify confirmed on GitHub (Apache-2.0, 162,964 stars, active
-  2026-12-18; PyPI `graphifyy`; Claude Code skill, docs pass can use a model). Vale
-  (mise 3.32.0), lychee (mise 0.24.2), markdownlint-cli2 (npm 0.25.0) available.
-  Installation/config deferred to the next session.
+- **Tools installed + smoke-tested:** Vale 3.32.0 and lychee 0.24.2 via mise (global
+  config); markdownlint-cli2 0.25.0 added as devDependency. Configs: `.vale.ini` +
+  `.vale/styles/config/vocabularies/Bible/accept.txt` (Vale.Terms off, technical
+  vocabulary added), `.markdownlint-cli2.jsonc` (MD013/MD033/MD060 off, MD025
+  front-matter title ignored), `lychee.toml`. Smoke checks passed on
+  `book/01-java-25-lts/01-java-25-overview.md` (Vale 0 errors, markdownlint 0 issues)
+  and `book/00-orientation/README.md` (lychee 5/5 links OK, Vale clean).
+  Graphify CLI installed via `uv tool install graphifyy` (also `graphify-mcp`); code
+  trial on a 7-file copy of `code/java25-overview/src` produced 51 nodes / 66 edges
+  in `graph.json` with no LLM; Markdown/PDF semantic extraction needs a configured
+  model backend (Gemini/OpenAI/Claude/DeepSeek/Ollama) or the `/graphify` skill flow.
+  Trial artifacts stayed in /tmp and were deleted; repo untouched.
 
 ## Open / skipped
 
 - Track D manual review of `other` (11 repos), 36 duplicate-name groups, and 30 review
   candidates; owner must approve any unstar manifest before unstarring.
 - 18 new bookmark links in `_Review` not crawled; Track C curation not started.
-- Track B book rating/community audit not started.
-- Tools install + smoke run (Vale, markdownlint-cli2, lychee, Graphify trial) pending.
+- Track B book rating/community audit not started. External library change observed:
+  45 books moved to `_Archive/off-stack/`, 2 new books (SICP 2e, Computer Architecture
+  7e 2027) added; registry still says 220 active vs 177 on disk, so
+  `tests/test_audit_books.py::test_real_library_counts_active_books` fails (pre-existing
+  data drift, not caused by Track A/D/F).
+- Gates after session: verify_kb pass, verify_sources pass, unittest 62/63 (one book
+  count failure above), zensical build pass.
+- Full-repo Vale/markdownlint/lychee sweep and a docs-level Graphify run (needs a model
+  backend choice) are pending.

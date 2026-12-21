@@ -1,0 +1,22 @@
+{
+  "config": {
+    "MD013": false,
+    "MD033": false,
+    "MD060": false,
+    "MD025": { "front_matter_title": "" },
+    "MD024": { "siblings_only": true }
+  },
+  "ignores": [
+    "node_modules/**",
+    ".venv/**",
+    ".site/**",
+    ".qmd/**",
+    "sources/books/**",
+    "sources/booktexts/**",
+    "code/**/build/**",
+    "audits/books/**",
+    "audits/bookmarks/**",
+    "audits/stars/**",
+    "sources/excerpts/**"
+  ]
+}
