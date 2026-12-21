@@ -21,3 +21,22 @@ Owner reviewed `audits/books/archive-proposal.md` and approved the manifest
 - `scripts/audit_books.py` now skips the `_Archive/` directory, so re-running it
   audits the active 220 books.
 - Re-running `scripts/apply_archive.py` now reports 42 `skip` (destination exists).
+
+## 2026-12-20 — Owner off-stack move and two new books
+
+- External change observed on disk: **45 books** were moved by the owner into
+  `/home/phuochoan/BOOKS/_Archive/off-stack/` (relative paths preserved under
+  `off-stack/`); **0 deleted**. The 42 historic archive candidates remain in
+  `_Archive/<original path>`. Total under `_Archive`: **87** PDF/EPUB.
+- **2 books added** to the active library: `Structure and Interpretation of Computer
+  Programs` (Abelson, Sussman, Sussman; 2nd ed., 1996) under
+  `2_CS-Fundamentals/Intro-to-CS/` and `Computer Architecture: A Quantitative
+  Approach` (Hennessy, Patterson; 7th ed., 2027) under
+  `2_CS-Fundamentals/Computer-Systems/`. Both classify as `foundational-se` and
+  default to `KEEP`.
+- Reconciliation: active library is **177** PDF/EPUB (83 core-backend, 21
+  foundational-se, 42 adjacent, 31 personal); `sources/registry/books.json` /
+  `books.csv` now hold the 177 active records, and
+  `sources/registry/books-archived.json` holds the 87 archived records (45
+  `off-stack` + 42 historic). No files in `/home/phuochoan/BOOKS` were touched by
+  repository scripts.

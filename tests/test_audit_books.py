@@ -10,6 +10,7 @@ from audit_books import (  # noqa: E402
     apply_verdict,
     classify_scope,
     inventory,
+    inventory_archive,
     load_verdicts,
 )
 
@@ -169,7 +170,13 @@ class InventoryTests(unittest.TestCase):
     @unittest.skipUnless(REAL_BOOKS.exists(), "real BOOKS library not present")
     def test_real_library_counts_active_books(self):
         records = inventory(REAL_BOOKS, load_verdicts(), read_pages=False)
-        self.assertEqual(len(records), 220)
+        self.assertEqual(len(records), 177)
+        archived = inventory_archive(REAL_BOOKS)
+        self.assertEqual(len(archived), 87)
+        self.assertEqual(sum(1 for r in archived if r["archive_group"] == "off-stack"), 45)
+        titles = {r["title"] for r in records}
+        self.assertIn("Structure and Interpretation of Computer Programs", titles)
+        self.assertIn("Computer Architecture", titles)
         compilers = [
             r
             for r in records

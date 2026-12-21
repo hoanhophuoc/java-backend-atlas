@@ -25,36 +25,33 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
 - **Governance:** `AGENTS.md`, `meta/style-guide.md`, `meta/frontmatter-schema.md`,
   `meta/authoring-protocol.md`, `meta/update-runbook.md`, `meta/cloud-runbook.md`,
   `meta/decisions/0001-architecture.md`, templates in `meta/templates/`.
-- **Book audit:** `sources/registry/books.json` / `books.csv`; 262 PDF/EPUB
-  (255 PDF, 7 EPUB, ~3.55 GiB). Verdicts: KEEP 162, ARCHIVE_CANDIDATE 42,
-  KEEP_CLASSIC 21, KEEP_WITH_CAVEATS 6, PRESERVE 31.
-  **Applied 2026-12-17:** owner-approved 42 archive moves to
-  `/home/phuochoan/BOOKS/_Archive` (nothing deleted; 219 active books remained).
-  **External change observed 2026-12-20:** the active library now has 177 PDF/EPUB
-  files: 45 books were moved by the owner to `_Archive/off-stack/` and 2 books were
-  added (`Structure and Interpretation of Computer Programs` 2e and `Computer
-  Architecture: A Quantitative Approach` 7e, 2027). The ledger and
-  `tests/test_audit_books.py` still expect 220 active books, so that one test fails
-  until Track B reconciles the registry and coverage sheet.
-  **Added 2026-12-18:** Compilers (Aho et al., 2nd ed., 2023, 2,219 pages) moved
-  to `2_CS-Fundamentals/Compilers/`; default KEEP (`foundational-se`), bringing the
-  ledger to 262 records and the active library to 220 books; record in
-  `audits/books/archive-applied.md`.
+- **Book audit:** active `sources/registry/books.json` / `books.csv`: **177** PDF/EPUB
+  (173 PDF, 7 EPUB, 2.04 GiB, 80,679 PDF pages; reconciled 2026-12-20). Active scopes:
+  83 core-backend, 21 foundational-se, 42 adjacent, 31 personal. Verdicts: KEEP 121,
+  KEEP_CLASSIC 20, KEEP_WITH_CAVEATS 5, PRESERVE 31.
+  `sources/registry/books-archived.json`: **87** PDF/EPUB under `/home/phuochoan/BOOKS/_Archive`
+  = 42 owner-approved moves (2026-12-17) + 45 owner off-stack moves (2026-12-20);
+  0 deleted.
+  **2026-12-20 reconciliation:** 2 books added (Structure and Interpretation of Computer
+  Programs 2e, 1996 under `2_CS-Fundamentals/Intro-to-CS/`; Computer Architecture: A
+  Quantitative Approach 7e, 2027 under `2_CS-Fundamentals/Computer-Systems/`), both
+  foundational-se KEEP. `BOOK_COVERAGE.md` now lists 104 active in-scope books
+  (83 core-backend + 21 foundational-se). Details in `audits/books/archive-applied.md`.
   **Verified 2026-12-17:** all 69 non-default verdicts re-checked against live
   publisher/author sources; see `audits/books/BOOK_VERIFICATION.md` and per-record
-  `verify_status: verified` + `verify_evidence` in `books.json` (synced to `books.csv`).
-  **Extended verification:** 101 adjacent + 42 archived books checked; 140 verified,
-  3 unverified (private The Forum handouts; exact titles have no public catalog record). Data
-  `sources/registry/book-verification-extra.json`; report
+  `verify_status: verified` + `verify_evidence` in `books-verdicts.json` / historic
+  ledger. **Extended verification:** 101 adjacent + 42 archived books checked; 140
+  verified, 3 unverified (private The Forum handouts; exact titles have no public
+  catalog record). Data `sources/registry/book-verification-extra.json`; report
   `audits/books/BOOK_VERIFICATION_EXTENDED.md`.
-  **Coverage sheet:** `audits/books/BOOK_COVERAGE.md` (115 active in-scope books mapped
-  to volumes).
-- **Book text extraction:** 115 active core-backend + foundational-se books
-  (110 PDF, 5 EPUB) have a symlink and local text extract under
-  `sources/books/<id>/extracted/text.txt` (138 MB, gitignored). The 15 archived
-  core/foundational books were moved out and are not extracted. One scanned Vietnamese
-  book (`df094931c3c3`, Tài liệu giáo khoa chuyên tin - Quyển 3) was OCR'd locally with
-  Tesseract `vie+eng`: 172 pages -> 301,367 chars (`audits/books/BOOK_TEXT_EXTRACTION.md`).
+- **Book text extraction:** 115 core-backend + foundational-se texts were extracted
+  on 2026-12-17 (`sources/books/<id>/extracted/text.txt`, 138 MB, gitignored). After
+  the 2026-12-20 off-stack move, 102 of those are active and 13 are under
+  `_Archive/off-stack/` (extracts remain local-only); the 2 newly added books are not
+  extracted yet. The 15 books archived on 2026-12-17 were never extracted. One scanned
+  Vietnamese book (`df094931c3c3`, Tài liệu giáo khoa chuyên tin - Quyển 3) was OCR'd
+  locally with Tesseract `vie+eng`: 172 pages -> 301,367 chars
+  (`audits/books/BOOK_TEXT_EXTRACTION.md`).
 - **Bookmark audit:** canonical source is `/home/phuochoan/Projects/Bookmark/bookmarks.html`
   (read-only latest Chrome export, 2026-12-20; dated copy `bookmarks_12_20_26.html`).
   The owner's bookmark pipeline lives in `/home/phuochoan/Projects/Bookmark/` (own git
@@ -149,15 +146,15 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
 ## Pending / next
 
 0. **Tracks B–F (roadmap):** Track A refresh done 2026-12-20 (Java 27 GA / Boot 4.2.1 /
-   bookmark source moved to `Projects/Bookmark`). Track D first pass done (2,381 stars
-   audited read-only; proposals need owner approval; manual duplicate/`other` review
-   pending). Track F memory done (Basic Memory project `central` at `~/.agents/memory`,
-   MCP configured for OpenCode/Codex/Freebuff, global AGENTS updated). Tools are
-   installed and smoke-tested: Vale 3.32.0, lychee 0.24.2 (mise), markdownlint-cli2
-   0.25.0 (devDependency), graphifyy CLI (code graph trial passed; docs graph needs a
-   model backend). Track B book
-   rating audit and Track C bookmark curation pending. See
-   `meta/sessions/2026-12-20-audit-refresh-stars-memory.md`.
+   bookmark source moved to `Projects/Bookmark`; book registry reconciled to 177 active
+   + 87 archived; all gates pass). Track D first pass done (2,381 stars audited
+   read-only; proposals need owner approval; manual duplicate/`other` review pending).
+   Track F memory done (Basic Memory project `central` at `~/.agents/memory`, MCP
+   configured for OpenCode/Codex/Freebuff, global AGENTS updated). Tools are installed
+   and smoke-tested: Vale 3.32.0, lychee 0.24.2 (mise), markdownlint-cli2 0.25.0
+   (devDependency), graphifyy CLI (code graph trial passed; docs graph needs a model
+   backend). Track B book rating audit and Track C bookmark curation pending; 2 new
+   books need text extraction. See `meta/sessions/2026-12-20-audit-refresh-stars-memory.md`.
 1. **Phase 1 next chapter:** `01-java-25-lts/07-jvm-performance-profiling.md`
    (`01.jvm-performance-profiling`) — JVM performance and profiling, then volume 02
    Spring chapters. See `meta/sessions/NEXT-SESSION.md`.

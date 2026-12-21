@@ -1,8 +1,9 @@
 # Gap Analysis (Books + Bookmarks vs. Java Backend Bible)
 
 **Generated:** 2026-12-17
-**Updated:** 2026-12-20 (bookmark canonical source moved to `Projects/Bookmark/bookmarks.html`;
-registry refreshed to 2,112 anchors)
+**Updated:** 2026-12-20 (book registry reconciled to 177 active + 87 archived;
+bookmark canonical source moved to `Projects/Bookmark/bookmarks.html`; registry
+refreshed to 2,112 anchors)
 **Scope:** Java 25 LTS + Spring Boot 4.2 backend engineering, foundational CS for backend,
 plus adjacent areas already present in the library.
 **Evidence:** `sources/registry/books.json` (262 records: 220 active, 42 archived),
@@ -15,25 +16,29 @@ plus adjacent areas already present in the library.
 > docs first. Ratings/edition claims were re-verified on 2026-12-17 where marked;
 > purchase prices are not tracked.
 
-## 1. Library snapshot (measured from files)
+## 1. Library snapshot (measured from files, 2026-12-20)
 
-| Scope | Ledger records | Active after archive |
+| Scope | Active | Archived under `_Archive` |
 |---|---:|---:|
-| core-backend (Java, Spring, DB, SE) | 99 | 88 |
-| foundational-se (OS, networking, CS, DSA) | 31 | 27 |
-| adjacent (other languages, AI, math, English, career) | 101 | 74 |
-| personal / non-technical | 31 | 31 |
-| **Total** | **262** | **220** |
+| core-backend (Java, Spring, DB, SE) | 83 | 16 |
+| foundational-se (OS, networking, CS, DSA) | 21 | 12 |
+| adjacent (other languages, AI, math, English, career) | 42 | 59 |
+| personal / non-technical | 31 | 0 |
+| **Total** | **177** | **87** |
 
-- PDF pages measured with `pdfinfo` (2026-12-17 audit): 124,887 pages across the 262
-  records (includes archived books).
-- Archived 2026-12-17: 42 total (11 core-backend, 4 foundational-se, 27 adjacent) moved
-  to `/home/phuochoan/BOOKS/_Archive` (see `audits/books/archive-applied.md`); the
-  Compilers PDF (2023) was added and moved to `2_CS-Fundamentals/Compilers/` on
-  2026-12-18, bringing the ledger to 262 records and the active library to 220.
-- Core strengths: Java core/idioms (6), Spring (9), JVM performance (3), persistence (2),
-  architecture/DDD/trade-offs (12), distributed systems (2), testing (4), security (6),
-  DevOps/SRE (13), databases (10), OS/Linux (7), networking (1), DSA (16).
+- Active inventory (2026-12-20): 177 PDF/EPUB, 2.04 GiB, 80,679 PDF pages
+  (`audits/books/BOOKS_AUDIT.md`). Archived inventory: 87 PDF/EPUB under
+  `/home/phuochoan/BOOKS/_Archive` = 42 approved on 2026-12-17 + 45 moved by the
+  owner to `_Archive/off-stack/`; see `audits/books/archive-applied.md` and
+  `sources/registry/books-archived.json`.
+- Additions since 2026-12-18: Compilers (Aho et al., 2nd ed., 2023), Structure and
+  Interpretation of Computer Programs (2nd ed., 1996), Computer Architecture: A
+  Quantitative Approach (7th ed., 2027).
+- Core strengths (active): Java core/idioms (4 + 1 cert guide), concurrency (2),
+  Spring (7), JVM performance/troubleshooting (3), persistence (2),
+  architecture/DDD/trade-offs (13), distributed systems (2), testing (4),
+  security (6), DevOps/SRE (15), databases (9), OS/Linux (5), networking (1),
+  DSA (9).
 
 ## 2. Volume-by-volume coverage
 

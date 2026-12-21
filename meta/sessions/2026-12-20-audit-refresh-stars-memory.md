@@ -50,12 +50,18 @@
 - Track D manual review of `other` (11 repos), 36 duplicate-name groups, and 30 review
   candidates; owner must approve any unstar manifest before unstarring.
 - 18 new bookmark links in `_Review` not crawled; Track C curation not started.
-- Track B book rating/community audit not started. External library change observed:
-  45 books moved to `_Archive/off-stack/`, 2 new books (SICP 2e, Computer Architecture
-  7e 2027) added; registry still says 220 active vs 177 on disk, so
-  `tests/test_audit_books.py::test_real_library_counts_active_books` fails (pre-existing
-  data drift, not caused by Track A/D/F).
-- Gates after session: verify_kb pass, verify_sources pass, unittest 62/63 (one book
-  count failure above), zensical build pass.
+- Track B book rating/community audit not started.
+
+## Post-session follow-up (same day): library registry reconciliation
+
+- Extended `scripts/audit_books.py` with `inventory_archive()` and an
+  `--archived-out` registry. Regenerated `sources/registry/books.json` / `books.csv`
+  for the **177 active** books and wrote `sources/registry/books-archived.json` for
+  the **87 archived** books (45 `_Archive/off-stack` + 42 historic).
+- Updated `tests/test_audit_books.py` (177 active, 87 archived, 45 off-stack, 2 new
+  titles present), `audits/books/BOOKS_AUDIT.md`, `archive-proposal.md`,
+  `archive-applied.md`, `BOOK_COVERAGE.md` (104 active in-scope), `audits/gaps/GAP_ANALYSIS.md`,
+  `audits/README.md`, and `meta/STATE.md`.
+- All gates pass after the fix: verify_kb, verify_sources, unittest (all), zensical.
 - Full-repo Vale/markdownlint/lychee sweep and a docs-level Graphify run (needs a model
   backend choice) are pending.

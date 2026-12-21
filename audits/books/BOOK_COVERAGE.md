@@ -1,9 +1,13 @@
 # Book Coverage Sheet — In-Scope Books to Bible Volumes
 
-Generated 2026-12-17; updated 2026-12-19 (volume mappings and names corrected:
-115 active in-scope books — 88 core-backend + 27 foundational-se; 42 archive
-candidates excluded). Official docs remain tier 1 for version-sensitive facts;
-books are tier 2 with page locators in each chapter's research packet.
+Generated 2026-12-17; updated 2026-12-20 after reconciling the registry with the
+current library: **104 active in-scope books — 83 core-backend + 21 foundational-se**
+(2 new foundational-se books added; 13 in-scope books moved to
+`/home/phuochoan/BOOKS/_Archive/off-stack/` and removed from this active table:
+4 project-management handouts, OMG UML 2.5.1, and 8 Vietnamese DSA books).
+Archived books are listed in `sources/registry/books-archived.json`. Official docs
+remain tier 1 for version-sensitive facts; books are tier 2 with page locators in
+each chapter's research packet.
 
 | Book | Ed./Year | Scope | Primary volumes | Role |
 |---|---|---|---|---|
@@ -39,14 +43,6 @@ books are tier 2 with page locators in each chapter's research packet.
 | The Art of Computer Programming, Volume 3 | 2nd / 1998 | foundational-se | 00 Orientation / 01 Java 25 LTS | tier-2 reference |
 | The Art of Computer Programming, Volume 4A | — / 2011 | foundational-se | 00 Orientation / 01 Java 25 LTS | tier-2 reference |
 | The Art of Computer Programming, Volume 4B | — / 2023 | foundational-se | 00 Orientation / 01 Java 25 LTS | tier-2 reference |
-| Giáo trình Cấu trúc dữ liệu và Giải thuật | — / — | foundational-se | 00 Orientation / 01 Java 25 LTS | tier-2 reference |
-| Giải thuật và Lập trình | — / — | foundational-se | 00 Orientation / 01 Java 25 LTS | tier-2 reference |
-| Các bài toán duyệt | — / — | foundational-se | 00 Orientation / 01 Java 25 LTS | tier-2 reference |
-| Quy hoạch động | — / — | foundational-se | 00 Orientation / 01 Java 25 LTS | tier-2 reference |
-| Một số vấn đề đáng chú ý trong môn Tin học | — / 2009 | foundational-se | 00 Orientation / 01 Java 25 LTS | tier-2 reference |
-| Tài liệu giáo khoa chuyên Tin (Quyển 1) | — / 2009 | foundational-se | 00 Orientation / 01 Java 25 LTS | tier-2 reference |
-| Tài liệu giáo khoa chuyên Tin (Quyển 2) | — / 2009 | foundational-se | 00 Orientation / 01 Java 25 LTS | tier-2 reference |
-| Tài liệu giáo khoa chuyên Tin (Quyển 3) | — / 2009 | foundational-se | 00 Orientation / 01 Java 25 LTS | tier-2 reference |
 | Database Internals | — / 2019 | core-backend | 04 Data Stores / 03 Persistence | tier-2 reference |
 | Fundamentals of Database Systems | 7th / 2016 | core-backend | 04 Data Stores / 03 Persistence | tier-2 reference |
 | High Performance MySQL | 4th / 2021 | core-backend | 04 Data Stores / 03 Persistence | tier-2 reference |
@@ -106,10 +102,6 @@ books are tier 2 with page locators in each chapter's research packet.
 | Enterprise Integration Patterns | — / 2003 | core-backend | 05 Messaging & EDA | tier-2 reference |
 | Kafka | 2nd / 2021 | core-backend | 05 Messaging & EDA | tier-2 reference |
 | Mastering Kafka Streams and ksqlDB | — / 2021 | core-backend | 05 Messaging & EDA | tier-2 reference |
-| Change Management Framework | — / — | core-backend | none (project management) | tier-2 reference |
-| Course 1 Glossary | — / — | core-backend | none (project management) | tier-2 reference |
-| How Project Managers Impact Organizations | — / — | core-backend | none (project management) | tier-2 reference |
-| Working with Cross-Functional Teams | — / — | core-backend | none (project management) | tier-2 reference |
 | API Security in Action | — / 2020 | core-backend | 07 Security | tier-2 reference |
 | Alice and Bob Learn Application Security | — / 2020 | core-backend | 07 Security | tier-2 reference |
 | Designing Secure Software | — / 2022 | core-backend | 07 Security | tier-2 reference |
@@ -117,8 +109,9 @@ books are tier 2 with page locators in each chapter's research packet.
 | Real-World Bug Hunting | — / 2019 | core-backend | 07 Security | tier-2 reference |
 | Securing DevOps | — / 2018 | core-backend | 07 Security | tier-2 reference |
 | Systems Analysis and Design | 6th / 2021 | core-backend | 14 Engineering Craft | tier-2 reference |
-| OMG Unified Modeling Language (OMG UML), Version 2.5.1 | — / 2017 | core-backend | 14 Engineering Craft | tier-2 reference |
 | Effective Software Testing | — / 2022 | core-backend | 08 Testing | tier-2 reference |
 | Growing Object-Oriented Software, Guided by Tests | — / 2009 | core-backend | 08 Testing | tier-2 reference |
 | Test-Driven Development | — / 2003 | core-backend | 08 Testing | tier-2 reference |
 | Unit Testing | — / 2020 | core-backend | 08 Testing | tier-2 reference |
+| Structure and Interpretation of Computer Programs | 2nd / 1996 | foundational-se | 00 Orientation / 01 Java 25 LTS / 14 Engineering Craft | tier-2 reference |
+| Computer Architecture (A Quantitative Approach) | 7th / 2027 | foundational-se | 01 Java 25 LTS / 11 Observability & JVM | tier-2 reference |

@@ -1,286 +1,7 @@
 {
   "root": "/home/phuochoan/BOOKS",
-  "count": 262,
+  "count": 177,
   "books": [
-    {
-      "id": "75ee84367a39",
-      "rel_path": "1_Programming/C-C++/A Tour of C++ - Bjarne Stroustrup - 3rd Edition (2023).pdf",
-      "filename": "A Tour of C++ - Bjarne Stroustrup - 3rd Edition (2023).pdf",
-      "format": "pdf",
-      "size_bytes": 44658408,
-      "pages": 1032,
-      "title": "A Tour of C++",
-      "subtitle": null,
-      "authors": [
-        "Bjarne Stroustrup"
-      ],
-      "edition": "3rd",
-      "year": 2023,
-      "norm_title": "a tour of c",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "3645b722c2b5",
-      "rel_path": "1_Programming/C-C++/CMake/Professional CMake - A Practical Guide - Craig Scott - 21st Edition (2025).pdf",
-      "filename": "Professional CMake - A Practical Guide - Craig Scott - 21st Edition (2025).pdf",
-      "format": "pdf",
-      "size_bytes": 6388048,
-      "pages": 763,
-      "title": "Professional CMake",
-      "subtitle": "A Practical Guide",
-      "authors": [
-        "Craig Scott"
-      ],
-      "edition": "21st",
-      "year": 2025,
-      "norm_title": "professional cmake",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "e65105a51ff0",
-      "rel_path": "1_Programming/C-C++/Effective C - An Introduction to Professional C Programming - Robert C. Seacord - 2nd Edition (2025).pdf",
-      "filename": "Effective C - An Introduction to Professional C Programming - Robert C. Seacord - 2nd Edition (2025).pdf",
-      "format": "pdf",
-      "size_bytes": 6970501,
-      "pages": 314,
-      "title": "Effective C",
-      "subtitle": "An Introduction to Professional C Programming",
-      "authors": [
-        "Robert C. Seacord"
-      ],
-      "edition": "2nd",
-      "year": 2025,
-      "norm_title": "effective c",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "b857829501d7",
-      "rel_path": "1_Programming/C-C++/Modern C - Covers the C23 Standard - Jens Gustedt - 3rd Edition (2025).pdf",
-      "filename": "Modern C - Covers the C23 Standard - Jens Gustedt - 3rd Edition (2025).pdf",
-      "format": "pdf",
-      "size_bytes": 2583006,
-      "pages": 548,
-      "title": "Modern C",
-      "subtitle": "Covers the C23 Standard",
-      "authors": [
-        "Jens Gustedt"
-      ],
-      "edition": "3rd",
-      "year": 2025,
-      "norm_title": "modern c",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "c67ee1ef70d5",
-      "rel_path": "1_Programming/C-C++/Professional C++ - Marc Gregoire - 6th Edition (2024).pdf",
-      "filename": "Professional C++ - Marc Gregoire - 6th Edition (2024).pdf",
-      "format": "pdf",
-      "size_bytes": 15623303,
-      "pages": 1379,
-      "title": "Professional C++",
-      "subtitle": null,
-      "authors": [
-        "Marc Gregoire"
-      ],
-      "edition": "6th",
-      "year": 2024,
-      "norm_title": "professional c",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "6f63460c053d",
-      "rel_path": "1_Programming/C-C++/Programming - Principles and Practice Using C++ - Bjarne Stroustrup - 3rd Edition (2024).pdf",
-      "filename": "Programming - Principles and Practice Using C++ - Bjarne Stroustrup - 3rd Edition (2024).pdf",
-      "format": "pdf",
-      "size_bytes": 3912419,
-      "pages": 654,
-      "title": "Programming",
-      "subtitle": "Principles and Practice Using C++",
-      "authors": [
-        "Bjarne Stroustrup"
-      ],
-      "edition": "3rd",
-      "year": 2024,
-      "norm_title": "programming",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "5c2c282e48c2",
-      "rel_path": "1_Programming/C-C++/Sams Teach Yourself C++ in One Hour a Day - Siddhartha Rao - 9th Edition (2022).pdf",
-      "filename": "Sams Teach Yourself C++ in One Hour a Day - Siddhartha Rao - 9th Edition (2022).pdf",
-      "format": "pdf",
-      "size_bytes": 12109422,
-      "pages": 806,
-      "title": "Sams Teach Yourself C++ in One Hour a Day",
-      "subtitle": null,
-      "authors": [
-        "Siddhartha Rao"
-      ],
-      "edition": "9th",
-      "year": 2022,
-      "norm_title": "sams teach yourself c in one hour a day",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Overlaps with Programming: Principles and Practice Using C++ 3rd (2024).",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.pearson.com/en-us/subject-catalog/p/Rao-Sams-Teach-Yourself-C-in-One-Hour-a-Day-9th-Edition/P200000000559",
-      "verify_note": "9th ed 2022 (no newer found); overlaps with Stroustrup, not a duplicate"
-    },
-    {
-      "id": "ac9f76718b79",
-      "rel_path": "1_Programming/C-C++/Starting Out with C++ - From Control Structures through Objects - Tony Gaddis - 11th Edition (2026).pdf",
-      "filename": "Starting Out with C++ - From Control Structures through Objects - Tony Gaddis - 11th Edition (2026).pdf",
-      "format": "pdf",
-      "size_bytes": 13224903,
-      "pages": 630,
-      "title": "Starting Out with C++",
-      "subtitle": "From Control Structures through Objects",
-      "authors": [
-        "Tony Gaddis"
-      ],
-      "edition": "11th",
-      "year": 2026,
-      "norm_title": "starting out with c",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Introductory C++ textbook; archived because the library keeps Stroustrup and A Tour of C++ for C++.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.pearson.com/en-us/subject-catalog/p/starting-out-with-c-from-control-structures-through-objects-11-e/P200000014503/9780135477991",
-      "verify_note": "11th ed 2026 is current (C++20); archived as introductory C++ overlap"
-    },
-    {
-      "id": "f942c5dd6c8e",
-      "rel_path": "1_Programming/C-C++/The C Programming Language - Brian W. Kernighan, Dennis M. Ritchie - 2nd Edition (1988).pdf",
-      "filename": "The C Programming Language - Brian W. Kernighan, Dennis M. Ritchie - 2nd Edition (1988).pdf",
-      "format": "pdf",
-      "size_bytes": 2894894,
-      "pages": 238,
-      "title": "The C Programming Language",
-      "subtitle": null,
-      "authors": [
-        "Brian W. Kernighan",
-        "Dennis M. Ritchie"
-      ],
-      "edition": "2nd",
-      "year": 1988,
-      "norm_title": "the c programming language",
-      "scope": "adjacent",
-      "verdict": "KEEP_CLASSIC",
-      "verdict_reason": "Historical classic (K&R); use Modern C 3rd for modern C.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [
-        "61ed43ca0b48"
-      ],
-      "verify_evidence": "https://www.pearson.com/en-us/subject-catalog/p/Kernighan-C-Programming-Language-2nd-Edition/P200000000368",
-      "verify_note": "2nd ed 1988; no later edition"
-    },
-    {
-      "id": "61ed43ca0b48",
-      "rel_path": "1_Programming/C-C++/The C++ Programming Language - Bjarne Stroustrup - 4th Edition (2013).pdf",
-      "filename": "The C++ Programming Language - Bjarne Stroustrup - 4th Edition (2013).pdf",
-      "format": "pdf",
-      "size_bytes": 19679926,
-      "pages": 1366,
-      "title": "The C++ Programming Language",
-      "subtitle": null,
-      "authors": [
-        "Bjarne Stroustrup"
-      ],
-      "edition": "4th",
-      "year": 2013,
-      "norm_title": "the c programming language",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "4th ed stops at C++11; superseded by A Tour of C++ 3rd and Professional C++ 6th.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [
-        "f942c5dd6c8e"
-      ],
-      "verify_evidence": "https://stroustrup.com/4th.html",
-      "verify_note": "4th ed 2013 (C++11); superseded by A Tour of C++ 3rd and Professional C++ 6th"
-    },
-    {
-      "id": "2748e767b290",
-      "rel_path": "1_Programming/Dotnet/ASP.NET Core in Action - Andrew Lock - 3rd Edition (2023).pdf",
-      "filename": "ASP.NET Core in Action - Andrew Lock - 3rd Edition (2023).pdf",
-      "format": "pdf",
-      "size_bytes": 36541885,
-      "pages": 983,
-      "title": "ASP.NET Core in Action",
-      "subtitle": null,
-      "authors": [
-        "Andrew Lock"
-      ],
-      "edition": "3rd",
-      "year": 2023,
-      "norm_title": "asp net core in action",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "125b0a44db7d",
-      "rel_path": "1_Programming/Dotnet/Pro .NET Memory Management - For Better Code, Performance, and Scalability - Konrad Kokosa, Christophe Nasarre, Kevin Gosse - 2nd Edition (2024).pdf",
-      "filename": "Pro .NET Memory Management - For Better Code, Performance, and Scalability - Konrad Kokosa, Christophe Nasarre, Kevin Gosse - 2nd Edition (2024).pdf",
-      "format": "pdf",
-      "size_bytes": 54571592,
-      "pages": 780,
-      "title": "Pro .NET Memory Management",
-      "subtitle": "For Better Code, Performance, and Scalability",
-      "authors": [
-        "Konrad Kokosa",
-        "Christophe Nasarre",
-        "Kevin Gosse"
-      ],
-      "edition": "2nd",
-      "year": 2024,
-      "norm_title": "pro net memory management",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
     {
       "id": "53d3263450d0",
       "rel_path": "1_Programming/Go/100 Go Mistakes and How to Avoid Them - Teiva Harsanyi (2022).pdf",
@@ -302,32 +23,6 @@
       "verdict_basis": "default",
       "verify_status": "n/a",
       "same_title_ids": []
-    },
-    {
-      "id": "c7fc1a16fb52",
-      "rel_path": "1_Programming/Go/Black Hat Go - Go Programming for Hackers and Pentesters - Tom Steele, Chris Patten, Dan Kottmann (2020).pdf",
-      "filename": "Black Hat Go - Go Programming for Hackers and Pentesters - Tom Steele, Chris Patten, Dan Kottmann (2020).pdf",
-      "format": "pdf",
-      "size_bytes": 23656247,
-      "pages": 593,
-      "title": "Black Hat Go",
-      "subtitle": "Go Programming for Hackers and Pentesters",
-      "authors": [
-        "Tom Steele",
-        "Chris Patten",
-        "Dan Kottmann"
-      ],
-      "edition": null,
-      "year": 2020,
-      "norm_title": "black hat go",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Niche pentest content outside backend SE (optional archive).",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://nostarch.com/blackhatgo",
-      "verify_note": "2020 niche pentest Go book"
     },
     {
       "id": "92e301f4b2b2",
@@ -372,30 +67,6 @@
       "verdict_basis": "default",
       "verify_status": "n/a",
       "same_title_ids": []
-    },
-    {
-      "id": "502342d1805c",
-      "rel_path": "1_Programming/Go/Creative DIY Microcontroller Projects with TinyGo and WebAssembly - Tobias Theel (2021).pdf",
-      "filename": "Creative DIY Microcontroller Projects with TinyGo and WebAssembly - Tobias Theel (2021).pdf",
-      "format": "pdf",
-      "size_bytes": 19994589,
-      "pages": 322,
-      "title": "Creative DIY Microcontroller Projects with TinyGo and WebAssembly",
-      "subtitle": null,
-      "authors": [
-        "Tobias Theel"
-      ],
-      "edition": null,
-      "year": 2021,
-      "norm_title": "creative diy microcontroller projects with tinygo and webassembly",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Niche IoT/TinyGo outside backend SE (optional archive).",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.packtpub.com/en-us/product/creative-diy-microcontroller-projects-with-tinygo-and-webassembly-9781800560208",
-      "verify_note": "2021 niche TinyGo/IoT book"
     },
     {
       "id": "9bb502f4ee83",
@@ -466,30 +137,6 @@
       "same_title_ids": []
     },
     {
-      "id": "a489b2d25b6e",
-      "rel_path": "1_Programming/Go/Know Go - John Arundel (2022).pdf",
-      "filename": "Know Go - John Arundel (2022).pdf",
-      "format": "pdf",
-      "size_bytes": 4670817,
-      "pages": 215,
-      "title": "Know Go",
-      "subtitle": null,
-      "authors": [
-        "John Arundel"
-      ],
-      "edition": null,
-      "year": 2022,
-      "norm_title": "know go",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Living Go book; archived to reduce duplicates with Learning Go 2nd.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://bitfieldconsulting.com/books/generics",
-      "verify_note": "living book updated for Go releases; archived to reduce Go duplicates"
-    },
-    {
       "id": "23c077bd12fd",
       "rel_path": "1_Programming/Go/Language/Concurrency in Go - Tools and Techniques for Developers - Katherine Cox-Buday (2017).pdf",
       "filename": "Concurrency in Go - Tools and Techniques for Developers - Katherine Cox-Buday (2017).pdf",
@@ -509,58 +156,7 @@
       "verdict_reason": "Goroutine/channel foundations.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.oreilly.com/library/view/concurrency-in-go/9781491941294",
-      "verify_note": "1st ed 2017; no later edition"
-    },
-    {
-      "id": "20332e8f5624",
-      "rel_path": "1_Programming/Go/Language/Get Programming with Go - Nathan Youngman, Roger Peppe (2018).pdf",
-      "filename": "Get Programming with Go - Nathan Youngman, Roger Peppe (2018).pdf",
-      "format": "pdf",
-      "size_bytes": 10722127,
-      "pages": 360,
-      "title": "Get Programming with Go",
-      "subtitle": null,
-      "authors": [
-        "Nathan Youngman",
-        "Roger Peppe"
-      ],
-      "edition": null,
-      "year": 2018,
-      "norm_title": "get programming with go",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Pre-generics Go; duplicate with Learning Go 2nd.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.manning.com/books/get-programming-with-go",
-      "verify_note": "2018, pre-generics; duplicates Learning Go 2nd"
-    },
-    {
-      "id": "1b6c60988164",
-      "rel_path": "1_Programming/Go/Language/Head First Go - Jay McGavren (2019).pdf",
-      "filename": "Head First Go - Jay McGavren (2019).pdf",
-      "format": "pdf",
-      "size_bytes": 58879386,
-      "pages": 829,
-      "title": "Head First Go",
-      "subtitle": null,
-      "authors": [
-        "Jay McGavren"
-      ],
-      "edition": null,
-      "year": 2019,
-      "norm_title": "head first go",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Pre-generics Go; duplicate with Learning Go 2nd.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.oreilly.com/library/view/head-first-go/9781491969540",
-      "verify_note": "2019, pre-generics; duplicates Learning Go 2nd"
+      "same_title_ids": []
     },
     {
       "id": "aad42575b348",
@@ -583,35 +179,7 @@
       "verdict_reason": "Excellent language thinking; pre-generics/modules.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.gopl.io/",
-      "verify_note": "2015 publication (2016 copyright); pre-generics"
-    },
-    {
-      "id": "2ee60cfac5ad",
-      "rel_path": "1_Programming/Go/Learn Go with Pocket-Sized Projects - Aliénor Latour, Donia Chaiehloudj, Pascal Bertrand (2025).pdf",
-      "filename": "Learn Go with Pocket-Sized Projects - Aliénor Latour, Donia Chaiehloudj, Pascal Bertrand (2025).pdf",
-      "format": "pdf",
-      "size_bytes": 5078448,
-      "pages": 881,
-      "title": "Learn Go with Pocket-Sized Projects",
-      "subtitle": null,
-      "authors": [
-        "Aliénor Latour",
-        "Donia Chaiehloudj",
-        "Pascal Bertrand"
-      ],
-      "edition": null,
-      "year": 2025,
-      "norm_title": "learn go with pocket sized projects",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "2025 beginner Go book; archived to reduce duplicates with Learning Go 2nd.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.manning.com/books/learn-go-with-pocket-sized-projects",
-      "verify_note": "May 2025, current; archived to reduce Go beginner duplicates"
+      "same_title_ids": []
     },
     {
       "id": "ec73b7dd1d28",
@@ -680,30 +248,6 @@
       "same_title_ids": []
     },
     {
-      "id": "da2f3344cf46",
-      "rel_path": "1_Programming/Go/Networking/Networking with Go - Omar Flores Salazar (2026).pdf",
-      "filename": "Networking with Go - Omar Flores Salazar (2026).pdf",
-      "format": "pdf",
-      "size_bytes": 6725220,
-      "pages": 1151,
-      "title": "Networking with Go",
-      "subtitle": null,
-      "authors": [
-        "Omar Flores Salazar"
-      ],
-      "edition": null,
-      "year": 2026,
-      "norm_title": "networking with go",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Self-published evolving Go networking book; keep one networking-Go title.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://sazardev.github.io/networking-with-go",
-      "verify_note": "evolving open-source book, 2026 publisher edition unverified"
-    },
-    {
       "id": "99af6c70e597",
       "rel_path": "1_Programming/Go/Powerful Command-Line Applications in Go - Build Fast and Maintainable Tools - Ricardo Gerardi (2022).pdf",
       "filename": "Powerful Command-Line Applications in Go - Build Fast and Maintainable Tools - Ricardo Gerardi (2022).pdf",
@@ -726,30 +270,6 @@
       "same_title_ids": []
     },
     {
-      "id": "05a5fac5b47a",
-      "rel_path": "1_Programming/Go/The Deeper Love of Go - John Arundel (2022).pdf",
-      "filename": "The Deeper Love of Go - John Arundel (2022).pdf",
-      "format": "pdf",
-      "size_bytes": 4626098,
-      "pages": 364,
-      "title": "The Deeper Love of Go",
-      "subtitle": null,
-      "authors": [
-        "John Arundel"
-      ],
-      "edition": null,
-      "year": 2022,
-      "norm_title": "the deeper love of go",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Entry-level living Go book; archived to reduce duplicates with Learning Go 2nd.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://bitfieldconsulting.com/books/deeper",
-      "verify_note": "living book with updates; publication year unverified; archived to reduce Go duplicates"
-    },
-    {
       "id": "452fac988917",
       "rel_path": "1_Programming/Go/The Power of Go - Tests - John Arundel (2022).pdf",
       "filename": "The Power of Go - Tests - John Arundel (2022).pdf",
@@ -769,35 +289,7 @@
       "verdict_reason": "",
       "verdict_basis": "default",
       "verify_status": "n/a",
-      "same_title_ids": [
-        "881b779976fe"
-      ]
-    },
-    {
-      "id": "881b779976fe",
-      "rel_path": "1_Programming/Go/The Power of Go - Tools - John Arundel (2023).pdf",
-      "filename": "The Power of Go - Tools - John Arundel (2023).pdf",
-      "format": "pdf",
-      "size_bytes": 3716794,
-      "pages": 359,
-      "title": "The Power of Go",
-      "subtitle": "Tools",
-      "authors": [
-        "John Arundel"
-      ],
-      "edition": null,
-      "year": 2023,
-      "norm_title": "the power of go",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Living Go book; archived to reduce duplicates with Learning Go 2nd.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [
-        "452fac988917"
-      ],
-      "verify_evidence": "https://go.dev/wiki/Books",
-      "verify_note": "living book; 2023 single-edition year unverified; archived to reduce Go duplicates"
+      "same_title_ids": []
     },
     {
       "id": "cce5d9f66b7d",
@@ -910,31 +402,6 @@
       "same_title_ids": []
     },
     {
-      "id": "60ed8ecb0708",
-      "rel_path": "1_Programming/Java/Cert/OCP Oracle Certified Professional Java SE 17 Developer Practice Tests - Exam 1Z0-829 - Jeanne Boyarsky, Scott Selikoff (2022).pdf",
-      "filename": "OCP Oracle Certified Professional Java SE 17 Developer Practice Tests - Exam 1Z0-829 - Jeanne Boyarsky, Scott Selikoff (2022).pdf",
-      "format": "pdf",
-      "size_bytes": 12320013,
-      "pages": 611,
-      "title": "OCP Oracle Certified Professional Java SE 17 Developer Practice Tests",
-      "subtitle": "Exam 1Z0-829",
-      "authors": [
-        "Jeanne Boyarsky",
-        "Scott Selikoff"
-      ],
-      "edition": null,
-      "year": 2022,
-      "norm_title": "ocp oracle certified professional java se 17 developer practice tests",
-      "scope": "core-backend",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Java 17 target; Java 21 study guide present and Java 25 LTS is current.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.oreilly.com/library/view/ocp-oracle-certified/9781119864615",
-      "verify_note": "Java 17 practice tests 2022; Java 21 study guide 2024 exists"
-    },
-    {
       "id": "a77a27fd2d40",
       "rel_path": "1_Programming/Java/Cert/OCP Oracle Certified Professional Java SE 21 Developer Study Guide - Exam 1Z0-830 - Jeanne Boyarsky, Scott Selikoff (2024).pdf",
       "filename": "OCP Oracle Certified Professional Java SE 21 Developer Study Guide - Exam 1Z0-830 - Jeanne Boyarsky, Scott Selikoff (2024).pdf",
@@ -982,9 +449,7 @@
       "verdict_reason": "Java Memory Model classic (Java 5/6); pair with Modern Concurrency in Java (2025).",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.pearson.com/en-us/subject-catalog/p/Goetz-Java-Concurrency-in-Practice/P200000009374/9780321349606",
-      "verify_note": "2006, no newer edition"
+      "same_title_ids": []
     },
     {
       "id": "422cfa2412bb",
@@ -1072,9 +537,7 @@
       "verdict_reason": "Classic API design; covers up to Java 9, pair with Core Java 14th / Modern Concurrency.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.pearson.com/en-us/subject-catalog/p/Bloch-Effective-Java-3rd-Edition/P200000000138/9780134686042",
-      "verify_note": "3rd ed 2017/2018 updated for Java 9; no newer edition"
+      "same_title_ids": []
     },
     {
       "id": "e32fefd269a5",
@@ -1099,59 +562,6 @@
       "verdict_basis": "default",
       "verify_status": "n/a",
       "same_title_ids": []
-    },
-    {
-      "id": "d23f2fac18ab",
-      "rel_path": "1_Programming/Java/Core-and-Idioms/Java - A Beginner's Guide - Herbert Schildt - 9th Edition (2022).pdf",
-      "filename": "Java - A Beginner's Guide - Herbert Schildt - 9th Edition (2022).pdf",
-      "format": "pdf",
-      "size_bytes": 10011773,
-      "pages": 753,
-      "title": "Java",
-      "subtitle": "A Beginner's Guide",
-      "authors": [
-        "Herbert Schildt"
-      ],
-      "edition": "9th",
-      "year": 2022,
-      "norm_title": "java",
-      "scope": "core-backend",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Superseded by Head First Java 3rd and Core Java 14th (2026); outdated edition.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [
-        "03ed38a8b24a"
-      ],
-      "verify_evidence": "https://www.mheducation.com/highered/mhp/product/java-beginner-s-guide-tenth-edition.html",
-      "verify_note": "10th ed 2024 exists; archived 9th (2022) is outdated"
-    },
-    {
-      "id": "03ed38a8b24a",
-      "rel_path": "1_Programming/Java/Core-and-Idioms/Java - The Complete Reference - Herbert Schildt, Danny Coward - 13th Edition (2024).pdf",
-      "filename": "Java - The Complete Reference - Herbert Schildt, Danny Coward - 13th Edition (2024).pdf",
-      "format": "pdf",
-      "size_bytes": 211933659,
-      "pages": 1720,
-      "title": "Java",
-      "subtitle": "The Complete Reference",
-      "authors": [
-        "Herbert Schildt",
-        "Danny Coward"
-      ],
-      "edition": "13th",
-      "year": 2024,
-      "norm_title": "java",
-      "scope": "core-backend",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Most recent edition (13th, 2024, Java 21); archived to focus on Java 25-current books.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [
-        "d23f2fac18ab"
-      ],
-      "verify_evidence": "https://www.mheducation.com/highered/mhp/product/java-complete-reference-thirteenth-edition.html",
-      "verify_note": "13th ed 2024 is most recent (Java 21); archived to keep only Java 25-current books"
     },
     {
       "id": "efd0c851797f",
@@ -1196,9 +606,7 @@
       "verdict_reason": "Good for cloud-native tuning; pair with Java Performance 2nd for JVM internals.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.oreilly.com/library/view/optimizing-cloud-native/9781098149338",
-      "verify_note": "2nd ed 2024 verified; latest edition"
+      "same_title_ids": []
     },
     {
       "id": "cfe330715204",
@@ -1311,31 +719,6 @@
       "same_title_ids": []
     },
     {
-      "id": "168c950f37a0",
-      "rel_path": "1_Programming/Java/Spring/Cloud-Native-and-Microservices/Spring Microservices in Action - John Carnell, Illary Huaylupo Sánchez - 2nd Edition (2021).pdf",
-      "filename": "Spring Microservices in Action - John Carnell, Illary Huaylupo Sánchez - 2nd Edition (2021).pdf",
-      "format": "pdf",
-      "size_bytes": 30483706,
-      "pages": 447,
-      "title": "Spring Microservices in Action",
-      "subtitle": null,
-      "authors": [
-        "John Carnell",
-        "Illary Huaylupo Sánchez"
-      ],
-      "edition": "2nd",
-      "year": 2021,
-      "norm_title": "spring microservices in action",
-      "scope": "core-backend",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "2021 edition targets the Spring Boot 2.x era stack (Sleuth); superseded by Cloud Native Spring in Action (2023).",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.manning.com/books/spring-microservices-in-action-second-edition",
-      "verify_note": "2nd ed 2021 targets Boot 2.x era stack; publisher page does not state version"
-    },
-    {
       "id": "cb5f0f7eb327",
       "rel_path": "1_Programming/Java/Spring/Core-and-Boot/Learning Spring Boot 4 - Wanderson Xesquevixos, Ranga Rao Karanam, Magnus Larsson, Greg L. Turnquist - 4th Edition (2026).pdf",
       "filename": "Learning Spring Boot 4 - Wanderson Xesquevixos, Ranga Rao Karanam, Magnus Larsson, Greg L. Turnquist - 4th Edition (2026).pdf",
@@ -1406,30 +789,6 @@
       "same_title_ids": []
     },
     {
-      "id": "8ecbbe4a45fc",
-      "rel_path": "1_Programming/Java/Spring/Core-and-Boot/Spring in Action - Craig Walls - 6th Edition (2022).pdf",
-      "filename": "Spring in Action - Craig Walls - 6th Edition (2022).pdf",
-      "format": "pdf",
-      "size_bytes": 29407014,
-      "pages": 520,
-      "title": "Spring in Action",
-      "subtitle": null,
-      "authors": [
-        "Craig Walls"
-      ],
-      "edition": "6th",
-      "year": 2022,
-      "norm_title": "spring in action",
-      "scope": "core-backend",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "6th ed targets Spring Boot 2.x/Spring 5.3; superseded by Pro/Learning Spring Boot 4 (2026).",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.manning.com/books/spring-in-action-sixth-edition",
-      "verify_note": "6th ed 2022 targets Spring 5.3; sample uses Boot 2.5.3"
-    },
-    {
       "id": "d26b9e35cf9a",
       "rel_path": "1_Programming/Java/Spring/Security/Spring Security in Action - Laurenţiu Spilcă - 2nd Edition (2024).pdf",
       "filename": "Spring Security in Action - Laurenţiu Spilcă - 2nd Edition (2024).pdf",
@@ -1467,280 +826,6 @@
       "year": 2023,
       "norm_title": "testing spring boot applications demystified",
       "scope": "core-backend",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "ece2ea30df9a",
-      "rel_path": "1_Programming/Others/Arduino/Build a Home Automation System for $100 - Rui Santos.pdf",
-      "filename": "Build a Home Automation System for $100 - Rui Santos.pdf",
-      "format": "pdf",
-      "size_bytes": 12191244,
-      "pages": 402,
-      "title": "Build a Home Automation System for $100",
-      "subtitle": null,
-      "authors": [
-        "Rui Santos"
-      ],
-      "edition": null,
-      "year": null,
-      "norm_title": "build a home automation system for 100",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Niche outdated IoT project (optional archive).",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.oreilly.com/library/view/build-a-home/9781785280267/",
-      "verify_note": "niche outdated IoT project"
-    },
-    {
-      "id": "13091c199eca",
-      "rel_path": "1_Programming/Others/Julia/The Julia Language V1.10.4 - The Julia Project (2024).pdf",
-      "filename": "The Julia Language V1.10.4 - The Julia Project (2024).pdf",
-      "format": "pdf",
-      "size_bytes": 6640712,
-      "pages": 1692,
-      "title": "The Julia Language V1.10.4",
-      "subtitle": null,
-      "authors": [
-        "The Julia Project"
-      ],
-      "edition": null,
-      "year": 2024,
-      "norm_title": "the julia language v1 10 4",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "e5365baf7cd2",
-      "rel_path": "1_Programming/Others/LaTeX/LaTeX Tutorials - A Primer - E. Krishnan (2003).pdf",
-      "filename": "LaTeX Tutorials - A Primer - E. Krishnan (2003).pdf",
-      "format": "pdf",
-      "size_bytes": 1005971,
-      "pages": 155,
-      "title": "LaTeX Tutorials",
-      "subtitle": "A Primer",
-      "authors": [
-        "E. Krishnan"
-      ],
-      "edition": null,
-      "year": 2003,
-      "norm_title": "latex tutorials",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Superseded by LaTeX for Authors (2024).",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.ctan.org/pkg/latex-primer",
-      "verify_note": "2003 primer superseded by LaTeX for Authors (2024)"
-    },
-    {
-      "id": "b6cd1cdf9e04",
-      "rel_path": "1_Programming/Others/LaTeX/LaTeX for Authors - LaTeX Project Team (2024).pdf",
-      "filename": "LaTeX for Authors - LaTeX Project Team (2024).pdf",
-      "format": "pdf",
-      "size_bytes": 488019,
-      "pages": 24,
-      "title": "LaTeX for Authors",
-      "subtitle": null,
-      "authors": [
-        "LaTeX Project Team"
-      ],
-      "edition": null,
-      "year": 2024,
-      "norm_title": "latex for authors",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "e3051081e062",
-      "rel_path": "1_Programming/Python/Beginner's Python Cheat Sheet - Eric Matthes.pdf",
-      "filename": "Beginner's Python Cheat Sheet - Eric Matthes.pdf",
-      "format": "pdf",
-      "size_bytes": 1785862,
-      "pages": 26,
-      "title": "Beginner's Python Cheat Sheet",
-      "subtitle": null,
-      "authors": [
-        "Eric Matthes"
-      ],
-      "edition": null,
-      "year": null,
-      "norm_title": "beginner s python cheat sheet",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Cheat sheet redundant with Think Python (optional archive).",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://ehmatthes.github.io/pcc_3e/cheat_sheets/",
-      "verify_note": "cheat sheet redundant with Think Python"
-    },
-    {
-      "id": "e8373b3896b0",
-      "rel_path": "1_Programming/Python/Bí Kíp Luyện Lập Trình Nhập Môn với Python - Phần I-II - Vũ Quốc Hoàng (2020).pdf",
-      "filename": "Bí Kíp Luyện Lập Trình Nhập Môn với Python - Phần I-II - Vũ Quốc Hoàng (2020).pdf",
-      "format": "pdf",
-      "size_bytes": 3449465,
-      "pages": 356,
-      "title": "Bí Kíp Luyện Lập Trình Nhập Môn với Python",
-      "subtitle": "Phần I-II",
-      "authors": [
-        "Vũ Quốc Hoàng"
-      ],
-      "edition": null,
-      "year": 2020,
-      "norm_title": "bí kíp luyện lập trình nhập môn với python",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "a865bd796dbf",
-      "rel_path": "1_Programming/Python/Fluent Python - Clear, Concise, and Effective Programming - Luciano Ramalho - 2nd Edition (2022).pdf",
-      "filename": "Fluent Python - Clear, Concise, and Effective Programming - Luciano Ramalho - 2nd Edition (2022).pdf",
-      "format": "pdf",
-      "size_bytes": 16456139,
-      "pages": 1011,
-      "title": "Fluent Python",
-      "subtitle": "Clear, Concise, and Effective Programming",
-      "authors": [
-        "Luciano Ramalho"
-      ],
-      "edition": "2nd",
-      "year": 2022,
-      "norm_title": "fluent python",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "df5288e9d464",
-      "rel_path": "1_Programming/Python/Python Cheatsheet - Pocket Reference - Real Python.pdf",
-      "filename": "Python Cheatsheet - Pocket Reference - Real Python.pdf",
-      "format": "pdf",
-      "size_bytes": 339997,
-      "pages": 3,
-      "title": "Python Cheatsheet",
-      "subtitle": "Pocket Reference",
-      "authors": [
-        "Real Python"
-      ],
-      "edition": null,
-      "year": null,
-      "norm_title": "python cheatsheet",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Cheat sheet redundant with Think Python (optional archive).",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.pythoncheatsheet.org/",
-      "verify_note": "cheat sheet redundant with Think Python"
-    },
-    {
-      "id": "be1e14a54796",
-      "rel_path": "1_Programming/Python/Python Notes for Professionals - GoalKicker.com.pdf",
-      "filename": "Python Notes for Professionals - GoalKicker.com.pdf",
-      "format": "pdf",
-      "size_bytes": 6361425,
-      "pages": 856,
-      "title": "Python Notes for Professionals",
-      "subtitle": "GoalKicker.com",
-      "authors": [],
-      "edition": null,
-      "year": null,
-      "norm_title": "python notes for professionals",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Outdated StackOverflow compilation; superseded by Think Python 3rd and Fluent Python 2nd.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://goalkicker.com/PythonBook/",
-      "verify_note": "outdated compilation; superseded by Think Python 3rd and Fluent Python 2nd"
-    },
-    {
-      "id": "75a9044a278d",
-      "rel_path": "1_Programming/Python/Think Python - Allen B. Downey - 3rd Edition (2024).pdf",
-      "filename": "Think Python - Allen B. Downey - 3rd Edition (2024).pdf",
-      "format": "pdf",
-      "size_bytes": 3899797,
-      "pages": 328,
-      "title": "Think Python",
-      "subtitle": null,
-      "authors": [
-        "Allen B. Downey"
-      ],
-      "edition": "3rd",
-      "year": 2024,
-      "norm_title": "think python",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "732f36ac5785",
-      "rel_path": "1_Programming/Rust/Rust for Rustaceans - Idiomatic Programming for Experienced Developers - Jon Gjengset (2022).pdf",
-      "filename": "Rust for Rustaceans - Idiomatic Programming for Experienced Developers - Jon Gjengset (2022).pdf",
-      "format": "pdf",
-      "size_bytes": 5034059,
-      "pages": 283,
-      "title": "Rust for Rustaceans",
-      "subtitle": "Idiomatic Programming for Experienced Developers",
-      "authors": [
-        "Jon Gjengset"
-      ],
-      "edition": null,
-      "year": 2022,
-      "norm_title": "rust for rustaceans",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "ebea88066434",
-      "rel_path": "1_Programming/Rust/The Rust Programming Language - Steve Klabnik, Carol Nichols, Chris Krycho - 3rd Edition (2026).pdf",
-      "filename": "The Rust Programming Language - Steve Klabnik, Carol Nichols, Chris Krycho - 3rd Edition (2026).pdf",
-      "format": "pdf",
-      "size_bytes": 24202288,
-      "pages": 626,
-      "title": "The Rust Programming Language",
-      "subtitle": null,
-      "authors": [
-        "Steve Klabnik",
-        "Carol Nichols",
-        "Chris Krycho"
-      ],
-      "edition": "3rd",
-      "year": 2026,
-      "norm_title": "the rust programming language",
-      "scope": "adjacent",
       "verdict": "KEEP",
       "verdict_reason": "",
       "verdict_basis": "default",
@@ -1787,6 +872,29 @@
       "edition": null,
       "year": 2020,
       "norm_title": "crafting interpreters",
+      "scope": "foundational-se",
+      "verdict": "KEEP",
+      "verdict_reason": "",
+      "verdict_basis": "default",
+      "verify_status": "n/a",
+      "same_title_ids": []
+    },
+    {
+      "id": "650c0703aefa",
+      "rel_path": "2_CS-Fundamentals/Computer-Systems/Computer Architecture - A Quantitative Approach - John L. Hennessy, David A. Patterson - 7th Edition (2027).pdf",
+      "filename": "Computer Architecture - A Quantitative Approach - John L. Hennessy, David A. Patterson - 7th Edition (2027).pdf",
+      "format": "pdf",
+      "size_bytes": 47699821,
+      "pages": 1563,
+      "title": "Computer Architecture",
+      "subtitle": "A Quantitative Approach",
+      "authors": [
+        "John L. Hennessy",
+        "David A. Patterson"
+      ],
+      "edition": "7th",
+      "year": 2027,
+      "norm_title": "computer architecture",
       "scope": "foundational-se",
       "verdict": "KEEP",
       "verdict_reason": "",
@@ -1863,55 +971,6 @@
       "verdict_basis": "default",
       "verify_status": "n/a",
       "same_title_ids": []
-    },
-    {
-      "id": "7163298cdb34",
-      "rel_path": "2_CS-Fundamentals/DSA/Data Abstraction and Problem Solving with C++ - Frank M. Carrano, Timothy M. Henry - 7th Edition (2017).pdf",
-      "filename": "Data Abstraction and Problem Solving with C++ - Frank M. Carrano, Timothy M. Henry - 7th Edition (2017).pdf",
-      "format": "pdf",
-      "size_bytes": 28355243,
-      "pages": 867,
-      "title": "Data Abstraction and Problem Solving with C++",
-      "subtitle": null,
-      "authors": [
-        "Frank M. Carrano",
-        "Timothy M. Henry"
-      ],
-      "edition": "7th",
-      "year": 2017,
-      "norm_title": "data abstraction and problem solving with c",
-      "scope": "foundational-se",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Pre-modern C++ textbook; superseded by CLRS 4th + Learning Algorithms.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.pearson.com/en-us/subject-catalog/p/data-abstraction-and-problem-solving-with-c-wall-of-code/P200000003105",
-      "verify_note": "pre-modern C++ textbook; use CLRS 4th + Learning Algorithms"
-    },
-    {
-      "id": "2406b24f46ed",
-      "rel_path": "2_CS-Fundamentals/DSA/Data Structures and Algorithms in C++ - Adam Drozdek - 4th Edition (2013).pdf",
-      "filename": "Data Structures and Algorithms in C++ - Adam Drozdek - 4th Edition (2013).pdf",
-      "format": "pdf",
-      "size_bytes": 12422584,
-      "pages": 818,
-      "title": "Data Structures and Algorithms in C++",
-      "subtitle": null,
-      "authors": [
-        "Adam Drozdek"
-      ],
-      "edition": "4th",
-      "year": 2013,
-      "norm_title": "data structures and algorithms in c",
-      "scope": "foundational-se",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Pre-modern C++ textbook; superseded by CLRS 4th + Learning Algorithms.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.pearson.com/en-us/subject-catalog/p/data-structures-and-algorithms-in-c/P200000003123",
-      "verify_note": "pre-modern C++ textbook; use CLRS 4th + Learning Algorithms"
     },
     {
       "id": "e0ddb7a91d58",
@@ -2002,9 +1061,7 @@
       "verdict_reason": "Reference encyclopedia.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://cs.stanford.edu/~knuth/taocp.html",
-      "verify_note": "Vol 2 3rd ed 1997 publication (1998 copyright); other volumes verified"
+      "same_title_ids": []
     },
     {
       "id": "c301e79a25ac",
@@ -2026,9 +1083,7 @@
       "verdict_reason": "Reference encyclopedia.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://cs.stanford.edu/~knuth/taocp.html",
-      "verify_note": "Vol 2 3rd ed 1997 publication (1998 copyright); other volumes verified"
+      "same_title_ids": []
     },
     {
       "id": "5157fc217b6b",
@@ -2050,9 +1105,7 @@
       "verdict_reason": "Reference encyclopedia.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://cs.stanford.edu/~knuth/taocp.html",
-      "verify_note": "Vol 2 3rd ed 1997 publication (1998 copyright); other volumes verified"
+      "same_title_ids": []
     },
     {
       "id": "382cceb182e8",
@@ -2074,9 +1127,7 @@
       "verdict_reason": "Reference encyclopedia.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://cs.stanford.edu/~knuth/taocp.html",
-      "verify_note": "Vol 2 3rd ed 1997 publication (1998 copyright); other volumes verified"
+      "same_title_ids": []
     },
     {
       "id": "e0220677aace",
@@ -2098,207 +1149,7 @@
       "verdict_reason": "Reference encyclopedia.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://cs.stanford.edu/~knuth/taocp.html",
-      "verify_note": "Vol 2 3rd ed 1997 publication (1998 copyright); other volumes verified"
-    },
-    {
-      "id": "e19694a1defc",
-      "rel_path": "2_CS-Fundamentals/DSA/Vietnamese/Giáo trình Cấu trúc dữ liệu và Giải thuật - Trần Hạnh Nhi, Dương Anh Đức.pdf",
-      "filename": "Giáo trình Cấu trúc dữ liệu và Giải thuật - Trần Hạnh Nhi, Dương Anh Đức.pdf",
-      "format": "pdf",
-      "size_bytes": 19946620,
-      "pages": 219,
-      "title": "Giáo trình Cấu trúc dữ liệu và Giải thuật",
-      "subtitle": null,
-      "authors": [
-        "Trần Hạnh Nhi",
-        "Dương Anh Đức"
-      ],
-      "edition": null,
-      "year": null,
-      "norm_title": "giáo trình cấu trúc dữ liệu và giải thuật",
-      "scope": "foundational-se",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
       "same_title_ids": []
-    },
-    {
-      "id": "78c7f878218e",
-      "rel_path": "2_CS-Fundamentals/DSA/Vietnamese/Giải thuật và Lập trình - Lê Minh Hoàng.pdf",
-      "filename": "Giải thuật và Lập trình - Lê Minh Hoàng.pdf",
-      "format": "pdf",
-      "size_bytes": 12981042,
-      "pages": 332,
-      "title": "Giải thuật và Lập trình",
-      "subtitle": null,
-      "authors": [
-        "Lê Minh Hoàng"
-      ],
-      "edition": null,
-      "year": null,
-      "norm_title": "giải thuật và lập trình",
-      "scope": "foundational-se",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "002db1fc06e9",
-      "rel_path": "2_CS-Fundamentals/DSA/Vietnamese/KC-BOOK/Các bài toán duyệt.pdf",
-      "filename": "Các bài toán duyệt.pdf",
-      "format": "pdf",
-      "size_bytes": 1302904,
-      "pages": 53,
-      "title": "Các bài toán duyệt",
-      "subtitle": null,
-      "authors": [],
-      "edition": null,
-      "year": null,
-      "norm_title": "các bài toán duyệt",
-      "scope": "foundational-se",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "727a0796429b",
-      "rel_path": "2_CS-Fundamentals/DSA/Vietnamese/KC-BOOK/Quy hoạch động.pdf",
-      "filename": "Quy hoạch động.pdf",
-      "format": "pdf",
-      "size_bytes": 1274573,
-      "pages": 57,
-      "title": "Quy hoạch động",
-      "subtitle": null,
-      "authors": [],
-      "edition": null,
-      "year": null,
-      "norm_title": "quy hoạch động",
-      "scope": "foundational-se",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "1334882459d6",
-      "rel_path": "2_CS-Fundamentals/DSA/Vietnamese/Một số vấn đề đáng chú ý trong môn Tin học - Phan Công Minh, Hồ Sỹ Việt Anh, Ngô Văn Hoàng, Bùi Minh Trí, Nguyễn Cảnh Toàn (2009).pdf",
-      "filename": "Một số vấn đề đáng chú ý trong môn Tin học - Phan Công Minh, Hồ Sỹ Việt Anh, Ngô Văn Hoàng, Bùi Minh Trí, Nguyễn Cảnh Toàn (2009).pdf",
-      "format": "pdf",
-      "size_bytes": 3275230,
-      "pages": 230,
-      "title": "Một số vấn đề đáng chú ý trong môn Tin học",
-      "subtitle": null,
-      "authors": [
-        "Phan Công Minh",
-        "Hồ Sỹ Việt Anh",
-        "Ngô Văn Hoàng",
-        "Bùi Minh Trí",
-        "Nguyễn Cảnh Toàn"
-      ],
-      "edition": null,
-      "year": 2009,
-      "norm_title": "một số vấn đề đáng chú ý trong môn tin học",
-      "scope": "foundational-se",
-      "verdict": "KEEP_WITH_CAVEATS",
-      "verdict_reason": "Vietnamese olympiad notes; optional archive if decluttering.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://wiki.vnoi.info/algo/basic/Tai-Lieu-Thuat-Toan",
-      "verify_note": "content corroborated; 2009 publication year not verified online"
-    },
-    {
-      "id": "e56e4829d947",
-      "rel_path": "2_CS-Fundamentals/DSA/Vietnamese/Tài liệu giáo khoa chuyên tin/Tài liệu giáo khoa chuyên Tin - Quyển 1 - Hồ Sĩ Đàm, Đỗ Đức Đông, Lê Minh Hoàng, Nguyễn Thanh Hùng (2009).pdf",
-      "filename": "Tài liệu giáo khoa chuyên Tin - Quyển 1 - Hồ Sĩ Đàm, Đỗ Đức Đông, Lê Minh Hoàng, Nguyễn Thanh Hùng (2009).pdf",
-      "format": "pdf",
-      "size_bytes": 2244442,
-      "pages": 219,
-      "title": "Tài liệu giáo khoa chuyên Tin",
-      "subtitle": "Quyển 1",
-      "authors": [
-        "Hồ Sĩ Đàm",
-        "Đỗ Đức Đông",
-        "Lê Minh Hoàng",
-        "Nguyễn Thanh Hùng"
-      ],
-      "edition": null,
-      "year": 2009,
-      "norm_title": "tài liệu giáo khoa chuyên tin",
-      "scope": "foundational-se",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": [
-        "a736e1b2d50b",
-        "df094931c3c3"
-      ]
-    },
-    {
-      "id": "a736e1b2d50b",
-      "rel_path": "2_CS-Fundamentals/DSA/Vietnamese/Tài liệu giáo khoa chuyên tin/Tài liệu giáo khoa chuyên Tin - Quyển 2 - Hồ Sĩ Đàm, Đỗ Đức Đông, Lê Minh Hoàng, Nguyễn Thanh Hùng (2009).pdf",
-      "filename": "Tài liệu giáo khoa chuyên Tin - Quyển 2 - Hồ Sĩ Đàm, Đỗ Đức Đông, Lê Minh Hoàng, Nguyễn Thanh Hùng (2009).pdf",
-      "format": "pdf",
-      "size_bytes": 1900966,
-      "pages": 240,
-      "title": "Tài liệu giáo khoa chuyên Tin",
-      "subtitle": "Quyển 2",
-      "authors": [
-        "Hồ Sĩ Đàm",
-        "Đỗ Đức Đông",
-        "Lê Minh Hoàng",
-        "Nguyễn Thanh Hùng"
-      ],
-      "edition": null,
-      "year": 2009,
-      "norm_title": "tài liệu giáo khoa chuyên tin",
-      "scope": "foundational-se",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": [
-        "e56e4829d947",
-        "df094931c3c3"
-      ]
-    },
-    {
-      "id": "df094931c3c3",
-      "rel_path": "2_CS-Fundamentals/DSA/Vietnamese/Tài liệu giáo khoa chuyên tin/Tài liệu giáo khoa chuyên Tin - Quyển 3 - Hồ Sĩ Đàm, Đỗ Đức Đông, Lê Minh Hoàng, Trần Đỗ Hùng, Nguyễn Thanh Hùng (2009).pdf",
-      "filename": "Tài liệu giáo khoa chuyên Tin - Quyển 3 - Hồ Sĩ Đàm, Đỗ Đức Đông, Lê Minh Hoàng, Trần Đỗ Hùng, Nguyễn Thanh Hùng (2009).pdf",
-      "format": "pdf",
-      "size_bytes": 30775909,
-      "pages": 172,
-      "title": "Tài liệu giáo khoa chuyên Tin",
-      "subtitle": "Quyển 3",
-      "authors": [
-        "Hồ Sĩ Đàm",
-        "Đỗ Đức Đông",
-        "Lê Minh Hoàng",
-        "Trần Đỗ Hùng",
-        "Nguyễn Thanh Hùng"
-      ],
-      "edition": null,
-      "year": 2009,
-      "norm_title": "tài liệu giáo khoa chuyên tin",
-      "scope": "foundational-se",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": [
-        "e56e4829d947",
-        "a736e1b2d50b"
-      ]
     },
     {
       "id": "1d1240f997b0",
@@ -2343,9 +1194,7 @@
       "verdict_reason": "Relational theory/normalization reference; 2016 edition.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.pearson.com/en-us/subject-catalog/p/Elmasri-Fundamentals-of-Database-Systems-7th-Edition/P200000003546",
-      "verify_note": "7th ed 2015 publication (copyright 2016)"
+      "same_title_ids": []
     },
     {
       "id": "b07b81b63547",
@@ -2501,34 +1350,31 @@
       "verdict_reason": "B-tree indexing classic (2012); still applicable.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://sql-performance-explained.com/",
-      "verify_note": "2012; no later edition; B-tree indexing still relevant"
+      "same_title_ids": []
     },
     {
-      "id": "f3ef8df53d5a",
-      "rel_path": "2_CS-Fundamentals/Intro-to-CS/Computer Science - An Overview - J. Glenn Brookshear, Dennis Brylow - 13th Edition (2019).pdf",
-      "filename": "Computer Science - An Overview - J. Glenn Brookshear, Dennis Brylow - 13th Edition (2019).pdf",
+      "id": "bc99872a72dc",
+      "rel_path": "2_CS-Fundamentals/Intro-to-CS/Structure and Interpretation of Computer Programs - Harold Abelson, Gerald Jay Sussman, Julie Sussman - 2nd Edition (1996).pdf",
+      "filename": "Structure and Interpretation of Computer Programs - Harold Abelson, Gerald Jay Sussman, Julie Sussman - 2nd Edition (1996).pdf",
       "format": "pdf",
-      "size_bytes": 23651134,
-      "pages": 736,
-      "title": "Computer Science",
-      "subtitle": "An Overview",
+      "size_bytes": 7416886,
+      "pages": 883,
+      "title": "Structure and Interpretation of Computer Programs",
+      "subtitle": null,
       "authors": [
-        "J. Glenn Brookshear",
-        "Dennis Brylow"
+        "Harold Abelson",
+        "Gerald Jay Sussman",
+        "Julie Sussman"
       ],
-      "edition": "13th",
-      "year": 2019,
-      "norm_title": "computer science",
+      "edition": "2nd",
+      "year": 1996,
+      "norm_title": "structure and interpretation of computer programs",
       "scope": "foundational-se",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Introductory overview below the target level of this library.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.pearson.com/en-us/subject-catalog/p/computer-science-an-overview/P200000003351",
-      "verify_note": "13th ed 2019; introductory overview below target level"
+      "verdict": "KEEP",
+      "verdict_reason": "",
+      "verdict_basis": "default",
+      "verify_status": "n/a",
+      "same_title_ids": []
     },
     {
       "id": "5cf37e212145",
@@ -2617,9 +1463,7 @@
       "verdict_reason": "Definitive Linux syscall reference; lacks io_uring/eBPF.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://man7.org/tlpi/",
-      "verify_note": "2010; definitive Linux syscall reference; lacks io_uring/eBPF"
+      "same_title_ids": []
     },
     {
       "id": "4d24320db28c",
@@ -2643,32 +1487,6 @@
       "verdict_basis": "default",
       "verify_status": "n/a",
       "same_title_ids": []
-    },
-    {
-      "id": "0a1df04c4b64",
-      "rel_path": "2_CS-Fundamentals/Operating-Systems/Operating System Concepts - Abraham Silberschatz, Peter B. Galvin, Greg Gagne - 10th Edition (2018).pdf",
-      "filename": "Operating System Concepts - Abraham Silberschatz, Peter B. Galvin, Greg Gagne - 10th Edition (2018).pdf",
-      "format": "pdf",
-      "size_bytes": 31133896,
-      "pages": 1278,
-      "title": "Operating System Concepts",
-      "subtitle": null,
-      "authors": [
-        "Abraham Silberschatz",
-        "Peter B. Galvin",
-        "Greg Gagne"
-      ],
-      "edition": "10th",
-      "year": 2018,
-      "norm_title": "operating system concepts",
-      "scope": "foundational-se",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "University textbook (10th ed 2018); archived because OSTEP (2023) and Modern Operating Systems 5th cover the need.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.wiley.com/en-us/Operating+System+Concepts%2C+10th+Edition-p-9781119320913",
-      "verify_note": "10th ed 2018; no 11th ed found; archived because OSTEP and Modern OS 5th cover the need"
     },
     {
       "id": "b4f2e424c100",
@@ -2759,9 +1577,7 @@
       "verdict_reason": "Original DDD vocabulary; tactical patterns covered by Vernon 2013 and Khononov 2021.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.oreilly.com/library/view/domain-driven-design-tackling/0321125215",
-      "verify_note": "2003 publication (2004 copyright); one edition"
+      "same_title_ids": []
     },
     {
       "id": "128bf5056e45",
@@ -2849,9 +1665,7 @@
       "verdict_reason": "Good Dependency Rule mindset; avoid mechanical over-engineering.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.pearson.com/en-us/subject-catalog/p/clean-architecture-a-craftsmans-guide-to-software-structure-and-design/P200000009528/9780134494166",
-      "verify_note": "1st ed published 2017 (copyright 2018)"
+      "same_title_ids": []
     },
     {
       "id": "3879c3e7166c",
@@ -2875,32 +1689,6 @@
       "verdict_basis": "default",
       "verify_status": "n/a",
       "same_title_ids": []
-    },
-    {
-      "id": "12549b062259",
-      "rel_path": "3_Software-Engineering/Architecture/Fundamentals-and-Tradeoffs/Head First Software Architecture A Learners Guide to Architectural Thinking - Raju Gandhi, Mark Richards, Neal Ford - 1st Edition (2024).pdf",
-      "filename": "Head First Software Architecture A Learners Guide to Architectural Thinking - Raju Gandhi, Mark Richards, Neal Ford - 1st Edition (2024).pdf",
-      "format": "pdf",
-      "size_bytes": 52929392,
-      "pages": 486,
-      "title": "Head First Software Architecture A Learners Guide to Architectural Thinking",
-      "subtitle": null,
-      "authors": [
-        "Raju Gandhi",
-        "Mark Richards",
-        "Neal Ford"
-      ],
-      "edition": "1st",
-      "year": 2024,
-      "norm_title": "head first software architecture a learners guide to architectural thinking",
-      "scope": "core-backend",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Beginner-level 2024 book; archived because Fundamentals of Software Architecture 2nd (2025) is the library reference.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.oreilly.com/library/view/head-first-software/9781098134341",
-      "verify_note": "1st ed 2024 beginner-level; Fundamentals of Software Architecture 2nd (2025) is deeper; 'weaker rating' unverified"
     },
     {
       "id": "4170473bcc38",
@@ -3058,9 +1846,7 @@
       "verdict_reason": "Useful shared vocabulary, but read critically alongside A Philosophy of Software Design.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.pearson.com/en-us/subject-catalog/p/clean-code-a-handbook-of-agile-software-craftsmanship-2nd-edition/P200000013239/9780135398548",
-      "verify_note": "2nd ed published 2025 (copyright 2026) verified"
+      "same_title_ids": []
     },
     {
       "id": "402af8fa69a2",
@@ -3082,9 +1868,7 @@
       "verdict_reason": "Classic software construction reference; 2004 tooling dated.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.microsoftpressstore.com/store/code-complete-second-edition-9780735619678",
-      "verify_note": "2nd ed 2004; no newer edition"
+      "same_title_ids": []
     },
     {
       "id": "a47e1ae7ee3f",
@@ -3129,9 +1913,7 @@
       "verdict_reason": "Classic seam/legacy testing techniques still unmatched.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.pearson.com/en-us/subject-catalog/p/Feathers-Working-Effectively-with-Legacy-Code/P200000008984",
-      "verify_note": "1st ed 2004/2005; no newer edition"
+      "same_title_ids": []
     },
     {
       "id": "4666ec1a4a88",
@@ -3156,9 +1938,7 @@
       "verdict_reason": "GoF academic original; use Head First / Shvets for modern practice.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780201633610",
-      "verify_note": "1994 publication (1995 copyright)"
+      "same_title_ids": []
     },
     {
       "id": "7e8020b22ef7",
@@ -3181,30 +1961,6 @@
       "verdict_basis": "default",
       "verify_status": "n/a",
       "same_title_ids": []
-    },
-    {
-      "id": "19cdc3b677ed",
-      "rel_path": "3_Software-Engineering/Design-Patterns/Dive Into Refactoring - Alexander Shvets (2019).pdf",
-      "filename": "Dive Into Refactoring - Alexander Shvets (2019).pdf",
-      "format": "pdf",
-      "size_bytes": 12597378,
-      "pages": 336,
-      "title": "Dive Into Refactoring",
-      "subtitle": null,
-      "authors": [
-        "Alexander Shvets"
-      ],
-      "edition": null,
-      "year": 2019,
-      "norm_title": "dive into refactoring",
-      "scope": "core-backend",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Course-style book; Refactoring 2nd (Fowler) is the deeper reference.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://refactoring.guru/refactoring/course",
-      "verify_note": "interactive course-style book; 2019 year unverified; Refactoring 2nd is deeper"
     },
     {
       "id": "a8574d8587ea",
@@ -3249,9 +2005,7 @@
       "verdict_reason": "Origin of Repository/Unit of Work/DTO terms; web-era technology dated.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.informit.com/store/patterns-of-enterprise-application-architecture-9780321127426",
-      "verify_note": "2002 publication (2003 copyright)"
+      "same_title_ids": []
     },
     {
       "id": "944cfe0895f2",
@@ -3295,9 +2049,7 @@
       "verdict_reason": "Classic bridge between refactoring and patterns; older Java examples.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.informit.com/store/refactoring-to-patterns-9780321213358",
-      "verify_note": "2004 verified"
+      "same_title_ids": []
     },
     {
       "id": "c1f71ede43c1",
@@ -3415,31 +2167,6 @@
       "same_title_ids": []
     },
     {
-      "id": "4556f19bd04f",
-      "rel_path": "3_Software-Engineering/DevOps/Containers-Kubernetes/Docker - Up & Running - Shipping Reliable Containers in Production - Sean P. Kane, Karl Matthias - 3rd Edition (2023).pdf",
-      "filename": "Docker - Up & Running - Shipping Reliable Containers in Production - Sean P. Kane, Karl Matthias - 3rd Edition (2023).pdf",
-      "format": "pdf",
-      "size_bytes": 3854206,
-      "pages": 425,
-      "title": "Docker",
-      "subtitle": "Up & Running - Shipping Reliable Containers in Production",
-      "authors": [
-        "Sean P. Kane",
-        "Karl Matthias"
-      ],
-      "edition": "3rd",
-      "year": 2023,
-      "norm_title": "docker",
-      "scope": "core-backend",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Overlaps with Docker Deep Dive (2025); keep one current Docker book.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.oreilly.com/library/view/docker-up/9781098131814",
-      "verify_note": "3rd ed 2023; overlaps with Docker Deep Dive 5th (2025), not a duplicate"
-    },
-    {
       "id": "80948e666a41",
       "rel_path": "3_Software-Engineering/DevOps/Containers-Kubernetes/Docker Deep Dive - Zero to Docker in a Single Book - Nigel Poulton (2025).pdf",
       "filename": "Docker Deep Dive - Zero to Docker in a Single Book - Nigel Poulton (2025).pdf",
@@ -3460,33 +2187,6 @@
       "verdict_basis": "default",
       "verify_status": "n/a",
       "same_title_ids": []
-    },
-    {
-      "id": "59fc14899b6d",
-      "rel_path": "3_Software-Engineering/DevOps/Containers-Kubernetes/Kubernetes - Up and Running - Dive into the Future of Infrastructure - Brendan Burns, Joe Beda, Kelsey Hightower, Lachlan Evenson - 3rd Edition (2022).pdf",
-      "filename": "Kubernetes - Up and Running - Dive into the Future of Infrastructure - Brendan Burns, Joe Beda, Kelsey Hightower, Lachlan Evenson - 3rd Edition (2022).pdf",
-      "format": "pdf",
-      "size_bytes": 2381605,
-      "pages": 329,
-      "title": "Kubernetes",
-      "subtitle": "Up and Running - Dive into the Future of Infrastructure",
-      "authors": [
-        "Brendan Burns",
-        "Joe Beda",
-        "Kelsey Hightower",
-        "Lachlan Evenson"
-      ],
-      "edition": "3rd",
-      "year": 2022,
-      "norm_title": "kubernetes",
-      "scope": "core-backend",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Thinner and older than Kubernetes in Action 2nd ed.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.oreilly.com/library/view/kubernetes-up-and/9781098110192",
-      "verify_note": "3rd ed 2022, 328p; Kubernetes in Action 2nd (2026) is 688p"
     },
     {
       "id": "9b47ca329e82",
@@ -3532,9 +2232,7 @@
       "verdict_reason": "Stable 2nd edition reference.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://git-scm.com/book/en/v2",
-      "verify_note": "2nd ed 2014; official site still lists it"
+      "same_title_ids": []
     },
     {
       "id": "63ff43f16021",
@@ -3650,30 +2348,6 @@
       "verdict_basis": "default",
       "verify_status": "n/a",
       "same_title_ids": []
-    },
-    {
-      "id": "0e0a44dcb7fd",
-      "rel_path": "3_Software-Engineering/DevOps/The DevOps Adoption Playbook - A Guide to Adopting DevOps in a Multi-Speed IT Enterprise - Sanjeev Sharma (2017).pdf",
-      "filename": "The DevOps Adoption Playbook - A Guide to Adopting DevOps in a Multi-Speed IT Enterprise - Sanjeev Sharma (2017).pdf",
-      "format": "pdf",
-      "size_bytes": 10347266,
-      "pages": 417,
-      "title": "The DevOps Adoption Playbook",
-      "subtitle": "A Guide to Adopting DevOps in a Multi-Speed IT Enterprise",
-      "authors": [
-        "Sanjeev Sharma"
-      ],
-      "edition": null,
-      "year": 2017,
-      "norm_title": "the devops adoption playbook",
-      "scope": "core-backend",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "2017 enterprise transformation content; covered by DevOps Handbook 2nd + Accelerate.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119310778",
-      "verify_note": "2017 enterprise adoption book; DevOps Handbook 2nd + Accelerate cover need"
     },
     {
       "id": "3d01828d5ac3",
@@ -3840,86 +2514,6 @@
       "same_title_ids": []
     },
     {
-      "id": "ef2e81556797",
-      "rel_path": "3_Software-Engineering/Project-Management/Change Management Framework.pdf",
-      "filename": "Change Management Framework.pdf",
-      "format": "pdf",
-      "size_bytes": 378640,
-      "pages": 9,
-      "title": "Change Management Framework",
-      "subtitle": null,
-      "authors": [],
-      "edition": null,
-      "year": null,
-      "norm_title": "change management framework",
-      "scope": "core-backend",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "92b9ae2d770e",
-      "rel_path": "3_Software-Engineering/Project-Management/Course 1 Glossary - PM Terms and Definitions.pdf",
-      "filename": "Course 1 Glossary - PM Terms and Definitions.pdf",
-      "format": "pdf",
-      "size_bytes": 159917,
-      "pages": 7,
-      "title": "Course 1 Glossary",
-      "subtitle": "PM Terms and Definitions",
-      "authors": [],
-      "edition": null,
-      "year": null,
-      "norm_title": "course 1 glossary",
-      "scope": "core-backend",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "2b97261fd5dc",
-      "rel_path": "3_Software-Engineering/Project-Management/How Project Managers Impact Organizations.pdf",
-      "filename": "How Project Managers Impact Organizations.pdf",
-      "format": "pdf",
-      "size_bytes": 187563,
-      "pages": 4,
-      "title": "How Project Managers Impact Organizations",
-      "subtitle": null,
-      "authors": [],
-      "edition": null,
-      "year": null,
-      "norm_title": "how project managers impact organizations",
-      "scope": "core-backend",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "7c04270f8289",
-      "rel_path": "3_Software-Engineering/Project-Management/Working with Cross-Functional Teams.pdf",
-      "filename": "Working with Cross-Functional Teams.pdf",
-      "format": "pdf",
-      "size_bytes": 154864,
-      "pages": 3,
-      "title": "Working with Cross-Functional Teams",
-      "subtitle": null,
-      "authors": [],
-      "edition": null,
-      "year": null,
-      "norm_title": "working with cross functional teams",
-      "scope": "core-backend",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
       "id": "b1a14baa7e0c",
       "rel_path": "3_Software-Engineering/Security/API Security in Action - Neil Madden (2020).pdf",
       "filename": "API Security in Action - Neil Madden (2020).pdf",
@@ -4028,9 +2622,7 @@
       "verdict_reason": "Bug-bounty oriented; optional for backend focus.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://nostarch.com/bughunting",
-      "verify_note": "2019 verified; bug-bounty oriented"
+      "same_title_ids": []
     },
     {
       "id": "d1bea28004d3",
@@ -4052,33 +2644,7 @@
       "verdict_reason": "Good pipeline security principles; 2018 cloud tooling dated.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.manning.com/books/securing-devops",
-      "verify_note": "1st ed 2018 verified; cloud tooling dated"
-    },
-    {
-      "id": "a96e07abb2ea",
-      "rel_path": "3_Software-Engineering/Software-Engineering/Software Engineering - Ian Sommerville - 10th Edition (2016).pdf",
-      "filename": "Software Engineering - Ian Sommerville - 10th Edition (2016).pdf",
-      "format": "pdf",
-      "size_bytes": 12000005,
-      "pages": 811,
-      "title": "Software Engineering",
-      "subtitle": null,
-      "authors": [
-        "Ian Sommerville"
-      ],
-      "edition": "10th",
-      "year": 2016,
-      "norm_title": "software engineering",
-      "scope": "core-backend",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "10th ed (2016) outdated; superseded by Software Engineering at Google + Modern Software Engineering.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://iansommerville.com/books",
-      "verify_note": "10th ed 2015/2016; author site says textbook retired; no 11th ed"
+      "same_title_ids": []
     },
     {
       "id": "fda8f2e539b0",
@@ -4097,28 +2663,6 @@
       "edition": "6th",
       "year": 2021,
       "norm_title": "systems analysis and design",
-      "scope": "core-backend",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "3e3129b73165",
-      "rel_path": "3_Software-Engineering/Software-Engineering/UML/OMG Unified Modeling Language (OMG UML), Version 2.5.1 - Object Management Group (2017).pdf",
-      "filename": "OMG Unified Modeling Language (OMG UML), Version 2.5.1 - Object Management Group (2017).pdf",
-      "format": "pdf",
-      "size_bytes": 18069510,
-      "pages": 796,
-      "title": "OMG Unified Modeling Language (OMG UML), Version 2.5.1",
-      "subtitle": null,
-      "authors": [
-        "Object Management Group"
-      ],
-      "edition": null,
-      "year": 2017,
-      "norm_title": "omg unified modeling language omg uml version 2 5 1",
       "scope": "core-backend",
       "verdict": "KEEP",
       "verdict_reason": "",
@@ -4191,9 +2735,7 @@
       "verdict_reason": "Short classic on Red-Green-Refactor rhythm.",
       "verdict_basis": "verified-2026-12-17",
       "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.oreilly.com/library/view/test-driven-development/0321146530/",
-      "verify_note": "2002/2003 original edition; no newer edition"
+      "same_title_ids": []
     },
     {
       "id": "0fa8052de040",
@@ -4216,463 +2758,6 @@
       "verdict_basis": "default",
       "verify_status": "n/a",
       "same_title_ids": []
-    },
-    {
-      "id": "cf1f1e690e8c",
-      "rel_path": "4_Data-AI/AI-Engineering/AI Engineering - Building Applications with Foundation Models - Chip Huyen (2025).pdf",
-      "filename": "AI Engineering - Building Applications with Foundation Models - Chip Huyen (2025).pdf",
-      "format": "pdf",
-      "size_bytes": 9236968,
-      "pages": 535,
-      "title": "AI Engineering",
-      "subtitle": "Building Applications with Foundation Models",
-      "authors": [
-        "Chip Huyen"
-      ],
-      "edition": null,
-      "year": 2025,
-      "norm_title": "ai engineering",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "cc5f9e932bea",
-      "rel_path": "4_Data-AI/AI-Engineering/Build a Large Language Model (From Scratch) - Sebastian Raschka (2025).pdf",
-      "filename": "Build a Large Language Model (From Scratch) - Sebastian Raschka (2025).pdf",
-      "format": "pdf",
-      "size_bytes": 18127777,
-      "pages": 370,
-      "title": "Build a Large Language Model (From Scratch)",
-      "subtitle": null,
-      "authors": [
-        "Sebastian Raschka"
-      ],
-      "edition": null,
-      "year": 2025,
-      "norm_title": "build a large language model from scratch",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "2699e857bb23",
-      "rel_path": "4_Data-AI/AI-Engineering/Designing Machine Learning Systems - An Iterative Process for Production-Ready Applications - Chip Huyen (2022).pdf",
-      "filename": "Designing Machine Learning Systems - An Iterative Process for Production-Ready Applications - Chip Huyen (2022).pdf",
-      "format": "pdf",
-      "size_bytes": 3654335,
-      "pages": 389,
-      "title": "Designing Machine Learning Systems",
-      "subtitle": "An Iterative Process for Production-Ready Applications",
-      "authors": [
-        "Chip Huyen"
-      ],
-      "edition": null,
-      "year": 2022,
-      "norm_title": "designing machine learning systems",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "eb98d5223af4",
-      "rel_path": "4_Data-AI/AI-Engineering/Hands-On Large Language Models - Language Understanding and Generation - Jay Alammar, Maarten Grootendorst (2024).pdf",
-      "filename": "Hands-On Large Language Models - Language Understanding and Generation - Jay Alammar, Maarten Grootendorst (2024).pdf",
-      "format": "pdf",
-      "size_bytes": 19333564,
-      "pages": 428,
-      "title": "Hands-On Large Language Models",
-      "subtitle": "Language Understanding and Generation",
-      "authors": [
-        "Jay Alammar",
-        "Maarten Grootendorst"
-      ],
-      "edition": null,
-      "year": 2024,
-      "norm_title": "hands on large language models",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "6e46a26aae3f",
-      "rel_path": "4_Data-AI/AI-Engineering/Patterns of Application Development Using AI - Obie Fernandez (2024).pdf",
-      "filename": "Patterns of Application Development Using AI - Obie Fernandez (2024).pdf",
-      "format": "pdf",
-      "size_bytes": 14875337,
-      "pages": 464,
-      "title": "Patterns of Application Development Using AI",
-      "subtitle": null,
-      "authors": [
-        "Obie Fernandez"
-      ],
-      "edition": null,
-      "year": 2024,
-      "norm_title": "patterns of application development using ai",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Fast-aging SDK content superseded by AI Engineering (2025).",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://leanpub.com/patterns-of-application-development-using-ai",
-      "verify_note": "Leanpub edition updated 2024; fast-aging SDK content"
-    },
-    {
-      "id": "9127b701973e",
-      "rel_path": "4_Data-AI/AI-Engineering/Prompting Best Practices.pdf",
-      "filename": "Prompting Best Practices.pdf",
-      "format": "pdf",
-      "size_bytes": 1996715,
-      "pages": 8,
-      "title": "Prompting Best Practices",
-      "subtitle": null,
-      "authors": [],
-      "edition": null,
-      "year": null,
-      "norm_title": "prompting best practices",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Short (8-page) volatile document; bibliographic record unverifiable.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/claude-prompting-best-practices",
-      "verify_note": "title too generic to verify; 8-page volatile doc; keep archived"
-    },
-    {
-      "id": "216024307450",
-      "rel_path": "4_Data-AI/Data-Science/Python for Data Analysis - Wes McKinney - 3rd Edition (2022).pdf",
-      "filename": "Python for Data Analysis - Wes McKinney - 3rd Edition (2022).pdf",
-      "format": "pdf",
-      "size_bytes": 9384476,
-      "pages": 582,
-      "title": "Python for Data Analysis",
-      "subtitle": null,
-      "authors": [
-        "Wes McKinney"
-      ],
-      "edition": "3rd",
-      "year": 2022,
-      "norm_title": "python for data analysis",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "b4ae1913cfc7",
-      "rel_path": "4_Data-AI/Machine-Learning/Artificial Intelligence - A Modern Approach - Stuart Russell, Peter Norvig - 4th Edition (2021).pdf",
-      "filename": "Artificial Intelligence - A Modern Approach - Stuart Russell, Peter Norvig - 4th Edition (2021).pdf",
-      "format": "pdf",
-      "size_bytes": 12820511,
-      "pages": 1127,
-      "title": "Artificial Intelligence",
-      "subtitle": "A Modern Approach",
-      "authors": [
-        "Stuart Russell",
-        "Peter Norvig"
-      ],
-      "edition": "4th",
-      "year": 2021,
-      "norm_title": "artificial intelligence",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "b6bf58a2d939",
-      "rel_path": "4_Data-AI/Machine-Learning/Data Mining - Concepts and Techniques - Jiawei Han, Jian Pei, Hanghang Tong - 4th Edition (2023).pdf",
-      "filename": "Data Mining - Concepts and Techniques - Jiawei Han, Jian Pei, Hanghang Tong - 4th Edition (2023).pdf",
-      "format": "pdf",
-      "size_bytes": 20341871,
-      "pages": 786,
-      "title": "Data Mining",
-      "subtitle": "Concepts and Techniques",
-      "authors": [
-        "Jiawei Han",
-        "Jian Pei",
-        "Hanghang Tong"
-      ],
-      "edition": "4th",
-      "year": 2023,
-      "norm_title": "data mining",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "556e13621753",
-      "rel_path": "4_Data-AI/Machine-Learning/Hands-On Machine Learning with Scikit-Learn and PyTorch - Concepts, Tools, and Techniques to Build Intelligent Systems - Aurélien Géron (2025).pdf",
-      "filename": "Hands-On Machine Learning with Scikit-Learn and PyTorch - Concepts, Tools, and Techniques to Build Intelligent Systems - Aurélien Géron (2025).pdf",
-      "format": "pdf",
-      "size_bytes": 9355245,
-      "pages": 878,
-      "title": "Hands-On Machine Learning with Scikit-Learn and PyTorch",
-      "subtitle": "Concepts, Tools, and Techniques to Build Intelligent Systems",
-      "authors": [
-        "Aurélien Géron"
-      ],
-      "edition": null,
-      "year": 2025,
-      "norm_title": "hands on machine learning with scikit learn and pytorch",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "76af9aa6b0d8",
-      "rel_path": "4_Data-AI/Machine-Learning/Machine Learning cơ bản - Vũ Hữu Tiệp (2018).pdf",
-      "filename": "Machine Learning cơ bản - Vũ Hữu Tiệp (2018).pdf",
-      "format": "pdf",
-      "size_bytes": 24468471,
-      "pages": 400,
-      "title": "Machine Learning cơ bản",
-      "subtitle": null,
-      "authors": [
-        "Vũ Hữu Tiệp"
-      ],
-      "edition": null,
-      "year": 2018,
-      "norm_title": "machine learning cơ bản",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "2018 blog compilation superseded by Hands-On ML (2025).",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://github.com/tiepvupsu/ebookMLCB",
-      "verify_note": "author ebook repo; 2020 last update per PDF, 2018 year unverified"
-    },
-    {
-      "id": "a1f16ce17169",
-      "rel_path": "4_Data-AI/Machine-Learning/Probabilistic Machine Learning - An Introduction - Kevin P. Murphy (2022).pdf",
-      "filename": "Probabilistic Machine Learning - An Introduction - Kevin P. Murphy (2022).pdf",
-      "format": "pdf",
-      "size_bytes": 92316432,
-      "pages": 860,
-      "title": "Probabilistic Machine Learning",
-      "subtitle": "An Introduction",
-      "authors": [
-        "Kevin P. Murphy"
-      ],
-      "edition": null,
-      "year": 2022,
-      "norm_title": "probabilistic machine learning",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "1c984b1fb2d5",
-      "rel_path": "4_Data-AI/Machine-Learning/Understanding Deep Learning - Simon J.D. Prince (2023).pdf",
-      "filename": "Understanding Deep Learning - Simon J.D. Prince (2023).pdf",
-      "format": "pdf",
-      "size_bytes": 19807918,
-      "pages": 541,
-      "title": "Understanding Deep Learning",
-      "subtitle": null,
-      "authors": [
-        "Simon J.D. Prince"
-      ],
-      "edition": null,
-      "year": 2023,
-      "norm_title": "understanding deep learning",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "258abc29afd7",
-      "rel_path": "5_Math-Science/Math/Discrete Mathematics and Its Applications - Kenneth H. Rosen - 8th Edition (2019).pdf",
-      "filename": "Discrete Mathematics and Its Applications - Kenneth H. Rosen - 8th Edition (2019).pdf",
-      "format": "pdf",
-      "size_bytes": 8729085,
-      "pages": 1118,
-      "title": "Discrete Mathematics and Its Applications",
-      "subtitle": null,
-      "authors": [
-        "Kenneth H. Rosen"
-      ],
-      "edition": "8th",
-      "year": 2019,
-      "norm_title": "discrete mathematics and its applications",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "a896b5640eaf",
-      "rel_path": "5_Math-Science/Math/Discrete Mathematics for Computer Science - David Liben-Nowell (2017).pdf",
-      "filename": "Discrete Mathematics for Computer Science - David Liben-Nowell (2017).pdf",
-      "format": "pdf",
-      "size_bytes": 20285065,
-      "pages": 680,
-      "title": "Discrete Mathematics for Computer Science",
-      "subtitle": null,
-      "authors": [
-        "David Liben-Nowell"
-      ],
-      "edition": null,
-      "year": 2017,
-      "norm_title": "discrete mathematics for computer science",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "dfcbf9975377",
-      "rel_path": "5_Math-Science/Math/Mathematics for Machine Learning - Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong (2020).pdf",
-      "filename": "Mathematics for Machine Learning - Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong (2020).pdf",
-      "format": "pdf",
-      "size_bytes": 3444468,
-      "pages": 417,
-      "title": "Mathematics for Machine Learning",
-      "subtitle": null,
-      "authors": [
-        "Marc Peter Deisenroth",
-        "A. Aldo Faisal",
-        "Cheng Soon Ong"
-      ],
-      "edition": null,
-      "year": 2020,
-      "norm_title": "mathematics for machine learning",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "3c814ea892bc",
-      "rel_path": "5_Math-Science/Physics/Physics for Scientists and Engineers with Modern Physics - Raymond A. Serway, John W. Jewett - 10th Edition (2019).pdf",
-      "filename": "Physics for Scientists and Engineers with Modern Physics - Raymond A. Serway, John W. Jewett - 10th Edition (2019).pdf",
-      "format": "pdf",
-      "size_bytes": 79871616,
-      "pages": 1370,
-      "title": "Physics for Scientists and Engineers with Modern Physics",
-      "subtitle": null,
-      "authors": [
-        "Raymond A. Serway",
-        "John W. Jewett"
-      ],
-      "edition": "10th",
-      "year": 2019,
-      "norm_title": "physics for scientists and engineers with modern physics",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "80cb276dcb13",
-      "rel_path": "5_Math-Science/Physics/Vietnamese/Bài tập Cơ nhiệt đại cương - Nguyễn Thành Vấn, Dương Hiếu Đẩu.pdf",
-      "filename": "Bài tập Cơ nhiệt đại cương - Nguyễn Thành Vấn, Dương Hiếu Đẩu.pdf",
-      "format": "pdf",
-      "size_bytes": 74597925,
-      "pages": 228,
-      "title": "Bài tập Cơ nhiệt đại cương",
-      "subtitle": null,
-      "authors": [
-        "Nguyễn Thành Vấn",
-        "Dương Hiếu Đẩu"
-      ],
-      "edition": null,
-      "year": null,
-      "norm_title": "bài tập cơ nhiệt đại cương",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "aa6dd7954339",
-      "rel_path": "5_Math-Science/Physics/Vietnamese/Cơ nhiệt đại cương - Nguyễn Thành Vấn, Dương Hiếu Đẩu.pdf",
-      "filename": "Cơ nhiệt đại cương - Nguyễn Thành Vấn, Dương Hiếu Đẩu.pdf",
-      "format": "pdf",
-      "size_bytes": 78488601,
-      "pages": 234,
-      "title": "Cơ nhiệt đại cương",
-      "subtitle": null,
-      "authors": [
-        "Nguyễn Thành Vấn",
-        "Dương Hiếu Đẩu"
-      ],
-      "edition": null,
-      "year": null,
-      "norm_title": "cơ nhiệt đại cương",
-      "scope": "adjacent",
-      "verdict": "KEEP",
-      "verdict_reason": "",
-      "verdict_basis": "default",
-      "verify_status": "n/a",
-      "same_title_ids": []
-    },
-    {
-      "id": "2ddd377987a9",
-      "rel_path": "6_English-IELTS/Cambridge-Official/The Official Cambridge Guide to IELTS for Academic and General Training - Pauline Cullen, Amanda French, Vanessa Jakeman (2014).pdf",
-      "filename": "The Official Cambridge Guide to IELTS for Academic and General Training - Pauline Cullen, Amanda French, Vanessa Jakeman (2014).pdf",
-      "format": "pdf",
-      "size_bytes": 49025767,
-      "pages": 398,
-      "title": "The Official Cambridge Guide to IELTS for Academic and General Training",
-      "subtitle": null,
-      "authors": [
-        "Pauline Cullen",
-        "Amanda French",
-        "Vanessa Jakeman"
-      ],
-      "edition": null,
-      "year": 2014,
-      "norm_title": "the official cambridge guide to ielts for academic and general training",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "2014 edition superseded by updated official material and IELTS 21 (2026).",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.cambridge.org/ca/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts",
-      "verify_note": "2014 edition verified; newer Cambridge product listed 2024"
     },
     {
       "id": "8a01317230e4",
@@ -4761,55 +2846,6 @@
       "verdict_basis": "default",
       "verify_status": "n/a",
       "same_title_ids": []
-    },
-    {
-      "id": "e424c8ae705b",
-      "rel_path": "6_English-IELTS/Pronunciation/English Pronunciation in Use - Advanced - Martin Hewings (2007).pdf",
-      "filename": "English Pronunciation in Use - Advanced - Martin Hewings (2007).pdf",
-      "format": "pdf",
-      "size_bytes": 9289260,
-      "pages": 191,
-      "title": "English Pronunciation in Use",
-      "subtitle": "Advanced",
-      "authors": [
-        "Martin Hewings"
-      ],
-      "edition": null,
-      "year": 2007,
-      "norm_title": "english pronunciation in use",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "2007 edition; 2nd edition exists.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.cambridge.org/cambridgeenglish/catalog/grammar-vocabulary-and-pronunciation/english-pronunciation-use-advanced",
-      "verify_note": "2007 first publication verified; 2017 product list exists"
-    },
-    {
-      "id": "76e7dd56db21",
-      "rel_path": "6_English-IELTS/Skills/IELTS Advantage - Writing Skills - Richard Brown, Lewis Richards (2011).pdf",
-      "filename": "IELTS Advantage - Writing Skills - Richard Brown, Lewis Richards (2011).pdf",
-      "format": "pdf",
-      "size_bytes": 9183997,
-      "pages": 129,
-      "title": "IELTS Advantage",
-      "subtitle": "Writing Skills",
-      "authors": [
-        "Richard Brown",
-        "Lewis Richards"
-      ],
-      "edition": null,
-      "year": 2011,
-      "norm_title": "ielts advantage",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "2011 material; outdated.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://www.cambridge.org/ca/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts",
-      "verify_note": "title not specific enough to verify 2011 independently; keep archived as dated IELTS prep"
     },
     {
       "id": "64a8da3caabd",
@@ -4948,30 +2984,6 @@
       "same_title_ids": []
     },
     {
-      "id": "a65900af94d9",
-      "rel_path": "6_English-IELTS/Vocabulary/Cambridge Vocabulary for IELTS Advanced with Answers - Pauline Cullen (2012).pdf",
-      "filename": "Cambridge Vocabulary for IELTS Advanced with Answers - Pauline Cullen (2012).pdf",
-      "format": "pdf",
-      "size_bytes": 22400660,
-      "pages": 178,
-      "title": "Cambridge Vocabulary for IELTS Advanced with Answers",
-      "subtitle": null,
-      "authors": [
-        "Pauline Cullen"
-      ],
-      "edition": null,
-      "year": 2012,
-      "norm_title": "cambridge vocabulary for ielts advanced with answers",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "2012 material; outdated.",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://assets.cambridge.org/97805211/79218/frontmatter/9780521179218_frontmatter.pdf",
-      "verify_note": "first published 2012 verified; no later edition found"
-    },
-    {
       "id": "5fdc701f9fc8",
       "rel_path": "6_English-IELTS/Vocabulary/English Collocations in Use - Advanced - Michael McCarthy, Felicity O'Dell - 2nd Edition (2017).pdf",
       "filename": "English Collocations in Use - Advanced - Michael McCarthy, Felicity O'Dell - 2nd Edition (2017).pdf",
@@ -5043,67 +3055,8 @@
       "verdict_basis": "default",
       "verify_status": "n/a",
       "same_title_ids": [
-        "05fe43a0ef54",
-        "692052e819c9",
         "f8ba46eb8627"
       ]
-    },
-    {
-      "id": "05fe43a0ef54",
-      "rel_path": "6_English-IELTS/Vocabulary/English Vocabulary in Use - Elementary - Michael McCarthy, Felicity O'Dell - 3rd Edition (2017).pdf",
-      "filename": "English Vocabulary in Use - Elementary - Michael McCarthy, Felicity O'Dell - 3rd Edition (2017).pdf",
-      "format": "pdf",
-      "size_bytes": 21653900,
-      "pages": 176,
-      "title": "English Vocabulary in Use",
-      "subtitle": "Elementary",
-      "authors": [
-        "Michael McCarthy",
-        "Felicity O'Dell"
-      ],
-      "edition": "3rd",
-      "year": 2017,
-      "norm_title": "english vocabulary in use",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Below current C1/C2 level (optional archive).",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [
-        "b2c3490b29c6",
-        "692052e819c9",
-        "f8ba46eb8627"
-      ],
-      "verify_evidence": "https://www.cambridge.org/bi/cambridgeenglish/catalog/grammar-vocabulary-and-pronunciation/english-vocabulary-use-advanced-3rd-edition/english-vocabulary-use-advanced-vocabulary-reference-and-practice-3rd-edition-book-answers-and-enhanced-ebook",
-      "verify_note": "McCarthy/O'Dell 3rd ed 2017 (Advanced volume); below current level"
-    },
-    {
-      "id": "692052e819c9",
-      "rel_path": "6_English-IELTS/Vocabulary/English Vocabulary in Use - Pre-Intermediate and Intermediate - Stuart Redman - 4th Edition (2017).pdf",
-      "filename": "English Vocabulary in Use - Pre-Intermediate and Intermediate - Stuart Redman - 4th Edition (2017).pdf",
-      "format": "pdf",
-      "size_bytes": 27376861,
-      "pages": 265,
-      "title": "English Vocabulary in Use",
-      "subtitle": "Pre-Intermediate and Intermediate",
-      "authors": [
-        "Stuart Redman"
-      ],
-      "edition": "4th",
-      "year": 2017,
-      "norm_title": "english vocabulary in use",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "Below current C1/C2 level (optional archive).",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [
-        "b2c3490b29c6",
-        "05fe43a0ef54",
-        "f8ba46eb8627"
-      ],
-      "verify_evidence": "https://www.cambridge.org/gb/cambridgeenglish/catalog/grammar-vocabulary-and-pronunciation/english-vocabulary-use-pre-intermediate-and-intermediate-4th-edition/english-vocabulary-use-pre-intermediate-and-intermediate-vocabulary-reference-and-practice-4th-edition-book-answers",
-      "verify_note": "Redman 4th ed 2017 verified; below current level"
     },
     {
       "id": "f8ba46eb8627",
@@ -5127,9 +3080,7 @@
       "verdict_basis": "default",
       "verify_status": "n/a",
       "same_title_ids": [
-        "b2c3490b29c6",
-        "05fe43a0ef54",
-        "692052e819c9"
+        "b2c3490b29c6"
       ]
     },
     {
@@ -5153,30 +3104,6 @@
       "verdict_basis": "default",
       "verify_status": "n/a",
       "same_title_ids": []
-    },
-    {
-      "id": "93430cee20ef",
-      "rel_path": "7_Career-Selfdev/Career/The Complete Software Developer's Career Guide - John Sonmez (2017).pdf",
-      "filename": "The Complete Software Developer's Career Guide - John Sonmez (2017).pdf",
-      "format": "pdf",
-      "size_bytes": 4724368,
-      "pages": 678,
-      "title": "The Complete Software Developer's Career Guide",
-      "subtitle": null,
-      "authors": [
-        "John Sonmez"
-      ],
-      "edition": null,
-      "year": 2017,
-      "norm_title": "the complete software developer s career guide",
-      "scope": "adjacent",
-      "verdict": "ARCHIVE_CANDIDATE",
-      "verdict_reason": "2017 content; superseded by The Software Engineer's Guidebook (2023).",
-      "verdict_basis": "verified-2026-12-17",
-      "verify_status": "verified",
-      "same_title_ids": [],
-      "verify_evidence": "https://simpleprogrammer.com/complete-software-developers-career-guide-get-now",
-      "verify_note": "2017 verified; no later edition found; superseded by Software Engineer's Guidebook (2023)"
     },
     {
       "id": "01d86f567e98",

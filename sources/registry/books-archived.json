@@ -1,0 +1,1435 @@
+{
+  "root": "/home/phuochoan/BOOKS",
+  "archive_dir": "/home/phuochoan/BOOKS/_Archive",
+  "count": 87,
+  "off_stack_count": 45,
+  "books": [
+    {
+      "id": "6d1e9da3f6c9",
+      "archive_path": "_Archive/1_Programming/C-C++/Sams Teach Yourself C++ in One Hour a Day - Siddhartha Rao - 9th Edition (2022).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/C-C++/Sams Teach Yourself C++ in One Hour a Day - Siddhartha Rao - 9th Edition (2022).pdf",
+      "filename": "Sams Teach Yourself C++ in One Hour a Day - Siddhartha Rao - 9th Edition (2022).pdf",
+      "format": "pdf",
+      "size_bytes": 12109422,
+      "pages": null,
+      "title": "Sams Teach Yourself C++ in One Hour a Day",
+      "authors": [
+        "Siddhartha Rao"
+      ],
+      "edition": "9th",
+      "year": 2022
+    },
+    {
+      "id": "f002d39d5927",
+      "archive_path": "_Archive/1_Programming/C-C++/Starting Out with C++ - From Control Structures through Objects - Tony Gaddis - 11th Edition (2026).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/C-C++/Starting Out with C++ - From Control Structures through Objects - Tony Gaddis - 11th Edition (2026).pdf",
+      "filename": "Starting Out with C++ - From Control Structures through Objects - Tony Gaddis - 11th Edition (2026).pdf",
+      "format": "pdf",
+      "size_bytes": 13224903,
+      "pages": null,
+      "title": "Starting Out with C++",
+      "authors": [
+        "Tony Gaddis"
+      ],
+      "edition": "11th",
+      "year": 2026
+    },
+    {
+      "id": "ef5f4d4a33b3",
+      "archive_path": "_Archive/1_Programming/C-C++/The C++ Programming Language - Bjarne Stroustrup - 4th Edition (2013).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/C-C++/The C++ Programming Language - Bjarne Stroustrup - 4th Edition (2013).pdf",
+      "filename": "The C++ Programming Language - Bjarne Stroustrup - 4th Edition (2013).pdf",
+      "format": "pdf",
+      "size_bytes": 19679926,
+      "pages": null,
+      "title": "The C++ Programming Language",
+      "authors": [
+        "Bjarne Stroustrup"
+      ],
+      "edition": "4th",
+      "year": 2013
+    },
+    {
+      "id": "231e7f6f9d97",
+      "archive_path": "_Archive/1_Programming/Go/Black Hat Go - Go Programming for Hackers and Pentesters - Tom Steele, Chris Patten, Dan Kottmann (2020).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Go/Black Hat Go - Go Programming for Hackers and Pentesters - Tom Steele, Chris Patten, Dan Kottmann (2020).pdf",
+      "filename": "Black Hat Go - Go Programming for Hackers and Pentesters - Tom Steele, Chris Patten, Dan Kottmann (2020).pdf",
+      "format": "pdf",
+      "size_bytes": 23656247,
+      "pages": null,
+      "title": "Black Hat Go",
+      "authors": [
+        "Tom Steele",
+        "Chris Patten",
+        "Dan Kottmann"
+      ],
+      "edition": null,
+      "year": 2020
+    },
+    {
+      "id": "68b2fe1a81bd",
+      "archive_path": "_Archive/1_Programming/Go/Creative DIY Microcontroller Projects with TinyGo and WebAssembly - Tobias Theel (2021).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Go/Creative DIY Microcontroller Projects with TinyGo and WebAssembly - Tobias Theel (2021).pdf",
+      "filename": "Creative DIY Microcontroller Projects with TinyGo and WebAssembly - Tobias Theel (2021).pdf",
+      "format": "pdf",
+      "size_bytes": 19994589,
+      "pages": null,
+      "title": "Creative DIY Microcontroller Projects with TinyGo and WebAssembly",
+      "authors": [
+        "Tobias Theel"
+      ],
+      "edition": null,
+      "year": 2021
+    },
+    {
+      "id": "c12004d9f688",
+      "archive_path": "_Archive/1_Programming/Go/Know Go - John Arundel (2022).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Go/Know Go - John Arundel (2022).pdf",
+      "filename": "Know Go - John Arundel (2022).pdf",
+      "format": "pdf",
+      "size_bytes": 4670817,
+      "pages": null,
+      "title": "Know Go",
+      "authors": [
+        "John Arundel"
+      ],
+      "edition": null,
+      "year": 2022
+    },
+    {
+      "id": "46f8fe0d1345",
+      "archive_path": "_Archive/1_Programming/Go/Language/Get Programming with Go - Nathan Youngman, Roger Peppe (2018).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Go/Language/Get Programming with Go - Nathan Youngman, Roger Peppe (2018).pdf",
+      "filename": "Get Programming with Go - Nathan Youngman, Roger Peppe (2018).pdf",
+      "format": "pdf",
+      "size_bytes": 10722127,
+      "pages": null,
+      "title": "Get Programming with Go",
+      "authors": [
+        "Nathan Youngman",
+        "Roger Peppe"
+      ],
+      "edition": null,
+      "year": 2018
+    },
+    {
+      "id": "3cf0e035a12e",
+      "archive_path": "_Archive/1_Programming/Go/Language/Head First Go - Jay McGavren (2019).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Go/Language/Head First Go - Jay McGavren (2019).pdf",
+      "filename": "Head First Go - Jay McGavren (2019).pdf",
+      "format": "pdf",
+      "size_bytes": 58879386,
+      "pages": null,
+      "title": "Head First Go",
+      "authors": [
+        "Jay McGavren"
+      ],
+      "edition": null,
+      "year": 2019
+    },
+    {
+      "id": "8e90f0e611a4",
+      "archive_path": "_Archive/1_Programming/Go/Learn Go with Pocket-Sized Projects - Aliénor Latour, Donia Chaiehloudj, Pascal Bertrand (2025).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Go/Learn Go with Pocket-Sized Projects - Aliénor Latour, Donia Chaiehloudj, Pascal Bertrand (2025).pdf",
+      "filename": "Learn Go with Pocket-Sized Projects - Aliénor Latour, Donia Chaiehloudj, Pascal Bertrand (2025).pdf",
+      "format": "pdf",
+      "size_bytes": 5078448,
+      "pages": null,
+      "title": "Learn Go with Pocket-Sized Projects",
+      "authors": [
+        "Aliénor Latour",
+        "Donia Chaiehloudj",
+        "Pascal Bertrand"
+      ],
+      "edition": null,
+      "year": 2025
+    },
+    {
+      "id": "2bfa416a8ff2",
+      "archive_path": "_Archive/1_Programming/Go/Networking/Networking with Go - Omar Flores Salazar (2026).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Go/Networking/Networking with Go - Omar Flores Salazar (2026).pdf",
+      "filename": "Networking with Go - Omar Flores Salazar (2026).pdf",
+      "format": "pdf",
+      "size_bytes": 6725220,
+      "pages": null,
+      "title": "Networking with Go",
+      "authors": [
+        "Omar Flores Salazar"
+      ],
+      "edition": null,
+      "year": 2026
+    },
+    {
+      "id": "56491b261e2b",
+      "archive_path": "_Archive/1_Programming/Go/The Deeper Love of Go - John Arundel (2022).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Go/The Deeper Love of Go - John Arundel (2022).pdf",
+      "filename": "The Deeper Love of Go - John Arundel (2022).pdf",
+      "format": "pdf",
+      "size_bytes": 4626098,
+      "pages": null,
+      "title": "The Deeper Love of Go",
+      "authors": [
+        "John Arundel"
+      ],
+      "edition": null,
+      "year": 2022
+    },
+    {
+      "id": "81972e1ddd71",
+      "archive_path": "_Archive/1_Programming/Go/The Power of Go - Tools - John Arundel (2023).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Go/The Power of Go - Tools - John Arundel (2023).pdf",
+      "filename": "The Power of Go - Tools - John Arundel (2023).pdf",
+      "format": "pdf",
+      "size_bytes": 3716794,
+      "pages": null,
+      "title": "The Power of Go",
+      "authors": [
+        "John Arundel"
+      ],
+      "edition": null,
+      "year": 2023
+    },
+    {
+      "id": "ea1264a46ffd",
+      "archive_path": "_Archive/1_Programming/Java/Cert/OCP Oracle Certified Professional Java SE 17 Developer Practice Tests - Exam 1Z0-829 - Jeanne Boyarsky, Scott Selikoff (2022).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Java/Cert/OCP Oracle Certified Professional Java SE 17 Developer Practice Tests - Exam 1Z0-829 - Jeanne Boyarsky, Scott Selikoff (2022).pdf",
+      "filename": "OCP Oracle Certified Professional Java SE 17 Developer Practice Tests - Exam 1Z0-829 - Jeanne Boyarsky, Scott Selikoff (2022).pdf",
+      "format": "pdf",
+      "size_bytes": 12320013,
+      "pages": null,
+      "title": "OCP Oracle Certified Professional Java SE 17 Developer Practice Tests",
+      "authors": [
+        "Jeanne Boyarsky",
+        "Scott Selikoff"
+      ],
+      "edition": null,
+      "year": 2022
+    },
+    {
+      "id": "be21aebba196",
+      "archive_path": "_Archive/1_Programming/Java/Core-and-Idioms/Java - A Beginner's Guide - Herbert Schildt - 9th Edition (2022).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Java/Core-and-Idioms/Java - A Beginner's Guide - Herbert Schildt - 9th Edition (2022).pdf",
+      "filename": "Java - A Beginner's Guide - Herbert Schildt - 9th Edition (2022).pdf",
+      "format": "pdf",
+      "size_bytes": 10011773,
+      "pages": null,
+      "title": "Java",
+      "authors": [
+        "Herbert Schildt"
+      ],
+      "edition": "9th",
+      "year": 2022
+    },
+    {
+      "id": "ebfa7b691640",
+      "archive_path": "_Archive/1_Programming/Java/Core-and-Idioms/Java - The Complete Reference - Herbert Schildt, Danny Coward - 13th Edition (2024).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Java/Core-and-Idioms/Java - The Complete Reference - Herbert Schildt, Danny Coward - 13th Edition (2024).pdf",
+      "filename": "Java - The Complete Reference - Herbert Schildt, Danny Coward - 13th Edition (2024).pdf",
+      "format": "pdf",
+      "size_bytes": 211933659,
+      "pages": null,
+      "title": "Java",
+      "authors": [
+        "Herbert Schildt",
+        "Danny Coward"
+      ],
+      "edition": "13th",
+      "year": 2024
+    },
+    {
+      "id": "1a62018e88f7",
+      "archive_path": "_Archive/1_Programming/Java/Spring/Cloud-Native-and-Microservices/Spring Microservices in Action - John Carnell, Illary Huaylupo Sánchez - 2nd Edition (2021).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Java/Spring/Cloud-Native-and-Microservices/Spring Microservices in Action - John Carnell, Illary Huaylupo Sánchez - 2nd Edition (2021).pdf",
+      "filename": "Spring Microservices in Action - John Carnell, Illary Huaylupo Sánchez - 2nd Edition (2021).pdf",
+      "format": "pdf",
+      "size_bytes": 30483706,
+      "pages": null,
+      "title": "Spring Microservices in Action",
+      "authors": [
+        "John Carnell",
+        "Illary Huaylupo Sánchez"
+      ],
+      "edition": "2nd",
+      "year": 2021
+    },
+    {
+      "id": "a54d74823722",
+      "archive_path": "_Archive/1_Programming/Java/Spring/Core-and-Boot/Spring in Action - Craig Walls - 6th Edition (2022).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Java/Spring/Core-and-Boot/Spring in Action - Craig Walls - 6th Edition (2022).pdf",
+      "filename": "Spring in Action - Craig Walls - 6th Edition (2022).pdf",
+      "format": "pdf",
+      "size_bytes": 29407014,
+      "pages": null,
+      "title": "Spring in Action",
+      "authors": [
+        "Craig Walls"
+      ],
+      "edition": "6th",
+      "year": 2022
+    },
+    {
+      "id": "c51ed935cd7f",
+      "archive_path": "_Archive/1_Programming/Others/Arduino/Build a Home Automation System for $100 - Rui Santos.pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Others/Arduino/Build a Home Automation System for $100 - Rui Santos.pdf",
+      "filename": "Build a Home Automation System for $100 - Rui Santos.pdf",
+      "format": "pdf",
+      "size_bytes": 12191244,
+      "pages": null,
+      "title": "Build a Home Automation System for $100",
+      "authors": [
+        "Rui Santos"
+      ],
+      "edition": null,
+      "year": null
+    },
+    {
+      "id": "a692ba047f56",
+      "archive_path": "_Archive/1_Programming/Others/LaTeX/LaTeX Tutorials - A Primer - E. Krishnan (2003).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Others/LaTeX/LaTeX Tutorials - A Primer - E. Krishnan (2003).pdf",
+      "filename": "LaTeX Tutorials - A Primer - E. Krishnan (2003).pdf",
+      "format": "pdf",
+      "size_bytes": 1005971,
+      "pages": null,
+      "title": "LaTeX Tutorials",
+      "authors": [
+        "E. Krishnan"
+      ],
+      "edition": null,
+      "year": 2003
+    },
+    {
+      "id": "2059f802d495",
+      "archive_path": "_Archive/1_Programming/Python/Beginner's Python Cheat Sheet - Eric Matthes.pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Python/Beginner's Python Cheat Sheet - Eric Matthes.pdf",
+      "filename": "Beginner's Python Cheat Sheet - Eric Matthes.pdf",
+      "format": "pdf",
+      "size_bytes": 1785862,
+      "pages": null,
+      "title": "Beginner's Python Cheat Sheet",
+      "authors": [
+        "Eric Matthes"
+      ],
+      "edition": null,
+      "year": null
+    },
+    {
+      "id": "7b989cd50677",
+      "archive_path": "_Archive/1_Programming/Python/Python Cheatsheet - Pocket Reference - Real Python.pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Python/Python Cheatsheet - Pocket Reference - Real Python.pdf",
+      "filename": "Python Cheatsheet - Pocket Reference - Real Python.pdf",
+      "format": "pdf",
+      "size_bytes": 339997,
+      "pages": null,
+      "title": "Python Cheatsheet",
+      "authors": [
+        "Real Python"
+      ],
+      "edition": null,
+      "year": null
+    },
+    {
+      "id": "6bf6602c7ea5",
+      "archive_path": "_Archive/1_Programming/Python/Python Notes for Professionals - GoalKicker.com.pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "1_Programming/Python/Python Notes for Professionals - GoalKicker.com.pdf",
+      "filename": "Python Notes for Professionals - GoalKicker.com.pdf",
+      "format": "pdf",
+      "size_bytes": 6361425,
+      "pages": null,
+      "title": "Python Notes for Professionals",
+      "authors": [],
+      "edition": null,
+      "year": null
+    },
+    {
+      "id": "59145f7058e6",
+      "archive_path": "_Archive/2_CS-Fundamentals/DSA/Data Abstraction and Problem Solving with C++ - Frank M. Carrano, Timothy M. Henry - 7th Edition (2017).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "2_CS-Fundamentals/DSA/Data Abstraction and Problem Solving with C++ - Frank M. Carrano, Timothy M. Henry - 7th Edition (2017).pdf",
+      "filename": "Data Abstraction and Problem Solving with C++ - Frank M. Carrano, Timothy M. Henry - 7th Edition (2017).pdf",
+      "format": "pdf",
+      "size_bytes": 28355243,
+      "pages": null,
+      "title": "Data Abstraction and Problem Solving with C++",
+      "authors": [
+        "Frank M. Carrano",
+        "Timothy M. Henry"
+      ],
+      "edition": "7th",
+      "year": 2017
+    },
+    {
+      "id": "fe955dfcbfe9",
+      "archive_path": "_Archive/2_CS-Fundamentals/DSA/Data Structures and Algorithms in C++ - Adam Drozdek - 4th Edition (2013).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "2_CS-Fundamentals/DSA/Data Structures and Algorithms in C++ - Adam Drozdek - 4th Edition (2013).pdf",
+      "filename": "Data Structures and Algorithms in C++ - Adam Drozdek - 4th Edition (2013).pdf",
+      "format": "pdf",
+      "size_bytes": 12422584,
+      "pages": null,
+      "title": "Data Structures and Algorithms in C++",
+      "authors": [
+        "Adam Drozdek"
+      ],
+      "edition": "4th",
+      "year": 2013
+    },
+    {
+      "id": "546cd2a5aaed",
+      "archive_path": "_Archive/2_CS-Fundamentals/Intro-to-CS/Computer Science - An Overview - J. Glenn Brookshear, Dennis Brylow - 13th Edition (2019).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "2_CS-Fundamentals/Intro-to-CS/Computer Science - An Overview - J. Glenn Brookshear, Dennis Brylow - 13th Edition (2019).pdf",
+      "filename": "Computer Science - An Overview - J. Glenn Brookshear, Dennis Brylow - 13th Edition (2019).pdf",
+      "format": "pdf",
+      "size_bytes": 23651134,
+      "pages": null,
+      "title": "Computer Science",
+      "authors": [
+        "J. Glenn Brookshear",
+        "Dennis Brylow"
+      ],
+      "edition": "13th",
+      "year": 2019
+    },
+    {
+      "id": "6f49347c7a6b",
+      "archive_path": "_Archive/2_CS-Fundamentals/Operating-Systems/Operating System Concepts - Abraham Silberschatz, Peter B. Galvin, Greg Gagne - 10th Edition (2018).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "2_CS-Fundamentals/Operating-Systems/Operating System Concepts - Abraham Silberschatz, Peter B. Galvin, Greg Gagne - 10th Edition (2018).pdf",
+      "filename": "Operating System Concepts - Abraham Silberschatz, Peter B. Galvin, Greg Gagne - 10th Edition (2018).pdf",
+      "format": "pdf",
+      "size_bytes": 31133896,
+      "pages": null,
+      "title": "Operating System Concepts",
+      "authors": [
+        "Abraham Silberschatz",
+        "Peter B. Galvin",
+        "Greg Gagne"
+      ],
+      "edition": "10th",
+      "year": 2018
+    },
+    {
+      "id": "427e3f73aaa2",
+      "archive_path": "_Archive/3_Software-Engineering/Architecture/Fundamentals-and-Tradeoffs/Head First Software Architecture A Learners Guide to Architectural Thinking - Raju Gandhi, Mark Richards, Neal Ford - 1st Edition (2024).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "3_Software-Engineering/Architecture/Fundamentals-and-Tradeoffs/Head First Software Architecture A Learners Guide to Architectural Thinking - Raju Gandhi, Mark Richards, Neal Ford - 1st Edition (2024).pdf",
+      "filename": "Head First Software Architecture A Learners Guide to Architectural Thinking - Raju Gandhi, Mark Richards, Neal Ford - 1st Edition (2024).pdf",
+      "format": "pdf",
+      "size_bytes": 52929392,
+      "pages": null,
+      "title": "Head First Software Architecture A Learners Guide to Architectural Thinking",
+      "authors": [
+        "Raju Gandhi",
+        "Mark Richards",
+        "Neal Ford"
+      ],
+      "edition": "1st",
+      "year": 2024
+    },
+    {
+      "id": "ffb009d96a7e",
+      "archive_path": "_Archive/3_Software-Engineering/Design-Patterns/Dive Into Refactoring - Alexander Shvets (2019).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "3_Software-Engineering/Design-Patterns/Dive Into Refactoring - Alexander Shvets (2019).pdf",
+      "filename": "Dive Into Refactoring - Alexander Shvets (2019).pdf",
+      "format": "pdf",
+      "size_bytes": 12597378,
+      "pages": null,
+      "title": "Dive Into Refactoring",
+      "authors": [
+        "Alexander Shvets"
+      ],
+      "edition": null,
+      "year": 2019
+    },
+    {
+      "id": "d466f1cd559c",
+      "archive_path": "_Archive/3_Software-Engineering/DevOps/Containers-Kubernetes/Docker - Up & Running - Shipping Reliable Containers in Production - Sean P. Kane, Karl Matthias - 3rd Edition (2023).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "3_Software-Engineering/DevOps/Containers-Kubernetes/Docker - Up & Running - Shipping Reliable Containers in Production - Sean P. Kane, Karl Matthias - 3rd Edition (2023).pdf",
+      "filename": "Docker - Up & Running - Shipping Reliable Containers in Production - Sean P. Kane, Karl Matthias - 3rd Edition (2023).pdf",
+      "format": "pdf",
+      "size_bytes": 3854206,
+      "pages": null,
+      "title": "Docker",
+      "authors": [
+        "Sean P. Kane",
+        "Karl Matthias"
+      ],
+      "edition": "3rd",
+      "year": 2023
+    },
+    {
+      "id": "397fd9b83c0e",
+      "archive_path": "_Archive/3_Software-Engineering/DevOps/Containers-Kubernetes/Kubernetes - Up and Running - Dive into the Future of Infrastructure - Brendan Burns, Joe Beda, Kelsey Hightower, Lachlan Evenson - 3rd Edition (2022).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "3_Software-Engineering/DevOps/Containers-Kubernetes/Kubernetes - Up and Running - Dive into the Future of Infrastructure - Brendan Burns, Joe Beda, Kelsey Hightower, Lachlan Evenson - 3rd Edition (2022).pdf",
+      "filename": "Kubernetes - Up and Running - Dive into the Future of Infrastructure - Brendan Burns, Joe Beda, Kelsey Hightower, Lachlan Evenson - 3rd Edition (2022).pdf",
+      "format": "pdf",
+      "size_bytes": 2381605,
+      "pages": null,
+      "title": "Kubernetes",
+      "authors": [
+        "Brendan Burns",
+        "Joe Beda",
+        "Kelsey Hightower",
+        "Lachlan Evenson"
+      ],
+      "edition": "3rd",
+      "year": 2022
+    },
+    {
+      "id": "7848f8221560",
+      "archive_path": "_Archive/3_Software-Engineering/DevOps/The DevOps Adoption Playbook - A Guide to Adopting DevOps in a Multi-Speed IT Enterprise - Sanjeev Sharma (2017).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "3_Software-Engineering/DevOps/The DevOps Adoption Playbook - A Guide to Adopting DevOps in a Multi-Speed IT Enterprise - Sanjeev Sharma (2017).pdf",
+      "filename": "The DevOps Adoption Playbook - A Guide to Adopting DevOps in a Multi-Speed IT Enterprise - Sanjeev Sharma (2017).pdf",
+      "format": "pdf",
+      "size_bytes": 10347266,
+      "pages": null,
+      "title": "The DevOps Adoption Playbook",
+      "authors": [
+        "Sanjeev Sharma"
+      ],
+      "edition": null,
+      "year": 2017
+    },
+    {
+      "id": "cba8abaf29bc",
+      "archive_path": "_Archive/3_Software-Engineering/Software-Engineering/Software Engineering - Ian Sommerville - 10th Edition (2016).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "3_Software-Engineering/Software-Engineering/Software Engineering - Ian Sommerville - 10th Edition (2016).pdf",
+      "filename": "Software Engineering - Ian Sommerville - 10th Edition (2016).pdf",
+      "format": "pdf",
+      "size_bytes": 12000005,
+      "pages": null,
+      "title": "Software Engineering",
+      "authors": [
+        "Ian Sommerville"
+      ],
+      "edition": "10th",
+      "year": 2016
+    },
+    {
+      "id": "100590f5692c",
+      "archive_path": "_Archive/4_Data-AI/AI-Engineering/Patterns of Application Development Using AI - Obie Fernandez (2024).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "4_Data-AI/AI-Engineering/Patterns of Application Development Using AI - Obie Fernandez (2024).pdf",
+      "filename": "Patterns of Application Development Using AI - Obie Fernandez (2024).pdf",
+      "format": "pdf",
+      "size_bytes": 14875337,
+      "pages": null,
+      "title": "Patterns of Application Development Using AI",
+      "authors": [
+        "Obie Fernandez"
+      ],
+      "edition": null,
+      "year": 2024
+    },
+    {
+      "id": "32e2044f566e",
+      "archive_path": "_Archive/4_Data-AI/AI-Engineering/Prompting Best Practices.pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "4_Data-AI/AI-Engineering/Prompting Best Practices.pdf",
+      "filename": "Prompting Best Practices.pdf",
+      "format": "pdf",
+      "size_bytes": 1996715,
+      "pages": null,
+      "title": "Prompting Best Practices",
+      "authors": [],
+      "edition": null,
+      "year": null
+    },
+    {
+      "id": "1388a70b1b5c",
+      "archive_path": "_Archive/4_Data-AI/Machine-Learning/Machine Learning cơ bản - Vũ Hữu Tiệp (2018).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "4_Data-AI/Machine-Learning/Machine Learning cơ bản - Vũ Hữu Tiệp (2018).pdf",
+      "filename": "Machine Learning cơ bản - Vũ Hữu Tiệp (2018).pdf",
+      "format": "pdf",
+      "size_bytes": 24468471,
+      "pages": null,
+      "title": "Machine Learning cơ bản",
+      "authors": [
+        "Vũ Hữu Tiệp"
+      ],
+      "edition": null,
+      "year": 2018
+    },
+    {
+      "id": "a634e55b0eaf",
+      "archive_path": "_Archive/6_English-IELTS/Cambridge-Official/The Official Cambridge Guide to IELTS for Academic and General Training - Pauline Cullen, Amanda French, Vanessa Jakeman (2014).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "6_English-IELTS/Cambridge-Official/The Official Cambridge Guide to IELTS for Academic and General Training - Pauline Cullen, Amanda French, Vanessa Jakeman (2014).pdf",
+      "filename": "The Official Cambridge Guide to IELTS for Academic and General Training - Pauline Cullen, Amanda French, Vanessa Jakeman (2014).pdf",
+      "format": "pdf",
+      "size_bytes": 49025767,
+      "pages": null,
+      "title": "The Official Cambridge Guide to IELTS for Academic and General Training",
+      "authors": [
+        "Pauline Cullen",
+        "Amanda French",
+        "Vanessa Jakeman"
+      ],
+      "edition": null,
+      "year": 2014
+    },
+    {
+      "id": "55a42052bde2",
+      "archive_path": "_Archive/6_English-IELTS/Pronunciation/English Pronunciation in Use - Advanced - Martin Hewings (2007).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "6_English-IELTS/Pronunciation/English Pronunciation in Use - Advanced - Martin Hewings (2007).pdf",
+      "filename": "English Pronunciation in Use - Advanced - Martin Hewings (2007).pdf",
+      "format": "pdf",
+      "size_bytes": 9289260,
+      "pages": null,
+      "title": "English Pronunciation in Use",
+      "authors": [
+        "Martin Hewings"
+      ],
+      "edition": null,
+      "year": 2007
+    },
+    {
+      "id": "949c58e41651",
+      "archive_path": "_Archive/6_English-IELTS/Skills/IELTS Advantage - Writing Skills - Richard Brown, Lewis Richards (2011).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "6_English-IELTS/Skills/IELTS Advantage - Writing Skills - Richard Brown, Lewis Richards (2011).pdf",
+      "filename": "IELTS Advantage - Writing Skills - Richard Brown, Lewis Richards (2011).pdf",
+      "format": "pdf",
+      "size_bytes": 9183997,
+      "pages": null,
+      "title": "IELTS Advantage",
+      "authors": [
+        "Richard Brown",
+        "Lewis Richards"
+      ],
+      "edition": null,
+      "year": 2011
+    },
+    {
+      "id": "8b6a6f6c8967",
+      "archive_path": "_Archive/6_English-IELTS/Vocabulary/Cambridge Vocabulary for IELTS Advanced with Answers - Pauline Cullen (2012).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "6_English-IELTS/Vocabulary/Cambridge Vocabulary for IELTS Advanced with Answers - Pauline Cullen (2012).pdf",
+      "filename": "Cambridge Vocabulary for IELTS Advanced with Answers - Pauline Cullen (2012).pdf",
+      "format": "pdf",
+      "size_bytes": 22400660,
+      "pages": null,
+      "title": "Cambridge Vocabulary for IELTS Advanced with Answers",
+      "authors": [
+        "Pauline Cullen"
+      ],
+      "edition": null,
+      "year": 2012
+    },
+    {
+      "id": "a1c016585bbc",
+      "archive_path": "_Archive/6_English-IELTS/Vocabulary/English Vocabulary in Use - Elementary - Michael McCarthy, Felicity O'Dell - 3rd Edition (2017).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "6_English-IELTS/Vocabulary/English Vocabulary in Use - Elementary - Michael McCarthy, Felicity O'Dell - 3rd Edition (2017).pdf",
+      "filename": "English Vocabulary in Use - Elementary - Michael McCarthy, Felicity O'Dell - 3rd Edition (2017).pdf",
+      "format": "pdf",
+      "size_bytes": 21653900,
+      "pages": null,
+      "title": "English Vocabulary in Use",
+      "authors": [
+        "Michael McCarthy",
+        "Felicity O'Dell"
+      ],
+      "edition": "3rd",
+      "year": 2017
+    },
+    {
+      "id": "602a6e4898b3",
+      "archive_path": "_Archive/6_English-IELTS/Vocabulary/English Vocabulary in Use - Pre-Intermediate and Intermediate - Stuart Redman - 4th Edition (2017).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "6_English-IELTS/Vocabulary/English Vocabulary in Use - Pre-Intermediate and Intermediate - Stuart Redman - 4th Edition (2017).pdf",
+      "filename": "English Vocabulary in Use - Pre-Intermediate and Intermediate - Stuart Redman - 4th Edition (2017).pdf",
+      "format": "pdf",
+      "size_bytes": 27376861,
+      "pages": null,
+      "title": "English Vocabulary in Use",
+      "authors": [
+        "Stuart Redman"
+      ],
+      "edition": "4th",
+      "year": 2017
+    },
+    {
+      "id": "7a80cb418e47",
+      "archive_path": "_Archive/7_Career-Selfdev/Career/The Complete Software Developer's Career Guide - John Sonmez (2017).pdf",
+      "archive_group": "archive-2026-12-17",
+      "original_rel_path": "7_Career-Selfdev/Career/The Complete Software Developer's Career Guide - John Sonmez (2017).pdf",
+      "filename": "The Complete Software Developer's Career Guide - John Sonmez (2017).pdf",
+      "format": "pdf",
+      "size_bytes": 4724368,
+      "pages": null,
+      "title": "The Complete Software Developer's Career Guide",
+      "authors": [
+        "John Sonmez"
+      ],
+      "edition": null,
+      "year": 2017
+    },
+    {
+      "id": "ee5e2bc3ea51",
+      "archive_path": "_Archive/off-stack/1_Programming/C-C++/A Tour of C++ - Bjarne Stroustrup - 3rd Edition (2023).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "1_Programming/C-C++/A Tour of C++ - Bjarne Stroustrup - 3rd Edition (2023).pdf",
+      "filename": "A Tour of C++ - Bjarne Stroustrup - 3rd Edition (2023).pdf",
+      "format": "pdf",
+      "size_bytes": 44658408,
+      "pages": null,
+      "title": "A Tour of C++",
+      "authors": [
+        "Bjarne Stroustrup"
+      ],
+      "edition": "3rd",
+      "year": 2023
+    },
+    {
+      "id": "23e2b47a6e82",
+      "archive_path": "_Archive/off-stack/1_Programming/C-C++/CMake/Professional CMake - A Practical Guide - Craig Scott - 21st Edition (2025).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "1_Programming/C-C++/CMake/Professional CMake - A Practical Guide - Craig Scott - 21st Edition (2025).pdf",
+      "filename": "Professional CMake - A Practical Guide - Craig Scott - 21st Edition (2025).pdf",
+      "format": "pdf",
+      "size_bytes": 6388048,
+      "pages": null,
+      "title": "Professional CMake",
+      "authors": [
+        "Craig Scott"
+      ],
+      "edition": "21st",
+      "year": 2025
+    },
+    {
+      "id": "dd8b48654705",
+      "archive_path": "_Archive/off-stack/1_Programming/C-C++/Effective C - An Introduction to Professional C Programming - Robert C. Seacord - 2nd Edition (2025).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "1_Programming/C-C++/Effective C - An Introduction to Professional C Programming - Robert C. Seacord - 2nd Edition (2025).pdf",
+      "filename": "Effective C - An Introduction to Professional C Programming - Robert C. Seacord - 2nd Edition (2025).pdf",
+      "format": "pdf",
+      "size_bytes": 6970501,
+      "pages": null,
+      "title": "Effective C",
+      "authors": [
+        "Robert C. Seacord"
+      ],
+      "edition": "2nd",
+      "year": 2025
+    },
+    {
+      "id": "40a470b3065c",
+      "archive_path": "_Archive/off-stack/1_Programming/C-C++/Modern C - Covers the C23 Standard - Jens Gustedt - 3rd Edition (2025).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "1_Programming/C-C++/Modern C - Covers the C23 Standard - Jens Gustedt - 3rd Edition (2025).pdf",
+      "filename": "Modern C - Covers the C23 Standard - Jens Gustedt - 3rd Edition (2025).pdf",
+      "format": "pdf",
+      "size_bytes": 2583006,
+      "pages": null,
+      "title": "Modern C",
+      "authors": [
+        "Jens Gustedt"
+      ],
+      "edition": "3rd",
+      "year": 2025
+    },
+    {
+      "id": "4e76f6ee2647",
+      "archive_path": "_Archive/off-stack/1_Programming/C-C++/Professional C++ - Marc Gregoire - 6th Edition (2024).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "1_Programming/C-C++/Professional C++ - Marc Gregoire - 6th Edition (2024).pdf",
+      "filename": "Professional C++ - Marc Gregoire - 6th Edition (2024).pdf",
+      "format": "pdf",
+      "size_bytes": 15623303,
+      "pages": null,
+      "title": "Professional C++",
+      "authors": [
+        "Marc Gregoire"
+      ],
+      "edition": "6th",
+      "year": 2024
+    },
+    {
+      "id": "e655f310675c",
+      "archive_path": "_Archive/off-stack/1_Programming/C-C++/Programming - Principles and Practice Using C++ - Bjarne Stroustrup - 3rd Edition (2024).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "1_Programming/C-C++/Programming - Principles and Practice Using C++ - Bjarne Stroustrup - 3rd Edition (2024).pdf",
+      "filename": "Programming - Principles and Practice Using C++ - Bjarne Stroustrup - 3rd Edition (2024).pdf",
+      "format": "pdf",
+      "size_bytes": 3912419,
+      "pages": null,
+      "title": "Programming",
+      "authors": [
+        "Bjarne Stroustrup"
+      ],
+      "edition": "3rd",
+      "year": 2024
+    },
+    {
+      "id": "fc7ae20ff581",
+      "archive_path": "_Archive/off-stack/1_Programming/C-C++/The C Programming Language - Brian W. Kernighan, Dennis M. Ritchie - 2nd Edition (1988).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "1_Programming/C-C++/The C Programming Language - Brian W. Kernighan, Dennis M. Ritchie - 2nd Edition (1988).pdf",
+      "filename": "The C Programming Language - Brian W. Kernighan, Dennis M. Ritchie - 2nd Edition (1988).pdf",
+      "format": "pdf",
+      "size_bytes": 2894894,
+      "pages": null,
+      "title": "The C Programming Language",
+      "authors": [
+        "Brian W. Kernighan",
+        "Dennis M. Ritchie"
+      ],
+      "edition": "2nd",
+      "year": 1988
+    },
+    {
+      "id": "9036550f05e6",
+      "archive_path": "_Archive/off-stack/1_Programming/Dotnet/ASP.NET Core in Action - Andrew Lock - 3rd Edition (2023).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "1_Programming/Dotnet/ASP.NET Core in Action - Andrew Lock - 3rd Edition (2023).pdf",
+      "filename": "ASP.NET Core in Action - Andrew Lock - 3rd Edition (2023).pdf",
+      "format": "pdf",
+      "size_bytes": 36541885,
+      "pages": null,
+      "title": "ASP.NET Core in Action",
+      "authors": [
+        "Andrew Lock"
+      ],
+      "edition": "3rd",
+      "year": 2023
+    },
+    {
+      "id": "b9f829546cc3",
+      "archive_path": "_Archive/off-stack/1_Programming/Dotnet/Pro .NET Memory Management - For Better Code, Performance, and Scalability - Konrad Kokosa, Christophe Nasarre, Kevin Gosse - 2nd Edition (2024).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "1_Programming/Dotnet/Pro .NET Memory Management - For Better Code, Performance, and Scalability - Konrad Kokosa, Christophe Nasarre, Kevin Gosse - 2nd Edition (2024).pdf",
+      "filename": "Pro .NET Memory Management - For Better Code, Performance, and Scalability - Konrad Kokosa, Christophe Nasarre, Kevin Gosse - 2nd Edition (2024).pdf",
+      "format": "pdf",
+      "size_bytes": 54571592,
+      "pages": null,
+      "title": "Pro .NET Memory Management",
+      "authors": [
+        "Konrad Kokosa",
+        "Christophe Nasarre",
+        "Kevin Gosse"
+      ],
+      "edition": "2nd",
+      "year": 2024
+    },
+    {
+      "id": "536d4902f758",
+      "archive_path": "_Archive/off-stack/1_Programming/Others/Julia/The Julia Language V1.10.4 - The Julia Project (2024).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "1_Programming/Others/Julia/The Julia Language V1.10.4 - The Julia Project (2024).pdf",
+      "filename": "The Julia Language V1.10.4 - The Julia Project (2024).pdf",
+      "format": "pdf",
+      "size_bytes": 6640712,
+      "pages": null,
+      "title": "The Julia Language V1.10.4",
+      "authors": [
+        "The Julia Project"
+      ],
+      "edition": null,
+      "year": 2024
+    },
+    {
+      "id": "a47484642458",
+      "archive_path": "_Archive/off-stack/1_Programming/Others/LaTeX/LaTeX for Authors - LaTeX Project Team (2024).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "1_Programming/Others/LaTeX/LaTeX for Authors - LaTeX Project Team (2024).pdf",
+      "filename": "LaTeX for Authors - LaTeX Project Team (2024).pdf",
+      "format": "pdf",
+      "size_bytes": 488019,
+      "pages": null,
+      "title": "LaTeX for Authors",
+      "authors": [
+        "LaTeX Project Team"
+      ],
+      "edition": null,
+      "year": 2024
+    },
+    {
+      "id": "92d8ecef4195",
+      "archive_path": "_Archive/off-stack/1_Programming/Python/Bí Kíp Luyện Lập Trình Nhập Môn với Python - Phần I-II - Vũ Quốc Hoàng (2020).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "1_Programming/Python/Bí Kíp Luyện Lập Trình Nhập Môn với Python - Phần I-II - Vũ Quốc Hoàng (2020).pdf",
+      "filename": "Bí Kíp Luyện Lập Trình Nhập Môn với Python - Phần I-II - Vũ Quốc Hoàng (2020).pdf",
+      "format": "pdf",
+      "size_bytes": 3449465,
+      "pages": null,
+      "title": "Bí Kíp Luyện Lập Trình Nhập Môn với Python",
+      "authors": [
+        "Vũ Quốc Hoàng"
+      ],
+      "edition": null,
+      "year": 2020
+    },
+    {
+      "id": "3e02c7e6d84a",
+      "archive_path": "_Archive/off-stack/1_Programming/Python/Fluent Python - Clear, Concise, and Effective Programming - Luciano Ramalho - 2nd Edition (2022).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "1_Programming/Python/Fluent Python - Clear, Concise, and Effective Programming - Luciano Ramalho - 2nd Edition (2022).pdf",
+      "filename": "Fluent Python - Clear, Concise, and Effective Programming - Luciano Ramalho - 2nd Edition (2022).pdf",
+      "format": "pdf",
+      "size_bytes": 16456139,
+      "pages": null,
+      "title": "Fluent Python",
+      "authors": [
+        "Luciano Ramalho"
+      ],
+      "edition": "2nd",
+      "year": 2022
+    },
+    {
+      "id": "23c3682dc11d",
+      "archive_path": "_Archive/off-stack/1_Programming/Python/Think Python - Allen B. Downey - 3rd Edition (2024).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "1_Programming/Python/Think Python - Allen B. Downey - 3rd Edition (2024).pdf",
+      "filename": "Think Python - Allen B. Downey - 3rd Edition (2024).pdf",
+      "format": "pdf",
+      "size_bytes": 3899797,
+      "pages": null,
+      "title": "Think Python",
+      "authors": [
+        "Allen B. Downey"
+      ],
+      "edition": "3rd",
+      "year": 2024
+    },
+    {
+      "id": "b04cf9d5697e",
+      "archive_path": "_Archive/off-stack/1_Programming/Rust/Rust for Rustaceans - Idiomatic Programming for Experienced Developers - Jon Gjengset (2022).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "1_Programming/Rust/Rust for Rustaceans - Idiomatic Programming for Experienced Developers - Jon Gjengset (2022).pdf",
+      "filename": "Rust for Rustaceans - Idiomatic Programming for Experienced Developers - Jon Gjengset (2022).pdf",
+      "format": "pdf",
+      "size_bytes": 5034059,
+      "pages": null,
+      "title": "Rust for Rustaceans",
+      "authors": [
+        "Jon Gjengset"
+      ],
+      "edition": null,
+      "year": 2022
+    },
+    {
+      "id": "e0eded8f2f87",
+      "archive_path": "_Archive/off-stack/1_Programming/Rust/The Rust Programming Language - Steve Klabnik, Carol Nichols, Chris Krycho - 3rd Edition (2026).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "1_Programming/Rust/The Rust Programming Language - Steve Klabnik, Carol Nichols, Chris Krycho - 3rd Edition (2026).pdf",
+      "filename": "The Rust Programming Language - Steve Klabnik, Carol Nichols, Chris Krycho - 3rd Edition (2026).pdf",
+      "format": "pdf",
+      "size_bytes": 24202288,
+      "pages": null,
+      "title": "The Rust Programming Language",
+      "authors": [
+        "Steve Klabnik",
+        "Carol Nichols",
+        "Chris Krycho"
+      ],
+      "edition": "3rd",
+      "year": 2026
+    },
+    {
+      "id": "0f496af8981d",
+      "archive_path": "_Archive/off-stack/2_CS-Fundamentals/DSA/Vietnamese/Giáo trình Cấu trúc dữ liệu và Giải thuật - Trần Hạnh Nhi, Dương Anh Đức.pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "2_CS-Fundamentals/DSA/Vietnamese/Giáo trình Cấu trúc dữ liệu và Giải thuật - Trần Hạnh Nhi, Dương Anh Đức.pdf",
+      "filename": "Giáo trình Cấu trúc dữ liệu và Giải thuật - Trần Hạnh Nhi, Dương Anh Đức.pdf",
+      "format": "pdf",
+      "size_bytes": 19946620,
+      "pages": null,
+      "title": "Giáo trình Cấu trúc dữ liệu và Giải thuật",
+      "authors": [
+        "Trần Hạnh Nhi",
+        "Dương Anh Đức"
+      ],
+      "edition": null,
+      "year": null
+    },
+    {
+      "id": "38c6b5d4f5a7",
+      "archive_path": "_Archive/off-stack/2_CS-Fundamentals/DSA/Vietnamese/Giải thuật và Lập trình - Lê Minh Hoàng.pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "2_CS-Fundamentals/DSA/Vietnamese/Giải thuật và Lập trình - Lê Minh Hoàng.pdf",
+      "filename": "Giải thuật và Lập trình - Lê Minh Hoàng.pdf",
+      "format": "pdf",
+      "size_bytes": 12981042,
+      "pages": null,
+      "title": "Giải thuật và Lập trình",
+      "authors": [
+        "Lê Minh Hoàng"
+      ],
+      "edition": null,
+      "year": null
+    },
+    {
+      "id": "b609c8b53f1c",
+      "archive_path": "_Archive/off-stack/2_CS-Fundamentals/DSA/Vietnamese/KC-BOOK/Các bài toán duyệt.pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "2_CS-Fundamentals/DSA/Vietnamese/KC-BOOK/Các bài toán duyệt.pdf",
+      "filename": "Các bài toán duyệt.pdf",
+      "format": "pdf",
+      "size_bytes": 1302904,
+      "pages": null,
+      "title": "Các bài toán duyệt",
+      "authors": [],
+      "edition": null,
+      "year": null
+    },
+    {
+      "id": "8b7b5417b936",
+      "archive_path": "_Archive/off-stack/2_CS-Fundamentals/DSA/Vietnamese/KC-BOOK/Quy hoạch động.pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "2_CS-Fundamentals/DSA/Vietnamese/KC-BOOK/Quy hoạch động.pdf",
+      "filename": "Quy hoạch động.pdf",
+      "format": "pdf",
+      "size_bytes": 1274573,
+      "pages": null,
+      "title": "Quy hoạch động",
+      "authors": [],
+      "edition": null,
+      "year": null
+    },
+    {
+      "id": "032b468ed8df",
+      "archive_path": "_Archive/off-stack/2_CS-Fundamentals/DSA/Vietnamese/Một số vấn đề đáng chú ý trong môn Tin học - Phan Công Minh, Hồ Sỹ Việt Anh, Ngô Văn Hoàng, Bùi Minh Trí, Nguyễn Cảnh Toàn (2009).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "2_CS-Fundamentals/DSA/Vietnamese/Một số vấn đề đáng chú ý trong môn Tin học - Phan Công Minh, Hồ Sỹ Việt Anh, Ngô Văn Hoàng, Bùi Minh Trí, Nguyễn Cảnh Toàn (2009).pdf",
+      "filename": "Một số vấn đề đáng chú ý trong môn Tin học - Phan Công Minh, Hồ Sỹ Việt Anh, Ngô Văn Hoàng, Bùi Minh Trí, Nguyễn Cảnh Toàn (2009).pdf",
+      "format": "pdf",
+      "size_bytes": 3275230,
+      "pages": null,
+      "title": "Một số vấn đề đáng chú ý trong môn Tin học",
+      "authors": [
+        "Phan Công Minh",
+        "Hồ Sỹ Việt Anh",
+        "Ngô Văn Hoàng",
+        "Bùi Minh Trí",
+        "Nguyễn Cảnh Toàn"
+      ],
+      "edition": null,
+      "year": 2009
+    },
+    {
+      "id": "c9e0b47c8426",
+      "archive_path": "_Archive/off-stack/2_CS-Fundamentals/DSA/Vietnamese/Tài liệu giáo khoa chuyên tin/Tài liệu giáo khoa chuyên Tin - Quyển 1 - Hồ Sĩ Đàm, Đỗ Đức Đông, Lê Minh Hoàng, Nguyễn Thanh Hùng (2009).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "2_CS-Fundamentals/DSA/Vietnamese/Tài liệu giáo khoa chuyên tin/Tài liệu giáo khoa chuyên Tin - Quyển 1 - Hồ Sĩ Đàm, Đỗ Đức Đông, Lê Minh Hoàng, Nguyễn Thanh Hùng (2009).pdf",
+      "filename": "Tài liệu giáo khoa chuyên Tin - Quyển 1 - Hồ Sĩ Đàm, Đỗ Đức Đông, Lê Minh Hoàng, Nguyễn Thanh Hùng (2009).pdf",
+      "format": "pdf",
+      "size_bytes": 2244442,
+      "pages": null,
+      "title": "Tài liệu giáo khoa chuyên Tin",
+      "authors": [
+        "Hồ Sĩ Đàm",
+        "Đỗ Đức Đông",
+        "Lê Minh Hoàng",
+        "Nguyễn Thanh Hùng"
+      ],
+      "edition": null,
+      "year": 2009
+    },
+    {
+      "id": "3ff116798573",
+      "archive_path": "_Archive/off-stack/2_CS-Fundamentals/DSA/Vietnamese/Tài liệu giáo khoa chuyên tin/Tài liệu giáo khoa chuyên Tin - Quyển 2 - Hồ Sĩ Đàm, Đỗ Đức Đông, Lê Minh Hoàng, Nguyễn Thanh Hùng (2009).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "2_CS-Fundamentals/DSA/Vietnamese/Tài liệu giáo khoa chuyên tin/Tài liệu giáo khoa chuyên Tin - Quyển 2 - Hồ Sĩ Đàm, Đỗ Đức Đông, Lê Minh Hoàng, Nguyễn Thanh Hùng (2009).pdf",
+      "filename": "Tài liệu giáo khoa chuyên Tin - Quyển 2 - Hồ Sĩ Đàm, Đỗ Đức Đông, Lê Minh Hoàng, Nguyễn Thanh Hùng (2009).pdf",
+      "format": "pdf",
+      "size_bytes": 1900966,
+      "pages": null,
+      "title": "Tài liệu giáo khoa chuyên Tin",
+      "authors": [
+        "Hồ Sĩ Đàm",
+        "Đỗ Đức Đông",
+        "Lê Minh Hoàng",
+        "Nguyễn Thanh Hùng"
+      ],
+      "edition": null,
+      "year": 2009
+    },
+    {
+      "id": "c7c0582d354f",
+      "archive_path": "_Archive/off-stack/2_CS-Fundamentals/DSA/Vietnamese/Tài liệu giáo khoa chuyên tin/Tài liệu giáo khoa chuyên Tin - Quyển 3 - Hồ Sĩ Đàm, Đỗ Đức Đông, Lê Minh Hoàng, Trần Đỗ Hùng, Nguyễn Thanh Hùng (2009).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "2_CS-Fundamentals/DSA/Vietnamese/Tài liệu giáo khoa chuyên tin/Tài liệu giáo khoa chuyên Tin - Quyển 3 - Hồ Sĩ Đàm, Đỗ Đức Đông, Lê Minh Hoàng, Trần Đỗ Hùng, Nguyễn Thanh Hùng (2009).pdf",
+      "filename": "Tài liệu giáo khoa chuyên Tin - Quyển 3 - Hồ Sĩ Đàm, Đỗ Đức Đông, Lê Minh Hoàng, Trần Đỗ Hùng, Nguyễn Thanh Hùng (2009).pdf",
+      "format": "pdf",
+      "size_bytes": 30775909,
+      "pages": null,
+      "title": "Tài liệu giáo khoa chuyên Tin",
+      "authors": [
+        "Hồ Sĩ Đàm",
+        "Đỗ Đức Đông",
+        "Lê Minh Hoàng",
+        "Trần Đỗ Hùng",
+        "Nguyễn Thanh Hùng"
+      ],
+      "edition": null,
+      "year": 2009
+    },
+    {
+      "id": "dad26cf3136a",
+      "archive_path": "_Archive/off-stack/3_Software-Engineering/Project-Management/Change Management Framework.pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "3_Software-Engineering/Project-Management/Change Management Framework.pdf",
+      "filename": "Change Management Framework.pdf",
+      "format": "pdf",
+      "size_bytes": 378640,
+      "pages": null,
+      "title": "Change Management Framework",
+      "authors": [],
+      "edition": null,
+      "year": null
+    },
+    {
+      "id": "f85577d1793a",
+      "archive_path": "_Archive/off-stack/3_Software-Engineering/Project-Management/Course 1 Glossary - PM Terms and Definitions.pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "3_Software-Engineering/Project-Management/Course 1 Glossary - PM Terms and Definitions.pdf",
+      "filename": "Course 1 Glossary - PM Terms and Definitions.pdf",
+      "format": "pdf",
+      "size_bytes": 159917,
+      "pages": null,
+      "title": "Course 1 Glossary",
+      "authors": [],
+      "edition": null,
+      "year": null
+    },
+    {
+      "id": "f53a8af888e4",
+      "archive_path": "_Archive/off-stack/3_Software-Engineering/Project-Management/How Project Managers Impact Organizations.pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "3_Software-Engineering/Project-Management/How Project Managers Impact Organizations.pdf",
+      "filename": "How Project Managers Impact Organizations.pdf",
+      "format": "pdf",
+      "size_bytes": 187563,
+      "pages": null,
+      "title": "How Project Managers Impact Organizations",
+      "authors": [],
+      "edition": null,
+      "year": null
+    },
+    {
+      "id": "81c3638b0ce9",
+      "archive_path": "_Archive/off-stack/3_Software-Engineering/Project-Management/Working with Cross-Functional Teams.pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "3_Software-Engineering/Project-Management/Working with Cross-Functional Teams.pdf",
+      "filename": "Working with Cross-Functional Teams.pdf",
+      "format": "pdf",
+      "size_bytes": 154864,
+      "pages": null,
+      "title": "Working with Cross-Functional Teams",
+      "authors": [],
+      "edition": null,
+      "year": null
+    },
+    {
+      "id": "00b7b80c7d44",
+      "archive_path": "_Archive/off-stack/3_Software-Engineering/Software-Engineering/UML/OMG Unified Modeling Language (OMG UML), Version 2.5.1 - Object Management Group (2017).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "3_Software-Engineering/Software-Engineering/UML/OMG Unified Modeling Language (OMG UML), Version 2.5.1 - Object Management Group (2017).pdf",
+      "filename": "OMG Unified Modeling Language (OMG UML), Version 2.5.1 - Object Management Group (2017).pdf",
+      "format": "pdf",
+      "size_bytes": 18069510,
+      "pages": null,
+      "title": "OMG Unified Modeling Language (OMG UML), Version 2.5.1",
+      "authors": [
+        "Object Management Group"
+      ],
+      "edition": null,
+      "year": 2017
+    },
+    {
+      "id": "f58da1f7d3f7",
+      "archive_path": "_Archive/off-stack/4_Data-AI/AI-Engineering/AI Engineering - Building Applications with Foundation Models - Chip Huyen (2025).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "4_Data-AI/AI-Engineering/AI Engineering - Building Applications with Foundation Models - Chip Huyen (2025).pdf",
+      "filename": "AI Engineering - Building Applications with Foundation Models - Chip Huyen (2025).pdf",
+      "format": "pdf",
+      "size_bytes": 9236968,
+      "pages": null,
+      "title": "AI Engineering",
+      "authors": [
+        "Chip Huyen"
+      ],
+      "edition": null,
+      "year": 2025
+    },
+    {
+      "id": "185e55c344d2",
+      "archive_path": "_Archive/off-stack/4_Data-AI/AI-Engineering/Build a Large Language Model (From Scratch) - Sebastian Raschka (2025).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "4_Data-AI/AI-Engineering/Build a Large Language Model (From Scratch) - Sebastian Raschka (2025).pdf",
+      "filename": "Build a Large Language Model (From Scratch) - Sebastian Raschka (2025).pdf",
+      "format": "pdf",
+      "size_bytes": 18127777,
+      "pages": null,
+      "title": "Build a Large Language Model (From Scratch)",
+      "authors": [
+        "Sebastian Raschka"
+      ],
+      "edition": null,
+      "year": 2025
+    },
+    {
+      "id": "2a8b7b935142",
+      "archive_path": "_Archive/off-stack/4_Data-AI/AI-Engineering/Designing Machine Learning Systems - An Iterative Process for Production-Ready Applications - Chip Huyen (2022).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "4_Data-AI/AI-Engineering/Designing Machine Learning Systems - An Iterative Process for Production-Ready Applications - Chip Huyen (2022).pdf",
+      "filename": "Designing Machine Learning Systems - An Iterative Process for Production-Ready Applications - Chip Huyen (2022).pdf",
+      "format": "pdf",
+      "size_bytes": 3654335,
+      "pages": null,
+      "title": "Designing Machine Learning Systems",
+      "authors": [
+        "Chip Huyen"
+      ],
+      "edition": null,
+      "year": 2022
+    },
+    {
+      "id": "55fc5af8ad96",
+      "archive_path": "_Archive/off-stack/4_Data-AI/AI-Engineering/Hands-On Large Language Models - Language Understanding and Generation - Jay Alammar, Maarten Grootendorst (2024).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "4_Data-AI/AI-Engineering/Hands-On Large Language Models - Language Understanding and Generation - Jay Alammar, Maarten Grootendorst (2024).pdf",
+      "filename": "Hands-On Large Language Models - Language Understanding and Generation - Jay Alammar, Maarten Grootendorst (2024).pdf",
+      "format": "pdf",
+      "size_bytes": 19333564,
+      "pages": null,
+      "title": "Hands-On Large Language Models",
+      "authors": [
+        "Jay Alammar",
+        "Maarten Grootendorst"
+      ],
+      "edition": null,
+      "year": 2024
+    },
+    {
+      "id": "be8a9e05bd34",
+      "archive_path": "_Archive/off-stack/4_Data-AI/Data-Science/Python for Data Analysis - Wes McKinney - 3rd Edition (2022).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "4_Data-AI/Data-Science/Python for Data Analysis - Wes McKinney - 3rd Edition (2022).pdf",
+      "filename": "Python for Data Analysis - Wes McKinney - 3rd Edition (2022).pdf",
+      "format": "pdf",
+      "size_bytes": 9384476,
+      "pages": null,
+      "title": "Python for Data Analysis",
+      "authors": [
+        "Wes McKinney"
+      ],
+      "edition": "3rd",
+      "year": 2022
+    },
+    {
+      "id": "b8d75d27ed0b",
+      "archive_path": "_Archive/off-stack/4_Data-AI/Machine-Learning/Artificial Intelligence - A Modern Approach - Stuart Russell, Peter Norvig - 4th Edition (2021).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "4_Data-AI/Machine-Learning/Artificial Intelligence - A Modern Approach - Stuart Russell, Peter Norvig - 4th Edition (2021).pdf",
+      "filename": "Artificial Intelligence - A Modern Approach - Stuart Russell, Peter Norvig - 4th Edition (2021).pdf",
+      "format": "pdf",
+      "size_bytes": 12820511,
+      "pages": null,
+      "title": "Artificial Intelligence",
+      "authors": [
+        "Stuart Russell",
+        "Peter Norvig"
+      ],
+      "edition": "4th",
+      "year": 2021
+    },
+    {
+      "id": "47bf1f122b45",
+      "archive_path": "_Archive/off-stack/4_Data-AI/Machine-Learning/Data Mining - Concepts and Techniques - Jiawei Han, Jian Pei, Hanghang Tong - 4th Edition (2023).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "4_Data-AI/Machine-Learning/Data Mining - Concepts and Techniques - Jiawei Han, Jian Pei, Hanghang Tong - 4th Edition (2023).pdf",
+      "filename": "Data Mining - Concepts and Techniques - Jiawei Han, Jian Pei, Hanghang Tong - 4th Edition (2023).pdf",
+      "format": "pdf",
+      "size_bytes": 20341871,
+      "pages": null,
+      "title": "Data Mining",
+      "authors": [
+        "Jiawei Han",
+        "Jian Pei",
+        "Hanghang Tong"
+      ],
+      "edition": "4th",
+      "year": 2023
+    },
+    {
+      "id": "1ab4112d2890",
+      "archive_path": "_Archive/off-stack/4_Data-AI/Machine-Learning/Hands-On Machine Learning with Scikit-Learn and PyTorch - Concepts, Tools, and Techniques to Build Intelligent Systems - Aurélien Géron (2025).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "4_Data-AI/Machine-Learning/Hands-On Machine Learning with Scikit-Learn and PyTorch - Concepts, Tools, and Techniques to Build Intelligent Systems - Aurélien Géron (2025).pdf",
+      "filename": "Hands-On Machine Learning with Scikit-Learn and PyTorch - Concepts, Tools, and Techniques to Build Intelligent Systems - Aurélien Géron (2025).pdf",
+      "format": "pdf",
+      "size_bytes": 9355245,
+      "pages": null,
+      "title": "Hands-On Machine Learning with Scikit-Learn and PyTorch",
+      "authors": [
+        "Aurélien Géron"
+      ],
+      "edition": null,
+      "year": 2025
+    },
+    {
+      "id": "046313e8889a",
+      "archive_path": "_Archive/off-stack/4_Data-AI/Machine-Learning/Probabilistic Machine Learning - An Introduction - Kevin P. Murphy (2022).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "4_Data-AI/Machine-Learning/Probabilistic Machine Learning - An Introduction - Kevin P. Murphy (2022).pdf",
+      "filename": "Probabilistic Machine Learning - An Introduction - Kevin P. Murphy (2022).pdf",
+      "format": "pdf",
+      "size_bytes": 92316432,
+      "pages": null,
+      "title": "Probabilistic Machine Learning",
+      "authors": [
+        "Kevin P. Murphy"
+      ],
+      "edition": null,
+      "year": 2022
+    },
+    {
+      "id": "60309458d2e8",
+      "archive_path": "_Archive/off-stack/4_Data-AI/Machine-Learning/Understanding Deep Learning - Simon J.D. Prince (2023).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "4_Data-AI/Machine-Learning/Understanding Deep Learning - Simon J.D. Prince (2023).pdf",
+      "filename": "Understanding Deep Learning - Simon J.D. Prince (2023).pdf",
+      "format": "pdf",
+      "size_bytes": 19807918,
+      "pages": null,
+      "title": "Understanding Deep Learning",
+      "authors": [
+        "Simon J.D. Prince"
+      ],
+      "edition": null,
+      "year": 2023
+    },
+    {
+      "id": "932b41d8640f",
+      "archive_path": "_Archive/off-stack/5_Math-Science/Math/Discrete Mathematics and Its Applications - Kenneth H. Rosen - 8th Edition (2019).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "5_Math-Science/Math/Discrete Mathematics and Its Applications - Kenneth H. Rosen - 8th Edition (2019).pdf",
+      "filename": "Discrete Mathematics and Its Applications - Kenneth H. Rosen - 8th Edition (2019).pdf",
+      "format": "pdf",
+      "size_bytes": 8729085,
+      "pages": null,
+      "title": "Discrete Mathematics and Its Applications",
+      "authors": [
+        "Kenneth H. Rosen"
+      ],
+      "edition": "8th",
+      "year": 2019
+    },
+    {
+      "id": "4f0e38293519",
+      "archive_path": "_Archive/off-stack/5_Math-Science/Math/Discrete Mathematics for Computer Science - David Liben-Nowell (2017).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "5_Math-Science/Math/Discrete Mathematics for Computer Science - David Liben-Nowell (2017).pdf",
+      "filename": "Discrete Mathematics for Computer Science - David Liben-Nowell (2017).pdf",
+      "format": "pdf",
+      "size_bytes": 20285065,
+      "pages": null,
+      "title": "Discrete Mathematics for Computer Science",
+      "authors": [
+        "David Liben-Nowell"
+      ],
+      "edition": null,
+      "year": 2017
+    },
+    {
+      "id": "a50c02b2aac2",
+      "archive_path": "_Archive/off-stack/5_Math-Science/Math/Mathematics for Machine Learning - Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong (2020).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "5_Math-Science/Math/Mathematics for Machine Learning - Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong (2020).pdf",
+      "filename": "Mathematics for Machine Learning - Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong (2020).pdf",
+      "format": "pdf",
+      "size_bytes": 3444468,
+      "pages": null,
+      "title": "Mathematics for Machine Learning",
+      "authors": [
+        "Marc Peter Deisenroth",
+        "A. Aldo Faisal",
+        "Cheng Soon Ong"
+      ],
+      "edition": null,
+      "year": 2020
+    },
+    {
+      "id": "47ec34423ec2",
+      "archive_path": "_Archive/off-stack/5_Math-Science/Physics/Physics for Scientists and Engineers with Modern Physics - Raymond A. Serway, John W. Jewett - 10th Edition (2019).pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "5_Math-Science/Physics/Physics for Scientists and Engineers with Modern Physics - Raymond A. Serway, John W. Jewett - 10th Edition (2019).pdf",
+      "filename": "Physics for Scientists and Engineers with Modern Physics - Raymond A. Serway, John W. Jewett - 10th Edition (2019).pdf",
+      "format": "pdf",
+      "size_bytes": 79871616,
+      "pages": null,
+      "title": "Physics for Scientists and Engineers with Modern Physics",
+      "authors": [
+        "Raymond A. Serway",
+        "John W. Jewett"
+      ],
+      "edition": "10th",
+      "year": 2019
+    },
+    {
+      "id": "cc9ec03b9f9a",
+      "archive_path": "_Archive/off-stack/5_Math-Science/Physics/Vietnamese/Bài tập Cơ nhiệt đại cương - Nguyễn Thành Vấn, Dương Hiếu Đẩu.pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "5_Math-Science/Physics/Vietnamese/Bài tập Cơ nhiệt đại cương - Nguyễn Thành Vấn, Dương Hiếu Đẩu.pdf",
+      "filename": "Bài tập Cơ nhiệt đại cương - Nguyễn Thành Vấn, Dương Hiếu Đẩu.pdf",
+      "format": "pdf",
+      "size_bytes": 74597925,
+      "pages": null,
+      "title": "Bài tập Cơ nhiệt đại cương",
+      "authors": [
+        "Nguyễn Thành Vấn",
+        "Dương Hiếu Đẩu"
+      ],
+      "edition": null,
+      "year": null
+    },
+    {
+      "id": "a8311e72cec0",
+      "archive_path": "_Archive/off-stack/5_Math-Science/Physics/Vietnamese/Cơ nhiệt đại cương - Nguyễn Thành Vấn, Dương Hiếu Đẩu.pdf",
+      "archive_group": "off-stack",
+      "original_rel_path": "5_Math-Science/Physics/Vietnamese/Cơ nhiệt đại cương - Nguyễn Thành Vấn, Dương Hiếu Đẩu.pdf",
+      "filename": "Cơ nhiệt đại cương - Nguyễn Thành Vấn, Dương Hiếu Đẩu.pdf",
+      "format": "pdf",
+      "size_bytes": 78488601,
+      "pages": null,
+      "title": "Cơ nhiệt đại cương",
+      "authors": [
+        "Nguyễn Thành Vấn",
+        "Dương Hiếu Đẩu"
+      ],
+      "edition": null,
+      "year": null
+    }
+  ]
+}
