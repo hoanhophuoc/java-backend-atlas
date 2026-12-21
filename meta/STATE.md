@@ -18,7 +18,8 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
 - Hibernate ORM 7.4.18.Final; JUnit Jupiter 6.1.3; Testcontainers 2.0.5
 - PostgreSQL 19.0; Redis 8.12.2; MongoDB 9.0.9; MongoDB Java Driver 5.17.0; Kafka clients 4.4.0
 - Gradle 9.9.4; qmd 2.9.0; Zensical 0.1.6; Node.js 26.15.0; Python 3.14.10
-- Local JDK: Temurin 25.0.5.1 (2026-11-17)
+- Local JDK: Temurin 27.0.1.1 default, Temurin 25.0.5.1 LTS fallback (2026-12-21);
+  stable paths `~/.jdks/temurin-27` and `~/.jdks/temurin-25`
 
 ## What exists
 
