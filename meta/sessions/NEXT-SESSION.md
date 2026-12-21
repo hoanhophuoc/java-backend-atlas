@@ -20,9 +20,10 @@ tools installed/smoke-tested (Vale, lychee, markdownlint-cli2, graphifyy), Track
 memory configured, Track C bookmark triage done 2026-12-21 (23 new `_Review`
 items across the 20/12 and 21/12 exports; 1 off-stack archived; see
 `meta/sessions/2026-12-21-bookmark-triage.md`), bookmark link diagnosis
-refreshed 2026-12-21, and dead 404 bookmark ID 312 removed via `deletions.csv`
-(Bookmark commit `4db7ea4`; 2,115 cached: 1,981 ok, 134 non-OK, 0 dead; see
-`meta/sessions/2026-12-21-bookmark-dead-link-removal.md`). All gates pass.
+refreshed 2026-12-21, dead 404 bookmark ID 312 and four broken links (IDs 531,
+600, 1164, 1637) removed via `deletions.csv` (Bookmark commits `4db7ea4` and
+`7c12552`; 2,111 cached: 1,981 ok, 130 non-OK, 0 dead; see
+`meta/sessions/2026-12-21-bookmark-four-link-cleanup.md`). All gates pass.
 
 Tasks this session, in order:
 1. Track D step 2 (read-only): review audits/stars/STARS_AUDIT.md, other category,
@@ -37,8 +38,8 @@ Tasks this session, in order:
    the 2 new books (SICP 2e, Computer Architecture 7e) if they are used as sources.
 3. Bookmark follow-up: owner imports curated `/home/phuochoan/Projects/Bookmark/bookmarks_organized.html`
    before the next Chrome export; KB link-health cache refreshed 2026-12-21 for all
-   2,115 registry URLs (1,981 ok, 134 non-OK; 0 dead). Pipeline repo local commits
-   `170ed19`, `02d6dce`, and `4db7ea4` are not pushed.
+   2,111 registry URLs (1,981 ok, 130 non-OK; 0 dead). Pipeline repo local commits
+   `170ed19`, `02d6dce`, `4db7ea4`, and `7c12552` are not pushed.
 4. Update meta/STATE.md, coverage matrix, session log, NEXT-SESSION; run
    `python3 scripts/verify_kb.py`, `python3 scripts/verify_sources.py`,
    `python3 -m unittest discover -s tests -v`, and `.venv/bin/zensical build`.

@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-21T05:48:51+00:00",
-  "count": 162,
+  "count": 158,
   "diagnostics": [
     {
       "url": "https://bsky.app/profile/rust-lang.org",
@@ -1379,29 +1379,6 @@
       "retry_after": "",
       "curl_exit": 60,
       "checked_at": "2026-12-21T05:48:25+00:00"
-    },
-    {
-      "url": "https://jenkov.com/",
-      "host": "jenkov.com",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "157.90.167.190"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "tls_error",
-      "issue": "TLS/certificate failure; curl exit 60: curl: (60) SSL certificate problem: certificate has expired More details here: https://curl.se/docs/sslcerts.html  curl failed to verify the legitimacy of the server and therefore could not establish a secure connection to it. To learn more Server answers HTTP 200 when TLS verification is skipped.",
-      "http_code": null,
-      "final_url": "https://jenkov.com/",
-      "content_type": "",
-      "title": "",
-      "server": "",
-      "retry_after": "",
-      "curl_exit": 60,
-      "checked_at": "2026-12-21T05:48:31+00:00"
     },
     {
       "url": "https://polymarket.com/",
@@ -4133,81 +4110,6 @@
       "retry_after": "",
       "curl_exit": 0,
       "checked_at": "2026-12-21T05:48:40+00:00"
-    },
-    {
-      "url": "https://freelancerviet.vn/",
-      "host": "freelancerviet.vn",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "34.143.222.126"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "server_error_5xx",
-      "issue": "HTTP 500 server/origin error; server=nginx/1.20.1; title='freelancerViet - Page not found'",
-      "http_code": 500,
-      "final_url": "https://freelancerviet.vn/",
-      "content_type": "text/html; charset=UTF-8",
-      "title": "freelancerViet - Page not found",
-      "server": "nginx/1.20.1",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:27+00:00"
-    },
-    {
-      "url": "https://libs.tech/go",
-      "host": "libs.tech",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "104.21.16.1",
-          "104.21.32.1",
-          "2606:4700:3030::6815:1001",
-          "2606:4700:3030::6815:2001"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "server_error_5xx",
-      "issue": "HTTP 523 server/origin error; server=cloudflare",
-      "http_code": 523,
-      "final_url": "https://libs.tech/go",
-      "content_type": "text/plain; charset=UTF-8",
-      "title": "",
-      "server": "cloudflare",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:29+00:00"
-    },
-    {
-      "url": "https://libs.tech/java",
-      "host": "libs.tech",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "104.21.16.1",
-          "104.21.32.1",
-          "2606:4700:3030::6815:1001",
-          "2606:4700:3030::6815:2001"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "server_error_5xx",
-      "issue": "HTTP 523 server/origin error; server=cloudflare",
-      "http_code": 523,
-      "final_url": "https://libs.tech/java",
-      "content_type": "text/plain; charset=UTF-8",
-      "title": "",
-      "server": "cloudflare",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:29+00:00"
     }
   ]
 }

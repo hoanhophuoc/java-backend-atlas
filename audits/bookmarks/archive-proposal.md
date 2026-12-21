@@ -61,7 +61,7 @@ Owner decides keep/delete/recategorize; nothing done automatically.
 - Neo4j Cypher Manual — https://neo4j.com/docs/cypher-manual/current/introduction/
 - SQLite Documentation — https://www.sqlite.org/docs.html
 
-## 3. Dead or errored links (32)
+## 3. Dead or errored links (31)
 
 Only populated after `python3 scripts/check_links.py` has checked links.
 
@@ -69,7 +69,6 @@ Only populated after `python3 scripts/check_links.py` has checked links.
 - [None] Java Programming — https://www.reddit.com/r/JavaProgramming/
 - [None] Learn Java — https://www.reddit.com/r/learnjava/
 - [None] Java News/Tech/Discussion/etc. No programming help, no learning Java — https://www.reddit.com/r/java/
-- [None] Jenkov.com Tech & Media Labs — https://jenkov.com/
 - [None] The Dirty Secret Behind 1M RPS Spring Boot Systems (It’s Not the Code) — https://medium.com/@kotiavula6/the-dirty-secret-behind-1m-rps-spring-boot-systems-its-not-the-code-493ab4ad3af0?sk=d6748bdf9682c3602703872d34b50260
 - [None] SpringBoot — https://www.reddit.com/r/SpringBoot/
 - [None] DB-Engines Ranking - popularity ranking of database management systems — https://db-engines.com/en/ranking

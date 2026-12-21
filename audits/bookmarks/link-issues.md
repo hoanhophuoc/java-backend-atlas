@@ -1,6 +1,6 @@
 # Bookmark Link Issues — Detailed Diagnosis
 
-Diagnosed: **162** links previously marked non-OK. Each URL was re-probed server-side with a browser User-Agent and redirects followed; DNS, TLS, response headers and body/title were inspected (Cloudflare DoH used to confirm public DNS).
+Diagnosed: **158** links previously marked non-OK. Each URL was re-probed server-side with a browser User-Agent and redirects followed; DNS, TLS, response headers and body/title were inspected (Cloudflare DoH used to confirm public DNS).
 
 **How to read:** `ok_on_recheck` and `local_dns_block` were checker/network false alarms;
 `bot_challenge`, `waf_block` and most `rate_limited` links usually open in a normal browser;
@@ -15,14 +15,13 @@ or server-side fix.
 | `ok_on_recheck` | 28 | Reachable on recheck (previous check was a false alarm/transient) |
 | `local_dns_block` | 19 | Local DNS resolves to loopback (network/ISP block) — URL not broken |
 | `timeout` | 1 | Timeout from this network (slow/unreachable; retry later) |
-| `tls_error` | 3 | TLS/certificate error (expired, self-signed, chain issue) |
+| `tls_error` | 2 | TLS/certificate error (expired, self-signed, chain issue) |
 | `connection_error` | 9 | Connection error (reset/refused/unreachable) |
 | `bot_challenge` | 71 | Bot/JS challenge (Cloudflare/captcha/human check) — opens in a browser |
 | `waf_block` | 23 | WAF/bot block (403/517 Access Denied) — browser may work |
 | `auth_required` | 1 | HTTP 401 — login/authentication required |
 | `rate_limited` | 1 | HTTP 429 — rate limited; retry later/browser |
 | `bad_request_400` | 3 | HTTP 400 — server rejects this request |
-| `server_error_5xx` | 3 | HTTP 5xx — server/origin error (temporary or broken) |
 
 ## Reachable on recheck (previous check was a false alarm/transient) (`ok_on_recheck`) — 28
 
@@ -87,12 +86,11 @@ or server-side fix.
 |---|---|---|---|
 | The #1 Comprehensive and Reliable Tech Salaries In Asia / NodeFlair | https://nodeflair.com/salaries?page=3&user_submitted_only=false&seniorities%5B%5D=junior&seniorities%5B%5D=intern&countries%5B%5D=Vietnam | error (None) | Timed out from this network; curl exit 28: curl: (28) Operation timed out after 18005 milliseconds with 0 bytes received |
 
-## TLS/certificate error (expired, self-signed, chain issue) (`tls_error`) — 3
+## TLS/certificate error (expired, self-signed, chain issue) (`tls_error`) — 2
 
 | Title | URL | Previous check | Specific issue |
 |---|---|---|---|
 | DB-Engines Ranking - popularity ranking of database management systems | https://db-engines.com/en/ranking | error (None) | TLS/certificate failure; curl exit 60: curl: (60) SSL certificate problem: unable to get local issuer certificate More details here: https://curl.se/docs/sslcerts.html  curl failed to verify the legitimacy of the server and therefore could not establish a secure connection to it Server answers HTTP 200 when TLS verific |
-| Jenkov.com Tech & Media Labs | https://jenkov.com/ | error (None) | TLS/certificate failure; curl exit 60: curl: (60) SSL certificate problem: certificate has expired More details here: https://curl.se/docs/sslcerts.html  curl failed to verify the legitimacy of the server and therefore could not establish a secure connection to it. To learn more Server answers HTTP 200 when TLS verific |
 | Polymarket / The World's Largest Prediction Market™ | https://polymarket.com/ | error (None) | TLS/certificate failure; curl exit 60: curl: (60) SSL certificate problem: self-signed certificate More details here: https://curl.se/docs/sslcerts.html  curl failed to verify the legitimacy of the server and therefore could not establish a secure connection to it. To learn more Server answers HTTP 200 when TLS verific |
 
 ## Connection error (reset/refused/unreachable) (`connection_error`) — 9
@@ -232,11 +230,3 @@ or server-side fix.
 | News for Developers / Facebook Developers | https://developers.facebook.com/blog/ | client_error (400) | HTTP 400 Bad Request; title='Error'. Facebook rejects automated requests; verify in a normal browser/logged-in session. |
 | Scaling Memcache at Facebook - Meta Research | https://research.facebook.com/publications/scaling-memcache-at-facebook/ | client_error (400) | HTTP 400 Bad Request; title='Error'. Facebook rejects automated requests; verify in a normal browser/logged-in session. |
 | Facebook – Diễn đàn & Mạng xã hội | https://www.facebook.com/ScholarshipforVietnameseStudents | client_error (400) | HTTP 400 Bad Request; title='Error'. Facebook rejects automated requests; verify in a normal browser/logged-in session. |
-
-## HTTP 5xx — server/origin error (temporary or broken) (`server_error_5xx`) — 3
-
-| Title | URL | Previous check | Specific issue |
-|---|---|---|---|
-| Tuyển dụng nhân sự, việc làm freelance, việc làm full-time nhanh nhất | https://freelancerviet.vn/ | server_error (500) | HTTP 500 server/origin error; server=nginx/1.20.1; title='freelancerViet - Page not found' |
-| New Go Libraries 2026 | https://libs.tech/go | server_error (523) | HTTP 523 server/origin error; server=cloudflare |
-| New Java Libraries 2026 | https://libs.tech/java | server_error (523) | HTTP 523 server/origin error; server=cloudflare |

@@ -1,8 +1,8 @@
 # Bookmarks Audit Report
 
 - Source: `/home/phuochoan/Projects/Bookmark/bookmarks_organized.html` (read-only curated pipeline output; the owner's bookmark repo in `Projects/Bookmark` owns sync, classification and link status; the original Chrome export is never modified by this repository)
-- Parsed anchors: **2115** = **2068** real bookmarks + **47** `_Review/Suggested` candidates
-- Unique URLs: **2115** | unique titles: 2085
+- Parsed anchors: **2111** = **2064** real bookmarks + **47** `_Review/Suggested` candidates
+- Unique URLs: **2111** | unique titles: 2081
 - Folders used: **237**
 - Personal links (`Cá nhân (Life & Media)`): **302** | `_Review`: **48** (suggested 47 + archive 1 + dead archive 0)
 - YouTube links: 252 | GitHub links: 220
@@ -12,13 +12,13 @@
 | Topic | Links | Share |
 |---|---:|---:|
 | architecture-cs | 458 | 21.7% |
-| other-languages | 352 | 16.6% |
+| other-languages | 351 | 16.6% |
 | personal | 302 | 14.3% |
 | dev-tools | 229 | 10.8% |
-| java-spring | 219 | 10.4% |
+| java-spring | 217 | 10.3% |
 | devops-cloud | 210 | 9.9% |
 | learning | 120 | 5.7% |
-| career | 108 | 5.1% |
+| career | 107 | 5.1% |
 | database | 69 | 3.3% |
 | review | 48 | 2.3% |
 
@@ -58,10 +58,10 @@
 |---|---:|
 | _Review/Suggested/Architecture & System Design | 34 |
 | Dev Tools & Repos/Community/Developer Surveys & Reports | 19 |
-| Java & Spring Boot/Community/News & Ecosystem | 18 |
 | Architecture & CS/AI & LLM/AI Coding Agents & IDEs | 18 |
 | Career & Interview/Job Search/Company Career Pages | 18 |
 | Other Languages/C & C++/C Programming & Fundamentals | 18 |
+| Java & Spring Boot/Community/News & Ecosystem | 17 |
 | Dev Tools & Repos/Community/Engineering & Company Blogs | 17 |
 | Cloud & DevOps/AWS/Core Infrastructure | 17 |
 | Architecture & CS/AI & LLM/Agent Frameworks & Tooling | 17 |
@@ -97,17 +97,16 @@
 
 ## Link health (cached)
 
-- Checked URLs: **2115** of 2115
+- Checked URLs: **2111** of 2111
 - Per-link specific issues: `audits/bookmarks/link-issues.md` (`scripts/diagnose_links.py`; bot/WAF challenges, local DNS block, TLS, 404…).
 | Status class | Count |
 |---|---:|
 | blocked | 96 |
 | client_error | 3 |
-| error | 32 |
+| error | 31 |
 | ok | 1981 |
-| server_error | 3 |
 
-### Non-OK links (134; first 100) — full detail in `link-issues.md`
+### Non-OK links (130; first 100) — full detail in `link-issues.md`
 
 | Title | URL | Status | Specific issue |
 |---|---|---|---|
@@ -119,7 +118,6 @@
 | Learn Java | https://www.reddit.com/r/learnjava/ | error (None) | local_dns_block |
 | Evolving Java news and case studies - InfoQ | https://www.infoq.com/java/ | blocked (405) | bot_challenge |
 | Java News/Tech/Discussion/etc. No programming help, no learning Java | https://www.reddit.com/r/java/ | error (None) | local_dns_block |
-| New Java Libraries 2026 | https://libs.tech/java | server_error (523) | server_error_5xx |
 | Ops.java: The Destination for Java Administrators | https://ops.java/ | blocked (403) | waf_block |
 | Oracle Blogs / Java | https://blogs.oracle.com/java/ | blocked (403) | waf_block |
 | Java Issue Tracker - Home - Java Issue Tracker | https://bugs.java/ | blocked (403) | waf_block |
@@ -131,7 +129,6 @@
 | List Index - openjdk.org | https://mail.openjdk.org/mail/lists/ | blocked (403) | waf_block |
 | Main - Mission Control - OpenJDK Wiki | https://wiki.openjdk.org/spaces/jmc/overview | blocked (403) | waf_block |
 | Main - OpenJFX - OpenJDK Wiki | https://wiki.openjdk.org/spaces/OpenJFX/pages/8257538/Main | blocked (403) | waf_block |
-| Jenkov.com Tech & Media Labs | https://jenkov.com/ | error (None) | tls_error |
 | How We Actually Pushed Spring Boot To 1M Requests/Second | https://the-java-architect.medium.com/how-we-actually-pushed-spring-boot-to-1m-requests-second-eb1e4b0228f4?sk=f0e71ee9a19e42484bdfd8e71e8a92d1 | blocked (403) | bot_challenge |
 | The Dirty Secret Behind 1M RPS Spring Boot Systems (It’s Not the Code) | https://medium.com/@kotiavula6/the-dirty-secret-behind-1m-rps-spring-boot-systems-its-not-the-code-493ab4ad3af0?sk=d6748bdf9682c3602703872d34b50260 | error (None) | local_dns_block |
 | SpringBoot | https://www.reddit.com/r/SpringBoot/ | error (None) | local_dns_block |
@@ -184,7 +181,6 @@
 | Everything you need to know about Design Systems | https://uxdesign.cc/everything-you-need-to-know-about-design-systems-54b109851969 | blocked (403) | bot_challenge |
 | Fiverr / Freelance services marketplace / Find top global talent | https://www.fiverr.com/ | blocked (403) | bot_challenge |
 | Log In to Your Account / Upwork | https://www.upwork.com/ab/account-security/login?redir=%2Fab%2Fcreate-profile%2Fmin%2Fresume-import | blocked (403) | bot_challenge |
-| Tuyển dụng nhân sự, việc làm freelance, việc làm full-time nhanh nhất | https://freelancerviet.vn/ | server_error (500) | server_error_5xx |
 | Upwork / Hire Top Freelance Talent with Confidence | https://www.upwork.com/ | blocked (403) | bot_challenge |
 | Job Search & Recruitment | https://jobs.vn.indeed.com/?from=gnav-jobsearch--indeedmobile&vjk=65fb070166f344ec | blocked (403) | bot_challenge |
 | Recommended Jobs For You / Glassdoor Job Search | https://www.glassdoor.com/Job/index.htm | blocked (403) | bot_challenge |
@@ -203,7 +199,6 @@
 | Newest 'go' Questions - Stack Overflow | https://stackoverflow.com/questions/tagged/go?tab=Newest | blocked (403) | bot_challenge |
 | One Billion Row Challenge in Golang - From 95s to 1.96s : r/golang | https://www.reddit.com/r/golang/comments/1bhn2bd/one_billion_row_challenge_in_golang_from_95s_to/ | error (None) | local_dns_block |
 | Go Programming Language Overview and News - The New Stack | https://thenewstack.io/go/ | blocked (403) | bot_challenge |
-| New Go Libraries 2026 | https://libs.tech/go | server_error (523) | server_error_5xx |
 | Rust Language (@rust@social.rust-lang.org) - Rust Language Mastodon | https://social.rust-lang.org/@rust | blocked (403) | auth_required |
 | Showing results for contents of text-input area - Nu Html Checker | https://validator.w3.org/nu/#textarea | blocked (403) | bot_challenge |
 | The W3C Markup Validation Service | https://validator.w3.org/ | blocked (403) | bot_challenge |
@@ -211,3 +206,7 @@
 | Library Genesis | https://libgen.ac/ | blocked (403) | bot_challenge |
 | Sci-Hub | https://sci-hub.ru/ | blocked (403) | bot_challenge |
 | WeLib - 43 million books, 98 million papers. All free. All yours. | https://welib.st/ | blocked (403) | bot_challenge |
+| Z-library Project - eBook Library Z. Download free Books | https://z-library.sk/ | blocked (517) | waf_block |
+| IELTS Speaking Band Descriptors | https://takeielts.britishcouncil.org/sites/default/files/ielts_speaking_band_descriptors.pdf | error (None) | connection_error |
+| Cancellations or Deferments | https://www.britishcouncil.vn/sites/default/files/ielts_id_policy_-_vie_20241219.pdf | error (None) | connection_error |
+| IELTS Academic or IELTS General Training: transfer, cancellation and refund… | https://www.britishcouncil.vn/en/exam/ielts/cancellation-refund-policy | error (None) | connection_error |

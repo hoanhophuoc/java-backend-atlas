@@ -23,7 +23,7 @@
 
 ## Review Focus
 
-- Stale counts: live audit numbers are tracked in `meta/STATE.md` (2,115 anchors / 2,068 real + 47 suggested / 1,981 ok as of 2026-12-21); older counts are stale.
+- Stale counts: live audit numbers are tracked in `meta/STATE.md` (2,111 anchors / 2,064 real + 47 suggested / 1,981 ok as of 2026-12-21); older counts are stale.
 - GC and memory claims: collector availability, defaults, flags, and JEP status must match JDK 25 documentation, not JDK 21 material; book text from Java Performance 2e (Java 8/11 era) must be marked as such where it predates Java 25.
 - Verified-example tests that depend on GC timing or heap size must be removed or made deterministic.
 - `verify_kb.py` accepts a `verified` page only with non-null `verified_at`, citations, and valid source ids; check the exact rules before editing frontmatter.
@@ -39,12 +39,12 @@
 - Test: `python3 scripts/verify_sources.py`, `python3 scripts/verify_kb.py`
 
 **Interfaces:**
-- Consumes: `audits/bookmarks/BOOKMARKS_AUDIT.md` counts (2,115 anchors, 2,068 real + 47 suggested, architecture-cs 458, java-spring 219, link health 2,115 URLs / 1,981 ok).
+- Consumes: `audits/bookmarks/BOOKMARKS_AUDIT.md` counts (2,111 anchors, 2,064 real + 47 suggested, architecture-cs 458, java-spring 217, link health 2,111 URLs / 1,981 ok).
 - Produces: no API; consistent numbers across meta and audit docs.
 
 - [ ] **Step 1: Confirm the live numbers** from `audits/bookmarks/BOOKMARKS_AUDIT.md` and `sources/bookmarks/link-status.jsonl` count (`wc -l`). Edit only numbers that differ.
 - [ ] **Step 2: Edit `meta/STATE.md`**: change "94 videos remain IP-rate-limited" to "93"; update the snapshot header date to `2026-12-19` if all version rows' `verified_at` are <= 2026-12-19.
-- [ ] **Step 3: Edit `audits/gaps/GAP_ANALYSIS.md`**: update the bookmark counts in the Evidence block, §3.3, and the verification queue row to 2,115 / 2,068 / 1,981 / 458, and note the Hindi deletion in the Updated line.
+- [ ] **Step 3: Edit `audits/gaps/GAP_ANALYSIS.md`**: update the bookmark counts in the Evidence block, §3.3, and the verification queue row to 2,111 / 2,064 / 1,981 / 458, and note the Hindi deletion in the Updated line.
 - [ ] **Step 4: Run gates**: `python3 scripts/verify_kb.py` → `errors: 0`; `python3 scripts/verify_sources.py` → `Registries valid`.
 - [ ] **Step 5: Commit**: `git add meta/STATE.md audits/gaps/GAP_ANALYSIS.md && git commit -m "docs(audits): sync bookmark counts after Hindi removal"`.
 
@@ -138,4 +138,4 @@
 
 1. Chapter `01-java-25-lts/07-jvm-performance-profiling.md`, then volume 02 chapter 2 (`02.ioc-container-and-beans`) and the rest of volume 02 (6 outline chapters).
 2. Continue volume-by-volume through the 16 volumes (79 outline chapters after this plan).
-3. Optional backlog, only with owner approval: retry 93 IP-rate-limited YouTube captions (accept only `en`, `en-US`, `vi`; skip Hindi); refresh bookmark link health for the 2,115 anchors (done 2026-12-21: 1,981 ok, 134 non-OK); the 1 dead 404 link (ID 312) was removed via `deletions.csv`.
+3. Optional backlog, only with owner approval: retry 93 IP-rate-limited YouTube captions (accept only `en`, `en-US`, `vi`; skip Hindi); refresh bookmark link health for the 2,111 anchors (done 2026-12-21: 1,981 ok, 130 non-OK); dead 404 ID 312 and broken IDs 531, 600, 1164, 1637 were removed via `deletions.csv`.
