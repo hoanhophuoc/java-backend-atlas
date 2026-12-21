@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-21T05:48:51+00:00",
-  "count": 163,
+  "count": 162,
   "diagnostics": [
     {
       "url": "https://bsky.app/profile/rust-lang.org",
@@ -4133,29 +4133,6 @@
       "retry_after": "",
       "curl_exit": 0,
       "checked_at": "2026-12-21T05:48:40+00:00"
-    },
-    {
-      "url": "https://truyenkimdung.net/truyen/thien-long-bat-bo-ban-tan-tu-moi-nhat",
-      "host": "truyenkimdung.net",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "103.18.7.217"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "not_found_404",
-      "issue": "HTTP 404 Not Found; title='Không tìm thấy truyện'",
-      "http_code": 404,
-      "final_url": "https://truyenkimdung.net/truyen/thien-long-bat-bo-ban-tan-tu-moi-nhat",
-      "content_type": "text/html; charset=utf-8",
-      "title": "Không tìm thấy truyện",
-      "server": "LiteSpeed",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:38+00:00"
     },
     {
       "url": "https://freelancerviet.vn/",

@@ -1,6 +1,6 @@
 # Bookmark Link Issues — Detailed Diagnosis
 
-Diagnosed: **163** links previously marked non-OK. Each URL was re-probed server-side with a browser User-Agent and redirects followed; DNS, TLS, response headers and body/title were inspected (Cloudflare DoH used to confirm public DNS).
+Diagnosed: **162** links previously marked non-OK. Each URL was re-probed server-side with a browser User-Agent and redirects followed; DNS, TLS, response headers and body/title were inspected (Cloudflare DoH used to confirm public DNS).
 
 **How to read:** `ok_on_recheck` and `local_dns_block` were checker/network false alarms;
 `bot_challenge`, `waf_block` and most `rate_limited` links usually open in a normal browser;
@@ -22,7 +22,6 @@ or server-side fix.
 | `auth_required` | 1 | HTTP 401 — login/authentication required |
 | `rate_limited` | 1 | HTTP 429 — rate limited; retry later/browser |
 | `bad_request_400` | 3 | HTTP 400 — server rejects this request |
-| `not_found_404` | 1 | HTTP 404 — page/repo not found |
 | `server_error_5xx` | 3 | HTTP 5xx — server/origin error (temporary or broken) |
 
 ## Reachable on recheck (previous check was a false alarm/transient) (`ok_on_recheck`) — 28
@@ -233,12 +232,6 @@ or server-side fix.
 | News for Developers / Facebook Developers | https://developers.facebook.com/blog/ | client_error (400) | HTTP 400 Bad Request; title='Error'. Facebook rejects automated requests; verify in a normal browser/logged-in session. |
 | Scaling Memcache at Facebook - Meta Research | https://research.facebook.com/publications/scaling-memcache-at-facebook/ | client_error (400) | HTTP 400 Bad Request; title='Error'. Facebook rejects automated requests; verify in a normal browser/logged-in session. |
 | Facebook – Diễn đàn & Mạng xã hội | https://www.facebook.com/ScholarshipforVietnameseStudents | client_error (400) | HTTP 400 Bad Request; title='Error'. Facebook rejects automated requests; verify in a normal browser/logged-in session. |
-
-## HTTP 404 — page/repo not found (`not_found_404`) — 1
-
-| Title | URL | Previous check | Specific issue |
-|---|---|---|---|
-| Thiên Long Bát Bộ - Bản Tân Tu (mới nhất) - Truyện Kim Dung | https://truyenkimdung.net/truyen/thien-long-bat-bo-ban-tan-tu-moi-nhat | dead (404) | HTTP 404 Not Found; title='Không tìm thấy truyện' |
 
 ## HTTP 5xx — server/origin error (temporary or broken) (`server_error_5xx`) — 3
 

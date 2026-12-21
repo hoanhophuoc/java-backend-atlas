@@ -16,6 +16,8 @@
 - KB bookmark registry/audit: 2,115 parsed anchors = 2,068 real + 47 suggested;
   237 folders; personal 302; link health **2,115/2,115 cached — 1,981 ok, 134
   non-OK, 0 dead**.
+- Filtered `audits/bookmarks/link-issues.md` and `.json` to remove deleted ID
+  312 (162 diagnosed URLs remain).
 - Updated live KB counts in `meta/STATE.md`, `audits/README.md`,
   `audits/gaps/GAP_ANALYSIS.md`, the chapter 06 plan, and `NEXT-SESSION.md`.
 - Gates: `verify_kb.py`, `verify_sources.py`, `unittest` (63 tests, 1 skipped), and
@@ -24,6 +26,4 @@
 ## Open / skipped
 
 - 134 non-OK links remain: 96 blocked, 32 error, 3 client_error, 3 server_error.
-- `audits/bookmarks/link-issues.md` is the 163-URL diagnosis snapshot from before
-  deleting ID 312; it still lists that removed URL.
 - KB changes from this task are uncommitted; no push.

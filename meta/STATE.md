@@ -81,10 +81,9 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
   non-OK. Non-OK breakdown: 96 blocked (71 bot challenges, 23 WAF blocks, 1 auth
   required, 1 rate limited), 32 error (19 local DNS blocks, 9 connection errors,
   3 TLS, 1 timeout), 3 client_error (400), 3 server_error (2×523, 1×500), 0 dead.
-  28 links passed on recheck. `audits/bookmarks/BOOKMARKS_AUDIT.md` and
-  `archive-proposal.md` were regenerated from this cache;
-  `audits/bookmarks/link-issues.md` is the 163-URL diagnosis snapshot from the
-  same day.
+  28 links passed on recheck.   `audits/bookmarks/BOOKMARKS_AUDIT.md` and
+  `archive-proposal.md` were regenerated from this cache; `audits/bookmarks/link-issues.md`
+  and `.json` were filtered to the remaining 162 diagnosed URLs (ID 312 removed).
   **YouTube captions:** 250 YouTube bookmarks processed; 101 single videos fetched
   (18,304,431 chars, local-only cache `sources/bookmarks/youtube-transcripts.jsonl`,
   gitignored); 51 channel/playlist links; 98 errors (93 IP-rate-limited HTTP 429,
