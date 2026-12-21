@@ -73,13 +73,14 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
   Superseded path `/home/phuochoan/Downloads/Bookmark/` no longer exists.
   2026-12-19: Hindi YouTube course (KB id `b5fd75050733`) removed via the pipeline.
   Link-health cache refreshed 2026-12-21 for the 22 new registry links (all ok; the
-  23rd new link left the export first): 2,116/2,116 registry URLs cached, 1,953 ok
-  and 163 non-OK.
-  **Full link crawl (2026-12-17):** 2,094 URLs checked, cache compacted to 2,094 rows:
-  1,931 ok, 113 blocked (403/bot walls), 32 error (19 connection errors, 10 timeouts,
-  3 TLS), 9 dead (404), 5 client_error (3×400, 2×405), 4 server_error (2×523, 1×500,
-  1×517). `audits/bookmarks/BOOKMARKS_AUDIT.md` regenerated;
-  `audits/bookmarks/link-issues.md` is from the morning diagnose pass.
+  23rd new link left the export first), then `scripts/diagnose_links.py
+  --update-status` re-probed all 163 non-OK URLs: 2,116/2,116 registry URLs cached
+  — 1,981 ok and 135 non-OK. Non-OK breakdown: 96 blocked (71 bot challenges,
+  23 WAF blocks, 1 auth required, 1 rate limited), 32 error (19 local DNS blocks,
+  9 connection errors, 3 TLS, 1 timeout), 3 client_error (400), 3 server_error
+  (2×523, 1×500), 1 dead (404). 28 links passed on recheck.
+  `audits/bookmarks/BOOKMARKS_AUDIT.md`, `archive-proposal.md`, and
+  `audits/bookmarks/link-issues.md` were regenerated from this cache.
   **YouTube captions:** 250 YouTube bookmarks processed; 101 single videos fetched
   (18,304,431 chars, local-only cache `sources/bookmarks/youtube-transcripts.jsonl`,
   gitignored); 51 channel/playlist links; 98 errors (93 IP-rate-limited HTTP 429,
@@ -178,8 +179,8 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
    and given runnable Gradle examples.
 3. **YouTube retry (optional):** 93 videos remain IP-rate-limited (HTTP 429) after the
    2026-12-18 IPv4 retry; fetch later or via a caption API. These are tier-3 sources only.
-4. **Dead bookmarks (optional):** 9 dead links can be moved to `_Review/Dead links`
-   in the bookmark repo after owner approval; 113 blocked links need manual/browser check.
+4. **Dead bookmarks (optional):** 1 dead 404 link can be moved to `_Review/Dead links`
+   in the bookmark repo after owner approval; 96 blocked links need manual/browser check.
 5. **Cloud uploads:** only with explicit approval per job; default local extraction.
 
 ## Gates

@@ -61,7 +61,7 @@ Owner decides keep/delete/recategorize; nothing done automatically.
 - Neo4j Cypher Manual — https://neo4j.com/docs/cypher-manual/current/introduction/
 - SQLite Documentation — https://www.sqlite.org/docs.html
 
-## 3. Dead or errored links (41)
+## 3. Dead or errored links (33)
 
 Only populated after `python3 scripts/check_links.py` has checked links.
 
@@ -74,19 +74,13 @@ Only populated after `python3 scripts/check_links.py` has checked links.
 - [None] SpringBoot — https://www.reddit.com/r/SpringBoot/
 - [None] DB-Engines Ranking - popularity ranking of database management systems — https://db-engines.com/en/ranking
 - [None] Apache Hadoop vs Spark. “In a world drowning in data, how do… — https://medium.com/@heyamit10/apache-hadoop-vs-spark-f846060931c8
-- [404] Cantrill – Learning & Certification — https://learn.cantrill.io/l/products?sortKey=name&sortDirection=asc&courseCategory=AWS
-- [404] Kaggle: Your Machine Learning and Data Science Community — https://www.kaggle.com/
 - [None] Medium – Clean Architecture & SOLID — https://medium.com/@rudrakshnanavaty/clean-architecture-7c1b3b4cb181
 - [None] Rate limiting in Golang HTTP client | by Melchi Salins | MFloW | Medium — https://medium.com/mflow/rate-limiting-in-golang-http-client-a22fba15861a
-- [404] Grab your dream role | Grab Careers — https://www.grab.careers/en/jobs/?search=&team=Internship&country=Vietnam&pagesize=20#results
-- [404] MBCareersWeb — https://careers.mbbank.com.vn/
-- [None] The #1 Comprehensive and Reliable Tech Salaries In Asia | NodeFlair — https://nodeflair.com/salaries?page=3&user_submitted_only=false&seniorities%5B%5D=junior&seniorities%5B%5D=intern&countries%5B%5D=Vietnam
+- [103] The #1 Comprehensive and Reliable Tech Salaries In Asia | NodeFlair — https://nodeflair.com/salaries?page=3&user_submitted_only=false&seniorities%5B%5D=junior&seniorities%5B%5D=intern&countries%5B%5D=Vietnam
 - [None] The Modern Java Developer Roadmap You Need in the AI Era — https://medium.com/@harrymarkjava/the-modern-java-developer-roadmap-you-need-in-the-ai-era-bac60aa24608
-- [404] NuGet Gallery | Packages — https://www.nuget.org/packages
 - [None] Best resources to learn C++ : r/cpp_questions — https://www.reddit.com/r/cpp_questions/comments/rxx0z5/best_resources_to_learn_c/
 - [None] r/golang FAQ: Frequently Asked Questions — https://www.reddit.com/r/golang/wiki/r_golang_faqs/
 - [None] One Billion Row Challenge in Golang - From 95s to 1.96s : r/golang — https://www.reddit.com/r/golang/comments/1bhn2bd/one_billion_row_challenge_in_golang_from_95s_to/
-- [404] Rust Language (@rust-lang.org) — Bluesky — https://bsky.app/profile/rust-lang.org
 - [None] IELTS Speaking Band Descriptors — https://takeielts.britishcouncil.org/sites/default/files/ielts_speaking_band_descriptors.pdf
 - [None] Cancellations or Deferments — https://www.britishcouncil.vn/sites/default/files/ielts_id_policy_-_vie_20241219.pdf
 - [None] IELTS Academic or IELTS General Training: transfer, cancellation and refund… — https://www.britishcouncil.vn/en/exam/ielts/cancellation-refund-policy
@@ -103,8 +97,6 @@ Only populated after `python3 scripts/check_links.py` has checked links.
 - [None] Cakhia TV - Xem Trực Tiếp Bóng Đá, Link Trực Tuyến hôm nay — https://cakhiavv.cc/
 - [None] Tam Quốc TV - Xem trực tiếp bóng đá HD - Bình luận Tiếng Việt — https://sv2.tamquoc.live/
 - [None] BBC Home - Breaking News, World News, US News, Sports, Business, Innovation… — https://www.bbc.com/
-- [404] Tips to complete account recovery steps - Google Account Help — https://support.google.com/accounts/answer/7299973
-- [404] Verify it’s you when you complete a sensitive action — https://support.google.com/accounts/answer/7162782?visit_id=639051533601205826-2371643323&p=login_chal&rd=1#zippy=%2Cyou-get-a-sensitive-action-blocked-message
 - [None] Polymarket | The World's Largest Prediction Market™ — https://polymarket.com/
 
 ## 4. Duplicate / near-duplicate checks

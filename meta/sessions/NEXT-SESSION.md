@@ -12,13 +12,16 @@ first pass of Track D (GitHub stars audit, read-only), and Track F (Basic Memory
 global AGENTS). Owner decisions: order A -> D -> F first, then B -> C. Unstar only
 with an approved manifest (currently only proposals). Bookmarks: move only off-stack
 technical links to Archive; leave personal/IELTS/non-programming untouched.
-Baseline commits 161637d and 23d8f44 on branch phase-0-foundation (no push).
+Baseline commit `e8d874d` on branch phase-0-foundation, plus the 2026-12-21
+bookmark audit refresh commit (no push).
 
 Done already: Track A refresh, book registry reconciled (177 active + 87 archived),
 tools installed/smoke-tested (Vale, lychee, markdownlint-cli2, graphifyy), Track F
-memory configured, and Track C bookmark triage done 2026-12-21 (23 new `_Review`
+memory configured, Track C bookmark triage done 2026-12-21 (23 new `_Review`
 items across the 20/12 and 21/12 exports; 1 off-stack archived; see
-`meta/sessions/2026-12-21-bookmark-triage.md`). All gates pass.
+`meta/sessions/2026-12-21-bookmark-triage.md`), and bookmark link diagnosis
+refreshed 2026-12-21 (2,116 cached: 1,981 ok, 135 non-OK, 1 dead 404; see
+`meta/sessions/2026-12-21-bookmark-link-diagnosis.md`). All gates pass.
 
 Tasks this session, in order:
 1. Track D step 2 (read-only): review audits/stars/STARS_AUDIT.md, other category,
@@ -33,7 +36,8 @@ Tasks this session, in order:
    the 2 new books (SICP 2e, Computer Architecture 7e) if they are used as sources.
 3. Bookmark follow-up: owner imports curated `/home/phuochoan/Projects/Bookmark/bookmarks_organized.html`
    before the next Chrome export; KB link-health cache refreshed 2026-12-21 for all
-   2,116 registry URLs.
+   2,116 registry URLs (1,981 ok, 135 non-OK; 1 dead 404 pending owner decision).
+   Pipeline repo local commits `170ed19` and `02d6dce` are not pushed.
 4. Update meta/STATE.md, coverage matrix, session log, NEXT-SESSION; run
    `python3 scripts/verify_kb.py`, `python3 scripts/verify_sources.py`,
    `python3 -m unittest discover -s tests -v`, and `.venv/bin/zensical build`.

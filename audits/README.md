@@ -31,11 +31,12 @@ curated output (2026-12-21 export update): 2,116 anchors = 2,069 real bookmarks
 (2,068 categorized + 1 `_Review/Archive`) + 47 `_Review/Suggested` candidates;
 personal 303; `_Review/Archive` holds 1 off-stack technical link (C++ concurrency)
 and `_Review/Dead links (Archive)` is empty. The raw export still has the unsorted
-`_Review` links until the owner imports the curated output. The 2026-12-17 crawl
-covered 2,094 URLs (1,931 ok, 163 non-OK; 9 dead links pending owner action). The
-link-health cache was refreshed on 2026-12-21 for the 22 new links currently in the
-registry (all ok); cache now covers all 2,116 registry URLs (1,953 ok, 163 non-OK).
-The 23rd new link (`My beginners roadmap`) left the export before the refresh.
+`_Review` links until the owner imports the curated output. The link-health cache
+covered all 2,116 registry URLs after a 2026-12-21 refresh for the 22 new links
+(all ok); the same day `scripts/diagnose_links.py --update-status` re-probed the 163
+non-OK URLs and brought the cache to **1,981 ok, 135 non-OK** (96 blocked, 32 error,
+3 client_error, 3 server_error, 1 dead 404); 28 links passed on recheck. The 23rd new
+link (`My beginners roadmap`) left the export before the refresh.
 The older copy `bookmarks_organized_v4.html` is stale; use the `Projects/Bookmark`
 export and the owner's pipeline output.
 
