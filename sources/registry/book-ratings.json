@@ -1,0 +1,2617 @@
+{
+  "generated": "2026-12-21",
+  "verified_at": "2026-12-21",
+  "policy": "Goodreads ratings are a reputation signal only, not an archive rule. Book-level verdicts and supersession checks remain in BOOK_VERIFICATION.md. Flags: thin_sample = fewer than 25 ratings; below_4_0 = average rating < 4.0; no_ratings = Goodreads entry with 0 ratings; no_goodreads_match = no autocomplete result.",
+  "source": {
+    "name": "Goodreads book auto_complete JSON",
+    "endpoint": "https://www.goodreads.com/book/auto_complete?format=json&q=",
+    "retrieved_at": "2026-12-21"
+  },
+  "scope": [
+    "core-backend",
+    "foundational-se"
+  ],
+  "count": 104,
+  "rated_count": 102,
+  "no_ratings_count": 1,
+  "no_match_count": 1,
+  "books": [
+    {
+      "id": "a77a27fd2d40",
+      "title": "OCP Oracle Certified Professional Java SE 21 Developer Study Guide",
+      "authors": [
+        "Jeanne Boyarsky",
+        "Scott Selikoff"
+      ],
+      "edition": null,
+      "year": 2024,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/Cert/OCP Oracle Certified Professional Java SE 21 Developer Study Guide - Exam 1Z0-830 - Jeanne Boyarsky, Scott Selikoff (2024).pdf",
+      "goodreads": {
+        "book_id": "209932601",
+        "url": "https://www.goodreads.com/book/show/209932601",
+        "average_rating": 4.46,
+        "ratings_count": 12,
+        "matched_title": "OCP Oracle Certified Professional Java SE 21 Developer Study Guide: Exam 1Z0-830 (Sybex Study Guide)",
+        "matched_author": "Jeanne Boyarsky",
+        "title_score": 1.08
+      },
+      "status": "rated",
+      "flags": [
+        "thin_sample"
+      ],
+      "note": "Sybex 2024 study guide (1Z0-830); 12 ratings is a thin sample.",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "f81d6603639c",
+      "title": "Java Concurrency in Practice",
+      "authors": [
+        "Brian Goetz",
+        "Tim Peierls",
+        "Joshua Bloch",
+        "Joseph Bowbeer",
+        "David Holmes",
+        "Doug Lea"
+      ],
+      "edition": null,
+      "year": 2006,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/Concurrency-and-Virtual-Threads/Java Concurrency in Practice - Brian Goetz, Tim Peierls, Joshua Bloch, Joseph Bowbeer, David Holmes, Doug Lea (2006).pdf",
+      "goodreads": {
+        "book_id": "127932",
+        "url": "https://www.goodreads.com/book/show/127932",
+        "average_rating": 4.48,
+        "ratings_count": 2927,
+        "matched_title": "Java Concurrency in Practice",
+        "matched_author": "Brian Goetz",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "422cfa2412bb",
+      "title": "Modern Concurrency in Java",
+      "authors": [
+        "A N M Bazlur Rahman"
+      ],
+      "edition": null,
+      "year": 2025,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/Concurrency-and-Virtual-Threads/Modern Concurrency in Java - Virtual Threads, Structured Concurrency, and Beyond - A N M Bazlur Rahman (2025).pdf",
+      "goodreads": {
+        "book_id": "228722374",
+        "url": "https://www.goodreads.com/book/show/228722374",
+        "average_rating": 4.3,
+        "ratings_count": 14,
+        "matched_title": "Modern Concurrency in Java: Virtual Threads, Structured Concurrency, and Beyond",
+        "matched_author": "A N M Bazlur Rahman",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [
+        "thin_sample"
+      ],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "7566cf2a27f2",
+      "title": "Core Java, Volume I",
+      "authors": [
+        "Cay S. Horstmann"
+      ],
+      "edition": "14th",
+      "year": 2026,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/Core-and-Idioms/Core Java, Volume I - Fundamentals - Cay S. Horstmann - 14th Edition (2026).pdf",
+      "goodreads": {
+        "book_id": "11876493",
+        "url": "https://www.goodreads.com/book/show/11876493",
+        "average_rating": 4.19,
+        "ratings_count": 480,
+        "matched_title": "Core Java, Volume I: Fundamentals",
+        "matched_author": "Cay S. Horstmann",
+        "title_score": 1.12
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "Goodreads match is an earlier printing without a 14th-edition ordinal; chosen for highest ratings count.",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "9970b5867fc5",
+      "title": "Core Java, Volume II",
+      "authors": [
+        "Cay S. Horstmann"
+      ],
+      "edition": "14th",
+      "year": 2026,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/Core-and-Idioms/Core Java, Volume II - Advanced Features - Cay S. Horstmann - 14th Edition (2026).pdf",
+      "goodreads": {
+        "book_id": "81854",
+        "url": "https://www.goodreads.com/book/show/81854",
+        "average_rating": 3.97,
+        "ratings_count": 333,
+        "matched_title": "Core Java, Volume II--Advanced Features",
+        "matched_author": "Cay S. Horstmann",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [
+        "below_4_0"
+      ],
+      "note": "Goodreads match is an earlier printing without a 14th-edition ordinal; chosen for highest ratings count.",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "fb0b6e76f882",
+      "title": "Effective Java",
+      "authors": [
+        "Joshua Bloch"
+      ],
+      "edition": "3rd",
+      "year": 2018,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/Core-and-Idioms/Effective Java - Joshua Bloch - 3rd Edition (2018).pdf",
+      "goodreads": {
+        "book_id": "34927404",
+        "url": "https://www.goodreads.com/book/show/34927404",
+        "average_rating": 4.51,
+        "ratings_count": 8116,
+        "matched_title": "Effective Java",
+        "matched_author": "Joshua Bloch",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "e32fefd269a5",
+      "title": "Head First Java",
+      "authors": [
+        "Kathy Sierra",
+        "Bert Bates",
+        "Trisha Gee"
+      ],
+      "edition": "3rd",
+      "year": 2022,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/Core-and-Idioms/Head First Java - Kathy Sierra, Bert Bates, Trisha Gee - 3rd Edition (2022).pdf",
+      "goodreads": {
+        "book_id": "231262",
+        "url": "https://www.goodreads.com/book/show/231262",
+        "average_rating": 4.24,
+        "ratings_count": 4277,
+        "matched_title": "Head First Java",
+        "matched_author": "Kathy Sierra",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "efd0c851797f",
+      "title": "Java Performance",
+      "authors": [
+        "Scott Oaks"
+      ],
+      "edition": "2nd",
+      "year": 2020,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/JVM-Performance-and-Troubleshooting/Java Performance - In-Depth Advice for Tuning and Programming Java 8, 11, and Beyond - Scott Oaks - 2nd Edition (2020).pdf",
+      "goodreads": {
+        "book_id": "18774645",
+        "url": "https://www.goodreads.com/book/show/18774645",
+        "average_rating": 4.39,
+        "ratings_count": 322,
+        "matched_title": "Java Performance: The Definitive Guide: Getting the Most Out of Your Code",
+        "matched_author": "Scott Oaks",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "15dd5dc4a205",
+      "title": "Optimizing Cloud Native Java",
+      "authors": [
+        "Benjamin J. Evans",
+        "James Gough"
+      ],
+      "edition": "2nd",
+      "year": 2024,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/JVM-Performance-and-Troubleshooting/Optimizing Cloud Native Java - Benjamin J. Evans, James Gough - 2nd Edition (2024).pdf",
+      "goodreads": {
+        "book_id": "210408984",
+        "url": "https://www.goodreads.com/book/show/210408984",
+        "average_rating": 3.43,
+        "ratings_count": 7,
+        "matched_title": "Optimizing Cloud Native Java: Practical Techniques for Improving JVM Application Performance",
+        "matched_author": "Benjamin J. Evans",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [
+        "thin_sample",
+        "below_4_0"
+      ],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "cfe330715204",
+      "title": "Troubleshooting Java",
+      "authors": [
+        "Laurențiu Spilcǎ"
+      ],
+      "edition": "2nd",
+      "year": 2026,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/JVM-Performance-and-Troubleshooting/Troubleshooting Java - Laurențiu Spilcǎ - 2nd Edition (2026).pdf",
+      "goodreads": {
+        "book_id": "60785857",
+        "url": "https://www.goodreads.com/book/show/60785857",
+        "average_rating": 4.17,
+        "ratings_count": 42,
+        "matched_title": "Troubleshooting Java: Read, debug, and optimize JVM applications",
+        "matched_author": "Laurentiu Spilca",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "f523c16d51bc",
+      "title": "High-Performance Java Persistence",
+      "authors": [
+        "Vlad Mihalcea"
+      ],
+      "edition": null,
+      "year": 2020,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/Persistence-and-Data-Access/High-Performance Java Persistence - Vlad Mihalcea (2020).pdf",
+      "goodreads": {
+        "book_id": "29482066",
+        "url": "https://www.goodreads.com/book/show/29482066",
+        "average_rating": 4.47,
+        "ratings_count": 119,
+        "matched_title": "High-Performance Java Persistence",
+        "matched_author": "Vlad Mihalcea",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "6841ce48ef96",
+      "title": "Java Persistence with Spring Data and Hibernate",
+      "authors": [
+        "Catalin Tudose"
+      ],
+      "edition": null,
+      "year": 2023,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/Persistence-and-Data-Access/Java Persistence with Spring Data and Hibernate - Catalin Tudose (2023).pdf",
+      "goodreads": {
+        "book_id": "60071005",
+        "url": "https://www.goodreads.com/book/show/60071005",
+        "average_rating": 4.38,
+        "ratings_count": 21,
+        "matched_title": "Java Persistence with Spring Data and Hibernate",
+        "matched_author": "Catalin Tudose",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [
+        "thin_sample"
+      ],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "2d54354ed0e2",
+      "title": "Spring AI in Action",
+      "authors": [
+        "Craig Walls"
+      ],
+      "edition": null,
+      "year": 2026,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/Spring/AI/Spring AI in Action - Craig Walls (2026).pdf",
+      "goodreads": {
+        "book_id": "239293068",
+        "url": "https://www.goodreads.com/book/show/239293068",
+        "average_rating": 4.39,
+        "ratings_count": 19,
+        "matched_title": "Spring AI in Action",
+        "matched_author": "Craig Walls",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [
+        "thin_sample"
+      ],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "7989556559b4",
+      "title": "Cloud Native Spring in Action",
+      "authors": [
+        "Thomas Vitale"
+      ],
+      "edition": null,
+      "year": 2023,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/Spring/Cloud-Native-and-Microservices/Cloud Native Spring in Action - With Spring Boot and Kubernetes - Thomas Vitale (2023).pdf",
+      "goodreads": {
+        "book_id": "58271574",
+        "url": "https://www.goodreads.com/book/show/58271574",
+        "average_rating": 4.71,
+        "ratings_count": 31,
+        "matched_title": "Cloud Native Spring in Action: With Spring Boot and Kubernetes",
+        "matched_author": "Thomas Vitale",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "cb5f0f7eb327",
+      "title": "Learning Spring Boot 4",
+      "authors": [
+        "Wanderson Xesquevixos",
+        "Ranga Rao Karanam",
+        "Magnus Larsson",
+        "Greg L. Turnquist"
+      ],
+      "edition": "4th",
+      "year": 2026,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/Spring/Core-and-Boot/Learning Spring Boot 4 - Wanderson Xesquevixos, Ranga Rao Karanam, Magnus Larsson, Greg L. Turnquist - 4th Edition (2026).pdf",
+      "goodreads": {
+        "book_id": "251100425",
+        "url": "https://www.goodreads.com/book/show/251100425",
+        "average_rating": 3.0,
+        "ratings_count": 1,
+        "matched_title": "Learning Spring Boot 4: Simplify the development of production-grade applications using Java and Spring",
+        "matched_author": "Wanderson Xesquevixos",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [
+        "thin_sample",
+        "below_4_0"
+      ],
+      "note": "Wanderson Xesquevixos is the first listed Goodreads author; single rating, so reputation signal is not meaningful yet.",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "1e6da264347e",
+      "title": "Pro Spring Boot 4",
+      "authors": [
+        "Felipe Gutierrez",
+        "DaShaun Carter"
+      ],
+      "edition": "4th",
+      "year": 2026,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/Spring/Core-and-Boot/Pro Spring Boot 4 - An Authoritative Guide with Best Practices - Felipe Gutierrez, DaShaun Carter - 4th Edition (2026).pdf",
+      "goodreads": {
+        "book_id": "247612169",
+        "url": "https://www.goodreads.com/book/show/247612169",
+        "average_rating": 0.0,
+        "ratings_count": 0,
+        "matched_title": "Pro Spring Boot 4: An Authoritative Guide with Best Practices",
+        "matched_author": "Felipe Gutiérrez",
+        "title_score": 1.0
+      },
+      "status": "no_ratings",
+      "flags": [
+        "no_ratings"
+      ],
+      "note": "Goodreads entry exists (first author Felipe Gutiérrez) but had 0 ratings on 2026-12-21.",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "ea537ad8d955",
+      "title": "Spring Start Here",
+      "authors": [
+        "Laurentiu Spilca"
+      ],
+      "edition": null,
+      "year": 2021,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/Spring/Core-and-Boot/Spring Start Here - Laurentiu Spilca (2021).pdf",
+      "goodreads": {
+        "book_id": "58127259",
+        "url": "https://www.goodreads.com/book/show/58127259",
+        "average_rating": 4.62,
+        "ratings_count": 186,
+        "matched_title": "Spring Start Here: Learn what you need and learn it well",
+        "matched_author": "Laurentiu Spilca",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "d26b9e35cf9a",
+      "title": "Spring Security in Action",
+      "authors": [
+        "Laurenţiu Spilcă"
+      ],
+      "edition": "2nd",
+      "year": 2024,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/Spring/Security/Spring Security in Action - Laurenţiu Spilcă - 2nd Edition (2024).pdf",
+      "goodreads": {
+        "book_id": "52962218",
+        "url": "https://www.goodreads.com/book/show/52962218",
+        "average_rating": 4.52,
+        "ratings_count": 50,
+        "matched_title": "Spring Security in Action",
+        "matched_author": "Laurentiu Spilca",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "Goodreads match title has no edition ordinal; chosen by highest ratings count (50 over 32 for the other candidate).",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "cd2a7b721de5",
+      "title": "Testing Spring Boot Applications Demystified",
+      "authors": [
+        "Philip Riecks"
+      ],
+      "edition": null,
+      "year": 2023,
+      "scope": "core-backend",
+      "rel_path": "1_Programming/Java/Spring/Testing-and-Modulith/Testing Spring Boot Applications Demystified - Avoiding Pitfalls, Implementing Recipes, and Embracing Best Practices - Philip Riecks (2023).pdf",
+      "goodreads": null,
+      "status": "no_match",
+      "flags": [
+        "no_goodreads_match"
+      ],
+      "note": "No Goodreads autocomplete match for title/author on 2026-12-21; Leanpub lists the ebook as 100% complete, last updated 2026-01-07 (https://leanpub.com/testing-spring-boot-applications-demystified).",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "7c9200d65495",
+      "title": "Compilers",
+      "authors": [
+        "Alfred V. Aho",
+        "Monica S. Lam",
+        "Ravi Sethi",
+        "Jeffrey D. Ullman"
+      ],
+      "edition": "2nd",
+      "year": 2023,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/Compilers/Compilers - Principles, Techniques, and Tools - Alfred V. Aho, Monica S. Lam, Ravi Sethi, Jeffrey D. Ullman - 2nd Edition (2023).pdf",
+      "goodreads": {
+        "book_id": "703102",
+        "url": "https://www.goodreads.com/book/show/703102",
+        "average_rating": 4.1,
+        "ratings_count": 3031,
+        "matched_title": "Compilers: Principles, Techniques, and Tools",
+        "matched_author": "Alfred V. Aho",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "2de53616f544",
+      "title": "Crafting Interpreters",
+      "authors": [
+        "Robert Nystrom"
+      ],
+      "edition": null,
+      "year": 2020,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/Compilers/Crafting Interpreters - Robert Nystrom (2020).pdf",
+      "goodreads": {
+        "book_id": "58661468",
+        "url": "https://www.goodreads.com/book/show/58661468",
+        "average_rating": 4.69,
+        "ratings_count": 500,
+        "matched_title": "Crafting Interpreters",
+        "matched_author": "Robert Nystrom",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "650c0703aefa",
+      "title": "Computer Architecture",
+      "authors": [
+        "John L. Hennessy",
+        "David A. Patterson"
+      ],
+      "edition": "7th",
+      "year": 2027,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/Computer-Systems/Computer Architecture - A Quantitative Approach - John L. Hennessy, David A. Patterson - 7th Edition (2027).pdf",
+      "goodreads": {
+        "book_id": "70135",
+        "url": "https://www.goodreads.com/book/show/70135",
+        "average_rating": 4.13,
+        "ratings_count": 1135,
+        "matched_title": "Computer Architecture: A Quantitative Approach - 4th Edition",
+        "matched_author": "David A. Patterson",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "57a073cd4e27",
+      "title": "Computer Organization and Design",
+      "authors": [
+        "David A. Patterson",
+        "John L. Hennessy"
+      ],
+      "edition": null,
+      "year": 2021,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/Computer-Systems/Computer Organization and Design - The Hardware Software Interface - RISC-V Edition - David A. Patterson, John L. Hennessy (2021).pdf",
+      "goodreads": {
+        "book_id": "83895",
+        "url": "https://www.goodreads.com/book/show/83895",
+        "average_rating": 3.99,
+        "ratings_count": 1779,
+        "matched_title": "Computer Organization & Design: The Hardware/Software Interface",
+        "matched_author": "David A. Patterson",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [
+        "below_4_0"
+      ],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "d59968a71281",
+      "title": "Computer Systems",
+      "authors": [
+        "Randal E. Bryant",
+        "David R. O’Hallaron"
+      ],
+      "edition": "3rd",
+      "year": 2016,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/Computer-Systems/Computer Systems - A Programmer’s Perspective - Randal E. Bryant, David R. O’Hallaron - 3rd Global Edition (2016).pdf",
+      "goodreads": {
+        "book_id": "829182",
+        "url": "https://www.goodreads.com/book/show/829182",
+        "average_rating": 4.47,
+        "ratings_count": 1174,
+        "matched_title": "Computer Systems: A Programmer's Perspective",
+        "matched_author": "Randal E. Bryant",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "98ae39e4a70c",
+      "title": "Competitive Programming 4",
+      "authors": [
+        "Steven Halim",
+        "Felix Halim",
+        "Suhendry Effendy"
+      ],
+      "edition": null,
+      "year": 2020,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/DSA/Competitive Programming 4 - Book 1 - Steven Halim, Felix Halim, Suhendry Effendy (2020).pdf",
+      "goodreads": {
+        "book_id": "54698010",
+        "url": "https://www.goodreads.com/book/show/54698010",
+        "average_rating": 4.83,
+        "ratings_count": 42,
+        "matched_title": "Competitive Programming 4 - Book 1",
+        "matched_author": "Steven Halim, Felix Halim, Suhendry Effendy",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "e0ddb7a91d58",
+      "title": "Guide to Competitive Programming",
+      "authors": [
+        "Antti Laaksonen"
+      ],
+      "edition": "3rd",
+      "year": 2024,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/DSA/Guide to Competitive Programming - Antti Laaksonen - 3rd Edition (2024).pdf",
+      "goodreads": {
+        "book_id": "36881945",
+        "url": "https://www.goodreads.com/book/show/36881945",
+        "average_rating": 4.22,
+        "ratings_count": 72,
+        "matched_title": "Guide to Competitive Programming: Learning and Improving Algorithms Through Contests (Undergraduate Topics in Computer Science)",
+        "matched_author": "Antti Laaksonen",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "ad51949c74ae",
+      "title": "Introduction to Algorithms",
+      "authors": [
+        "Thomas H. Cormen",
+        "Charles E. Leiserson",
+        "Ronald L. Rivest",
+        "Clifford Stein"
+      ],
+      "edition": "4th",
+      "year": 2022,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/DSA/Introduction to Algorithms - Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein - 4th Edition (2022).pdf",
+      "goodreads": {
+        "book_id": "108986",
+        "url": "https://www.goodreads.com/book/show/108986",
+        "average_rating": 4.35,
+        "ratings_count": 9419,
+        "matched_title": "Introduction to Algorithms",
+        "matched_author": "Thomas H. Cormen",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "7e81b5b45505",
+      "title": "Learning Algorithms",
+      "authors": [
+        "George T. Heineman"
+      ],
+      "edition": null,
+      "year": 2021,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/DSA/Learning Algorithms - A Programmer's Guide to Writing Better Code - George T. Heineman (2021).pdf",
+      "goodreads": {
+        "book_id": "59018209",
+        "url": "https://www.goodreads.com/book/show/59018209",
+        "average_rating": 3.5,
+        "ratings_count": 16,
+        "matched_title": "Learning Algorithms: A Programmer's Guide to Writing Better Code",
+        "matched_author": "George Heineman",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [
+        "thin_sample",
+        "below_4_0"
+      ],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "2c0fc39f0518",
+      "title": "The Art of Computer Programming, Volume 1",
+      "authors": [
+        "Donald E. Knuth"
+      ],
+      "edition": "3rd",
+      "year": 1997,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/DSA/TAOCP/The Art of Computer Programming, Volume 1 - Fundamental Algorithms - Donald E. Knuth - 3rd Edition (1997).pdf",
+      "goodreads": {
+        "book_id": "112247",
+        "url": "https://www.goodreads.com/book/show/112247",
+        "average_rating": 4.38,
+        "ratings_count": 1902,
+        "matched_title": "The Art of Computer Programming, Volume 1: Fundamental Algorithms",
+        "matched_author": "Donald Ervin Knuth",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "c301e79a25ac",
+      "title": "The Art of Computer Programming, Volume 2",
+      "authors": [
+        "Donald E. Knuth"
+      ],
+      "edition": "3rd",
+      "year": 1998,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/DSA/TAOCP/The Art of Computer Programming, Volume 2 - Seminumerical Algorithms - Donald E. Knuth - 3rd Edition (1998).pdf",
+      "goodreads": {
+        "book_id": "112246",
+        "url": "https://www.goodreads.com/book/show/112246",
+        "average_rating": 4.43,
+        "ratings_count": 526,
+        "matched_title": "The Art of Computer Programming, Volume 2: Seminumerical Algorithms",
+        "matched_author": "Donald Ervin Knuth",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "5157fc217b6b",
+      "title": "The Art of Computer Programming, Volume 3",
+      "authors": [
+        "Donald E. Knuth"
+      ],
+      "edition": "2nd",
+      "year": 1998,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/DSA/TAOCP/The Art of Computer Programming, Volume 3 - Sorting and Searching - Donald E. Knuth - 2nd Edition (1998).pdf",
+      "goodreads": {
+        "book_id": "363999",
+        "url": "https://www.goodreads.com/book/show/363999",
+        "average_rating": 4.42,
+        "ratings_count": 510,
+        "matched_title": "The Art of Computer Programming: Volume 3: Sorting and Searching",
+        "matched_author": "Donald Ervin Knuth",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "382cceb182e8",
+      "title": "The Art of Computer Programming, Volume 4A",
+      "authors": [
+        "Donald E. Knuth"
+      ],
+      "edition": null,
+      "year": 2011,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/DSA/TAOCP/The Art of Computer Programming, Volume 4A - Combinatorial Algorithms, Part 1 - Donald E. Knuth (2011).pdf",
+      "goodreads": {
+        "book_id": "9412211",
+        "url": "https://www.goodreads.com/book/show/9412211",
+        "average_rating": 4.53,
+        "ratings_count": 92,
+        "matched_title": "Art of Computer Programming, The: Combinatorial Algorithms, Volume 4A, Part 1",
+        "matched_author": "Donald Ervin Knuth",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "e0220677aace",
+      "title": "The Art of Computer Programming, Volume 4B",
+      "authors": [
+        "Donald E. Knuth"
+      ],
+      "edition": null,
+      "year": 2023,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/DSA/TAOCP/The Art of Computer Programming, Volume 4B - Combinatorial Algorithms, Part 2 - Donald E. Knuth (2023).pdf",
+      "goodreads": {
+        "book_id": "35187732",
+        "url": "https://www.goodreads.com/book/show/35187732",
+        "average_rating": 4.14,
+        "ratings_count": 7,
+        "matched_title": "Art of Computer Programming, The: Combinatorial Algorithms, Volume 4B",
+        "matched_author": "Donald Ervin Knuth",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [
+        "thin_sample"
+      ],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "1d1240f997b0",
+      "title": "Database Internals",
+      "authors": [
+        "Alex Petrov"
+      ],
+      "edition": null,
+      "year": 2019,
+      "scope": "core-backend",
+      "rel_path": "2_CS-Fundamentals/Databases/Core-and-Internals/Database Internals - Alex Petrov (2019).pdf",
+      "goodreads": {
+        "book_id": "44647144",
+        "url": "https://www.goodreads.com/book/show/44647144",
+        "average_rating": 4.27,
+        "ratings_count": 612,
+        "matched_title": "Database Internals: A deep-dive into how distributed data systems work",
+        "matched_author": "Alex Petrov",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "afa52e94287a",
+      "title": "Fundamentals of Database Systems",
+      "authors": [
+        "Ramez Elmasri",
+        "Shamkant B. Navathe"
+      ],
+      "edition": "7th",
+      "year": 2016,
+      "scope": "core-backend",
+      "rel_path": "2_CS-Fundamentals/Databases/Core-and-Internals/Fundamentals of Database Systems - Ramez Elmasri, Shamkant B. Navathe - 7th Edition (2016).pdf",
+      "goodreads": {
+        "book_id": "129084954",
+        "url": "https://www.goodreads.com/book/show/129084954",
+        "average_rating": 3.82,
+        "ratings_count": 969,
+        "matched_title": "Fundamentals of Database Systems by Ramez Elmasri (2010-08-02)",
+        "matched_author": "Ramez Elmasri",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [
+        "below_4_0"
+      ],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "b07b81b63547",
+      "title": "High Performance MySQL",
+      "authors": [
+        "Silvia Botros",
+        "Jeremy Tinley"
+      ],
+      "edition": "4th",
+      "year": 2021,
+      "scope": "core-backend",
+      "rel_path": "2_CS-Fundamentals/Databases/MySQL/High Performance MySQL - Silvia Botros, Jeremy Tinley - 4th Edition (2021).pdf",
+      "goodreads": {
+        "book_id": "59700215",
+        "url": "https://www.goodreads.com/book/show/59700215",
+        "average_rating": 4.18,
+        "ratings_count": 22,
+        "matched_title": "High Performance MySQL: Proven Strategies for Operating at Scale",
+        "matched_author": "Silvia Botros",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [
+        "thin_sample"
+      ],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "e89e0fce1aee",
+      "title": "Elasticsearch in Action",
+      "authors": [
+        "Madhusudhan Konda"
+      ],
+      "edition": "2nd",
+      "year": 2023,
+      "scope": "core-backend",
+      "rel_path": "2_CS-Fundamentals/Databases/NoSQL-and-Search/Elasticsearch in Action - Madhusudhan Konda - 2nd Edition (2023).pdf",
+      "goodreads": {
+        "book_id": "59365341",
+        "url": "https://www.goodreads.com/book/show/59365341",
+        "average_rating": 4.11,
+        "ratings_count": 35,
+        "matched_title": "Elasticsearch in Action",
+        "matched_author": "Madhusudhan Konda",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "3938c024f39a",
+      "title": "Relevant Search",
+      "authors": [
+        "Doug Turnbull",
+        "John Berryman"
+      ],
+      "edition": null,
+      "year": 2016,
+      "scope": "core-backend",
+      "rel_path": "2_CS-Fundamentals/Databases/NoSQL-and-Search/Relevant Search - With Applications for Solr and Elasticsearch - Doug Turnbull, John Berryman (2016).pdf",
+      "goodreads": {
+        "book_id": "28328882",
+        "url": "https://www.goodreads.com/book/show/28328882",
+        "average_rating": 4.21,
+        "ratings_count": 112,
+        "matched_title": "Relevant Search: With applications for Solr and Elasticsearch",
+        "matched_author": "Doug Turnbull",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "ca2fa39728ea",
+      "title": "Just Use Postgres",
+      "authors": [
+        "Denis Magda"
+      ],
+      "edition": null,
+      "year": 2026,
+      "scope": "core-backend",
+      "rel_path": "2_CS-Fundamentals/Databases/PostgreSQL/Just Use Postgres - Denis Magda (2026).pdf",
+      "goodreads": {
+        "book_id": "239904612",
+        "url": "https://www.goodreads.com/book/show/239904612",
+        "average_rating": 4.61,
+        "ratings_count": 28,
+        "matched_title": "Just Use Postgres!: All the database you need",
+        "matched_author": "Denis Magda",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "4d4fd2fb7a88",
+      "title": "PostgreSQL 14 Internals",
+      "authors": [
+        "Egor Rogov"
+      ],
+      "edition": null,
+      "year": 2023,
+      "scope": "core-backend",
+      "rel_path": "2_CS-Fundamentals/Databases/PostgreSQL/PostgreSQL 14 Internals - Egor Rogov (2023).pdf",
+      "goodreads": {
+        "book_id": "126571502",
+        "url": "https://www.goodreads.com/book/show/126571502",
+        "average_rating": 4.59,
+        "ratings_count": 29,
+        "matched_title": "PostgreSQL 14 Internals",
+        "matched_author": "Egor Rogov",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "cc554fbd3ddb",
+      "title": "SQL Antipatterns, Volume 1",
+      "authors": [
+        "Bill Karwin"
+      ],
+      "edition": null,
+      "year": 2022,
+      "scope": "core-backend",
+      "rel_path": "2_CS-Fundamentals/Databases/SQL-and-Data-Modeling/SQL Antipatterns, Volume 1 - Avoiding the Pitfalls of Database Programming - Bill Karwin (2022).pdf",
+      "goodreads": {
+        "book_id": "63095451",
+        "url": "https://www.goodreads.com/book/show/63095451",
+        "average_rating": 4.02,
+        "ratings_count": 564,
+        "matched_title": "SQL Antipatterns, Volume 1: Avoiding the Pitfalls of Database Programming",
+        "matched_author": "Bill Karwin",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "3fdc3910c17e",
+      "title": "SQL Performance Explained",
+      "authors": [
+        "Markus Winand"
+      ],
+      "edition": null,
+      "year": 2012,
+      "scope": "core-backend",
+      "rel_path": "2_CS-Fundamentals/Databases/SQL-and-Data-Modeling/SQL Performance Explained - Everything Developers Need to Know about SQL Performance - Markus Winand (2012).pdf",
+      "goodreads": {
+        "book_id": "17225810",
+        "url": "https://www.goodreads.com/book/show/17225810",
+        "average_rating": 4.41,
+        "ratings_count": 363,
+        "matched_title": "SQL Performance Explained",
+        "matched_author": "Markus Winand",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "bc99872a72dc",
+      "title": "Structure and Interpretation of Computer Programs",
+      "authors": [
+        "Harold Abelson",
+        "Gerald Jay Sussman",
+        "Julie Sussman"
+      ],
+      "edition": "2nd",
+      "year": 1996,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/Intro-to-CS/Structure and Interpretation of Computer Programs - Harold Abelson, Gerald Jay Sussman, Julie Sussman - 2nd Edition (1996).pdf",
+      "goodreads": {
+        "book_id": "43713",
+        "url": "https://www.goodreads.com/book/show/43713",
+        "average_rating": 4.47,
+        "ratings_count": 4883,
+        "matched_title": "Structure and Interpretation of Computer Programs",
+        "matched_author": "Harold Abelson",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "5cf37e212145",
+      "title": "Computer Networking",
+      "authors": [
+        "James F. Kurose",
+        "Keith W. Ross"
+      ],
+      "edition": "9th",
+      "year": 2026,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/Networking/Computer Networking - A Top-Down Approach - James F. Kurose, Keith W. Ross - 9th Edition (2026).pdf",
+      "goodreads": {
+        "book_id": "83847",
+        "url": "https://www.goodreads.com/book/show/83847",
+        "average_rating": 4.09,
+        "ratings_count": 2293,
+        "matched_title": "Computer Networking: A Top-Down Approach",
+        "matched_author": "James F. Kurose",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "101f24091b59",
+      "title": "How Linux Works",
+      "authors": [
+        "Brian Ward"
+      ],
+      "edition": "3rd",
+      "year": 2021,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/Operating-Systems/Linux/How Linux Works - Brian Ward - 3rd Edition (2021).pdf",
+      "goodreads": {
+        "book_id": "514432",
+        "url": "https://www.goodreads.com/book/show/514432",
+        "average_rating": 4.17,
+        "ratings_count": 1279,
+        "matched_title": "How Linux Works: What Every Superuser Should Know",
+        "matched_author": "Brian  Ward",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "22fda3847f15",
+      "title": "The Linux Command Line",
+      "authors": [
+        "William Shotts"
+      ],
+      "edition": "3rd",
+      "year": 2026,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/Operating-Systems/Linux/The Linux Command Line - A Complete Introduction - William Shotts - 3rd Edition (2026).pdf",
+      "goodreads": {
+        "book_id": "11724436",
+        "url": "https://www.goodreads.com/book/show/11724436",
+        "average_rating": 4.38,
+        "ratings_count": 1796,
+        "matched_title": "The Linux Command Line: A Complete Introduction",
+        "matched_author": "William E. Shotts Jr.",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "bd2672ee659a",
+      "title": "The Linux Programming Interface",
+      "authors": [
+        "Michael Kerrisk"
+      ],
+      "edition": null,
+      "year": 2010,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/Operating-Systems/Linux/The Linux Programming Interface - A Linux and UNIX System Programming Handbook - Michael Kerrisk (2010).pdf",
+      "goodreads": {
+        "book_id": "7672214",
+        "url": "https://www.goodreads.com/book/show/7672214",
+        "average_rating": 4.63,
+        "ratings_count": 734,
+        "matched_title": "The Linux Programming Interface: A Linux and UNIX System Programming Handbook",
+        "matched_author": "Michael Kerrisk",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "4d24320db28c",
+      "title": "Modern Operating Systems",
+      "authors": [
+        "Andrew S. Tanenbaum",
+        "Herbert Bos"
+      ],
+      "edition": "5th",
+      "year": 2023,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/Operating-Systems/Modern Operating Systems - Andrew S. Tanenbaum, Herbert Bos - 5th Edition (2023).pdf",
+      "goodreads": {
+        "book_id": "166195",
+        "url": "https://www.goodreads.com/book/show/166195",
+        "average_rating": 4.15,
+        "ratings_count": 2232,
+        "matched_title": "Modern Operating Systems",
+        "matched_author": "Andrew S. Tanenbaum",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "b4f2e424c100",
+      "title": "Operating Systems",
+      "authors": [
+        "Remzi H. Arpaci-Dusseau",
+        "Andrea C. Arpaci-Dusseau"
+      ],
+      "edition": null,
+      "year": 2023,
+      "scope": "foundational-se",
+      "rel_path": "2_CS-Fundamentals/Operating-Systems/Operating Systems - Three Easy Pieces - Remzi H. Arpaci-Dusseau, Andrea C. Arpaci-Dusseau (2023).pdf",
+      "goodreads": {
+        "book_id": "17374825",
+        "url": "https://www.goodreads.com/book/show/17374825",
+        "average_rating": 4.7,
+        "ratings_count": 950,
+        "matched_title": "Operating Systems: Three Easy Pieces",
+        "matched_author": "Remzi H. Arpaci-Dusseau",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "c603863c1a4e",
+      "title": "API Design Patterns",
+      "authors": [
+        "JJ Geewax"
+      ],
+      "edition": null,
+      "year": 2021,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Architecture/API-Design-and-Integration/API Design Patterns - JJ Geewax (2021).pdf",
+      "goodreads": {
+        "book_id": "51192053",
+        "url": "https://www.goodreads.com/book/show/51192053",
+        "average_rating": 3.85,
+        "ratings_count": 152,
+        "matched_title": "API Design Patterns",
+        "matched_author": "J.J. Geewax",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [
+        "below_4_0"
+      ],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "b8ebdb3ff5bc",
+      "title": "Designing Web APIs",
+      "authors": [
+        "Brenda Jin",
+        "Saurabh Sahni",
+        "Amir Shevat"
+      ],
+      "edition": null,
+      "year": 2018,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Architecture/API-Design-and-Integration/Designing Web APIs - Building APIs That Developers Love - Brenda Jin, Saurabh Sahni, Amir Shevat (2018).pdf",
+      "goodreads": {
+        "book_id": "38396693",
+        "url": "https://www.goodreads.com/book/show/38396693",
+        "average_rating": 4.05,
+        "ratings_count": 204,
+        "matched_title": "Designing Web APIs: Building APIs That Developers Love",
+        "matched_author": "Brenda Jin",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "1e6a0f47d73d",
+      "title": "Domain-Driven Design",
+      "authors": [
+        "Eric Evans"
+      ],
+      "edition": null,
+      "year": 2004,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Architecture/DDD/Domain-Driven Design - Tackling Complexity in the Heart of Software - Eric Evans (2004).pdf",
+      "goodreads": {
+        "book_id": "179133",
+        "url": "https://www.goodreads.com/book/show/179133",
+        "average_rating": 4.15,
+        "ratings_count": 5929,
+        "matched_title": "Domain-Driven Design: Tackling Complexity in the Heart of Software",
+        "matched_author": "Eric Evans",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "128bf5056e45",
+      "title": "Implementing Domain-Driven Design",
+      "authors": [
+        "Vaughn Vernon"
+      ],
+      "edition": null,
+      "year": 2013,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Architecture/DDD/Implementing Domain-Driven Design - Vaughn Vernon (2013).pdf",
+      "goodreads": {
+        "book_id": "15756865",
+        "url": "https://www.goodreads.com/book/show/15756865",
+        "average_rating": 4.05,
+        "ratings_count": 1319,
+        "matched_title": "Implementing Domain-Driven Design",
+        "matched_author": "Vaughn Vernon",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "67eec19eb86d",
+      "title": "Learning Domain-Driven Design",
+      "authors": [
+        "Vladik Khononov"
+      ],
+      "edition": null,
+      "year": 2021,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Architecture/DDD/Learning Domain-Driven Design - Aligning Software Architecture and Business Strategy - Vladik Khononov (2021).pdf",
+      "goodreads": {
+        "book_id": "57573212",
+        "url": "https://www.goodreads.com/book/show/57573212",
+        "average_rating": 4.43,
+        "ratings_count": 827,
+        "matched_title": "Learning Domain-Driven Design: Aligning Software Architecture and Business Strategy",
+        "matched_author": "Vlad Khononov",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "6c43013ffc69",
+      "title": "Balancing Coupling in Software Design",
+      "authors": [
+        "Vlad Khononov"
+      ],
+      "edition": null,
+      "year": 2024,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Architecture/Fundamentals-and-Tradeoffs/Balancing Coupling in Software Design - Universal Design Principles for Architecting Modular Software Systems - Vlad Khononov (2024).epub",
+      "goodreads": {
+        "book_id": "56903647",
+        "url": "https://www.goodreads.com/book/show/56903647",
+        "average_rating": 4.41,
+        "ratings_count": 70,
+        "matched_title": "Balancing Coupling in Software Design: Universal Design Principles for Architecting Modular Software Systems",
+        "matched_author": "Vladik Khononov",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "c78d3747914b",
+      "title": "Clean Architecture",
+      "authors": [
+        "Robert C. Martin"
+      ],
+      "edition": null,
+      "year": 2018,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Architecture/Fundamentals-and-Tradeoffs/Clean Architecture - A Craftsman's Guide to Software Structure and Design - Robert C. Martin (2018).pdf",
+      "goodreads": {
+        "book_id": "18043011",
+        "url": "https://www.goodreads.com/book/show/18043011",
+        "average_rating": 4.21,
+        "ratings_count": 7342,
+        "matched_title": "Clean Architecture",
+        "matched_author": "Robert C. Martin",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "3879c3e7166c",
+      "title": "Fundamentals of Software Architecture",
+      "authors": [
+        "Mark Richards",
+        "Neal Ford"
+      ],
+      "edition": "2nd",
+      "year": 2025,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Architecture/Fundamentals-and-Tradeoffs/Fundamentals of Software Architecture - A Modern Engineering Approach - Mark Richards, Neal Ford - 2nd Edition (2025).pdf",
+      "goodreads": {
+        "book_id": "44144493",
+        "url": "https://www.goodreads.com/book/show/44144493",
+        "average_rating": 4.22,
+        "ratings_count": 2448,
+        "matched_title": "Fundamentals of Software Architecture: An Engineering Approach",
+        "matched_author": "Mark   Richards",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "4170473bcc38",
+      "title": "Software Architecture The Hard Parts Modern Trade-Off Analyses for Distributed Architectures",
+      "authors": [
+        "Neal Ford",
+        "Mark Richards",
+        "Pramod Sadalage etc."
+      ],
+      "edition": "1st",
+      "year": 2022,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Architecture/Fundamentals-and-Tradeoffs/Software Architecture The Hard Parts Modern Trade-Off Analyses for Distributed Architectures - Neal Ford, Mark Richards, Pramod Sadalage etc. - 1st Edition (2022).pdf",
+      "goodreads": {
+        "book_id": "58153482",
+        "url": "https://www.goodreads.com/book/show/58153482",
+        "average_rating": 4.24,
+        "ratings_count": 955,
+        "matched_title": "Software Architecture: The Hard Parts: Modern Trade-Off Analyses for Distributed Architectures",
+        "matched_author": "Neal Ford",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "14b60443a515",
+      "title": "Software Engineering at Google Lessons Learned from Programming Over Time",
+      "authors": [
+        "Titus Winters",
+        "Tom Manshreck",
+        "Hyrum Wright"
+      ],
+      "edition": "1st",
+      "year": 2020,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Architecture/Fundamentals-and-Tradeoffs/Software Engineering at Google Lessons Learned from Programming Over Time - Titus Winters, Tom Manshreck, Hyrum Wright - 1st Edition (2020).pdf",
+      "goodreads": {
+        "book_id": "48816586",
+        "url": "https://www.goodreads.com/book/show/48816586",
+        "average_rating": 4.19,
+        "ratings_count": 2062,
+        "matched_title": "Software Engineering at Google: Lessons Learned from Programming Over Time",
+        "matched_author": "Titus Winters",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "6b1e4cc8eaa6",
+      "title": "Building Microservices",
+      "authors": [
+        "Sam Newman"
+      ],
+      "edition": "2nd",
+      "year": 2021,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Architecture/Microservices-and-Modular-Monoliths/Building Microservices - Designing Fine-Grained Systems - Sam Newman - 2nd Edition (2021).pdf",
+      "goodreads": {
+        "book_id": "22512931",
+        "url": "https://www.goodreads.com/book/show/22512931",
+        "average_rating": 4.22,
+        "ratings_count": 5295,
+        "matched_title": "Building Microservices: Designing Fine-Grained Systems",
+        "matched_author": "Sam Newman",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "2fb9630b218a",
+      "title": "Microservices Patterns",
+      "authors": [
+        "Chris Richardson"
+      ],
+      "edition": null,
+      "year": 2019,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Architecture/Microservices-and-Modular-Monoliths/Microservices Patterns - With Examples in Java - Chris Richardson (2019).pdf",
+      "goodreads": {
+        "book_id": "34372564",
+        "url": "https://www.goodreads.com/book/show/34372564",
+        "average_rating": 4.24,
+        "ratings_count": 723,
+        "matched_title": "Microservice Patterns",
+        "matched_author": "Chris Richardson",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "Goodreads title prints as \"Microservice Patterns\" (singular); entry covers the 2019 edition.",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "78a481f0e2f6",
+      "title": "Monolith to Microservices",
+      "authors": [
+        "Sam Newman"
+      ],
+      "edition": null,
+      "year": 2019,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Architecture/Microservices-and-Modular-Monoliths/Monolith to Microservices - Evolutionary Patterns to Transform Your Monolith - Sam Newman (2019).pdf",
+      "goodreads": {
+        "book_id": "44144499",
+        "url": "https://www.goodreads.com/book/show/44144499",
+        "average_rating": 4.29,
+        "ratings_count": 1119,
+        "matched_title": "Monolith to Microservices: Evolutionary Patterns to Transform Your Monolith",
+        "matched_author": "Sam Newman",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "8ade9cfc48dc",
+      "title": "A Philosophy of Software Design",
+      "authors": [
+        "John K. Ousterhout"
+      ],
+      "edition": "2nd",
+      "year": 2021,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Clean-Code/A Philosophy of Software Design - John K. Ousterhout - 2nd Edition (2021).pdf",
+      "goodreads": {
+        "book_id": "39996759",
+        "url": "https://www.goodreads.com/book/show/39996759",
+        "average_rating": 4.22,
+        "ratings_count": 5063,
+        "matched_title": "A Philosophy of Software Design",
+        "matched_author": "John Ousterhout",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "4934fad620c6",
+      "title": "Clean Code",
+      "authors": [
+        "Robert C. Martin"
+      ],
+      "edition": "2nd",
+      "year": 2026,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Clean-Code/Clean Code - A Handbook of Agile Software Craftsmanship - Robert C. Martin - 2nd Edition (2026).pdf",
+      "goodreads": {
+        "book_id": "3735293",
+        "url": "https://www.goodreads.com/book/show/3735293",
+        "average_rating": 4.35,
+        "ratings_count": 23891,
+        "matched_title": "Clean Code: A Handbook of Agile Software Craftsmanship",
+        "matched_author": "Robert C. Martin",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "402af8fa69a2",
+      "title": "Code Complete",
+      "authors": [
+        "Steve McConnell"
+      ],
+      "edition": "2nd",
+      "year": 2004,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Clean-Code/Code Complete - Steve McConnell - 2nd Edition (2004).pdf",
+      "goodreads": {
+        "book_id": "4845",
+        "url": "https://www.goodreads.com/book/show/4845",
+        "average_rating": 4.3,
+        "ratings_count": 9518,
+        "matched_title": "Code Complete: A Practical Handbook of Software Construction",
+        "matched_author": "Steve McConnell",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "a47e1ae7ee3f",
+      "title": "The Pragmatic Programmer",
+      "authors": [
+        "Dave Thomas",
+        "Andy Hunt"
+      ],
+      "edition": "20th",
+      "year": 2020,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Clean-Code/The Pragmatic Programmer - Your Journey to Mastery - Dave Thomas, Andy Hunt - 20th Anniversary Edition (2020).pdf",
+      "goodreads": {
+        "book_id": "4099",
+        "url": "https://www.goodreads.com/book/show/4099",
+        "average_rating": 4.33,
+        "ratings_count": 24718,
+        "matched_title": "The Pragmatic Programmer: From Journeyman to Master",
+        "matched_author": "Andy   Hunt",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "fdf494396346",
+      "title": "Working Effectively with Legacy Code",
+      "authors": [
+        "Michael C. Feathers"
+      ],
+      "edition": null,
+      "year": 2005,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Clean-Code/Working Effectively with Legacy Code - Michael C. Feathers (2005).pdf",
+      "goodreads": {
+        "book_id": "150042939",
+        "url": "https://www.goodreads.com/book/show/150042939",
+        "average_rating": 4.14,
+        "ratings_count": 4698,
+        "matched_title": "Working Effectively with Legacy Code",
+        "matched_author": "Michael C. Feathers",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "4666ec1a4a88",
+      "title": "Design Patterns",
+      "authors": [
+        "Erich Gamma",
+        "Richard Helm",
+        "Ralph Johnson",
+        "John Vlissides"
+      ],
+      "edition": null,
+      "year": 1995,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Design-Patterns/Design Patterns - Elements of Reusable Object-Oriented Software - Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides (1995).pdf",
+      "goodreads": {
+        "book_id": "85009",
+        "url": "https://www.goodreads.com/book/show/85009",
+        "average_rating": 4.2,
+        "ratings_count": 12069,
+        "matched_title": "Design Patterns: Elements of Reusable Object-Oriented Software",
+        "matched_author": "Erich Gamma",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "7e8020b22ef7",
+      "title": "Dive Into Design Patterns",
+      "authors": [
+        "Alexander Shvets"
+      ],
+      "edition": null,
+      "year": 2021,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Design-Patterns/Dive Into Design Patterns - Alexander Shvets (2021).pdf",
+      "goodreads": {
+        "book_id": "43125355",
+        "url": "https://www.goodreads.com/book/show/43125355",
+        "average_rating": 4.64,
+        "ratings_count": 791,
+        "matched_title": "Dive Into Design Patterns",
+        "matched_author": "Alexander Shvets",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "a8574d8587ea",
+      "title": "Head First Design Patterns",
+      "authors": [
+        "Eric Freeman",
+        "Elisabeth Robson"
+      ],
+      "edition": "2nd",
+      "year": 2021,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Design-Patterns/Head First Design Patterns - Eric Freeman, Elisabeth Robson - 2nd Edition (2021).pdf",
+      "goodreads": {
+        "book_id": "58128",
+        "url": "https://www.goodreads.com/book/show/58128",
+        "average_rating": 4.3,
+        "ratings_count": 9109,
+        "matched_title": "Head First Design Patterns",
+        "matched_author": "Eric Freeman",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "79f0192870af",
+      "title": "Patterns of Enterprise Application Architecture",
+      "authors": [
+        "Martin Fowler"
+      ],
+      "edition": null,
+      "year": 2003,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Design-Patterns/Patterns of Enterprise Application Architecture - Martin Fowler (2003).pdf",
+      "goodreads": {
+        "book_id": "70156",
+        "url": "https://www.goodreads.com/book/show/70156",
+        "average_rating": 4.12,
+        "ratings_count": 3904,
+        "matched_title": "Patterns of Enterprise Application Architecture",
+        "matched_author": "Martin Fowler",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "944cfe0895f2",
+      "title": "Refactoring",
+      "authors": [
+        "Martin Fowler"
+      ],
+      "edition": "2nd",
+      "year": 2019,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Design-Patterns/Refactoring - Improving the Design of Existing Code - Martin Fowler - 2nd Edition (2019).epub",
+      "goodreads": {
+        "book_id": "44936",
+        "url": "https://www.goodreads.com/book/show/44936",
+        "average_rating": 4.24,
+        "ratings_count": 8898,
+        "matched_title": "Refactoring: Improving the Design of Existing Code (Addison-wesley Object Technology Series)",
+        "matched_author": "Martin Fowler",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "380efa4e5afc",
+      "title": "Refactoring to Patterns",
+      "authors": [
+        "Joshua Kerievsky"
+      ],
+      "edition": null,
+      "year": 2004,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Design-Patterns/Refactoring to Patterns - Joshua Kerievsky (2004).pdf",
+      "goodreads": {
+        "book_id": "85041",
+        "url": "https://www.goodreads.com/book/show/85041",
+        "average_rating": 4.05,
+        "ratings_count": 1440,
+        "matched_title": "Refactoring to Patterns (Addison Wesley Signature Series)",
+        "matched_author": "Joshua Kerievsky",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "c1f71ede43c1",
+      "title": "Accelerate",
+      "authors": [
+        "Nicole Forsgren",
+        "Jez Humble",
+        "Gene Kim"
+      ],
+      "edition": null,
+      "year": 2018,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/DevOps/Accelerate - The Science of Lean Software and DevOps - Building and Scaling High Performing Technology Organizations - Nicole Forsgren, Jez Humble, Gene Kim (2018).epub",
+      "goodreads": {
+        "book_id": "35747076",
+        "url": "https://www.goodreads.com/book/show/35747076",
+        "average_rating": 4.05,
+        "ratings_count": 8386,
+        "matched_title": "Accelerate: Building and Scaling High Performing Technology Organizations",
+        "matched_author": "Nicole Forsgren",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "862dfe590b49",
+      "title": "Continuous Delivery",
+      "authors": [
+        "Jez Humble",
+        "David Farley"
+      ],
+      "edition": null,
+      "year": 2010,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/DevOps/CI-CD-and-Delivery/Continuous Delivery - Reliable Software Releases Through Build, Test, and Deployment Automation - Jez Humble, David Farley (2010).pdf",
+      "goodreads": {
+        "book_id": "8686650",
+        "url": "https://www.goodreads.com/book/show/8686650",
+        "average_rating": 4.2,
+        "ratings_count": 3324,
+        "matched_title": "Continuous delivery",
+        "matched_author": "Jez Humble",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "1801a702cd54",
+      "title": "Modern Software Engineering",
+      "authors": [
+        "David Farley"
+      ],
+      "edition": null,
+      "year": 2021,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/DevOps/CI-CD-and-Delivery/Modern Software Engineering - Doing What Works to Build Better Software Faster - David Farley (2021).pdf",
+      "goodreads": {
+        "book_id": "57345270",
+        "url": "https://www.goodreads.com/book/show/57345270",
+        "average_rating": 4.13,
+        "ratings_count": 1270,
+        "matched_title": "Modern Software Engineering: Doing What Works to Build Better Software Faster",
+        "matched_author": "David  Farley",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "7203d750c21e",
+      "title": "Cloud Native Patterns",
+      "authors": [
+        "Cornelia Davis"
+      ],
+      "edition": null,
+      "year": 2019,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/DevOps/Cloud-Platforms/Cloud Native Patterns - Designing Change-Tolerant Software - Cornelia Davis (2019).epub",
+      "goodreads": {
+        "book_id": "36410104",
+        "url": "https://www.goodreads.com/book/show/36410104",
+        "average_rating": 4.19,
+        "ratings_count": 154,
+        "matched_title": "Cloud Native Patterns: Designing change-tolerant software",
+        "matched_author": "Cornelia Davis",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "5e2aa37fecf6",
+      "title": "Stratospheric",
+      "authors": [
+        "Tom Hombergs",
+        "Björn Wilmsmann",
+        "Philip Riecks"
+      ],
+      "edition": null,
+      "year": 2021,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/DevOps/Cloud-Platforms/Stratospheric - From Zero to Production with Spring Boot and AWS - Tom Hombergs, Björn Wilmsmann, Philip Riecks (2021).pdf",
+      "goodreads": {
+        "book_id": "59718631",
+        "url": "https://www.goodreads.com/book/show/59718631",
+        "average_rating": 4.33,
+        "ratings_count": 3,
+        "matched_title": "Stratospheric: From Zero to Production with Spring Boot and AWS",
+        "matched_author": "Björn Wilmsmann",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [
+        "thin_sample"
+      ],
+      "note": "Goodreads match lists co-author Björn Wilmsmann first; 3 ratings is a thin sample.",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "80948e666a41",
+      "title": "Docker Deep Dive",
+      "authors": [
+        "Nigel Poulton"
+      ],
+      "edition": null,
+      "year": 2025,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/DevOps/Containers-Kubernetes/Docker Deep Dive - Zero to Docker in a Single Book - Nigel Poulton (2025).pdf",
+      "goodreads": {
+        "book_id": "58670326",
+        "url": "https://www.goodreads.com/book/show/58670326",
+        "average_rating": 4.23,
+        "ratings_count": 859,
+        "matched_title": "Docker Deep Dive",
+        "matched_author": "Nigel Poulton",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "9b47ca329e82",
+      "title": "Kubernetes in Action",
+      "authors": [
+        "Marko Lukša",
+        "Kevin Conner"
+      ],
+      "edition": "2nd",
+      "year": 2024,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/DevOps/Containers-Kubernetes/Kubernetes in Action - Deploying and Managing Containers and Cloud-Native Applications - Marko Lukša, Kevin Conner - 2nd Edition (2024).pdf",
+      "goodreads": {
+        "book_id": "34013922",
+        "url": "https://www.goodreads.com/book/show/34013922",
+        "average_rating": 4.58,
+        "ratings_count": 702,
+        "matched_title": "Kubernetes in Action: Deploying and managing containers and cloud-native applications",
+        "matched_author": "Marko Luksa",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "3c3743b0f22b",
+      "title": "Pro Git",
+      "authors": [
+        "Scott Chacon",
+        "Ben Straub"
+      ],
+      "edition": "2nd",
+      "year": 2014,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/DevOps/Git/Pro Git - Scott Chacon, Ben Straub - 2nd Edition (2014).pdf",
+      "goodreads": {
+        "book_id": "6518085",
+        "url": "https://www.goodreads.com/book/show/6518085",
+        "average_rating": 4.18,
+        "ratings_count": 3432,
+        "matched_title": "Pro Git (Expert's Voice in Software Development)",
+        "matched_author": "Scott Chacon",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "63ff43f16021",
+      "title": "Infrastructure as Code",
+      "authors": [
+        "Kief Morris"
+      ],
+      "edition": "3rd",
+      "year": 2025,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/DevOps/Infrastructure-as-Code/Infrastructure as Code - Designing and Delivering Dynamic Systems for the Cloud Age - Kief Morris - 3rd Edition (2025).pdf",
+      "goodreads": {
+        "book_id": "26544394",
+        "url": "https://www.goodreads.com/book/show/26544394",
+        "average_rating": 4.15,
+        "ratings_count": 424,
+        "matched_title": "Infrastructure as Code: Managing Servers in the Cloud",
+        "matched_author": "Kief Morris",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "dcb364d53984",
+      "title": "Terraform Up & Running",
+      "authors": [
+        "Yevgeniy Brikman"
+      ],
+      "edition": "3rd",
+      "year": 2022,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/DevOps/Infrastructure-as-Code/Terraform Up & Running - Writing Infrastructure as Code - Yevgeniy Brikman - 3rd Edition (2022).pdf",
+      "goodreads": {
+        "book_id": "62683905",
+        "url": "https://www.goodreads.com/book/show/62683905",
+        "average_rating": 4.24,
+        "ratings_count": 1032,
+        "matched_title": "Terraform: Up and Running: Writing Infrastructure as Code",
+        "matched_author": "Yevgeniy Brikman",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "d4c5038fdd6f",
+      "title": "Observability Engineering",
+      "authors": [
+        "Charity Majors",
+        "Liz Fong-Jones",
+        "George Miranda"
+      ],
+      "edition": "2nd",
+      "year": 2024,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/DevOps/SRE-Observability/Observability Engineering - Achieving Production Excellence - Charity Majors, Liz Fong-Jones, George Miranda - 2nd Edition (2024).pdf",
+      "goodreads": {
+        "book_id": "59039072",
+        "url": "https://www.goodreads.com/book/show/59039072",
+        "average_rating": 3.71,
+        "ratings_count": 338,
+        "matched_title": "Observability Engineering: Achieving Production Excellence",
+        "matched_author": "Charity Majors",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [
+        "below_4_0"
+      ],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "ae3e7082d2eb",
+      "title": "Release It!",
+      "authors": [
+        "Michael T. Nygard"
+      ],
+      "edition": "2nd",
+      "year": 2018,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/DevOps/SRE-Observability/Release It! - Design and Deploy Production-Ready Software - Michael T. Nygard - 2nd Edition (2018).pdf",
+      "goodreads": {
+        "book_id": "1069827",
+        "url": "https://www.goodreads.com/book/show/1069827",
+        "average_rating": 4.25,
+        "ratings_count": 3287,
+        "matched_title": "Release It!: Design and Deploy Production-Ready Software (Pragmatic Programmers)",
+        "matched_author": "Michael T. Nygard",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "61e41a25c8da",
+      "title": "Site Reliability Engineering",
+      "authors": [
+        "Betsy Beyer",
+        "Chris Jones",
+        "Christof Leng",
+        "Niall Richard Murphy"
+      ],
+      "edition": "2nd",
+      "year": 2026,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/DevOps/SRE-Observability/Site Reliability Engineering - How Google Runs Production Systems - Betsy Beyer, Chris Jones, Christof Leng, Niall Richard Murphy - 2nd Edition (2026).pdf",
+      "goodreads": {
+        "book_id": "27968891",
+        "url": "https://www.goodreads.com/book/show/27968891",
+        "average_rating": 4.21,
+        "ratings_count": 2984,
+        "matched_title": "Site Reliability Engineering: How Google Runs Production Systems",
+        "matched_author": "Betsy Beyer",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "3d01828d5ac3",
+      "title": "The DevOps Handbook",
+      "authors": [
+        "Gene Kim",
+        "Jez Humble",
+        "Patrick Debois",
+        "John Willis"
+      ],
+      "edition": "2nd",
+      "year": 2021,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/DevOps/The DevOps Handbook - How to Create World-Class Agility, Reliability, and Security in Technology Organizations - Gene Kim, Jez Humble, Patrick Debois, John Willis - 2nd Edition (2021).pdf",
+      "goodreads": {
+        "book_id": "26083308",
+        "url": "https://www.goodreads.com/book/show/26083308",
+        "average_rating": 4.29,
+        "ratings_count": 6024,
+        "matched_title": "The DevOps Handbook: How to Create World-Class Agility, Reliability, and Security in Technology Organizations",
+        "matched_author": "Gene Kim",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "be5e60fe8448",
+      "title": "The Phoenix Project",
+      "authors": [
+        "Gene Kim",
+        "Kevin Behr",
+        "George Spafford"
+      ],
+      "edition": "5th",
+      "year": 2018,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/DevOps/The Phoenix Project - A Novel About IT, DevOps, and Helping Your Business Win - Gene Kim, Kevin Behr, George Spafford - 5th Anniversary Edition (2018).epub",
+      "goodreads": {
+        "book_id": "17255186",
+        "url": "https://www.goodreads.com/book/show/17255186",
+        "average_rating": 4.25,
+        "ratings_count": 51723,
+        "matched_title": "The Phoenix Project: A Novel About IT, DevOps, and Helping Your Business Win",
+        "matched_author": "Gene Kim",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "2317c1ad9301",
+      "title": "Designing Data-Intensive Applications",
+      "authors": [
+        "Martin Kleppmann",
+        "Chris Riccomini"
+      ],
+      "edition": "2nd",
+      "year": 2026,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Distributed-Systems/Designing Data-Intensive Applications - Martin Kleppmann, Chris Riccomini - 2nd Edition (2026).pdf",
+      "goodreads": {
+        "book_id": "23463279",
+        "url": "https://www.goodreads.com/book/show/23463279",
+        "average_rating": 4.69,
+        "ratings_count": 11543,
+        "matched_title": "Designing Data-Intensive Applications",
+        "matched_author": "Martin Kleppmann",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "63b16a169709",
+      "title": "Understanding Distributed Systems",
+      "authors": [
+        "Roberto Vitillo"
+      ],
+      "edition": "2nd",
+      "year": 2022,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Distributed-Systems/Understanding Distributed Systems - What Every Developer Should Know About Large Distributed Applications - Roberto Vitillo - 2nd Edition (2022).pdf",
+      "goodreads": {
+        "book_id": "56977420",
+        "url": "https://www.goodreads.com/book/show/56977420",
+        "average_rating": 4.36,
+        "ratings_count": 568,
+        "matched_title": "Understanding Distributed Systems: What every developer should know about large distributed applications",
+        "matched_author": "Roberto Vitillo",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "34e306a7e5fe",
+      "title": "Enterprise Integration Patterns",
+      "authors": [
+        "Gregor Hohpe",
+        "Bobby Woolf"
+      ],
+      "edition": null,
+      "year": 2003,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Messaging-and-EDA/Event-Driven-Architecture/Enterprise Integration Patterns - Designing, Building, and Deploying Messaging Solutions - Gregor Hohpe, Bobby Woolf (2003).pdf",
+      "goodreads": {
+        "book_id": "85012",
+        "url": "https://www.goodreads.com/book/show/85012",
+        "average_rating": 4.12,
+        "ratings_count": 1557,
+        "matched_title": "Enterprise Integration Patterns: Designing, Building, and Deploying Messaging Solutions (Addison-Wesley Signature Series (Fowler))",
+        "matched_author": "Gregor Hohpe",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "4f7981254406",
+      "title": "Kafka",
+      "authors": [
+        "Gwen Shapira",
+        "Todd Palino",
+        "Rajini Sivaram",
+        "Krit Petty"
+      ],
+      "edition": "2nd",
+      "year": 2021,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Messaging-and-EDA/Kafka/Kafka - The Definitive Guide - Gwen Shapira, Todd Palino, Rajini Sivaram, Krit Petty - 2nd Edition (2021).pdf",
+      "goodreads": {
+        "book_id": "59587771",
+        "url": "https://www.goodreads.com/book/show/59587771",
+        "average_rating": 4.21,
+        "ratings_count": 113,
+        "matched_title": "Kafka: The Definitive Guide: Real-Time Data and Stream Processing at Scale",
+        "matched_author": "Gwen Shapira",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "4205e5da8a95",
+      "title": "Mastering Kafka Streams and ksqlDB",
+      "authors": [
+        "Mitch Seymour"
+      ],
+      "edition": null,
+      "year": 2021,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Messaging-and-EDA/Kafka/Mastering Kafka Streams and ksqlDB - Building Real-Time Data Systems by Example - Mitch Seymour (2021).pdf",
+      "goodreads": {
+        "book_id": "55182020",
+        "url": "https://www.goodreads.com/book/show/55182020",
+        "average_rating": 4.15,
+        "ratings_count": 39,
+        "matched_title": "Mastering Kafka Streams and ksqlDB: Building Real-Time Data Systems by Example",
+        "matched_author": "Mitch Seymour",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "b1a14baa7e0c",
+      "title": "API Security in Action",
+      "authors": [
+        "Neil Madden"
+      ],
+      "edition": null,
+      "year": 2020,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Security/API Security in Action - Neil Madden (2020).pdf",
+      "goodreads": {
+        "book_id": "48581321",
+        "url": "https://www.goodreads.com/book/show/48581321",
+        "average_rating": 4.24,
+        "ratings_count": 75,
+        "matched_title": "API Security in Action",
+        "matched_author": "Neil Madden",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "5f35b4536541",
+      "title": "Alice and Bob Learn Application Security",
+      "authors": [
+        "Tanya Janca"
+      ],
+      "edition": null,
+      "year": 2020,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Security/Alice and Bob Learn Application Security - Tanya Janca (2020).pdf",
+      "goodreads": {
+        "book_id": "48693509",
+        "url": "https://www.goodreads.com/book/show/48693509",
+        "average_rating": 4.23,
+        "ratings_count": 137,
+        "matched_title": "Alice and Bob Learn Application Security",
+        "matched_author": "Tanya Janca",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "b88fa80d7d8d",
+      "title": "Designing Secure Software",
+      "authors": [
+        "Loren Kohnfelder"
+      ],
+      "edition": null,
+      "year": 2022,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Security/Designing Secure Software - A Guide for Developers - Loren Kohnfelder (2022).pdf",
+      "goodreads": {
+        "book_id": "58877754",
+        "url": "https://www.goodreads.com/book/show/58877754",
+        "average_rating": 4.13,
+        "ratings_count": 38,
+        "matched_title": "Designing Secure Software: A Guide for Developers",
+        "matched_author": "Loren Kohnfelder",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "09b9bd990b45",
+      "title": "OAuth 2 in Action",
+      "authors": [
+        "Justin Richer",
+        "Antonio Sanso"
+      ],
+      "edition": null,
+      "year": 2017,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Security/OAuth 2 in Action - Justin Richer, Antonio Sanso (2017).pdf",
+      "goodreads": {
+        "book_id": "30102872",
+        "url": "https://www.goodreads.com/book/show/30102872",
+        "average_rating": 4.24,
+        "ratings_count": 182,
+        "matched_title": "OAuth 2 in Action",
+        "matched_author": "Justin Richer",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "f8a12ae8d662",
+      "title": "Real-World Bug Hunting",
+      "authors": [
+        "Peter Yaworski"
+      ],
+      "edition": null,
+      "year": 2019,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Security/Real-World Bug Hunting - A Field Guide to Web Hacking - Peter Yaworski (2019).pdf",
+      "goodreads": {
+        "book_id": "35545851",
+        "url": "https://www.goodreads.com/book/show/35545851",
+        "average_rating": 4.23,
+        "ratings_count": 157,
+        "matched_title": "Real-World Bug Hunting: A Field Guide to Web Hacking",
+        "matched_author": "Peter Yaworski",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "d1bea28004d3",
+      "title": "Securing DevOps",
+      "authors": [
+        "Julien Vehent"
+      ],
+      "edition": null,
+      "year": 2018,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Security/Securing DevOps - Security in the Cloud - Julien Vehent (2018).pdf",
+      "goodreads": {
+        "book_id": "34695178",
+        "url": "https://www.goodreads.com/book/show/34695178",
+        "average_rating": 4.37,
+        "ratings_count": 82,
+        "matched_title": "Securing DevOps: Security in the Cloud",
+        "matched_author": "Julien Vehent",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "fda8f2e539b0",
+      "title": "Systems Analysis and Design",
+      "authors": [
+        "Alan Dennis",
+        "Barbara Haley Wixom",
+        "David Tegarden"
+      ],
+      "edition": "6th",
+      "year": 2021,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Software-Engineering/Systems Analysis and Design - An Object-Oriented Approach with UML - Alan Dennis, Barbara Haley Wixom, David Tegarden - 6th Edition (2021).pdf",
+      "goodreads": {
+        "book_id": "7113051",
+        "url": "https://www.goodreads.com/book/show/7113051",
+        "average_rating": 3.59,
+        "ratings_count": 126,
+        "matched_title": "Systems Analysis and Design",
+        "matched_author": "Alan Dennis",
+        "title_score": 1.4
+      },
+      "status": "rated",
+      "flags": [
+        "below_4_0"
+      ],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "46315a292ad3",
+      "title": "Effective Software Testing",
+      "authors": [
+        "Maurício Aniche"
+      ],
+      "edition": null,
+      "year": 2022,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Testing-QA/Effective Software Testing - A Developer's Guide - Maurício Aniche (2022).pdf",
+      "goodreads": {
+        "book_id": "59796908",
+        "url": "https://www.goodreads.com/book/show/59796908",
+        "average_rating": 4.01,
+        "ratings_count": 103,
+        "matched_title": "Effective Software Testing: A developer's guide",
+        "matched_author": "Mauricio Aniche",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "59612c31992e",
+      "title": "Growing Object-Oriented Software, Guided by Tests",
+      "authors": [
+        "Steve Freeman",
+        "Nat Pryce"
+      ],
+      "edition": null,
+      "year": 2009,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Testing-QA/Growing Object-Oriented Software, Guided by Tests - Steve Freeman, Nat Pryce (2009).pdf",
+      "goodreads": {
+        "book_id": "4268826",
+        "url": "https://www.goodreads.com/book/show/4268826",
+        "average_rating": 4.19,
+        "ratings_count": 2468,
+        "matched_title": "Growing Object-Oriented Software, Guided by Tests (Addison-Wesley Signature Series (Beck))",
+        "matched_author": "Steve Freeman",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "44686720edcc",
+      "title": "Test-Driven Development",
+      "authors": [
+        "Kent Beck"
+      ],
+      "edition": null,
+      "year": 2003,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Testing-QA/Test-Driven Development - By Example - Kent Beck (2003).pdf",
+      "goodreads": {
+        "book_id": "387190",
+        "url": "https://www.goodreads.com/book/show/387190",
+        "average_rating": 4.1,
+        "ratings_count": 4429,
+        "matched_title": "Test-Driven Development: By Example",
+        "matched_author": "Kent Beck",
+        "title_score": 1.05
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "id": "0fa8052de040",
+      "title": "Unit Testing",
+      "authors": [
+        "Vladimir Khorikov"
+      ],
+      "edition": null,
+      "year": 2020,
+      "scope": "core-backend",
+      "rel_path": "3_Software-Engineering/Testing-QA/Unit Testing - Principles, Practices, and Patterns - Vladimir Khorikov (2020).pdf",
+      "goodreads": {
+        "book_id": "48927138",
+        "url": "https://www.goodreads.com/book/show/48927138",
+        "average_rating": 4.56,
+        "ratings_count": 634,
+        "matched_title": "Unit Testing: Principles, Practices, and Patterns",
+        "matched_author": "Vladimir Khorikov",
+        "title_score": 1.0
+      },
+      "status": "rated",
+      "flags": [],
+      "note": "",
+      "verified_at": "2026-12-21"
+    }
+  ]
+}

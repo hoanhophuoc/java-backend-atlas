@@ -80,13 +80,14 @@ These are flagged in the prior blueprint as better served by official docs than 
 | AWS certification / cloud services | AWS official docs/skill builder; books go stale fast |
 | Java 25 changes | OpenJDK JEPs + `java.base` API docs + Spring Boot 4.2 release notes |
 
-### 3.2 Candidate purchases (verified 2026-12-17; re-check price before buying)
+### 3.2 Candidate purchases (verified 2026-12-17; gap re-checked 2026-12-21; re-check price before buying)
 
 From the prior blueprint's gap matrix. Listed candidates were checked against publisher
-and Goodreads records on 2026-12-17; ratings/editions below reflect that check, while
-prices and availability were not tracked:
+and Goodreads records on 2026-12-17; gap candidates and watch items re-checked on
+2026-12-21. Ratings/editions below reflect those checks; prices and availability were
+not tracked (except list price where noted):
 
-| Priority | Gap | Candidate | Checked evidence (2026-12-17) |
+| Priority | Gap | Candidate | Checked evidence (2026-12-17 / 2026-12-21) |
 |---|---|---|---|
 | P1 | PostgreSQL query optimization | *PostgreSQL Query Optimization, 2nd Ed.* (Dombrovskaya et al., Apress 2024) | **Verified 2026-12-17:** Apress book exists; Goodreads 4.14/5 (37 ratings) |
 | P1 | Continuous delivery practice | *Continuous Delivery* (Humble & Farley, 2010) — already present | — |
@@ -94,10 +95,23 @@ prices and availability were not tracked:
 | P2 | Elasticsearch 8 practice | *Elasticsearch in Action, 2nd Ed.* — already present | — |
 | P2 | Cloud-native Spring + AWS | *Stratospheric* (Hombergs et al.) — already present | — |
 | P2 | Terraform practice | *Terraform: Up & Running, 3rd Ed.* — already present | — |
-| P2 | PostgreSQL official 2nd ed? | *PostgreSQL 14 Internals* is current English edition; watch for newer PG 17/18/19 internals | — |
+| P2 | PostgreSQL 19 coverage | *Learn PostgreSQL, 3rd Ed.* (Ferrari & Pirozzi, Packt, Nov 2026, 784 pp, ISBN 9781806699377) | **Verified 2026-12-21:** 3rd ed, Nov 2026, 784 pp, updated for PostgreSQL 19 — https://www.oreilly.com/library/view/learn-postgresql/9781806699377/ and Packt repo https://github.com/PacktPublishing/Learn-PostgreSQL-Third-Edition |
+| Watch | OCP Java SE 25 certification | *OCP Oracle Certified Professional Java SE 25 Developer Study Guide* (Selikoff & Boyarsky, Wiley, Feb 2027, 992 pp, ISBN 9781394434275) | **Verified 2026-12-21:** publisher lists Feb 2027, 992 pp, pre-order $65 — https://www.wiley.com/en-us/ocp-oracle-certified-professional-java-se-25-developer-study-guide-exam-1z0-830-p-9781394434275; not shipped yet, keep SE 21 guide until then |
+| Watch | Spring 7 / Boot 4 Spring introduction | *Spring Start Here, Second Edition* (Spilca, Manning, MEAP began Jun 2026, last updated Oct 2026, in development, ISBN 9781633433861, 424 pp est.) | **Verified 2026-12-21:** publisher page says in development, fully updated for Spring Framework 7 and Spring Boot 4 — https://www.manning.com/books/spring-start-here-second-edition; replaces 2021 1st ed when GA |
+
+Also verified 2026-12-21:
+
+- **Java 27 / Spring Boot 4.2.1:** no established-publisher book specific to Java 27 or
+  Boot 4.2.1 was found; current Java 27 listings are independently published with no
+  publisher/author track record. Use official JEPs/API docs and Spring Boot 4.2 release
+  notes; the 2026 Boot 4 books already held (*Pro Spring Boot 4*, *Learning Spring Boot 4*)
+  cover Spring Boot 4 at book level.
+- **Reputation snapshot:** all 104 active in-scope books were checked on Goodreads
+  (2026-12-21): 102 rated, 1 entry with 0 ratings, 1 with no Goodreads match. No new
+  archive candidates; see `audits/books/BOOK_RATINGS.md`.
 
 No new purchase is required for Phase 1. All Phase 1 sources exist as official docs +
-in-scope books.
+in-scope books; candidate purchases above are optional Phase 2+ items.
 
 ### 3.3 Bookmarks coverage
 
@@ -132,3 +146,5 @@ in-scope books.
 | Check dead bookmark links | `scripts/check_links.py` + `scripts/diagnose_links.py` | **done 2026-12-17; diagnosis refreshed 2026-12-21** — 2,109 checked, 128 non-OK, 0 dead (404); IDs 312, 531, 600, 1164, 1637, 1184, 83 removed via `deletions.csv` on 2026-12-21 |
 | Book verdict re-verification (69 non-default verdicts) | Phase 0/1 | **done 2026-12-17** — `audits/books/BOOK_VERIFICATION.md` |
 | Book coverage sheets for in-scope books mapped to chapters | Phase 1+ | **done 2026-12-17** — `audits/books/BOOK_COVERAGE.md`; mappings corrected 2026-12-19 |
+| Book ratings/reputation audit (active in-scope) | Track B | **done 2026-12-21** — `audits/books/BOOK_RATINGS.md`; ledger `sources/registry/book-ratings.json`; 102 rated / 1 zero-rating / 1 no match; no archive candidates |
+| Gap re-check (Java 27 / Boot 4.2.1 / backend; new releases) | Track B | **done 2026-12-21** — §3.2 updated with Packt PostgreSQL 19 3e, Wiley SE 25 guide (Feb 2027), Manning Spring Start Here 2e (MEAP); no established-publisher Java 27 book |

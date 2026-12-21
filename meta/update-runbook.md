@@ -51,7 +51,7 @@ URLs (polite concurrency, timeout) and reports status. Treat 404/410 as broken;
 
 ## Book full-text collection (local-only)
 
-`scripts/build_book_index.py` reads the 115 extracted in-scope book texts and writes
+`scripts/build_book_index.py` reads the 104 active extracted in-scope book texts and writes
 `sources/booktexts/<book-id>.md` (gitignored). Each PDF page has `## Page N`; detected
 chapter headings have `## Chapter: ...`; EPUBs have `## Section N` blocks plus chapter
 markers. Rebuild and refresh qmd:

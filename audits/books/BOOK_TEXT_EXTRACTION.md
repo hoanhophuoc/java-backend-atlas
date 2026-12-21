@@ -1,14 +1,21 @@
 ---
 title: Book Text Extraction Status
 date: 2026-12-17
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 # Book Text Extraction
 
 Local-only extracted text lives in `sources/books/<id>/extracted/text.txt` (gitignored).
 
-- In-scope books extracted: **115** of 115 (core-backend + foundational-se), 144.9 MB before OCR.
+- Active in-scope books extracted: **104** of 104 (83 core-backend + 21 foundational-se).
+- Added 2026-12-21: `Structure and Interpretation of Computer Programs` (`bc99872a72dc`,
+  SICP 2e, 1996) and `Computer Architecture: A Quantitative Approach` (`650c0703aefa`,
+  Hennessy/Patterson 7e, 2027), both extracted with `pdftotext -layout` and indexed by
+  `scripts/build_book_index.py` (local-only `sources/booktexts/`).
+- 117 local extract directories exist under `sources/books/` (104 active in-scope +
+  13 off-stack archived books whose local extracts were kept; archived books are not
+  part of the active index).
 - Added 2026-12-18: `Compilers` (`7c9200d65495`) extracted with `pdftotext -layout`,
   2,219 pages -> 2,081,291 bytes; original PDF symlinked at
   `sources/books/7c9200d65495/original.pdf`.

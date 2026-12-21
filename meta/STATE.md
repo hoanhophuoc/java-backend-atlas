@@ -45,14 +45,25 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
   verified, 3 unverified (private The Forum handouts; exact titles have no public
   catalog record). Data `sources/registry/book-verification-extra.json`; report
   `audits/books/BOOK_VERIFICATION_EXTENDED.md`.
-- **Book text extraction:** 115 core-backend + foundational-se texts were extracted
-  on 2026-12-17 (`sources/books/<id>/extracted/text.txt`, 138 MB, gitignored). After
-  the 2026-12-20 off-stack move, 102 of those are active and 13 are under
-  `_Archive/off-stack/` (extracts remain local-only); the 2 newly added books are not
-  extracted yet. The 15 books archived on 2026-12-17 were never extracted. One scanned
-  Vietnamese book (`df094931c3c3`, Tài liệu giáo khoa chuyên tin - Quyển 3) was OCR'd
-  locally with Tesseract `vie+eng`: 172 pages -> 301,367 chars
-  (`audits/books/BOOK_TEXT_EXTRACTION.md`).
+- **Book text extraction:** all **104** active in-scope books are extracted locally
+  (`sources/books/<id>/extracted/text.txt`, gitignored), including the two books added
+  2026-12-20 and extracted 2026-12-21: `Structure and Interpretation of Computer
+  Programs` (`bc99872a72dc`, 2e, 1996) and `Computer Architecture: A Quantitative
+  Approach` (`650c0703aefa`, 7e, 2027). Total 117 local extract dirs = 104 active +
+  13 off-stack archived extracts kept; the 42 historic archive moves were never
+  extracted. `scripts/build_book_index.py` rebuilt the 104 active local docs
+  (59,947 pages, 1,729 chapter markers); one scanned Vietnamese book
+  (`df094931c3c3`, Tài liệu giáo khoa chuyên tin - Quyển 3) was OCR'd locally with
+  Tesseract `vie+eng`: 172 pages -> 301,367 chars (`audits/books/BOOK_TEXT_EXTRACTION.md`).
+- **Track B book ratings/gaps (2026-12-21):** `sources/registry/book-ratings.json` +
+  `audits/books/BOOK_RATINGS.md` cover all 104 active in-scope books via Goodreads
+  autocomplete (`verified_at` 2026-12-21): 102 rated, 1 entry with 0 ratings (Pro Spring
+  Boot 4), 1 no match (Testing Spring Boot Applications Demystified, Leanpub updated
+  2026-01-07), mean average rating 4.25. No new archive candidates; watch Spring Start
+  Here 2e (Manning MEAP, last updated Oct 2026, for Framework 7/Boot 4) and OCP Java SE
+  25 Study Guide (Wiley, Feb 2027). `audits/gaps/GAP_ANALYSIS.md` §3.2 re-checked
+  2026-12-21: Packt Learn PostgreSQL 3e (Nov 2026, PG 19) verified; no
+  established-publisher Java 27 or Boot 4.2.1-specific book found.
 - **Bookmark audit:** raw canonical Chrome exports are read-only; latest synced export
   is `/home/phuochoan/Projects/Bookmark/bookmarks_12_21_26.html` (2026-12-21;
   overwritten by the post-import Chrome export, 2,115 anchors = 2,068 real + 47
@@ -149,20 +160,23 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
     `code/spring-boot-4-2-overview/` (Boot 4.2.0 BOM, `spring-boot-starter-webmvc`,
     MockMvc test).
 - **Tooling:** `scripts/` — audit_books, audit_bookmarks, check_links, diagnose_links,
-  apply_archive, verify_sources, verify_kb, kb_search, build_book_index; 57 unit tests
+  apply_archive, verify_sources, verify_kb, kb_search, build_book_index; 66 unit tests
   in `tests/`.
 - **Search/site:** qmd 2.9.0 local install, collections in `.qmd/index.yml` (book,
   excerpts, official, registry, booktexts); Zensical 0.1.6 in `.venv`, `.site/` builds.
-  **Book full-text index (updated 2026-12-19):** `scripts/build_book_index.py` builds 115
-  local docs in `sources/booktexts/` (59,667 pages, 1,712 chapter markers; gitignored);
-  qmd indexes 244 files (book, excerpts, booktexts 115, registry). BM25 search
-  (`qmd search -c booktexts`) works.
+  **Book full-text index (updated 2026-12-21):** `scripts/build_book_index.py` rebuilt
+  the 104 active in-scope docs in `sources/booktexts/` (59,947 pages, 1,729 chapter
+  markers; gitignored); 13 stale local docs from off-stack archived extracts remain.
+  Last qmd full update was 2026-12-19 (244 files: book, excerpts, official, registry,
+  booktexts 115) and its embeddings (71,056 vectors, `.qmd/index.sqlite` 579.3 MB) are
+  from that run; a 2026-12-21 `qmd update` skipped all collections because
+  `.qmd/index.yml` points at the old absolute path
+  `/home/phuochoan/Centralized Knowledge/java-backend-bible/...` (needs path fix +
+  `qmd trust`).
   **Vector embeddings:** all 244 indexed documents are embedded (71,056 vectors in
   total); the 2026-12-19 chapter 06 update embedded 45 chunks from 5 changed docs in
-  28s. Local
-  `.qmd/index.sqlite` is 579.3 MB. The original Kaggle T4 run embedded 68,214 chunks
-  from 110 documents in 59m 07s; Kaggle snapshot dataset and temporary kernels were
-  deleted after that run.
+  28s. The original Kaggle T4 run embedded 68,214 chunks from 110 documents in 59m
+  07s; Kaggle snapshot dataset and temporary kernels were deleted after that run.
 - **Cloud:** Kaggle GPU embedding run completed 2026-12-18; no active cloud jobs.
   Templates, runbooks, and the working setup in
   `cloud/qmd-booktexts-embedding-gpu.md` remain for future approved jobs.
@@ -177,11 +191,14 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
    configured for OpenCode/Codex/Freebuff, global AGENTS updated). Tools are installed
    and smoke-tested: Vale 3.32.0, lychee 0.24.2 (mise), markdownlint-cli2 0.25.0
    (devDependency), graphifyy CLI (code graph trial passed; docs graph needs a model
-   backend). Track B book rating audit pending; Track C bookmark triage done 2026-12-21 (23
+   backend). Track B book ratings/gap audit done 2026-12-21 (104 books rated/reviewed;
+  no new archive candidates; 2 new books extracted/indexed). Track C bookmark triage
+  done 2026-12-21 (23
    new `_Review` links triaged across the 20/12 and 21/12 exports, 53/53 pipeline
-   verify); 2 new books need text extraction. See
-   `meta/sessions/2026-12-20-audit-refresh-stars-memory.md` and
-   `meta/sessions/2026-12-21-bookmark-triage.md`.
+   verify). See
+   `meta/sessions/2026-12-20-audit-refresh-stars-memory.md`,
+   `meta/sessions/2026-12-21-bookmark-triage.md`, and
+   `meta/sessions/2026-12-21-track-b-book-ratings.md`.
 1. **Phase 1 next chapter:** `01-java-25-lts/07-jvm-performance-profiling.md`
    (`01.jvm-performance-profiling`) — JVM performance and profiling, then volume 02
    Spring chapters. See `meta/sessions/NEXT-SESSION.md`.
