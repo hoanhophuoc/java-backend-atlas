@@ -1,0 +1,485 @@
+{
+  "snapshot": "2026-12-20",
+  "approved": false,
+  "recommend_unstar": [
+    {
+      "id": "bcd3cb2a3db1",
+      "full_name": "google/dagger",
+      "url": "https://github.com/google/dagger",
+      "stars": 17690,
+      "language": "Java",
+      "pushed_at": "2026-12-19T19:11:00Z",
+      "archived": false,
+      "fork": true,
+      "action": "recommend_unstar",
+      "reasons": [
+        "R2 fork: starred repo is a fork; the upstream project is the canonical star"
+      ]
+    },
+    {
+      "id": "b5d9cd6a83ac",
+      "full_name": "pizlonator/fil-c",
+      "url": "https://github.com/pizlonator/fil-c",
+      "stars": 4004,
+      "language": null,
+      "pushed_at": "2026-12-17T23:21:49Z",
+      "archived": false,
+      "fork": true,
+      "action": "recommend_unstar",
+      "reasons": [
+        "R2 fork: starred repo is a fork; the upstream project is the canonical star"
+      ]
+    },
+    {
+      "id": "5cd83a909bed",
+      "full_name": "spf13/pflag",
+      "url": "https://github.com/spf13/pflag",
+      "stars": 2791,
+      "language": "Go",
+      "pushed_at": "2026-12-17T23:10:31Z",
+      "archived": false,
+      "fork": true,
+      "action": "recommend_unstar",
+      "reasons": [
+        "R2 fork: starred repo is a fork; the upstream project is the canonical star"
+      ]
+    },
+    {
+      "id": "5ce17d58011d",
+      "full_name": "jgrapht/jgrapht",
+      "url": "https://github.com/jgrapht/jgrapht",
+      "stars": 2785,
+      "language": "Java",
+      "pushed_at": "2026-12-14T09:03:48Z",
+      "archived": false,
+      "fork": true,
+      "action": "recommend_unstar",
+      "reasons": [
+        "R2 fork: starred repo is a fork; the upstream project is the canonical star"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "id": "b28c1484de35",
+      "full_name": "trimstray/the-book-of-secret-knowledge",
+      "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
+      "stars": 267377,
+      "language": null,
+      "pushed_at": "2024-11-19T14:00:38Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-11-19 (over 2 years)"
+      ]
+    },
+    {
+      "id": "c460f23c8dd5",
+      "full_name": "jlevy/the-art-of-command-line",
+      "url": "https://github.com/jlevy/the-art-of-command-line",
+      "stars": 162962,
+      "language": null,
+      "pushed_at": "2024-06-25T18:13:44Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-06-25 (over 2 years)"
+      ]
+    },
+    {
+      "id": "1ebaeed0fa2b",
+      "full_name": "ryanmcdermott/clean-code-javascript",
+      "url": "https://github.com/ryanmcdermott/clean-code-javascript",
+      "stars": 94666,
+      "language": "JavaScript",
+      "pushed_at": "2024-07-29T07:24:37Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-07-29 (over 2 years)"
+      ]
+    },
+    {
+      "id": "dd2adb9a7cb7",
+      "full_name": "DopplerHQ/awesome-interview-questions",
+      "url": "https://github.com/DopplerHQ/awesome-interview-questions",
+      "stars": 86100,
+      "language": null,
+      "pushed_at": "2024-07-29T14:21:23Z",
+      "archived": true,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R1 archived: repository is archived; confirm it is not a reference/classic",
+        "R3 stale: no push since 2024-07-29 (over 2 years)"
+      ]
+    },
+    {
+      "id": "a71c4e4f6990",
+      "full_name": "localstack/localstack",
+      "url": "https://github.com/localstack/localstack",
+      "stars": 65077,
+      "language": "Python",
+      "pushed_at": "2026-03-23T08:52:01Z",
+      "archived": true,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R1 archived: repository is archived; confirm it is not a reference/classic"
+      ]
+    },
+    {
+      "id": "9e061c5d481b",
+      "full_name": "pocketbase/pocketbase",
+      "url": "https://github.com/pocketbase/pocketbase",
+      "stars": 61562,
+      "language": "Go",
+      "pushed_at": "2026-10-26T18:07:11Z",
+      "archived": true,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R1 archived: repository is archived; confirm it is not a reference/classic"
+      ]
+    },
+    {
+      "id": "b9529a6df34c",
+      "full_name": "tiimgreen/github-cheat-sheet",
+      "url": "https://github.com/tiimgreen/github-cheat-sheet",
+      "stars": 61097,
+      "language": null,
+      "pushed_at": "2024-04-15T20:15:56Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-04-15 (over 2 years)"
+      ]
+    },
+    {
+      "id": "5e8978ad9414",
+      "full_name": "FlowiseAI/Flowise",
+      "url": "https://github.com/FlowiseAI/Flowise",
+      "stars": 55625,
+      "language": "TypeScript",
+      "pushed_at": "2026-08-13T12:38:19Z",
+      "archived": true,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R1 archived: repository is archived; confirm it is not a reference/classic"
+      ]
+    },
+    {
+      "id": "0bd054c3fb5b",
+      "full_name": "DovAmir/awesome-design-patterns",
+      "url": "https://github.com/DovAmir/awesome-design-patterns",
+      "stars": 50192,
+      "language": null,
+      "pushed_at": "2024-10-25T19:57:00Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-10-25 (over 2 years)"
+      ]
+    },
+    {
+      "id": "64c682c2a371",
+      "full_name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "stars": 48209,
+      "language": "Python",
+      "pushed_at": "2026-11-28T10:32:25Z",
+      "archived": true,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R1 archived: repository is archived; confirm it is not a reference/classic"
+      ]
+    },
+    {
+      "id": "aaa9536e67b0",
+      "full_name": "dypsilon/frontend-dev-bookmarks",
+      "url": "https://github.com/dypsilon/frontend-dev-bookmarks",
+      "stars": 48120,
+      "language": null,
+      "pushed_at": "2024-05-21T10:56:58Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-05-21 (over 2 years)"
+      ]
+    },
+    {
+      "id": "5cc70d63bccf",
+      "full_name": "goabstract/Awesome-Design-Tools",
+      "url": "https://github.com/goabstract/Awesome-Design-Tools",
+      "stars": 42270,
+      "language": "JavaScript",
+      "pushed_at": "2024-07-28T19:57:31Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-07-28 (over 2 years)"
+      ]
+    },
+    {
+      "id": "1b64e4a6c9f9",
+      "full_name": "esengine/DeepSeek-Reasonix",
+      "url": "https://github.com/esengine/DeepSeek-Reasonix",
+      "stars": 35918,
+      "language": "Go",
+      "pushed_at": "2026-11-12T08:30:31Z",
+      "archived": true,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R1 archived: repository is archived; confirm it is not a reference/classic"
+      ]
+    },
+    {
+      "id": "62c5c7bb92d8",
+      "full_name": "sdras/awesome-actions",
+      "url": "https://github.com/sdras/awesome-actions",
+      "stars": 28541,
+      "language": null,
+      "pushed_at": "2024-09-01T20:32:39Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-09-01 (over 2 years)"
+      ]
+    },
+    {
+      "id": "df9d1a1366a4",
+      "full_name": "tmrts/go-patterns",
+      "url": "https://github.com/tmrts/go-patterns",
+      "stars": 28383,
+      "language": "Go",
+      "pushed_at": "2024-05-14T01:07:28Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-05-14 (over 2 years)"
+      ]
+    },
+    {
+      "id": "44d62b7b6cde",
+      "full_name": "TheAlgorithms/C",
+      "url": "https://github.com/TheAlgorithms/C",
+      "stars": 22722,
+      "language": "C",
+      "pushed_at": "2024-08-07T21:56:16Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-08-07 (over 2 years)"
+      ]
+    },
+    {
+      "id": "c155c453ee78",
+      "full_name": "css-modules/css-modules",
+      "url": "https://github.com/css-modules/css-modules",
+      "stars": 18045,
+      "language": null,
+      "pushed_at": "2024-05-30T14:58:51Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-05-30 (over 2 years)"
+      ]
+    },
+    {
+      "id": "10f08f199126",
+      "full_name": "lnishan/awesome-competitive-programming",
+      "url": "https://github.com/lnishan/awesome-competitive-programming",
+      "stars": 14447,
+      "language": null,
+      "pushed_at": "2024-12-08T09:40:58Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-12-08 (over 2 years)"
+      ]
+    },
+    {
+      "id": "ba3e0b2fb98b",
+      "full_name": "donnemartin/awesome-aws",
+      "url": "https://github.com/donnemartin/awesome-aws",
+      "stars": 14204,
+      "language": "Python",
+      "pushed_at": "2024-03-12T09:29:54Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-03-12 (over 2 years)"
+      ]
+    },
+    {
+      "id": "19b88391fe4d",
+      "full_name": "kgrzybek/modular-monolith-with-ddd",
+      "url": "https://github.com/kgrzybek/modular-monolith-with-ddd",
+      "stars": 14181,
+      "language": "C#",
+      "pushed_at": "2024-06-04T17:51:26Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-06-04 (over 2 years)"
+      ]
+    },
+    {
+      "id": "c810a4bba44a",
+      "full_name": "golang/groupcache",
+      "url": "https://github.com/golang/groupcache",
+      "stars": 13345,
+      "language": "Go",
+      "pushed_at": "2024-11-29T21:07:26Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-11-29 (over 2 years)"
+      ]
+    },
+    {
+      "id": "05248227f355",
+      "full_name": "JoeyDeVries/LearnOpenGL",
+      "url": "https://github.com/JoeyDeVries/LearnOpenGL",
+      "stars": 12722,
+      "language": "C++",
+      "pushed_at": "2024-08-06T15:57:52Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-08-06 (over 2 years)"
+      ]
+    },
+    {
+      "id": "4dd6618168c9",
+      "full_name": "gunnarmorling/1brc",
+      "url": "https://github.com/gunnarmorling/1brc",
+      "stars": 8158,
+      "language": "Java",
+      "pushed_at": "2024-08-20T15:15:15Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-08-20 (over 2 years)"
+      ]
+    },
+    {
+      "id": "c7eae812ba2f",
+      "full_name": "jixserver/free-for-dev",
+      "url": "https://github.com/jixserver/free-for-dev",
+      "stars": 5716,
+      "language": null,
+      "pushed_at": "2024-08-15T23:40:25Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-08-15 (over 2 years)"
+      ]
+    },
+    {
+      "id": "0d63d2fd0b86",
+      "full_name": "hashicorp/boundary",
+      "url": "https://github.com/hashicorp/boundary",
+      "stars": 4059,
+      "language": "Go",
+      "pushed_at": "2026-11-16T19:16:07Z",
+      "archived": true,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R1 archived: repository is archived; confirm it is not a reference/classic"
+      ]
+    },
+    {
+      "id": "35f22f169e14",
+      "full_name": "TheAlgorithms/TypeScript",
+      "url": "https://github.com/TheAlgorithms/TypeScript",
+      "stars": 2999,
+      "language": "TypeScript",
+      "pushed_at": "2024-10-16T18:21:48Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-10-16 (over 2 years)"
+      ]
+    },
+    {
+      "id": "2607d62d551c",
+      "full_name": "luk4z7/go-concurrency-guide",
+      "url": "https://github.com/luk4z7/go-concurrency-guide",
+      "stars": 2893,
+      "language": "Go",
+      "pushed_at": "2023-04-25T00:28:44Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2023-04-25 (over 2 years)"
+      ]
+    },
+    {
+      "id": "5ea89427459b",
+      "full_name": "linkedin/rest.li",
+      "url": "https://github.com/linkedin/rest.li",
+      "stars": 2533,
+      "language": "Java",
+      "pushed_at": "2026-07-22T16:32:14Z",
+      "archived": true,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R1 archived: repository is archived; confirm it is not a reference/classic"
+      ]
+    },
+    {
+      "id": "de69fd56fe1f",
+      "full_name": "docker/mcp-gateway",
+      "url": "https://github.com/docker/mcp-gateway",
+      "stars": 1673,
+      "language": "Go",
+      "pushed_at": "2026-11-19T17:01:41Z",
+      "archived": true,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R1 archived: repository is archived; confirm it is not a reference/classic"
+      ]
+    },
+    {
+      "id": "df6120c31c0f",
+      "full_name": "TestFX/TestFX",
+      "url": "https://github.com/TestFX/TestFX",
+      "stars": 980,
+      "language": "Java",
+      "pushed_at": "2024-02-12T00:09:38Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-02-12 (over 2 years)"
+      ]
+    }
+  ]
+}

@@ -1,47 +1,43 @@
 # Resume Prompt — Next Session
 
 Copy this into the next OpenCode session started in
-`/home/phuochoan/Centralized Knowledge/java-backend-bible`:
+`/home/phuochoan/Projects/Learning-Java-Spring Boot-Backend`:
 
 ```text
-Read AGENTS.md, meta/STATE.md, meta/authoring-protocol.md, and meta/coverage-matrix.md.
+Read AGENTS.md, meta/STATE.md, meta/star-guidelines.md,
+meta/sessions/2026-12-20-audit-refresh-stars-memory.md, and meta/sessions/NEXT-SESSION.md.
 
-Task: Phase 1 — next chapter of the Java Backend Bible:
-  01-java-25-lts/07-jvm-performance-profiling.md
-  (id 01.jvm-performance-profiling).
-(Chapters 01.java-25-overview, 01.language-features, 01.virtual-threads,
-01.structured-concurrency-scoped-values, 01.collections-streams-generics,
-01.jvm-memory-and-gc and 02.spring-7-1-boot-4-2-overview are verified.) The 93
-IP-rate-limited YouTube captions remain optional tier-3 work; future caption retries
-accept only en, en-US, or vi and skip Hindi.
+Context: 2026-12-20 session finished Track A (version + bookmark source refresh),
+first pass of Track D (GitHub stars audit, read-only), and Track F (Basic Memory +
+global AGENTS). Owner decisions: order A -> D -> F first, then B -> C. Unstar only
+with an approved manifest (currently only proposals). Bookmarks: move only off-stack
+technical links to Archive; leave personal/IELTS/non-programming untouched.
+Baseline commits 161637d and 23d8f44 on branch phase-0-foundation (no push).
 
-Steps:
-1. Check versions in sources/registry/versions.yaml from official sources and record
-   verified_at. Never state a version from memory.
-2. Build sources/excerpts/07-jvm-performance-profiling.md using
-   meta/templates/research-packet.md: official Java SE 25 / JDK 25 docs first
-   (JFR JEP 518/520, `jcmd`, `jfr` tool, `java.lang.management` thread/class beans,
-   Java Flight Recorder and JMX docs), then in-scope books (Java Performance 2e,
-   Troubleshooting Java 2e, Optimizing Cloud Native Java 2e) with page locators.
-3. Draft the chapter from meta/templates/chapter.md; set status research -> draft; cite
-   every version-sensitive claim with source id. Keep final-API only unless a preview
-   API is essential and explicitly flagged.
-4. Add a runnable Java 25 code example under code/ (Gradle wrapper 9.9.4, Java 25,
-   JUnit 6.1.3). Prefer small deterministic examples (JFR event metadata, `jcmd`-free
-   MXBean facts, `ThreadMXBean` counters) over load-dependent timing assertions.
-5. Independent verification against the packet; fix findings; only then set
-   status: verified and verified_at. Write meta/verifications/07-jvm-performance-profiling.md.
-6. Update meta/coverage-matrix.md, meta/STATE.md, session log,
-   meta/sessions/NEXT-SESSION.md; run scripts/verify_kb.py, scripts/verify_sources.py,
-   unittest discover, zensical build, and the code Gradle build.
-7. Commit with Conventional Commits on the current branch.
+Tasks this session, in order:
+1. Finish approved tools setup: install Vale and lychee via mise (user already
+   approved), add markdownlint-cli2 as a devDependency or run via npx, add configs
+   (vale.ini, .markdownlint-cli2.jsonc), run smoke checks on a small subset of book/
+   and record results. Install graphifyy with uv tool and run a small trial on a sample
+   (e.g. code/java25-overview/ or a few book files); if it needs a paid model or
+   Claude Code-only flow, record that and stop; do not upload the repo.
+2. Track D step 2 (read-only): review audits/stars/STARS_AUDIT.md, other category,
+   36 duplicate-name groups, and unstar-proposal; add subjective cleanup proposals
+   (superseded/duplicate/obsolete tools) with reasons into the proposal JSON/MD.
+   Do NOT unstar anything; wait for owner approval.
+3. Track B: deepen the book audit with rating/reputation evidence for in-scope books
+   (Goodreads/Amazon/publisher/author sources, verified 2026-12-20), add rating
+   columns to the ledger if useful, propose additional archive candidates via a
+   manifest (never delete originals), and verify missing-book recommendations for
+   Java 27 / Spring Boot 4.2.1 / backend gaps from primary sources.
+4. Track C (after B): curate bookmarks from /home/phuochoan/Projects/Bookmark/bookmarks.html
+   (2,112 anchors): triage 18 new _Review items, verify links for new items, apply the
+   owner's archive rule for off-stack technical links only, regenerate audit and tests.
+5. Update meta/STATE.md, coverage matrix, session log, NEXT-SESSION; run
+   `python3 scripts/verify_kb.py`, `python3 scripts/verify_sources.py`,
+   `python3 -m unittest discover -s tests -v`, and `.venv/bin/zensical build`.
+   Commit on phase-0-foundation (no push unless asked).
 
-Do not touch /home/phuochoan/BOOKS or the bookmark files. Do not upload books anywhere
-without explicit owner approval. Reply to the owner in Vietnamese.
-
-## Optional side tasks (only if time allows)
-- Retry the 93 IP-rate-limited YouTube captions later or via a caption API; accept only
-  en, en-US, or vi and skip Hindi.
-- Refresh bookmark link health for the 2,094-anchor export
-  (check_links.py + diagnose_links.py + audit_bookmarks.py).
+Never modify /home/phuochoan/BOOKS or /home/phuochoan/Projects/Bookmark/bookmarks.html.
+Reply to the owner in Vietnamese. Keep repo files in English.
 ```

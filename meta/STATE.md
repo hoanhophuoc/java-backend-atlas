@@ -69,8 +69,17 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
   gitignored); 51 channel/playlist links; 98 errors (93 IP-rate-limited HTTP 429,
   4 captions disabled, 1 unplayable). Retried 2026-12-18 over IPv4 (+46 transcripts);
   report: `audits/bookmarks/YOUTUBE_TRANSCRIPTS.md`.
-- **Registries:**   `sources/registry/versions.yaml` (22 rows, all verified; Maven
-  3.10.3 verified 2026-12-18), `sources/registry/official-sources.yaml` (77 tier-1 sources).
+- **Registries:** `sources/registry/versions.yaml` (22 rows, all verified; Spring rows
+  and Java re-verified 2026-12-20; Maven 3.10.3 verified 2026-12-18),
+  `sources/registry/official-sources.yaml` (77 tier-1 sources).
+- **GitHub stars audit (2026-12-20, read-only):** 2,381 starred repos classified into
+  21 categories (`audits/stars/categories/`, `audits/stars/star-categories.json`);
+  `audits/stars/STARS_AUDIT.md`, `unstar-proposal.json`/`.md` (4 forks recommended,
+  30 review, 36 duplicate-name groups), `meta/star-guidelines.md`. Local star dump
+  `sources/stars/starred.json` (gitignored). No stars removed.
+- **Agent memory (2026-12-20):** Basic Memory 0.18.5 project `central` at
+  `~/.agents/memory`; MCP added to OpenCode, Codex, Freebuff; shared global AGENTS
+  section added. Backups `*.bak-2026-12-20`.
 - **Book outline:** 16 volumes, 86 chapter stubs; **7 verified**
   (`01.java-25-overview`, `01.language-features`, `01.virtual-threads`,
   `01.structured-concurrency-scoped-values`, `01.collections-streams-generics`,
@@ -133,6 +142,14 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
 
 ## Pending / next
 
+0. **Tracks B–F (roadmap):** Track A refresh done 2026-12-20 (Java 27 GA / Boot 4.2.1 /
+   bookmark source moved to `Projects/Bookmark`). Track D first pass done (2,381 stars
+   audited read-only; proposals need owner approval; manual duplicate/`other` review
+   pending). Track F memory done (Basic Memory project `central` at `~/.agents/memory`,
+   MCP configured for OpenCode/Codex/Freebuff, global AGENTS updated). Tools (Vale,
+   markdownlint, lychee, Graphify trial) approved but install pending. Track B book
+   rating audit and Track C bookmark curation pending. See
+   `meta/sessions/2026-12-20-audit-refresh-stars-memory.md`.
 1. **Phase 1 next chapter:** `01-java-25-lts/07-jvm-performance-profiling.md`
    (`01.jvm-performance-profiling`) — JVM performance and profiling, then volume 02
    Spring chapters. See `meta/sessions/NEXT-SESSION.md`.

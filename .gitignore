@@ -28,3 +28,6 @@ sources/bookmarks/youtube-transcripts.jsonl
 
 # Local qmd source for extracted book text (copyright)
 sources/booktexts/
+
+# Local GitHub star dump (public metadata, large)
+sources/stars/starred.json
