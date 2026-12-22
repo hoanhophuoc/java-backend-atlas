@@ -3,7 +3,7 @@
 The canonical `/home/phuochoan/Projects/Bookmark/bookmarks.html` is **never modified** by this repository.
 This proposal lists groups that could be split/cleaned into a new export after approval.
 
-## 1. Personal links to move out of the technical export (302)
+## 1. Personal links to move out of the technical export (304)
 
 Folder: `Cá nhân (Life & Media)`. Keep in a separate personal export; exclude from the Bible index.
 
@@ -61,7 +61,7 @@ Owner decides keep/delete/recategorize; nothing done automatically.
 - Neo4j Cypher Manual — https://neo4j.com/docs/cypher-manual/current/introduction/
 - SQLite Documentation — https://www.sqlite.org/docs.html
 
-## 3. Dead or errored links (29)
+## 3. Dead or errored links (30)
 
 Only populated after `python3 scripts/check_links.py` has checked links.
 
@@ -94,6 +94,7 @@ Only populated after `python3 scripts/check_links.py` has checked links.
 - [None] Tam Quốc TV - Xem trực tiếp bóng đá HD - Bình luận Tiếng Việt — https://sv2.tamquoc.live/
 - [None] BBC Home - Breaking News, World News, US News, Sports, Business, Innovation… — https://www.bbc.com/
 - [None] Polymarket | The World's Largest Prediction Market™ — https://polymarket.com/
+- [None] Best Buy | Official Online Store | Shop Now & Save — https://www.bestbuy.com/
 
 ## 4. Duplicate / near-duplicate checks
 

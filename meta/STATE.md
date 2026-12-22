@@ -66,43 +66,41 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   2026-12-21: Packt Learn PostgreSQL 3e (Nov 2026, PG 19) verified; no
   established-publisher Java 27 or Boot 4.2.1-specific book found.
 - **Bookmark audit:** raw canonical Chrome exports are read-only; latest synced export
-  is `/home/phuochoan/Projects/Bookmark/bookmarks_12_21_26.html` (2026-12-21;
-  overwritten by the post-import Chrome export, 2,115 anchors = 2,068 real + 47
-  `_Review/Suggested`); older `bookmarks.html` (2026-12-20, 2,112 anchors) and dated
-  copies are untouched. KB registry/report audit the curated pipeline output
+  is `/home/phuochoan/Projects/Bookmark/bookmarks_12_22_26.html` (2026-12-22;
+  post-import Chrome export, 2,121 anchors = 2,074 real + 47 `_Review/Suggested`);
+  older `bookmarks.html` (2026-12-20) and dated copies are untouched. KB
+  registry/report audit the curated pipeline output
   `/home/phuochoan/Projects/Bookmark/bookmarks_organized.html`
-  (read-only; pipeline repo commit `89cc506`).
-  **Track C 2026-12-21:** 23 new `_Review` links from the 20/12 and 21/12 exports
-  triaged (all verified live: HTTP 200; 3 Wikipedia pages crawler 429 but REST
-  summary 200). 1 off-stack technical video stays in `_Review/Archive` (C++
-  concurrency); personal/IELTS stayed unchanged; the 5 links from 21/12 were placed
-  in topic leaves (none archived), and `My beginners roadmap` (ID 3375) left the
-  export. No `_Review` triage items remain in the curated tree. KB registry:
-  **2,109 anchors = 2,061 categorized + 1 `_Review/Archive` + 47
-  `_Review/Suggested`**; 237 folders; personal 302;
-  `_Review/Dead links (Archive)` empty. Removed via `deletions.csv` on 2026-12-21:
-  dead personal 404 ID 312, broken IDs 531, 600, 1164, 1637, and browser-confirmed
-  stale IDs 1184 (Cloudflare 524 timeout) and 83 (IELTS PDF redirects to a generic
-  page) (Bookmark repo commits `4db7ea4`, `7c12552`, `89cc506`). Topics:
-  `architecture-cs` 458, `other-languages` 351, `personal` 302, `dev-tools` 229,
-  `java-spring` 217, `devops-cloud` 210, `learning` 119, `career` 106,
-  `database` 69, `review` 48.
-  Superseded path `/home/phuochoan/Downloads/Bookmark/` no longer exists.
-  2026-12-19: Hindi YouTube course (KB id `b5fd75050733`) removed via the pipeline.
-  Link-health cache refreshed 2026-12-21 for the 22 new registry links (all ok; the
-  23rd new link left the export first), then `scripts/diagnose_links.py
-  --update-status` re-probed all 163 non-OK URLs. A browser check of the 17
-  non-(bot/WAF/local DNS) links found 14 load normally, `polymarket.com` is a local
-  DNS intercept, and IDs 1184/83 were removed after owner approval. After pruning
-  the deleted rows from the cache: 2,109/2,109 registry URLs cached — 1,981 ok and
-  128 non-OK. Non-OK breakdown: 96 blocked (71 bot challenges, 23 WAF blocks, 1 auth
-  required, 1 rate limited), 29 error (19 local DNS blocks, 8 connection errors,
-  2 TLS), 3 client_error (400), 0 server_error, 0 dead. 28 links passed on recheck.
+  (read-only; pipeline repo commit `e657c56`).
+  **Track C 2026-12-22:** synced the 22/12 export (2,111 old IDs matched, 10 new
+  links added, 4 prior items IDs 531, 600, 1164, 1637 absent from export); 2
+  deletion-list IDs (1184, 83) remain in the raw export and are dropped at build.
+  The 10 new `_Review` links were pinned in `classify_pins.py`: seven
+  spec-driven development videos to `AI & LLM / Coding Agents & Harnesses`,
+  `1password.com` to personal account security, `bestbuy.com` to personal
+  shopping, and `claude.com/contact-sales/claude-for-oss` to `AI & LLM /
+  Conversational Assistants`. 1Password, Claude and the seven videos returned HTTP
+  200; Best Buy timed out from this machine but its country-selector page answered
+  via the web reader. KB registry: **2,119 anchors = 2,071 categorized + 1
+  `_Review/Archive` + 47 `_Review/Suggested`**; 237 folders; personal 304;
+  `_Review/Dead links (Archive)` empty. Removed via `deletions.csv` on
+  2026-12-21: dead personal 404 ID 312, broken IDs 531, 600, 1164, 1637, and
+  browser-confirmed stale IDs 1184 (Cloudflare 524 timeout) and 83 (IELTS PDF
+  redirects to a generic page) (Bookmark repo commits `4db7ea4`, `7c12552`,
+  `89cc506`). Topics: `architecture-cs` 466, `other-languages` 351, `personal`
+  304, `dev-tools` 229, `java-spring` 217, `devops-cloud` 210, `learning` 119,
+  `career` 106, `database` 69, `review` 48. Superseded path
+  `/home/phuochoan/Downloads/Bookmark/` no longer exists. 2026-12-19: Hindi
+  YouTube course (KB id `b5fd75050733`) removed via the pipeline.
+  Link-health cache refreshed 2026-12-22 for all 2,119 registry URLs — 1,990 ok,
+  129 non-OK. Non-OK breakdown: 96 blocked (71 bot challenges, 23 WAF blocks,
+  1 auth required, 1 rate limited), 30 error (19 local DNS blocks, 9 connection
+  errors, 2 TLS), 3 client_error (400), 0 server_error, 0 dead.
   `audits/bookmarks/BOOKMARKS_AUDIT.md` and `archive-proposal.md` were regenerated
-  from this cache; `audits/bookmarks/link-issues.md` and `.json` hold the 156
-  diagnosed URLs (128 non-OK + 28 resolved on recheck). Raw Chrome export still
-  contains the 6 deleted links (IDs 531, 600, 1164, 1637, 1184, 83) until the owner
-  re-imports the curated file.
+  from this cache; `audits/bookmarks/link-issues.md` and `.json` hold the 129
+  diagnosed non-OK URLs. Raw Chrome export still contains deletion-list IDs 1184
+  and 83 until the owner re-imports the curated file; the other previously
+  deleted links have left the export.
   **YouTube captions:** 250 YouTube bookmarks processed; 101 single videos fetched
   (18,304,431 chars, local-only cache `sources/bookmarks/youtube-transcripts.jsonl`,
   gitignored); 51 channel/playlist links; 98 errors (93 IP-rate-limited HTTP 429,
@@ -211,13 +209,14 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
    (devDependency), graphifyy CLI (code graph trial passed; docs graph needs a model
    backend). Track B book ratings/gap audit done 2026-12-21 (104 books rated/reviewed;
   no new archive candidates; 2 new books extracted/indexed). Track C bookmark triage
-  done 2026-12-21 (23
-   new `_Review` links triaged across the 20/12 and 21/12 exports, 53/53 pipeline
-   verify). See
-   `meta/sessions/2026-12-20-audit-refresh-stars-memory.md`,
-   `meta/sessions/2026-12-21-bookmark-triage.md`,
-   `meta/sessions/2026-12-21-track-b-book-ratings.md`, and
-   `meta/sessions/2026-12-22-track-d-stars-review.md`.
+  done 2026-12-21 and refreshed 2026-12-22 (23 `_Review` links triaged from the
+  20/12–21/12 exports; 10 new `_Review` links from the 22/12 export pinned, 2,119
+  anchors, 53/53 pipeline verify). See
+  `meta/sessions/2026-12-20-audit-refresh-stars-memory.md`,
+  `meta/sessions/2026-12-21-bookmark-triage.md`,
+  `meta/sessions/2026-12-22-bookmark-triage.md`,
+  `meta/sessions/2026-12-21-track-b-book-ratings.md`, and
+  `meta/sessions/2026-12-22-track-d-stars-review.md`.
 1. **Phase 1 next chapter:** `02-spring-boot-4-2/02-ioc-container-and-beans.md`
    (`02.ioc-container-and-beans`) — then the remaining volume 02 Spring chapters and
    subsequent volumes. See `meta/sessions/NEXT-SESSION.md`.
@@ -230,8 +229,10 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
    DNS intercept (public DNS works; keep); NodeFlair salary URL (ID 1184) and IELTS
    speaking band descriptors PDF (ID 83) were approved for removal and added to
    `deletions.csv` on 2026-12-21 alongside dead 404 ID 312 and broken IDs 531, 600,
-   1164, 1637. 94 bot/WAF-blocked links remain unverified. Chrome still holds the 6
-   deleted links until the owner re-imports `bookmarks_organized.html`.
+   1164, 1637. 2026-12-22 diagnosis covers all 2,119 curated URLs (129 non-OK, 0
+   dead); 94 bot/WAF-blocked links remain unverified. The raw Chrome export still
+   holds deletion-list IDs 1184 and 83 until the owner re-imports
+   `bookmarks_organized.html`.
 5. **Cloud uploads:** only with explicit approval per job; default local extraction.
 
 ## Gates

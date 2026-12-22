@@ -1,744 +1,7 @@
 {
-  "generated_at": "2026-12-21T05:48:51+00:00",
-  "count": 156,
+  "generated_at": "2026-12-22T02:58:24+00:00",
+  "count": 129,
   "diagnostics": [
-    {
-      "url": "https://bsky.app/profile/rust-lang.org",
-      "host": "bsky.app",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "13.185.203.228",
-          "3.20.211.68",
-          "77.113.106.50"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='@rust-lang.org on Bluesky'",
-      "http_code": 200,
-      "final_url": "https://bsky.app/profile/rust-lang.org",
-      "content_type": "text/html; charset=UTF-8",
-      "title": "@rust-lang.org on Bluesky",
-      "server": "",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:24+00:00"
-    },
-    {
-      "url": "https://careers.mbbank.com.vn/",
-      "host": "careers.mbbank.com.vn",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "103.12.104.178"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='MB Careers - Tuyển dụng Ngân hàng TMCP Quân đội (MB Bank)'",
-      "http_code": 200,
-      "final_url": "https://careers.mbbank.com.vn/",
-      "content_type": "text/html;charset=UTF-8",
-      "title": "MB Careers - Tuyển dụng Ngân hàng TMCP Quân đội (MB Bank)",
-      "server": "",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:24+00:00"
-    },
-    {
-      "url": "https://chat.deepseek.com/",
-      "host": "chat.deepseek.com",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "2600:9000:2715:0:3d00:c8:4:9d02",
-          "3.173.21.63"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 202",
-      "http_code": 202,
-      "final_url": "https://chat.deepseek.com/",
-      "content_type": "text/html; charset=UTF-8",
-      "title": "",
-      "server": "CloudFront",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:24+00:00"
-    },
-    {
-      "url": "https://dataonline.vn/dieu-khoan-hosting-mien-phi/",
-      "host": "dataonline.vn",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "104.26.0.74",
-          "104.26.1.74",
-          "172.67.69.195",
-          "2606:4700:20::681a:14a",
-          "2606:4700:20::681a:4a",
-          "2606:4700:20::ac43:45c3"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='Điều Khoản &amp; Chính Sách Sử Dụng Dịch Vụ Hosting Miễn Phí 1GB'",
-      "http_code": 200,
-      "final_url": "https://dataonline.vn/dieu-khoan-hosting-mien-phi/",
-      "content_type": "text/html; charset=UTF-8",
-      "title": "Điều Khoản &amp; Chính Sách Sử Dụng Dịch Vụ Hosting Miễn Phí 1GB",
-      "server": "cloudflare",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:27+00:00"
-    },
-    {
-      "url": "https://docs.postgrest.org/en/stable/",
-      "host": "docs.postgrest.org",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "104.16.253.120",
-          "104.16.254.120",
-          "2606:4700::6810:fd78",
-          "2606:4700::6810:fe78"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='PostgREST Documentation &mdash; PostgREST 16 documentation'",
-      "http_code": 200,
-      "final_url": "https://docs.postgrest.org/en/stable/",
-      "content_type": "text/html; charset=utf-8",
-      "title": "PostgREST Documentation &mdash; PostgREST 16 documentation",
-      "server": "cloudflare",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:26+00:00"
-    },
-    {
-      "url": "https://dzone.com/java",
-      "host": "dzone.com",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "104.26.0.15",
-          "104.26.1.15",
-          "172.67.73.87",
-          "2606:4700:20::681a:10f",
-          "2606:4700:20::681a:f",
-          "2606:4700:20::ac43:4957"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='Java Resources'",
-      "http_code": 200,
-      "final_url": "https://dzone.com/java",
-      "content_type": "text/html;charset=UTF-8",
-      "title": "Java Resources",
-      "server": "cloudflare",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:28+00:00"
-    },
-    {
-      "url": "https://engnovate.com/ielts-tests/",
-      "host": "engnovate.com",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "192.0.78.166",
-          "192.0.78.228"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='Latest Online IELTS Tests - Engnovate'",
-      "http_code": 200,
-      "final_url": "https://engnovate.com/ielts-tests/",
-      "content_type": "text/html; charset=UTF-8",
-      "title": "Latest Online IELTS Tests - Engnovate",
-      "server": "nginx",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:26+00:00"
-    },
-    {
-      "url": "https://iboard.ssi.com.vn/",
-      "host": "iboard.ssi.com.vn",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "104.18.4.65",
-          "104.18.5.65"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200 returned a browser-check page to scripts; title='CTCP chứng khoán SSI'; reachable in a normal browser",
-      "http_code": 200,
-      "final_url": "https://iboard.ssi.com.vn/",
-      "content_type": "text/html",
-      "title": "CTCP chứng khoán SSI",
-      "server": "cloudflare",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:28+00:00"
-    },
-    {
-      "url": "https://jfrog.com/",
-      "host": "jfrog.com",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "3.162.66.49",
-          "3.162.66.59",
-          "3.162.66.62",
-          "3.162.66.66"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='Software Supply Chain Solutions for DevOps &amp; Security | JFrog'",
-      "http_code": 200,
-      "final_url": "https://jfrog.com/",
-      "content_type": "text/html; charset=UTF-8",
-      "title": "Software Supply Chain Solutions for DevOps &amp; Security | JFrog",
-      "server": "CloudFront",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:28+00:00"
-    },
-    {
-      "url": "https://learn.cantrill.io/l/products?sortKey=name&sortDirection=asc&courseCategory=AWS",
-      "host": "learn.cantrill.io",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "34.54.192.65"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='learn.cantrill.io'",
-      "http_code": 200,
-      "final_url": "https://learn.cantrill.io/l/products?sortKey=name&sortDirection=asc&courseCategory=AWS",
-      "content_type": "text/html; charset=utf-8",
-      "title": "learn.cantrill.io",
-      "server": "",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:30+00:00"
-    },
-    {
-      "url": "https://my.dataonline.vn/?cmd=cart&action=add&id=177",
-      "host": "my.dataonline.vn",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "104.26.0.74",
-          "104.26.1.74",
-          "172.67.69.195",
-          "2606:4700:20::681a:14a",
-          "2606:4700:20::681a:4a",
-          "2606:4700:20::ac43:45c3"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='Đặt mua dịch vụ mới - DataOnline.vn | ONLINE DATA COMPANY LIMITED'",
-      "http_code": 200,
-      "final_url": "https://my.dataonline.vn/?cmd=cart&action=add&id=177",
-      "content_type": "text/html; charset=UTF-8",
-      "title": "Đặt mua dịch vụ mới - DataOnline.vn | ONLINE DATA COMPANY LIMITED",
-      "server": "cloudflare",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:32+00:00"
-    },
-    {
-      "url": "https://repost.aws/",
-      "host": "repost.aws",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "2600:9000:281d:1400:1e:e662:d040:93a1",
-          "2600:9000:281d:8600:1e:e662:d040:93a1",
-          "2600:9000:281d:9400:1e:e662:d040:93a1",
-          "2600:9000:281d:a600:1e:e662:d040:93a1",
-          "2600:9000:281d:b000:1e:e662:d040:93a1",
-          "2600:9000:281d:c800:1e:e662:d040:93a1",
-          "2600:9000:281d:ca00:1e:e662:d040:93a1",
-          "2600:9000:281d:d800:1e:e662:d040:93a1",
-          "3.162.66.108",
-          "3.162.66.111",
-          "3.162.66.30",
-          "3.162.66.9"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='Access AWS Expert Solutions &amp; Authoritative Knowledge - AWS re:Post | AWS re:Post'",
-      "http_code": 200,
-      "final_url": "https://repost.aws/",
-      "content_type": "text/html; charset=utf-8",
-      "title": "Access AWS Expert Solutions &amp; Authoritative Knowledge - AWS re:Post | AWS re:Post",
-      "server": "",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:33+00:00"
-    },
-    {
-      "url": "https://rosalind.info/problems/locations/",
-      "host": "rosalind.info",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "13.94.194.131"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='ROSALIND | Problems | Locations'",
-      "http_code": 200,
-      "final_url": "https://rosalind.info/problems/locations/",
-      "content_type": "text/html; charset=utf-8",
-      "title": "ROSALIND | Problems | Locations",
-      "server": "nginx/1.24.0 (Ubuntu)",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:34+00:00"
-    },
-    {
-      "url": "https://support.google.com/accounts/answer/7162782?visit_id=639051533601205826-2371643323&p=login_chal&rd=1#zippy=%2Cyou-get-a-sensitive-action-blocked-message",
-      "host": "support.google.com",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "172.217.194.100",
-          "172.217.194.101",
-          "172.217.194.102",
-          "172.217.194.113",
-          "172.217.194.138",
-          "172.217.194.139",
-          "2404:6800:4003:c06::66",
-          "2404:6800:4003:c06::71",
-          "2404:6800:4003:c06::8a",
-          "2404:6800:4003:c06::8b"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='Verify it’s you when you complete a sensitive action - Android phone &amp; tablet - Google Account Help'",
-      "http_code": 200,
-      "final_url": "https://support.google.com/accounts/answer/7162782?visit_id=639051533601205826-2371643323&p=login_chal&rd=1#zippy=%2Cyou-get-a-sensitive-action-blocked-message",
-      "content_type": "text/html; charset=UTF-8",
-      "title": "Verify it’s you when you complete a sensitive action - Android phone &amp; tablet - Google Account Help",
-      "server": "support-content-ui",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:35+00:00"
-    },
-    {
-      "url": "https://support.google.com/accounts/answer/7299973",
-      "host": "support.google.com",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "172.217.194.100",
-          "172.217.194.101",
-          "172.217.194.102",
-          "172.217.194.113",
-          "172.217.194.138",
-          "172.217.194.139",
-          "2404:6800:4003:c06::66",
-          "2404:6800:4003:c06::71",
-          "2404:6800:4003:c06::8a",
-          "2404:6800:4003:c06::8b"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='Tips to complete account recovery steps - Google Account Help'",
-      "http_code": 200,
-      "final_url": "https://support.google.com/accounts/answer/7299973",
-      "content_type": "text/html; charset=UTF-8",
-      "title": "Tips to complete account recovery steps - Google Account Help",
-      "server": "support-content-ui",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:35+00:00"
-    },
-    {
-      "url": "https://vn.usembassy.gov/vi/hoc-bong-thac-sy-fulbright/",
-      "host": "vn.usembassy.gov",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "2600:9000:281d:0:3:228f:7440:93a1",
-          "2600:9000:281d:1600:3:228f:7440:93a1",
-          "2600:9000:281d:1a00:3:228f:7440:93a1",
-          "2600:9000:281d:2600:3:228f:7440:93a1",
-          "2600:9000:281d:4000:3:228f:7440:93a1",
-          "2600:9000:281d:6800:3:228f:7440:93a1",
-          "2600:9000:281d:9000:3:228f:7440:93a1",
-          "2600:9000:281d:c000:3:228f:7440:93a1",
-          "3.162.66.116",
-          "3.162.66.17",
-          "3.162.66.2",
-          "3.162.66.39"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='HỌC BỔNG THẠC SỸ FULBRIGHT NĂM HỌC 2028-2029 - Đại sứ quán và Tổng Lãnh sự quán Hoa Kỳ tại Việt Nam'",
-      "http_code": 200,
-      "final_url": "https://vn.usembassy.gov/vi/hoc-bong-thac-sy-fulbright/",
-      "content_type": "text/html; charset=UTF-8",
-      "title": "HỌC BỔNG THẠC SỸ FULBRIGHT NĂM HỌC 2028-2029 - Đại sứ quán và Tổng Lãnh sự quán Hoa Kỳ tại Việt Nam",
-      "server": "Apache",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:37+00:00"
-    },
-    {
-      "url": "https://webreference.com/go/",
-      "host": "webreference.com",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "104.21.65.88",
-          "172.67.189.180",
-          "2606:4700:3034::6815:4158",
-          "2606:4700:3036::ac43:bdb4"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='Guide to Go Programming Language'",
-      "http_code": 200,
-      "final_url": "https://webreference.com/go/",
-      "content_type": "text/html; charset=utf-8",
-      "title": "Guide to Go Programming Language",
-      "server": "cloudflare",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:37+00:00"
-    },
-    {
-      "url": "https://wiki.leagueoflegends.com/en-us/",
-      "host": "wiki.leagueoflegends.com",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "104.26.0.173",
-          "104.26.1.173",
-          "172.67.68.218",
-          "2606:4700:20::681a:1ad",
-          "2606:4700:20::681a:ad",
-          "2606:4700:20::ac43:44da"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='League of Legends Wiki'",
-      "http_code": 200,
-      "final_url": "https://wiki.leagueoflegends.com/en-us/",
-      "content_type": "text/html; charset=UTF-8",
-      "title": "League of Legends Wiki",
-      "server": "cloudflare",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:38+00:00"
-    },
-    {
-      "url": "https://www.figma.com/community",
-      "host": "www.figma.com",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "3.162.58.102",
-          "3.162.58.125",
-          "3.162.58.43",
-          "3.162.58.5"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200",
-      "http_code": 200,
-      "final_url": "https://www.figma.com/community",
-      "content_type": "text/html; charset=utf-8",
-      "title": "",
-      "server": "",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:40+00:00"
-    },
-    {
-      "url": "https://www.figma.com/community/file/1440832812269040007",
-      "host": "www.figma.com",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "3.162.58.102",
-          "3.162.58.125",
-          "3.162.58.43",
-          "3.162.58.5"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; redirected (1) to https://www.figma.com/community/file/1440832812269040007/windows-ui-kit",
-      "http_code": 200,
-      "final_url": "https://www.figma.com/community/file/1440832812269040007/windows-ui-kit",
-      "content_type": "text/html;charset=utf-8",
-      "title": "",
-      "server": "",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:40+00:00"
-    },
-    {
-      "url": "https://www.grab.careers/en/jobs/?search=&team=Internship&country=Vietnam&pagesize=20#results",
-      "host": "www.grab.careers",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "150.171.110.101",
-          "2603:1061:14:163::1"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='Grab your dream role | Grab Careers'",
-      "http_code": 200,
-      "final_url": "https://www.grab.careers/en/jobs/?search=&team=Internship&country=Vietnam&pagesize=20#results",
-      "content_type": "text/html; charset=utf-8",
-      "title": "Grab your dream role | Grab Careers",
-      "server": "",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:41+00:00"
-    },
-    {
-      "url": "https://www.hackerrank.com/interview/interview-preparation-kit",
-      "host": "www.hackerrank.com",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "23.15.251.12",
-          "2600:1413:a000:1286::22e9",
-          "2600:1413:a000:1290::22e9"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200",
-      "http_code": 200,
-      "final_url": "https://www.hackerrank.com/interview/interview-preparation-kit",
-      "content_type": "text/html; charset=utf-8",
-      "title": "",
-      "server": "nginx",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:41+00:00"
-    },
-    {
-      "url": "https://www.hackerrank.com/interview/preparation-kits/one-week-preparation-kit/one-week-day-one/challenges",
-      "host": "www.hackerrank.com",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "23.15.251.12",
-          "2600:1413:a000:1286::22e9",
-          "2600:1413:a000:1290::22e9"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200",
-      "http_code": 200,
-      "final_url": "https://www.hackerrank.com/interview/preparation-kits/one-week-preparation-kit/one-week-day-one/challenges",
-      "content_type": "text/html; charset=utf-8",
-      "title": "",
-      "server": "nginx",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:41+00:00"
-    },
-    {
-      "url": "https://www.imdb.com/video/vi1032782617/?playlistId=tt0133093&ref_=tt_ov_ov_vi",
-      "host": "www.imdb.com",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "108.157.39.198"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 202",
-      "http_code": 202,
-      "final_url": "https://www.imdb.com/video/vi1032782617/?playlistId=tt0133093&ref_=tt_ov_ov_vi",
-      "content_type": "text/html; charset=UTF-8",
-      "title": "",
-      "server": "Server",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:42+00:00"
-    },
-    {
-      "url": "https://www.kaggle.com/",
-      "host": "www.kaggle.com",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "35.244.233.98"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200 returned a browser-check page to scripts; title='Checking your browser - reCAPTCHA'; reachable in a normal browser",
-      "http_code": 200,
-      "final_url": "https://www.kaggle.com/",
-      "content_type": "text/html; charset=utf-8",
-      "title": "Checking your browser - reCAPTCHA",
-      "server": "ESF",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:43+00:00"
-    },
-    {
-      "url": "https://www.nuget.org/packages",
-      "host": "www.nuget.org",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "4.151.217.25"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='NuGet Gallery | Packages'",
-      "http_code": 200,
-      "final_url": "https://www.nuget.org/packages",
-      "content_type": "text/html; charset=utf-8",
-      "title": "NuGet Gallery | Packages",
-      "server": "",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:43+00:00"
-    },
-    {
-      "url": "https://www.scrum.org/resources",
-      "host": "www.scrum.org",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "3.165.50.114",
-          "3.165.50.16",
-          "3.165.50.36",
-          "3.165.50.75"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='Resource Search | Scrum.org'",
-      "http_code": 200,
-      "final_url": "https://www.scrum.org/resources",
-      "content_type": "text/html; charset=utf-8",
-      "title": "Resource Search | Scrum.org",
-      "server": "nginx/1.30.7",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:45+00:00"
-    },
-    {
-      "url": "https://www.vlance.vn/",
-      "host": "www.vlance.vn",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "104.26.10.181",
-          "104.26.11.181",
-          "172.67.70.45",
-          "2606:4700:20::681a:ab5",
-          "2606:4700:20::681a:bb5",
-          "2606:4700:20::ac43:462d"
-        ],
-        "error": "",
-        "loopback": false
-      },
-      "public_dns": null,
-      "category": "ok_on_recheck",
-      "issue": "HTTP 200; title='Freelancer Việt Nam - Lựa chọn số 1 của doanh nghiệp - vLance.vn'",
-      "http_code": 200,
-      "final_url": "https://www.vlance.vn/",
-      "content_type": "text/html; charset=UTF-8",
-      "title": "Freelancer Việt Nam - Lựa chọn số 1 của doanh nghiệp - vLance.vn",
-      "server": "cloudflare",
-      "retry_after": "",
-      "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:46+00:00"
-    },
     {
       "url": "https://cakhiavv.cc/",
       "host": "cakhiavv.cc",
@@ -767,7 +30,7 @@
       "title": "",
       "server": "",
       "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:24+00:00"
+      "checked_at": "2026-12-22T02:58:07+00:00"
     },
     {
       "url": "https://chophim.fit/",
@@ -796,7 +59,7 @@
       "title": "",
       "server": "",
       "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:25+00:00"
+      "checked_at": "2026-12-22T02:58:07+00:00"
     },
     {
       "url": "https://medium.com/@harrymarkjava/the-modern-java-developer-roadmap-you-need-in-the-ai-era-bac60aa24608",
@@ -826,7 +89,7 @@
       "title": "",
       "server": "",
       "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:31+00:00"
+      "checked_at": "2026-12-22T02:58:12+00:00"
     },
     {
       "url": "https://medium.com/@heyamit10/apache-hadoop-vs-spark-f846060931c8",
@@ -856,7 +119,7 @@
       "title": "",
       "server": "",
       "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:31+00:00"
+      "checked_at": "2026-12-22T02:58:12+00:00"
     },
     {
       "url": "https://medium.com/@kotiavula6/the-dirty-secret-behind-1m-rps-spring-boot-systems-its-not-the-code-493ab4ad3af0?sk=d6748bdf9682c3602703872d34b50260",
@@ -874,19 +137,19 @@
         "status": 0,
         "label": "NOERROR",
         "addresses": [
-          "162.159.153.4",
-          "162.159.152.4"
+          "162.159.152.4",
+          "162.159.153.4"
         ]
       },
       "category": "local_dns_block",
-      "issue": "Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 162.159.153.4, 162.159.152.4.",
+      "issue": "Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 162.159.152.4, 162.159.153.4.",
       "http_code": null,
       "final_url": "",
       "content_type": "",
       "title": "",
       "server": "",
       "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:31+00:00"
+      "checked_at": "2026-12-22T02:58:12+00:00"
     },
     {
       "url": "https://medium.com/@rudrakshnanavaty/clean-architecture-7c1b3b4cb181",
@@ -916,7 +179,7 @@
       "title": "",
       "server": "",
       "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:31+00:00"
+      "checked_at": "2026-12-22T02:58:12+00:00"
     },
     {
       "url": "https://medium.com/mflow/rate-limiting-in-golang-http-client-a22fba15861a",
@@ -946,7 +209,7 @@
       "title": "",
       "server": "",
       "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:31+00:00"
+      "checked_at": "2026-12-22T02:58:12+00:00"
     },
     {
       "url": "https://rophimz.id/trang-chu",
@@ -964,19 +227,19 @@
         "status": 0,
         "label": "NOERROR",
         "addresses": [
-          "104.21.32.186",
-          "172.67.153.176"
+          "172.67.153.176",
+          "104.21.32.186"
         ]
       },
       "category": "local_dns_block",
-      "issue": "Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 104.21.32.186, 172.67.153.176.",
+      "issue": "Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 172.67.153.176, 104.21.32.186.",
       "http_code": null,
       "final_url": "",
       "content_type": "",
       "title": "",
       "server": "",
       "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:34+00:00"
+      "checked_at": "2026-12-22T02:58:15+00:00"
     },
     {
       "url": "https://sv2.tamquoc.live/",
@@ -994,19 +257,19 @@
         "status": 0,
         "label": "NOERROR",
         "addresses": [
-          "104.21.31.205",
-          "172.67.179.243"
+          "172.67.179.243",
+          "104.21.31.205"
         ]
       },
       "category": "local_dns_block",
-      "issue": "Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 104.21.31.205, 172.67.179.243.",
+      "issue": "Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 172.67.179.243, 104.21.31.205.",
       "http_code": null,
       "final_url": "",
       "content_type": "",
       "title": "",
       "server": "",
       "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:35+00:00"
+      "checked_at": "2026-12-22T02:58:16+00:00"
     },
     {
       "url": "https://www.bbc.com/",
@@ -1024,21 +287,21 @@
         "status": 0,
         "label": "NOERROR",
         "addresses": [
+          "151.101.64.81",
           "151.101.128.81",
           "151.101.192.81",
-          "151.101.0.81",
-          "151.101.64.81"
+          "151.101.0.81"
         ]
       },
       "category": "local_dns_block",
-      "issue": "Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 151.101.128.81, 151.101.192.81, 151.101.0.81, 151.101.64.81.",
+      "issue": "Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 151.101.64.81, 151.101.128.81, 151.101.192.81, 151.101.0.81.",
       "http_code": null,
       "final_url": "",
       "content_type": "",
       "title": "",
       "server": "",
       "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:40+00:00"
+      "checked_at": "2026-12-22T02:58:19+00:00"
     },
     {
       "url": "https://www.reddit.com/r/JavaProgramming/",
@@ -1070,7 +333,7 @@
       "title": "",
       "server": "",
       "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:44+00:00"
+      "checked_at": "2026-12-22T02:58:22+00:00"
     },
     {
       "url": "https://www.reddit.com/r/Piracy/wiki/megathread/games/",
@@ -1088,21 +351,21 @@
         "status": 0,
         "label": "NOERROR",
         "addresses": [
-          "151.101.65.140",
           "151.101.129.140",
           "151.101.193.140",
-          "151.101.1.140"
+          "151.101.1.140",
+          "151.101.65.140"
         ]
       },
       "category": "local_dns_block",
-      "issue": "Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 151.101.65.140, 151.101.129.140, 151.101.193.140, 151.101.1.140.",
+      "issue": "Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 151.101.129.140, 151.101.193.140, 151.101.1.140, 151.101.65.140.",
       "http_code": null,
       "final_url": "",
       "content_type": "",
       "title": "",
       "server": "",
       "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:44+00:00"
+      "checked_at": "2026-12-22T02:58:22+00:00"
     },
     {
       "url": "https://www.reddit.com/r/SpringBoot/",
@@ -1120,21 +383,21 @@
         "status": 0,
         "label": "NOERROR",
         "addresses": [
-          "151.101.65.140",
-          "151.101.129.140",
           "151.101.193.140",
-          "151.101.1.140"
+          "151.101.1.140",
+          "151.101.65.140",
+          "151.101.129.140"
         ]
       },
       "category": "local_dns_block",
-      "issue": "Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 151.101.65.140, 151.101.129.140, 151.101.193.140, 151.101.1.140.",
+      "issue": "Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 151.101.193.140, 151.101.1.140, 151.101.65.140, 151.101.129.140.",
       "http_code": null,
       "final_url": "",
       "content_type": "",
       "title": "",
       "server": "",
       "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:44+00:00"
+      "checked_at": "2026-12-22T02:58:22+00:00"
     },
     {
       "url": "https://www.reddit.com/r/cpp_questions/comments/rxx0z5/best_resources_to_learn_c/",
@@ -1166,7 +429,7 @@
       "title": "",
       "server": "",
       "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:45+00:00"
+      "checked_at": "2026-12-22T02:58:22+00:00"
     },
     {
       "url": "https://www.reddit.com/r/golang/comments/1bhn2bd/one_billion_row_challenge_in_golang_from_95s_to/",
@@ -1198,7 +461,7 @@
       "title": "",
       "server": "",
       "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:45+00:00"
+      "checked_at": "2026-12-22T02:58:22+00:00"
     },
     {
       "url": "https://www.reddit.com/r/golang/wiki/r_golang_faqs/",
@@ -1230,10 +493,74 @@
       "title": "",
       "server": "",
       "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:45+00:00"
+      "checked_at": "2026-12-22T02:58:22+00:00"
     },
     {
       "url": "https://www.reddit.com/r/java/",
+      "host": "www.reddit.com",
+      "dns": {
+        "ok": true,
+        "addresses": [
+          "127.0.0.1",
+          "::1"
+        ],
+        "error": "",
+        "loopback": true
+      },
+      "public_dns": {
+        "status": 0,
+        "label": "NOERROR",
+        "addresses": [
+          "151.101.129.140",
+          "151.101.193.140",
+          "151.101.1.140",
+          "151.101.65.140"
+        ]
+      },
+      "category": "local_dns_block",
+      "issue": "Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 151.101.129.140, 151.101.193.140, 151.101.1.140, 151.101.65.140.",
+      "http_code": null,
+      "final_url": "",
+      "content_type": "",
+      "title": "",
+      "server": "",
+      "curl_exit": 7,
+      "checked_at": "2026-12-22T02:58:22+00:00"
+    },
+    {
+      "url": "https://www.reddit.com/r/javahelp/",
+      "host": "www.reddit.com",
+      "dns": {
+        "ok": true,
+        "addresses": [
+          "127.0.0.1",
+          "::1"
+        ],
+        "error": "",
+        "loopback": true
+      },
+      "public_dns": {
+        "status": 0,
+        "label": "NOERROR",
+        "addresses": [
+          "151.101.193.140",
+          "151.101.1.140",
+          "151.101.65.140",
+          "151.101.129.140"
+        ]
+      },
+      "category": "local_dns_block",
+      "issue": "Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 151.101.193.140, 151.101.1.140, 151.101.65.140, 151.101.129.140.",
+      "http_code": null,
+      "final_url": "",
+      "content_type": "",
+      "title": "",
+      "server": "",
+      "curl_exit": 7,
+      "checked_at": "2026-12-22T02:58:22+00:00"
+    },
+    {
+      "url": "https://www.reddit.com/r/learnjava/",
       "host": "www.reddit.com",
       "dns": {
         "ok": true,
@@ -1262,71 +589,7 @@
       "title": "",
       "server": "",
       "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:45+00:00"
-    },
-    {
-      "url": "https://www.reddit.com/r/javahelp/",
-      "host": "www.reddit.com",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "127.0.0.1",
-          "::1"
-        ],
-        "error": "",
-        "loopback": true
-      },
-      "public_dns": {
-        "status": 0,
-        "label": "NOERROR",
-        "addresses": [
-          "151.101.65.140",
-          "151.101.129.140",
-          "151.101.193.140",
-          "151.101.1.140"
-        ]
-      },
-      "category": "local_dns_block",
-      "issue": "Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 151.101.65.140, 151.101.129.140, 151.101.193.140, 151.101.1.140.",
-      "http_code": null,
-      "final_url": "",
-      "content_type": "",
-      "title": "",
-      "server": "",
-      "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:45+00:00"
-    },
-    {
-      "url": "https://www.reddit.com/r/learnjava/",
-      "host": "www.reddit.com",
-      "dns": {
-        "ok": true,
-        "addresses": [
-          "127.0.0.1",
-          "::1"
-        ],
-        "error": "",
-        "loopback": true
-      },
-      "public_dns": {
-        "status": 0,
-        "label": "NOERROR",
-        "addresses": [
-          "151.101.65.140",
-          "151.101.129.140",
-          "151.101.193.140",
-          "151.101.1.140"
-        ]
-      },
-      "category": "local_dns_block",
-      "issue": "Local DNS resolves to loopback (127.0.0.1, ::1) in this environment; connection refused (curl exit 7). Local DNS/hosts/ISP block, not a broken URL. Public DNS (DoH): NOERROR -> 151.101.65.140, 151.101.129.140, 151.101.193.140, 151.101.1.140.",
-      "http_code": null,
-      "final_url": "",
-      "content_type": "",
-      "title": "",
-      "server": "",
-      "curl_exit": 7,
-      "checked_at": "2026-12-21T05:48:45+00:00"
+      "checked_at": "2026-12-22T02:58:22+00:00"
     },
     {
       "url": "https://db-engines.com/en/ranking",
@@ -1334,8 +597,8 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "108.132.248.31",
-          "54.216.195.22"
+          "34.249.150.233",
+          "52.19.140.149"
         ],
         "error": "",
         "loopback": false
@@ -1350,7 +613,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 60,
-      "checked_at": "2026-12-21T05:48:25+00:00"
+      "checked_at": "2026-12-22T02:58:09+00:00"
     },
     {
       "url": "https://polymarket.com/",
@@ -1373,7 +636,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 60,
-      "checked_at": "2026-12-21T05:48:32+00:00"
+      "checked_at": "2026-12-22T02:58:13+00:00"
     },
     {
       "url": "https://learnenglish.britishcouncil.org/free-resources",
@@ -1396,7 +659,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 92,
-      "checked_at": "2026-12-21T05:48:28+00:00"
+      "checked_at": "2026-12-22T02:58:11+00:00"
     },
     {
       "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference",
@@ -1419,7 +682,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 92,
-      "checked_at": "2026-12-21T05:48:28+00:00"
+      "checked_at": "2026-12-22T02:58:11+00:00"
     },
     {
       "url": "https://learnenglish.britishcouncil.org/skills/writing",
@@ -1442,7 +705,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 92,
-      "checked_at": "2026-12-21T05:48:28+00:00"
+      "checked_at": "2026-12-22T02:58:11+00:00"
     },
     {
       "url": "https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests",
@@ -1465,7 +728,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 92,
-      "checked_at": "2026-12-21T05:48:35+00:00"
+      "checked_at": "2026-12-22T02:58:16+00:00"
     },
     {
       "url": "https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests/ielts-on-computer/familiarisation-test",
@@ -1488,7 +751,30 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 92,
-      "checked_at": "2026-12-21T05:48:35+00:00"
+      "checked_at": "2026-12-22T02:58:16+00:00"
+    },
+    {
+      "url": "https://www.bestbuy.com/",
+      "host": "www.bestbuy.com",
+      "dns": {
+        "ok": true,
+        "addresses": [
+          "171.236.60.187"
+        ],
+        "error": "",
+        "loopback": false
+      },
+      "public_dns": null,
+      "category": "connection_error",
+      "issue": "HTTP/2 stream reset by server (curl exit 92): curl: (92) HTTP/2 stream 1 reset by server (error 0x2 INTERNAL_ERROR)",
+      "http_code": null,
+      "final_url": "https://www.bestbuy.com/",
+      "content_type": "",
+      "title": "",
+      "server": "",
+      "retry_after": "",
+      "curl_exit": 92,
+      "checked_at": "2026-12-22T02:58:19+00:00"
     },
     {
       "url": "https://www.britishcouncil.vn/en/exam/ielts/cancellation-refund-policy",
@@ -1496,8 +782,8 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "23.44.5.122",
-          "23.44.5.51"
+          "23.206.203.10",
+          "23.206.203.9"
         ],
         "error": "",
         "loopback": false
@@ -1512,7 +798,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 92,
-      "checked_at": "2026-12-21T05:48:40+00:00"
+      "checked_at": "2026-12-22T02:58:19+00:00"
     },
     {
       "url": "https://www.britishcouncil.vn/sites/default/files/ielts_id_policy_-_vie_20241219.pdf",
@@ -1520,8 +806,8 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "23.44.5.122",
-          "23.44.5.51"
+          "23.206.203.10",
+          "23.206.203.9"
         ],
         "error": "",
         "loopback": false
@@ -1536,7 +822,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 92,
-      "checked_at": "2026-12-21T05:48:40+00:00"
+      "checked_at": "2026-12-22T02:58:19+00:00"
     },
     {
       "url": "https://www.britishcouncil.vn/thi/ielts/ket-qua",
@@ -1544,8 +830,8 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "23.44.5.122",
-          "23.44.5.51"
+          "23.206.203.10",
+          "23.206.203.9"
         ],
         "error": "",
         "loopback": false
@@ -1560,7 +846,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 92,
-      "checked_at": "2026-12-21T05:48:40+00:00"
+      "checked_at": "2026-12-22T02:58:19+00:00"
     },
     {
       "url": "https://agents.stackoverflow.com/all?sort=hot",
@@ -1576,7 +862,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499036f5185da..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdced4d0308bc..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://agents.stackoverflow.com/all?sort=hot",
       "content_type": "text/html; charset=UTF-8",
@@ -1584,7 +870,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:25+00:00"
+      "checked_at": "2026-12-22T02:58:07+00:00"
     },
     {
       "url": "https://apilayer.com/",
@@ -1604,7 +890,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499044f49dceb..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdcf88b1fc370..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://apilayer.com/",
       "content_type": "text/html; charset=UTF-8",
@@ -1612,7 +898,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:25+00:00"
+      "checked_at": "2026-12-22T02:58:09+00:00"
     },
     {
       "url": "https://arena.ai/leaderboard/agent",
@@ -1630,7 +916,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d498fe0e7ad209..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdced3c99043b..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://arena.ai/leaderboard/agent",
       "content_type": "text/html; charset=UTF-8",
@@ -1638,7 +924,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:24+00:00"
+      "checked_at": "2026-12-22T02:58:07+00:00"
     },
     {
       "url": "https://chat.stackoverflow.com/rooms/10/loungec",
@@ -1653,7 +939,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499010b877b14..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdcefbcf3c5f1..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://chat.stackoverflow.com/rooms/10/loungec",
       "content_type": "text/html; charset=UTF-8",
@@ -1661,7 +947,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:25+00:00"
+      "checked_at": "2026-12-22T02:58:07+00:00"
     },
     {
       "url": "https://dictionary.cambridge.org/dictionary/essential-american-english/",
@@ -1679,7 +965,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499061f3f2117..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdcf3aad904ee..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://dictionary.cambridge.org/dictionary/essential-american-english/",
       "content_type": "text/html; charset=UTF-8",
@@ -1687,7 +973,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:25+00:00"
+      "checked_at": "2026-12-22T02:58:08+00:00"
     },
     {
       "url": "https://dictionary.cambridge.org/us/dictionary/",
@@ -1705,7 +991,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49906e9c284cd..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdcf468cd4ba3..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://dictionary.cambridge.org/us/dictionary/",
       "content_type": "text/html; charset=UTF-8",
@@ -1713,7 +999,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:25+00:00"
+      "checked_at": "2026-12-22T02:58:08+00:00"
     },
     {
       "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/",
@@ -1731,7 +1017,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d4990709ea0890..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdcf53a547a6b..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://dictionary.cambridge.org/us/grammar/british-grammar/",
       "content_type": "text/html; charset=UTF-8",
@@ -1739,7 +1025,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:25+00:00"
+      "checked_at": "2026-12-22T02:58:08+00:00"
     },
     {
       "url": "https://gamma.app/docs/Hadoop-va-Apache-Spark-Suc-Manh-ang-Sau-Du-Lieu-Lon-7plx5bekisgo7we?mode=doc",
@@ -1757,7 +1043,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d4990f0a1d3fbc...); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdcfa7b9f277e...); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://gamma.app/docs/Hadoop-va-Apache-Spark-Suc-Manh-ang-Sau-Du-Lieu-Lon-7plx5bekisgo7we?mode=doc",
       "content_type": "text/html; charset=UTF-8",
@@ -1765,7 +1051,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:27+00:00"
+      "checked_at": "2026-12-22T02:58:09+00:00"
     },
     {
       "url": "https://gitlab.kitware.com/cmake/community/-/wikis/FAQ",
@@ -1788,7 +1074,7 @@
       "server": "nginx",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:27+00:00"
+      "checked_at": "2026-12-22T02:58:10+00:00"
     },
     {
       "url": "https://gitlab.kitware.com/cmake/community/-/wikis/home",
@@ -1811,7 +1097,7 @@
       "server": "nginx",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:27+00:00"
+      "checked_at": "2026-12-22T02:58:10+00:00"
     },
     {
       "url": "https://grok.com/",
@@ -1829,7 +1115,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499130b090a04..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdcfee95e04ff..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://grok.com/",
       "content_type": "text/html; charset=UTF-8",
@@ -1837,7 +1123,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:27+00:00"
+      "checked_at": "2026-12-22T02:58:10+00:00"
     },
     {
       "url": "https://grok.com/build",
@@ -1855,7 +1141,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49913c9b784b8..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdcffacdb9354..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://grok.com/build",
       "content_type": "text/html; charset=UTF-8",
@@ -1863,7 +1149,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:28+00:00"
+      "checked_at": "2026-12-22T02:58:10+00:00"
     },
     {
       "url": "https://iconscout.com/free-icon-pack/brand-logos-1",
@@ -1881,7 +1167,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49919eecd74f0..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd02480e0974..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://iconscout.com/free-icon-pack/brand-logos-1",
       "content_type": "text/html; charset=UTF-8",
@@ -1889,7 +1175,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:28+00:00"
+      "checked_at": "2026-12-22T02:58:10+00:00"
     },
     {
       "url": "https://jobs.vn.indeed.com/?from=gnav-jobsearch--indeedmobile&vjk=65fb070166f344ec",
@@ -1905,7 +1191,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49916ca06d4a5..., title='Security Check - Indeed.com'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd035a77f88a..., title='Security Check - Indeed.com'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://jobs.vn.indeed.com/?from=gnav-jobsearch--indeedmobile&vjk=65fb070166f344ec",
       "content_type": "text/html; charset=UTF-8",
@@ -1913,7 +1199,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:28+00:00"
+      "checked_at": "2026-12-22T02:58:11+00:00"
     },
     {
       "url": "https://leetcode.com/discuss/post/665604/important-and-useful-links-from-all-over-ocy8/",
@@ -1931,7 +1217,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d4991859cb09c0..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd048fb9853f..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://leetcode.com/discuss/post/665604/important-and-useful-links-from-all-over-ocy8/",
       "content_type": "text/html; charset=UTF-8",
@@ -1939,7 +1225,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:28+00:00"
+      "checked_at": "2026-12-22T02:58:11+00:00"
     },
     {
       "url": "https://leetcode.com/problem-list/2yvx2ha6/",
@@ -1957,7 +1243,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49918bd370968..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd048f84250b..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://leetcode.com/problem-list/2yvx2ha6/",
       "content_type": "text/html; charset=UTF-8",
@@ -1965,7 +1251,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:28+00:00"
+      "checked_at": "2026-12-22T02:58:11+00:00"
     },
     {
       "url": "https://leetcode.com/studyplan/leetcode-75/",
@@ -1983,7 +1269,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49918feb964ca..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd048898bd68..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://leetcode.com/studyplan/leetcode-75/",
       "content_type": "text/html; charset=UTF-8",
@@ -1991,7 +1277,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:28+00:00"
+      "checked_at": "2026-12-22T02:58:11+00:00"
     },
     {
       "url": "https://leetcode.com/studyplan/top-100-liked/",
@@ -2009,7 +1295,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499196caf3901..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd059f42882e..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://leetcode.com/studyplan/top-100-liked/",
       "content_type": "text/html; charset=UTF-8",
@@ -2017,7 +1303,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:28+00:00"
+      "checked_at": "2026-12-22T02:58:11+00:00"
     },
     {
       "url": "https://libgen.ac/",
@@ -2026,16 +1312,14 @@
         "ok": true,
         "addresses": [
           "104.21.82.236",
-          "172.67.209.68",
-          "2606:4700:3031::6815:52ec",
-          "2606:4700:3033::ac43:d144"
+          "172.67.209.68"
         ],
         "error": "",
         "loopback": false
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d4993abdaa9c71..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd328d99fd33..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://libgen.ac/",
       "content_type": "text/html; charset=UTF-8",
@@ -2043,7 +1327,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:33+00:00"
+      "checked_at": "2026-12-22T02:58:18+00:00"
     },
     {
       "url": "https://liquipedia.net/leagueoflegends/Gen.G_Esports",
@@ -2067,7 +1351,7 @@
       "server": "nginx",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:30+00:00"
+      "checked_at": "2026-12-22T02:58:11+00:00"
     },
     {
       "url": "https://liquipedia.net/leagueoflegends/Main_Page",
@@ -2091,7 +1375,7 @@
       "server": "nginx",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:30+00:00"
+      "checked_at": "2026-12-22T02:58:11+00:00"
     },
     {
       "url": "https://lol.fandom.com/wiki/Gen.G",
@@ -2107,7 +1391,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499277eb2ad73..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd08cdb3a088..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://lol.fandom.com/wiki/Gen.G",
       "content_type": "text/html; charset=UTF-8",
@@ -2115,7 +1399,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:31+00:00"
+      "checked_at": "2026-12-22T02:58:11+00:00"
     },
     {
       "url": "https://lol.fandom.com/wiki/League_of_Legends_Esports_Wiki",
@@ -2131,7 +1415,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49928099b4484..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd097997c51a..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://lol.fandom.com/wiki/League_of_Legends_Esports_Wiki",
       "content_type": "text/html; charset=UTF-8",
@@ -2139,7 +1423,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:31+00:00"
+      "checked_at": "2026-12-22T02:58:11+00:00"
     },
     {
       "url": "https://mvnrepository.com/",
@@ -2159,7 +1443,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d4992a39eea057..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd121a00bd75..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://mvnrepository.com/",
       "content_type": "text/html; charset=UTF-8",
@@ -2167,7 +1451,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:31+00:00"
+      "checked_at": "2026-12-22T02:58:13+00:00"
     },
     {
       "url": "https://netflixtechblog.com/",
@@ -2183,7 +1467,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499395a17712c..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd0e28a8ff47..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://netflixtechblog.com/",
       "content_type": "text/html; charset=UTF-8",
@@ -2191,7 +1475,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:33+00:00"
+      "checked_at": "2026-12-22T02:58:12+00:00"
     },
     {
       "url": "https://pixabay.com/",
@@ -2209,7 +1493,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d4993c7fa1e65e..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd142e4f5783..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://pixabay.com/",
       "content_type": "text/html; charset=UTF-8",
@@ -2217,7 +1501,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:32+00:00"
+      "checked_at": "2026-12-22T02:58:13+00:00"
     },
     {
       "url": "https://queue.acm.org/",
@@ -2233,7 +1517,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49934ab8c26da..., title='ACM'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd1a39a66675..., title='ACM'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://queue.acm.org/",
       "content_type": "text/html; charset=UTF-8",
@@ -2241,7 +1525,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:33+00:00"
+      "checked_at": "2026-12-22T02:58:14+00:00"
     },
     {
       "url": "https://sci-hub.ru/",
@@ -2264,7 +1548,7 @@
       "server": "ddos-guard",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:34+00:00"
+      "checked_at": "2026-12-22T02:58:15+00:00"
     },
     {
       "url": "https://serverfault.com/questions/tagged/kubernetes",
@@ -2279,7 +1563,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d4993becabaa80..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd1f2b8e1c33..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://serverfault.com/questions/tagged/kubernetes",
       "content_type": "text/html; charset=UTF-8",
@@ -2287,7 +1571,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:34+00:00"
+      "checked_at": "2026-12-22T02:58:15+00:00"
     },
     {
       "url": "https://serverfault.com/questions/tagged/kubernetes?newreg=b201bbf4cb9942d39ba7a4347edcbe38",
@@ -2302,7 +1586,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499456c45b995..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd24df28008b..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://serverfault.com/questions/tagged/kubernetes?newreg=b201bbf4cb9942d39ba7a4347edcbe38",
       "content_type": "text/html; charset=UTF-8",
@@ -2310,7 +1594,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:35+00:00"
+      "checked_at": "2026-12-22T02:58:16+00:00"
     },
     {
       "url": "https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list",
@@ -2325,7 +1609,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d4993f599061c2..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd222ab2f930..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list",
       "content_type": "text/html; charset=UTF-8",
@@ -2333,7 +1617,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:35+00:00"
+      "checked_at": "2026-12-22T02:58:15+00:00"
     },
     {
       "url": "https://stackoverflow.com/questions/4343202/difference-between-super-t-and-extends-t-in-java/33246935",
@@ -2348,7 +1632,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499404c3b5e3c..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd22f9566ae2..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://stackoverflow.com/questions/4343202/difference-between-super-t-and-extends-t-in-java/33246935",
       "content_type": "text/html; charset=UTF-8",
@@ -2356,7 +1640,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:35+00:00"
+      "checked_at": "2026-12-22T02:58:16+00:00"
     },
     {
       "url": "https://stackoverflow.com/questions/tagged/go?tab=Newest",
@@ -2371,7 +1655,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499405f69f408..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd23de8a3f7a..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://stackoverflow.com/questions/tagged/go?tab=Newest",
       "content_type": "text/html; charset=UTF-8",
@@ -2379,7 +1663,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:35+00:00"
+      "checked_at": "2026-12-22T02:58:16+00:00"
     },
     {
       "url": "https://stackoverflow.com/tags/c%2B%2B/info",
@@ -2394,7 +1678,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49940ff4ef8e2..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd24a87248a2..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://stackoverflow.com/tags/c%2B%2B/info",
       "content_type": "text/html; charset=UTF-8",
@@ -2402,7 +1686,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:35+00:00"
+      "checked_at": "2026-12-22T02:58:16+00:00"
     },
     {
       "url": "https://stackoverflow.com/tags/go/info",
@@ -2417,7 +1701,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499411ec8603a..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd25580e70ad..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://stackoverflow.com/tags/go/info",
       "content_type": "text/html; charset=UTF-8",
@@ -2425,7 +1709,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:35+00:00"
+      "checked_at": "2026-12-22T02:58:16+00:00"
     },
     {
       "url": "https://stackoverflow.com/tags/java/info",
@@ -2440,7 +1724,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499419f91f91c..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd258a0e8325..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://stackoverflow.com/tags/java/info",
       "content_type": "text/html; charset=UTF-8",
@@ -2448,7 +1732,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:35+00:00"
+      "checked_at": "2026-12-22T02:58:16+00:00"
     },
     {
       "url": "https://the-java-architect.medium.com/how-we-actually-pushed-spring-boot-to-1m-requests-second-eb1e4b0228f4?sk=f0e71ee9a19e42484bdfd8e71e8a92d1",
@@ -2466,7 +1750,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499456cf7094e..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd2c880c1075..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://the-java-architect.medium.com/how-we-actually-pushed-spring-boot-to-1m-requests-second-eb1e4b0228f4?sk=f0e71ee9a19e42484bdfd8e71e8a92d1",
       "content_type": "text/html; charset=UTF-8",
@@ -2474,7 +1758,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:35+00:00"
+      "checked_at": "2026-12-22T02:58:17+00:00"
     },
     {
       "url": "https://thenewstack.io/",
@@ -2494,7 +1778,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d4994f591f2af5..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd27d977d837..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://thenewstack.io/",
       "content_type": "text/html; charset=UTF-8",
@@ -2502,7 +1786,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:37+00:00"
+      "checked_at": "2026-12-22T02:58:16+00:00"
     },
     {
       "url": "https://thenewstack.io/go/",
@@ -2522,7 +1806,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d4994ee8a5603e..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd28dc63fdbe..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://thenewstack.io/go/",
       "content_type": "text/html; charset=UTF-8",
@@ -2530,7 +1814,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:37+00:00"
+      "checked_at": "2026-12-22T02:58:16+00:00"
     },
     {
       "url": "https://unsplash.com/",
@@ -2556,7 +1840,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:36+00:00"
+      "checked_at": "2026-12-22T02:58:17+00:00"
     },
     {
       "url": "https://uxdesign.cc/everything-you-need-to-know-about-design-systems-54b109851969",
@@ -2572,7 +1856,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d4995d9955cde9..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd3c0fa64dce..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://uxdesign.cc/everything-you-need-to-know-about-design-systems-54b109851969",
       "content_type": "text/html; charset=UTF-8",
@@ -2580,7 +1864,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:39+00:00"
+      "checked_at": "2026-12-22T02:58:20+00:00"
     },
     {
       "url": "https://validator.w3.org/",
@@ -2598,7 +1882,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49951db7cddbc..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd329eb4d509..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://validator.w3.org/",
       "content_type": "text/html; charset=UTF-8",
@@ -2606,7 +1890,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:37+00:00"
+      "checked_at": "2026-12-22T02:58:18+00:00"
     },
     {
       "url": "https://validator.w3.org/nu/#textarea",
@@ -2624,7 +1908,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499524a3584fd..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd33696303df..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://validator.w3.org/nu/#textarea",
       "content_type": "text/html; charset=UTF-8",
@@ -2632,7 +1916,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:37+00:00"
+      "checked_at": "2026-12-22T02:58:18+00:00"
     },
     {
       "url": "https://welib.st/",
@@ -2650,7 +1934,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49957d8a9893e..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd38890bf936..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://welib.st/",
       "content_type": "text/html; charset=UTF-8",
@@ -2658,7 +1942,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:38+00:00"
+      "checked_at": "2026-12-22T02:58:19+00:00"
     },
     {
       "url": "https://wiki.osdev.org/Expanded_Main_Page",
@@ -2676,7 +1960,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49960aa271ff3..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd3b5ed30519..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://wiki.osdev.org/Expanded_Main_Page",
       "content_type": "text/html; charset=UTF-8",
@@ -2684,7 +1968,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:39+00:00"
+      "checked_at": "2026-12-22T02:58:19+00:00"
     },
     {
       "url": "https://www.canva.com/design/DAGs9pvsieU/Z7Nfz1u9JNqkziz9G2P9tA/edit",
@@ -2702,7 +1986,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499614b550eb9..., title='Canva'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd37d8c65fb0..., title='Canva'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.canva.com/design/DAGs9pvsieU/Z7Nfz1u9JNqkziz9G2P9tA/edit",
       "content_type": "text/html; charset=UTF-8",
@@ -2710,7 +1994,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:40+00:00"
+      "checked_at": "2026-12-22T02:58:19+00:00"
     },
     {
       "url": "https://www.canva.com/design/DAGtrFzOw9g/YXGM3SeomHsqC2rCkXbnBA/edit",
@@ -2728,7 +2012,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49960ebf9c61e..., title='Canva'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd38990384e8..., title='Canva'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.canva.com/design/DAGtrFzOw9g/YXGM3SeomHsqC2rCkXbnBA/edit",
       "content_type": "text/html; charset=UTF-8",
@@ -2736,7 +2020,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:40+00:00"
+      "checked_at": "2026-12-22T02:58:19+00:00"
     },
     {
       "url": "https://www.cg-gamespc.com/",
@@ -2754,7 +2038,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49967fae67156..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd4e7cba9b8d..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.cg-gamespc.com/",
       "content_type": "text/html; charset=UTF-8",
@@ -2762,7 +2046,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:41+00:00"
+      "checked_at": "2026-12-22T02:58:22+00:00"
     },
     {
       "url": "https://www.classcentral.com/",
@@ -2780,7 +2064,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499615de0cd2f..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd395c054dd4..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.classcentral.com/",
       "content_type": "text/html; charset=UTF-8",
@@ -2788,7 +2072,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:40+00:00"
+      "checked_at": "2026-12-22T02:58:19+00:00"
     },
     {
       "url": "https://www.cloudflare.com/learning/",
@@ -2806,7 +2090,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499614c1b32c1..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd39886df8de..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.cloudflare.com/learning/",
       "content_type": "text/html; charset=UTF-8",
@@ -2814,7 +2098,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:40+00:00"
+      "checked_at": "2026-12-22T02:58:19+00:00"
     },
     {
       "url": "https://www.docsity.com/en/dashboard/",
@@ -2832,7 +2116,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49970afa8b78b..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd3acd8a08d1..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.docsity.com/en/dashboard/",
       "content_type": "text/html; charset=UTF-8",
@@ -2840,7 +2124,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:42+00:00"
+      "checked_at": "2026-12-22T02:58:19+00:00"
     },
     {
       "url": "https://www.fiverr.com/",
@@ -2864,7 +2148,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:41+00:00"
+      "checked_at": "2026-12-22T02:58:20+00:00"
     },
     {
       "url": "https://www.g2.com/",
@@ -2888,7 +2172,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-ray=a6d49966ce2c1181..., title='g2.com'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-ray=a6dbdd3c4d4d5c0f..., title='g2.com'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.g2.com/",
       "content_type": "text/html;charset=utf-8",
@@ -2896,7 +2180,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:41+00:00"
+      "checked_at": "2026-12-22T02:58:20+00:00"
     },
     {
       "url": "https://www.glassdoor.com/Job/index.htm",
@@ -2912,7 +2196,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49967a8d461c2..., title='Security | Glassdoor'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd3ccf9bff8f..., title='Security | Glassdoor'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.glassdoor.com/Job/index.htm",
       "content_type": "text/html; charset=UTF-8",
@@ -2920,7 +2204,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:41+00:00"
+      "checked_at": "2026-12-22T02:58:20+00:00"
     },
     {
       "url": "https://www.infoq.com/",
@@ -2945,7 +2229,7 @@
       "server": "awselb/2.0",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:43+00:00"
+      "checked_at": "2026-12-22T02:58:22+00:00"
     },
     {
       "url": "https://www.infoq.com/java/",
@@ -2970,7 +2254,7 @@
       "server": "awselb/2.0",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:43+00:00"
+      "checked_at": "2026-12-22T02:58:22+00:00"
     },
     {
       "url": "https://www.merriam-webster.com/games",
@@ -2988,7 +2272,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499749a65d987..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd476c4004e0..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.merriam-webster.com/games",
       "content_type": "text/html; charset=UTF-8",
@@ -2996,7 +2280,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:43+00:00"
+      "checked_at": "2026-12-22T02:58:21+00:00"
     },
     {
       "url": "https://www.oodlestechnologies.com/blogs/activity-based-authorization-vs-role-based-authorization/",
@@ -3014,7 +2298,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d4997f5e6955de..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd422ac4ffcc..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://oodlestechnologies.com/blogs/activity-based-authorization-vs-role-based-authorization/",
       "content_type": "text/html; charset=UTF-8",
@@ -3022,7 +2306,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:44+00:00"
+      "checked_at": "2026-12-22T02:58:20+00:00"
     },
     {
       "url": "https://www.perplexity.ai/",
@@ -3040,7 +2324,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d4997898c93d99..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd42edbcff8a..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.perplexity.ai/",
       "content_type": "text/html; charset=UTF-8",
@@ -3048,7 +2332,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:44+00:00"
+      "checked_at": "2026-12-22T02:58:21+00:00"
     },
     {
       "url": "https://www.perplexity.ai/search/932e6dae-5b5f-470d-abb8-8e65071bea84",
@@ -3066,7 +2350,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49978ff082907..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd438f590a14..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.perplexity.ai/search/932e6dae-5b5f-470d-abb8-8e65071bea84",
       "content_type": "text/html; charset=UTF-8",
@@ -3074,7 +2358,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:44+00:00"
+      "checked_at": "2026-12-22T02:58:21+00:00"
     },
     {
       "url": "https://www.perplexity.ai/search/ff5f7e67-ba5e-492f-b21a-230a4be30853?login-source=requestAccessLoginGate&login-new=false",
@@ -3092,7 +2376,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499798cca84ca..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd441f378746..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.perplexity.ai/search/ff5f7e67-ba5e-492f-b21a-230a4be30853?login-source=requestAccessLoginGate&login-new=false",
       "content_type": "text/html; charset=UTF-8",
@@ -3100,7 +2384,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:44+00:00"
+      "checked_at": "2026-12-22T02:58:21+00:00"
     },
     {
       "url": "https://www.pexels.com/",
@@ -3118,7 +2402,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d4997a0c44e2ed..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd451ab3e694..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.pexels.com/",
       "content_type": "text/html; charset=UTF-8",
@@ -3126,7 +2410,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:44+00:00"
+      "checked_at": "2026-12-22T02:58:21+00:00"
     },
     {
       "url": "https://www.pmi.org/",
@@ -3144,7 +2428,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499842d9be5d4..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd4aacccf908..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.pmi.org/",
       "content_type": "text/html; charset=UTF-8",
@@ -3152,7 +2436,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:45+00:00"
+      "checked_at": "2026-12-22T02:58:22+00:00"
     },
     {
       "url": "https://www.pmi.org/learning/library/matrix-organization-structure-reason-evolution-1837",
@@ -3170,7 +2454,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49983bfa44604..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd4adf388065..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.pmi.org/learning/library/matrix-organization-structure-reason-evolution-1837",
       "content_type": "text/html; charset=UTF-8",
@@ -3178,7 +2462,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:45+00:00"
+      "checked_at": "2026-12-22T02:58:22+00:00"
     },
     {
       "url": "https://www.producthunt.com/",
@@ -3196,7 +2480,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d4997b1d230982..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd491bcacd2f..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.producthunt.com/",
       "content_type": "text/html; charset=UTF-8",
@@ -3204,7 +2488,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:44+00:00"
+      "checked_at": "2026-12-22T02:58:22+00:00"
     },
     {
       "url": "https://www.remoterocketship.com/?page=1&sort=DateAdded",
@@ -3222,7 +2506,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49980df827a6b..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd4cee4dff47..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.remoterocketship.com/?page=1&sort=DateAdded",
       "content_type": "text/html; charset=UTF-8",
@@ -3230,7 +2514,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:45+00:00"
+      "checked_at": "2026-12-22T02:58:22+00:00"
     },
     {
       "url": "https://www.spoj.com/",
@@ -3248,7 +2532,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d4998f09d693ba..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd57d8bff864..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.spoj.com/",
       "content_type": "text/html; charset=UTF-8",
@@ -3256,7 +2540,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:47+00:00"
+      "checked_at": "2026-12-22T02:58:24+00:00"
     },
     {
       "url": "https://www.trustpilot.com/",
@@ -3264,10 +2548,10 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "3.162.58.104",
-          "3.162.58.121",
-          "3.162.58.37",
-          "3.162.58.4"
+          "99.86.50.61",
+          "99.86.50.76",
+          "99.86.50.86",
+          "99.86.50.95"
         ],
         "error": "",
         "loopback": false
@@ -3282,7 +2566,7 @@
       "server": "CloudFront",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:45+00:00"
+      "checked_at": "2026-12-22T02:58:22+00:00"
     },
     {
       "url": "https://www.udemy.com/course/ielts-7-plus-ielts-preparation/learn/lecture/10300598#overview",
@@ -3300,7 +2584,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49986ed584f91..., title='Just a moment...'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd50bf2f7373..., title='Just a moment...'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.udemy.com/join/login-popup/?next=/course/ielts-7-plus-ielts-preparation/learn/lecture/10300598",
       "content_type": "text/html; charset=UTF-8",
@@ -3308,7 +2592,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:46+00:00"
+      "checked_at": "2026-12-22T02:58:23+00:00"
     },
     {
       "url": "https://www.upwork.com/",
@@ -3324,7 +2608,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d49984eb16fe01..., title='Challenge - Upwork'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd4fac3ea8f7..., title='Challenge - Upwork'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.upwork.com/",
       "content_type": "text/html; charset=UTF-8",
@@ -3332,7 +2616,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:46+00:00"
+      "checked_at": "2026-12-22T02:58:23+00:00"
     },
     {
       "url": "https://www.upwork.com/ab/account-security/login?redir=%2Fab%2Fcreate-profile%2Fmin%2Fresume-import",
@@ -3348,7 +2632,7 @@
       },
       "public_dns": null,
       "category": "bot_challenge",
-      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6d499860ae9fde0..., title='Challenge - Upwork'); opens in a normal browser",
+      "issue": "HTTP 403 Cloudflare JS/bot challenge (cf-mitigated=challenge, cf-ray=a6dbdd4fc8ad585b..., title='Challenge - Upwork'); opens in a normal browser",
       "http_code": 403,
       "final_url": "https://www.upwork.com/ab/account-security/login?redir=%2Fab%2Fcreate-profile%2Fmin%2Fresume-import",
       "content_type": "text/html; charset=UTF-8",
@@ -3356,7 +2640,7 @@
       "server": "cloudflare",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:46+00:00"
+      "checked_at": "2026-12-22T02:58:23+00:00"
     },
     {
       "url": "https://blogs.oracle.com/",
@@ -3381,7 +2665,7 @@
       "server": "AkamaiGHost",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:24+00:00"
+      "checked_at": "2026-12-22T02:58:08+00:00"
     },
     {
       "url": "https://blogs.oracle.com/java/",
@@ -3406,7 +2690,7 @@
       "server": "AkamaiGHost",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:24+00:00"
+      "checked_at": "2026-12-22T02:58:08+00:00"
     },
     {
       "url": "https://blogs.oracle.com/mysql/category/msq-announcements",
@@ -3431,7 +2715,7 @@
       "server": "AkamaiGHost",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:24+00:00"
+      "checked_at": "2026-12-22T02:58:08+00:00"
     },
     {
       "url": "https://bugs.java/",
@@ -3457,7 +2741,7 @@
       "server": "AkamaiGHost",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:27+00:00"
+      "checked_at": "2026-12-22T02:58:13+00:00"
     },
     {
       "url": "https://dev.mysql.com/doc/refman/26.10/en/",
@@ -3482,7 +2766,7 @@
       "server": "AkamaiGHost",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:26+00:00"
+      "checked_at": "2026-12-22T02:58:09+00:00"
     },
     {
       "url": "https://education.oracle.com/java-se-21-developer-professional/pexam_1Z0-830",
@@ -3508,7 +2792,7 @@
       "server": "AkamaiNetStorage",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:26+00:00"
+      "checked_at": "2026-12-22T02:58:13+00:00"
     },
     {
       "url": "https://forums.mysql.com/",
@@ -3533,7 +2817,7 @@
       "server": "AkamaiGHost",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:27+00:00"
+      "checked_at": "2026-12-22T02:58:08+00:00"
     },
     {
       "url": "https://forums.oracle.com/ords/apexds/domain/dev-community/category/java_programming",
@@ -3558,7 +2842,7 @@
       "server": "AkamaiGHost",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:26+00:00"
+      "checked_at": "2026-12-22T02:58:10+00:00"
     },
     {
       "url": "https://hwpi.harvard.edu/files/ocs/files/gsas-cvs-and-cover-letters.pdf",
@@ -3566,8 +2850,8 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "171.236.54.81",
-          "171.236.54.91"
+          "125.234.51.27",
+          "125.234.51.33"
         ],
         "error": "",
         "loopback": false
@@ -3582,7 +2866,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:28+00:00"
+      "checked_at": "2026-12-22T02:58:10+00:00"
     },
     {
       "url": "https://ieltsregistration.britishcouncil.org/ttp/ors/test-details/14766603/date-location",
@@ -3607,7 +2891,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:28+00:00"
+      "checked_at": "2026-12-22T02:58:10+00:00"
     },
     {
       "url": "https://lucid.co/diagram/flowchart/tutorial",
@@ -3633,7 +2917,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:31+00:00"
+      "checked_at": "2026-12-22T02:58:12+00:00"
     },
     {
       "url": "https://mail.openjdk.org/mail/lists/",
@@ -3658,7 +2942,7 @@
       "server": "AkamaiGHost",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:31+00:00"
+      "checked_at": "2026-12-22T02:58:12+00:00"
     },
     {
       "url": "https://ops.java/",
@@ -3666,8 +2950,8 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "171.242.7.209",
-          "171.242.7.227",
+          "23.36.145.144",
+          "23.36.145.18",
           "2402:800:6350:16e::abf2:7d1",
           "2402:800:6350:16e::abf2:7e3"
         ],
@@ -3684,7 +2968,7 @@
       "server": "AkamaiGHost",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:32+00:00"
+      "checked_at": "2026-12-22T02:58:18+00:00"
     },
     {
       "url": "https://ops.java/releases/",
@@ -3692,8 +2976,8 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "171.242.7.209",
-          "171.242.7.227",
+          "23.36.145.144",
+          "23.36.145.18",
           "2402:800:6350:16e::abf2:7d1",
           "2402:800:6350:16e::abf2:7e3"
         ],
@@ -3710,7 +2994,7 @@
       "server": "AkamaiGHost",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:32+00:00"
+      "checked_at": "2026-12-22T02:58:18+00:00"
     },
     {
       "url": "https://wiki.openjdk.org/",
@@ -3718,9 +3002,9 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "104.69.158.253",
-          "2600:1417:cc00:18a::2c21",
-          "2600:1417:cc00:18f::2c21"
+          "23.66.156.68",
+          "2600:1417:9400:282::2c21",
+          "2600:1417:9400:284::2c21"
         ],
         "error": "",
         "loopback": false
@@ -3735,7 +3019,7 @@
       "server": "AkamaiGHost",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:40+00:00"
+      "checked_at": "2026-12-22T02:58:19+00:00"
     },
     {
       "url": "https://wiki.openjdk.org/spaces/OpenJFX/pages/162889752/JavaFX+Migration+Guide",
@@ -3743,9 +3027,9 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "104.69.158.253",
-          "2600:1417:cc00:18a::2c21",
-          "2600:1417:cc00:18f::2c21"
+          "23.66.156.68",
+          "2600:1417:9400:282::2c21",
+          "2600:1417:9400:284::2c21"
         ],
         "error": "",
         "loopback": false
@@ -3760,7 +3044,7 @@
       "server": "AkamaiGHost",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:40+00:00"
+      "checked_at": "2026-12-22T02:58:19+00:00"
     },
     {
       "url": "https://wiki.openjdk.org/spaces/OpenJFX/pages/8257538/Main",
@@ -3768,9 +3052,9 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "104.69.158.253",
-          "2600:1417:cc00:18a::2c21",
-          "2600:1417:cc00:18f::2c21"
+          "23.66.156.68",
+          "2600:1417:9400:282::2c21",
+          "2600:1417:9400:284::2c21"
         ],
         "error": "",
         "loopback": false
@@ -3785,7 +3069,7 @@
       "server": "AkamaiGHost",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:40+00:00"
+      "checked_at": "2026-12-22T02:58:19+00:00"
     },
     {
       "url": "https://wiki.openjdk.org/spaces/jmc/overview",
@@ -3793,9 +3077,9 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "104.69.158.253",
-          "2600:1417:cc00:18a::2c21",
-          "2600:1417:cc00:18f::2c21"
+          "23.66.156.68",
+          "2600:1417:9400:282::2c21",
+          "2600:1417:9400:284::2c21"
         ],
         "error": "",
         "loopback": false
@@ -3810,7 +3094,7 @@
       "server": "AkamaiGHost",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:40+00:00"
+      "checked_at": "2026-12-22T02:58:19+00:00"
     },
     {
       "url": "https://www.lucidchart.com/pages/landing?km_CPC_CampaignId=369684520&km_CPC_AdGroupID=1225955648609265&km_CPC_Keyword=lucidchart&km_CPC_MatchType=e&km_CPC_ExtensionID=%7Bextensionid%7D&km_CPC_Network=o&km_CPC_AdPosition=&km_CPC_Creative=&km_CPC_TargetID=kwd-76622376819042%3Aloc-166&km_CPC_Country=142897&km_CPC_Device=c&km_CPC_placement=&km_CPC_target=&mkt_query=lucidchart",
@@ -3818,10 +3102,10 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "171.242.7.201",
-          "171.242.7.218",
-          "2402:800:6350:16e::abf2:7c9",
-          "2402:800:6350:16e::abf2:7da"
+          "23.36.145.18",
+          "23.36.145.27",
+          "2402:800:6153:3::1b43:3358",
+          "2402:800:6153:3::1b43:3359"
         ],
         "error": "",
         "loopback": false
@@ -3836,7 +3120,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:44+00:00"
+      "checked_at": "2026-12-22T02:58:21+00:00"
     },
     {
       "url": "https://www.mathworks.com/products/matlab.html",
@@ -3844,7 +3128,7 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "23.201.48.47"
+          "23.59.83.203"
         ],
         "error": "",
         "loopback": false
@@ -3859,7 +3143,7 @@
       "server": "AkamaiGHost",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:43+00:00"
+      "checked_at": "2026-12-22T02:58:20+00:00"
     },
     {
       "url": "https://www.npr.org/",
@@ -3867,10 +3151,10 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "171.242.7.209",
-          "171.242.7.227",
-          "2402:800:6350:16e::abf2:7d1",
-          "2402:800:6350:16e::abf2:7e3"
+          "23.36.145.10",
+          "23.36.145.25",
+          "2402:800:6153:3::1b43:331a",
+          "2402:800:6153:3::1b43:3353"
         ],
         "error": "",
         "loopback": false
@@ -3885,7 +3169,7 @@
       "server": "AkamaiGHost",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:43+00:00"
+      "checked_at": "2026-12-22T02:58:20+00:00"
     },
     {
       "url": "https://www.tableau.com/",
@@ -3893,8 +3177,8 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "171.242.7.217",
-          "171.242.7.224"
+          "23.36.145.136",
+          "23.36.145.139"
         ],
         "error": "",
         "loopback": false
@@ -3909,7 +3193,7 @@
       "server": "AkamaiGHost",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:45+00:00"
+      "checked_at": "2026-12-22T02:58:22+00:00"
     },
     {
       "url": "https://z-library.sk/",
@@ -3932,7 +3216,7 @@
       "server": "openresty",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:46+00:00"
+      "checked_at": "2026-12-22T02:58:23+00:00"
     },
     {
       "url": "https://social.rust-lang.org/@rust",
@@ -3960,7 +3244,7 @@
       "server": "nginx/1.31.10",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:37+00:00"
+      "checked_at": "2026-12-22T02:58:18+00:00"
     },
     {
       "url": "https://www.expedia.com/",
@@ -3968,10 +3252,10 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "171.242.7.226",
-          "171.242.7.240",
-          "2402:800:6350:16e::abf2:7e2",
-          "2402:800:6350:16e::abf2:7f0"
+          "23.36.145.10",
+          "23.36.145.27",
+          "2402:800:6150:1bb::1724:910a",
+          "2402:800:6150:1bb::1724:911b"
         ],
         "error": "",
         "loopback": false
@@ -3986,7 +3270,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:40+00:00"
+      "checked_at": "2026-12-22T02:58:19+00:00"
     },
     {
       "url": "https://developers.facebook.com/blog/",
@@ -3995,7 +3279,7 @@
         "ok": true,
         "addresses": [
           "2a03:2880:f35d:8d:face:b00c:0:2",
-          "57.144.186.141"
+          "57.144.152.141"
         ],
         "error": "",
         "loopback": false
@@ -4010,7 +3294,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:25+00:00"
+      "checked_at": "2026-12-22T02:58:08+00:00"
     },
     {
       "url": "https://research.facebook.com/publications/scaling-memcache-at-facebook/",
@@ -4018,8 +3302,8 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "157.240.13.14",
-          "2a03:2880:f00c:20d:face:b00c:0:2"
+          "2a03:2880:f34c:8d:face:b00c:0:2",
+          "57.144.14.141"
         ],
         "error": "",
         "loopback": false
@@ -4034,7 +3318,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:33+00:00"
+      "checked_at": "2026-12-22T02:58:14+00:00"
     },
     {
       "url": "https://www.facebook.com/ScholarshipforVietnameseStudents",
@@ -4042,8 +3326,8 @@
       "dns": {
         "ok": true,
         "addresses": [
-          "2a03:2880:f10c:283:face:b00c:0:25de",
-          "57.144.14.1"
+          "2a03:2880:f386:1:face:b00c:0:25de",
+          "57.145.12.1"
         ],
         "error": "",
         "loopback": false
@@ -4058,7 +3342,7 @@
       "server": "",
       "retry_after": "",
       "curl_exit": 0,
-      "checked_at": "2026-12-21T05:48:40+00:00"
+      "checked_at": "2026-12-22T02:58:19+00:00"
     }
   ]
 }

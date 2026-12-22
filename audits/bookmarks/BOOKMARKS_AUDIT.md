@@ -1,22 +1,22 @@
 # Bookmarks Audit Report
 
 - Source: `/home/phuochoan/Projects/Bookmark/bookmarks_organized.html` (read-only curated pipeline output; the owner's bookmark repo in `Projects/Bookmark` owns sync, classification and link status; the original Chrome export is never modified by this repository)
-- Parsed anchors: **2109** = **2062** real bookmarks + **47** `_Review/Suggested` candidates
-- Unique URLs: **2109** | unique titles: 2080
+- Parsed anchors: **2119** = **2072** real bookmarks + **47** `_Review/Suggested` candidates
+- Unique URLs: **2119** | unique titles: 2090
 - Folders used: **237**
-- Personal links (`Cá nhân (Life & Media)`): **302** | `_Review`: **48** (suggested 47 + archive 1 + dead archive 0)
-- YouTube links: 252 | GitHub links: 220
+- Personal links (`Cá nhân (Life & Media)`): **304** | `_Review`: **48** (suggested 47 + archive 1 + dead archive 0)
+- YouTube links: 259 | GitHub links: 220
 
 ## By topic
 
 | Topic | Links | Share |
 |---|---:|---:|
-| architecture-cs | 458 | 21.7% |
+| architecture-cs | 466 | 22.0% |
 | other-languages | 351 | 16.6% |
-| personal | 302 | 14.3% |
-| dev-tools | 229 | 10.9% |
-| java-spring | 217 | 10.3% |
-| devops-cloud | 210 | 10.0% |
+| personal | 304 | 14.3% |
+| dev-tools | 229 | 10.8% |
+| java-spring | 217 | 10.2% |
+| devops-cloud | 210 | 9.9% |
 | learning | 119 | 5.6% |
 | career | 106 | 5.0% |
 | database | 69 | 3.3% |
@@ -26,7 +26,7 @@
 
 | Domain | Links |
 |---|---:|
-| www.youtube.com | 252 |
+| www.youtube.com | 259 |
 | github.com | 219 |
 | www.google.com | 103 |
 | mydramalist.com | 86 |
@@ -59,6 +59,7 @@
 | _Review/Suggested/Architecture & System Design | 34 |
 | Dev Tools & Repos/Community/Developer Surveys & Reports | 19 |
 | Architecture & CS/AI & LLM/AI Coding Agents & IDEs | 18 |
+| Architecture & CS/AI & LLM/Coding Agents & Harnesses | 18 |
 | Career & Interview/Job Search/Company Career Pages | 18 |
 | Other Languages/C & C++/C Programming & Fundamentals | 18 |
 | Java & Spring Boot/Community/News & Ecosystem | 17 |
@@ -85,7 +86,6 @@
 | Architecture & CS/AI & LLM/ML & DL Courses | 15 |
 | Architecture & CS/Learning/MOOC Catalogs & Provider Portals | 15 |
 | Architecture & CS/Security & Cryptography/Application Security & Vulnerabilities | 15 |
-| Architecture & CS/System Design/Real-world Case Studies | 15 |
 
 ## Topic notes
 
@@ -97,16 +97,16 @@
 
 ## Link health (cached)
 
-- Checked URLs: **2109** of 2109
+- Checked URLs: **2119** of 2119
 - Per-link specific issues: `audits/bookmarks/link-issues.md` (`scripts/diagnose_links.py`; bot/WAF challenges, local DNS block, TLS, 404…).
 | Status class | Count |
 |---|---:|
 | blocked | 96 |
 | client_error | 3 |
-| error | 29 |
-| ok | 1981 |
+| error | 30 |
+| ok | 1990 |
 
-### Non-OK links (128; first 100) — full detail in `link-issues.md`
+### Non-OK links (129; first 100) — full detail in `link-issues.md`
 
 | Title | URL | Status | Specific issue |
 |---|---|---|---|
