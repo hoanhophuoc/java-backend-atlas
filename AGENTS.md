@@ -20,7 +20,7 @@ source and, for code, when it compiles and tests pass.
 5. **Versions are not from memory.** Check latest GA/LTS from primary sources or
    Context7; record `verified_at`. Update `sources/registry/versions.yaml`.
 6. **Code must run.** Examples in chapters mirror files in `code/` that compile and
-   are tested with the pinned toolchain (Java 25, Spring Boot 4.2.0, Gradle wrapper).
+   are tested with the pinned toolchain (Java 25, Spring Boot 4.2.1, Gradle wrapper).
    Do not invent APIs.
 7. **Never touch originals.** `/home/phuochoan/BOOKS`, the latest Chrome bookmark
    export `/home/phuochoan/Projects/Bookmark/bookmarks.html` (and dated copies), and

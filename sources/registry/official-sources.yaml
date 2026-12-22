@@ -495,11 +495,11 @@ sources:
     verified_at: "2026-12-17"
     status: verified
   - id: spring-boot-system-requirements
-    name: Spring Boot System Requirements (4.2.0)
+    name: Spring Boot System Requirements
     url: "https://docs.spring.io/spring-boot/system-requirements.html"
     topic: spring-boot
     tier: 1
-    verified_at: "2026-12-17"
+    verified_at: "2026-12-22"
     status: verified
   - id: spring-boot-4-2-release-notes
     name: Spring Boot 4.2 Release Notes (GitHub wiki)
@@ -507,6 +507,13 @@ sources:
     topic: spring-boot
     tier: 1
     verified_at: "2026-12-17"
+    status: verified
+  - id: spring-boot-4-2-1-release-notes
+    name: Spring Boot 4.2.1 Release Notes (GitHub release)
+    url: "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
     status: verified
   - id: spring-boot-4-2-announcement
     name: Spring Boot 4.2.0 available now (Spring blog)
@@ -520,7 +527,14 @@ sources:
     url: "https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes"
     topic: spring
     tier: 1
-    verified_at: "2026-12-17"
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-7-1-1-release-notes
+    name: Spring Framework 7.1.1 Release Notes (GitHub release)
+    url: "https://github.com/spring-projects/spring-framework/releases/tag/v7.1.1"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
     status: verified
   - id: spring-boot-4-2-build-systems
     name: Spring Boot 4.2 Build Systems reference

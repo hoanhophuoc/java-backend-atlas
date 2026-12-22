@@ -5,11 +5,11 @@ part: 02-spring-boot-4-2
 chapter: 1
 level: middle
 status: verified
-verified_at: "2026-12-17"
+verified_at: "2026-12-22"
 versions:
   java: "25"
-  spring-framework: "7.1.0"
-  spring-boot: "4.2.0"
+  spring-framework: "7.1.1"
+  spring-boot: "4.2.1"
 sources:
   - id: spring-boot-system-requirements
     type: official
@@ -23,10 +23,18 @@ sources:
     type: official
     locator: "Upgrading from 4.1; New and Noteworthy; Deprecations"
     url: "https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes"
+  - id: spring-boot-4-2-1-release-notes
+    type: official
+    locator: "Attention Required; Bug Fixes; Dependency Upgrades"
+    url: "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1"
   - id: spring-framework-7-1-release-notes
     type: official
     locator: "Baselines; Removed; Breaking; Deprecations; New and Noteworthy"
     url: "https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes"
+  - id: spring-framework-7-1-1-release-notes
+    type: official
+    locator: "New Features; Bug Fixes"
+    url: "https://github.com/spring-projects/spring-framework/releases/tag/v7.1.1"
   - id: spring-boot-4-2-build-systems
     type: official
     locator: "Starters"
@@ -45,22 +53,24 @@ tags:
 
 # Spring Framework 7.1 and Spring Boot 4.2: What's New
 
-> **TL;DR** — Spring Boot 4.2.0 shipped on 19 November 2026 on Spring Framework 7.1.0.
-> It needs Java 17+ (supported through Java 27) and runs well on Java 25 LTS. The main
-> service-level changes: `RestTemplate` and `TestRestTemplate` are deprecated in favor of
-> `RestClient`/`RestTestClient`; the web starter is `spring-boot-starter-webmvc` (renamed
-> in Boot 4.0); Spring MVC can opt in to rendering unhandled exceptions as RFC 9457
-> problem details; opt-in OpenTelemetry semantic conventions and shared OTLP settings
-> arrive; HTTP `QUERY`
-> (RFC 10008) gains framework support. New code should not start on `RestTemplate` or
-> the old `spring-boot-starter-web`.
+> **TL;DR** — Spring Boot 4.2.1 (18 December 2026) is the current patch on the 4.2 line
+> and manages Spring Framework 7.1.1 (17 December 2026); Spring Boot 4.2.0 shipped on
+> 19 November 2026 on Spring Framework 7.1.0. The line needs Java 17+ (supported through
+> Java 27) and runs well on Java 25 LTS. The main service-level changes: `RestTemplate`
+> and `TestRestTemplate` are deprecated in favor of `RestClient`/`RestTestClient`; the
+> web starter is `spring-boot-starter-webmvc` (renamed in Boot 4.0); Spring MVC can opt
+> in to rendering unhandled exceptions as RFC 9457 problem details; opt-in OpenTelemetry
+> semantic conventions and shared OTLP settings arrive; HTTP `QUERY` (RFC 10008) gains
+> framework support. Boot 4.2.1 disables gRPC reflection by default; new code should not
+> start on `RestTemplate` or the old `spring-boot-starter-web`.
 
 ## 1. Why it matters / mental model
 
 Spring Boot 4.2 is a feature release on the Spring Boot 4 generation (Spring Framework
 7.x, Jakarta EE 11, Jackson 3). It is **not** a new baseline generation: Java 17 is still
-the minimum and Spring Framework 7.1.0 is required
-([System Requirements](https://docs.spring.io/spring-boot/system-requirements.html)).
+the minimum, Spring Framework 7.1.0 is required, and Boot 4.2.1 manages Spring Framework
+7.1.1 ([System Requirements](https://docs.spring.io/spring-boot/system-requirements.html);
+[Boot 4.2.1 release](https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1)).
 Applications already on Boot 4.1 or 4.2 should track two kinds of change:
 
 1. **Deprecations you should migrate away from now**: `RestTemplate` support,
@@ -71,7 +81,7 @@ Applications already on Boot 4.1 or 4.2 should track two kinds of change:
    HTTP `QUERY`, `JdbcClient` batch updates, OpenTelemetry semantic conventions, shared
    OTLP configuration, faster executable-jar startup, image-based Buildpacks cache.
 
-The mental model for this Bible: **pin Spring Boot 4.2.0 with Spring Framework 7.1.0 and
+The mental model for this Bible: **pin Spring Boot 4.2.1 with Spring Framework 7.1.1 and
 Java 25 LTS; replace deprecated HTTP client APIs; use the new defaults on purpose.**
 
 ## 2. How it works (deep dive)
@@ -81,12 +91,31 @@ Java 25 LTS; replace deprecated HTTP client APIs; use the new defaults on purpos
 | Item | Value | Source |
 |---|---|---|
 | Spring Boot GA | 4.2.0, 19 November 2026 | [Spring blog](https://spring.io/blog/2026/11/19/spring-boot-4-2-0-available-now) |
-| Spring Framework | 7.1.0 required | [System Requirements](https://docs.spring.io/spring-boot/system-requirements.html) |
+| Spring Boot latest patch | 4.2.1, 18 December 2026 | [GitHub release](https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1) |
+| Spring Framework | 7.1.0 required; 7.1.1 managed by Boot 4.2.1, 17 December 2026 | [System Requirements](https://docs.spring.io/spring-boot/system-requirements.html), [GitHub release](https://github.com/spring-projects/spring-framework/releases/tag/v7.1.1) |
 | Java | 17 minimum, compatible up to and including 27 | [System Requirements](https://docs.spring.io/spring-boot/system-requirements.html) |
 | Build tools | Gradle 8.14+ / 9.x; Maven 3.6.3+ | [System Requirements](https://docs.spring.io/spring-boot/system-requirements.html) |
 | Servlet containers | Tomcat 11.0.x, Jetty 12.1.x (Servlet 6.1) | [System Requirements](https://docs.spring.io/spring-boot/system-requirements.html) |
 | Native images | GraalVM 25 or above | [System Requirements](https://docs.spring.io/spring-boot/system-requirements.html) |
 | Framework 7.1 baselines | Jackson 3.1 LTS; Hibernate ORM 7.4; HtmlUnit 5.4 | [Framework 7.1 notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes) |
+
+#### Patch releases (Spring Boot 4.2.1 and Spring Framework 7.1.1)
+
+- **Spring Boot 4.2.1** is a bug-fix and dependency-upgrade release: its BOM upgrades
+  Spring Framework to 7.1.1, Spring Security to 7.2.1, Spring Kafka to 4.2.1, Spring Data
+  to 2026.1.1, Hibernate ORM to 7.4.18.Final, Jackson 3 to 3.1.9, and Tomcat to 11.0.30.
+  Two behavior changes: gRPC reflection is no longer enabled by default (set
+  `spring.grpc.server.reflection.enabled=true` to restore it), and
+  `spring.grpc.server.inbound.message.max-size` / `inbound.metadata.max-size` accept `-1`
+  for unlimited ([release notes](https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1)).
+- **Spring Framework 7.1.1** lowers the default web data-binding nesting depth to 5
+  (still 100 for plain `DataBinder`/`BeanWrapper` and constructor binding) and rejects
+  over-limit request parameters that match a target property with 400 instead of ignoring
+  them or returning 500. Use `setMaxNestedPathDepth()` and
+  `setMaxNestedConstructorDepth()` to raise the limits. It also adds Hibernate Validator
+  9.2 `BeanProvider` support and `@ConcurrencyLimit` timeout support
+  ([release notes](https://github.com/spring-projects/spring-framework/releases/tag/v7.1.1);
+  [Framework 7.1 notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)).
 
 ### 2.2 Spring Boot 4.2.0 headline features
 
@@ -156,7 +185,8 @@ and [release notes](https://github.com/spring-projects/spring-boot/wiki/Spring-B
   a value are rejected; on the server an invalid `Accept` header returns HTTP 406; on the
   client an invalid `Content-Type` throws `InvalidMediaTypeException`.
 - **Data binding nesting depth.** Web data binding now limits nesting depth: default 100 in
-  7.1.0 and default 5 with a 400 response as of 7.1.1.
+  7.1.0, and default 5 with a 400 response as of 7.1.1 (plain `DataBinder` and constructor
+  binding stay at 100).
 - **Static resources.** Configuring the classpath root (`classpath:` or `classpath:/`) as a
   static resource location now fails at startup.
 - **`RestClient.Builder` converters.** The builder always starts from default converters;
@@ -192,7 +222,7 @@ Sources: [Boot 4.2 release notes](https://github.com/spring-projects/spring-boot
 ```kotlin
 plugins {
     java
-    id("org.springframework.boot") version "4.2.0"
+    id("org.springframework.boot") version "4.2.1"
 }
 
 java {
@@ -202,14 +232,15 @@ java {
 repositories { mavenCentral() }
 
 dependencies {
-    implementation(platform("org.springframework.boot:spring-boot-dependencies:4.2.0"))
+    implementation(platform("org.springframework.boot:spring-boot-dependencies:4.2.1"))
     implementation("org.springframework.boot:spring-boot-starter-webmvc")
     testImplementation("org.springframework.boot:spring-boot-starter-test")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 ```
 
-Use `spring-boot-starter-webmvc`, not the deprecated `spring-boot-starter-web`.
+Use `spring-boot-starter-webmvc`, not the deprecated `spring-boot-starter-web`; the 4.2.1
+BOM manages Spring Framework 7.1.1.
 
 ### 3.2 Replace `RestTemplate` with `RestClient`
 
@@ -279,8 +310,9 @@ meaning (AMQP 1.0).
 
 ## 6. Decision guide
 
-- **New service:** Boot 4.2.0, Java 25 LTS, `spring-boot-starter-webmvc`, `RestClient`,
-  problem details, OTel conventions if your platform uses them.
+- **New service:** Boot 4.2.1 (Framework 7.1.1), Java 25 LTS,
+  `spring-boot-starter-webmvc`, `RestClient`, problem details, OTel conventions if your
+  platform uses them.
 - **Upgrading 4.1 → 4.2:** fix `RestTemplate` deprecations, check forwarded headers,
   embedded LDAP SSL, WebFlux multipart limits, Micrometer `Jvm*MeterConventions` renames,
   and Pulsar if used.
@@ -292,12 +324,13 @@ meaning (AMQP 1.0).
 
 ## 7. Production checklist
 
-- [ ] Pin Spring Boot `4.2.0` and Spring Framework `7.1.0`; verify with `./gradlew dependencies`.
+- [ ] Pin Spring Boot `4.2.1` and Spring Framework `7.1.1`; verify with `./gradlew dependencies`.
 - [ ] Run on Java 25 LTS (supported range is Java 17–27).
 - [ ] Replace `RestTemplateBuilder`/`RestTemplate`/`TestRestTemplate` usage with `RestClient`/`RestTestClient`.
 - [ ] Use `spring-boot-starter-webmvc` and `spring-boot-starter-webmvc-test`.
 - [ ] Decide forwarded-header naming explicitly and remove the old property.
-- [ ] Check max data-binding nesting depth (100 on 7.1.0, default 5 with 400 on 7.1.1+).
+- [ ] Check max data-binding nesting depth (100 in 7.1.0; web binding 5 with 400 and constructor binding 100 in 7.1.1).
+- [ ] If you rely on gRPC reflection, set `spring.grpc.server.reflection.enabled=true` (off by default in 4.2.1).
 - [ ] Check WebFlux multipart limits if clients upload large files.
 - [ ] Audit static resource locations for `classpath:` / `classpath:/`.
 - [ ] Verify custom `RestClient.Builder` code still expects default converters.
@@ -333,7 +366,8 @@ Path: `code/spring-boot-4-2-overview/`
   `@GetMapping("/api/hello/{name}")`.
 - `GreetingControllerTest.java` — standalone `MockMvc` test asserting JSON fields.
 
-Build (run on 2026-12-17 with Temurin 25.0.5.1 and Gradle 9.9.4):
+Build (run on 2026-12-22 with Temurin 25.0.5.1 and Gradle 9.9.4; `dependencies`
+resolves Spring Boot 4.2.1 and Spring Framework 7.1.1):
 
 ```bash
 cd code/spring-boot-4-2-overview
@@ -342,8 +376,8 @@ cd code/spring-boot-4-2-overview
 
 ## 10. Self-check
 
-1. Which Spring Framework version does Spring Boot 4.2.0 require, and which Java versions
-   are supported?
+1. Which Spring Framework version does Spring Boot 4.2 require, which version does 4.2.1
+   manage, and which Java versions are supported?
 2. What replaces `RestTemplate` and `TestRestTemplate`, and when is removal planned?
 3. Which starter do you use for a new Spring MVC application in Boot 4.2?
 4. What does `spring-boot-starter-amqp` provide in Boot 4.2, and what should an existing
@@ -354,21 +388,25 @@ cd code/spring-boot-4-2-overview
 7. What changed about `0` timeouts and invalid `Content-Type` headers in Framework 7.1?
 8. Which property opts into OpenTelemetry semantic conventions?
 9. Name three Framework 7.1 removals or breaking changes.
-10. What is the new default data-binding nesting-depth limit in 7.1.1?
+10. What is the new default web data-binding nesting-depth limit in 7.1.1, and what is it
+    for constructor binding?
+11. Which gRPC behavior changed in Spring Boot 4.2.1?
 
 ## 11. Sources
 
 | # | Source | Tier | Locator | Verified |
 |---|---|---|---|---|
-| 1 | [Spring Boot System Requirements](https://docs.spring.io/spring-boot/system-requirements.html) | official | Version requirements | 2026-12-17 |
+| 1 | [Spring Boot System Requirements](https://docs.spring.io/spring-boot/system-requirements.html) | official | Version requirements | 2026-12-22 |
 | 2 | [Spring Boot 4.2.0 announcement](https://spring.io/blog/2026/11/19/spring-boot-4-2-0-available-now) | official | Release post | 2026-12-17 |
+| 2a | [Spring Boot 4.2.1 release](https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1) | official | Attention Required, Bug Fixes, Dependency Upgrades | 2026-12-22 |
 | 3 | [Spring Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes) | official | Upgrading, New and Noteworthy, Deprecations | 2026-12-17 |
-| 4 | [Spring Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes) | official | Baselines, Removed, Breaking, Deprecations, New | 2026-12-17 |
+| 4 | [Spring Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes) | official | Baselines, Removed, Breaking, Deprecations, New, 7.1.1 fixes | 2026-12-22 |
+| 4a | [Spring Framework 7.1.1 release](https://github.com/spring-projects/spring-framework/releases/tag/v7.1.1) | official | New Features, Bug Fixes | 2026-12-22 |
 | 5 | [Spring Boot 4.2 Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html) | official | Starters | 2026-12-17 |
 | 5a | [Spring Framework 7.1 Error Responses](https://docs.spring.io/spring/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html) | official | Problem details opt-in | 2026-12-17 |
 | 6 | [Modularizing Spring Boot](https://spring.io/blog/2025/10/28/modularizing-spring-boot) | official | Starter renaming | 2026-12-17 |
-| 7 | Maven Central metadata (`spring-boot-gradle-plugin`, `spring-core`) | official | release 4.2.0 / 7.1.0 | 2026-12-17 |
-| 8 | Research packet `sources/excerpts/02-spring-7-1-boot-4-2-overview.md` | internal | full excerpts | 2026-12-17 |
+| 7 | Maven Central metadata and BOM POM (`spring-boot-starter-parent`, `spring-core`, `spring-boot-dependencies:4.2.1`) | official | release 4.2.1 / Framework 7.1.1 | 2026-12-22 |
+| 8 | Research packet `sources/excerpts/02-spring-7-1-boot-4-2-overview.md` | internal | full excerpts (updated 2026-12-22) | 2026-12-22 |
 
 ## 12. Changelog
 
@@ -376,3 +414,5 @@ cd code/spring-boot-4-2-overview
 - 2026-12-17: research packet and draft authored; verified example built and tested.
 - 2026-12-17: independent verification passed after fixing problem-details opt-in wording;
   status set to verified (`meta/verifications/02-spring-7-1-boot-4-2-overview.md`).
+- 2026-12-22: refreshed pins to Spring Boot 4.2.1 / Spring Framework 7.1.1, added patch
+  release notes, updated the Gradle example and test, and rebuilt it.

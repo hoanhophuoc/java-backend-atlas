@@ -5,10 +5,10 @@ part: 01-java-25-lts
 chapter: 1
 level: middle
 status: verified
-verified_at: "2026-12-17"
+verified_at: "2026-12-22"
 versions:
   java: "25"
-  spring-boot: "4.2.0"
+  spring-boot: "4.2.1"
 sources:
   - id: openjdk-jdk25
     type: official
@@ -58,6 +58,10 @@ sources:
     type: official
     locator: "New and Noteworthy; Deprecations"
     url: "https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes"
+  - id: spring-boot-4-2-1-release-notes
+    type: official
+    locator: "Dependency Upgrades"
+    url: "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1"
 prerequisites: []
 related: []
 tags:
@@ -74,8 +78,9 @@ tags:
 > flexible constructor bodies. Compact object headers become a product feature (opt-in)
 > and the 32-bit x86 port is removed. Structured concurrency, primitive patterns, stable
 > values, and PEM encoding remain preview or incubator APIs; do not ship them in
-> production yet. Spring Boot 4.2.0 runs on Java 17–27 and requires Spring Framework
-> 7.1.0 or later, so Java 25 is a supported LTS baseline, not a hard minimum.
+> production yet. Spring Boot 4.2.1 manages Spring Framework 7.1.1, runs on Java 17–27,
+> and the 4.2 line requires Spring Framework 7.1.0 or later, so Java 25 is a supported
+> LTS baseline, not a hard minimum.
 
 ## 1. Why it matters / mental model
 
@@ -83,7 +88,8 @@ Every Java release ships in two kinds of change. **Language and library features
 what you can write. **Runtime and JVM features** change cost, startup, and profiling.
 Java 25 is an LTS release, so vendors support it for years and Spring Boot 4.2 explicitly
 supports it ([JDK 25 project page](https://openjdk.org/projects/jdk/25/);
-[Spring Boot system requirements](https://docs.spring.io/spring-boot/system-requirements.html)).
+[Spring Boot system requirements](https://docs.spring.io/spring-boot/system-requirements.html);
+[Spring Boot 4.2.1 release](https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1)).
 
 What matters for backend services on Java 25:
 
@@ -255,9 +261,10 @@ Do not depend on these in production APIs:
 
 ## 3. Modern usage (Java 25 LTS / Spring Boot 4.2)
 
-Spring Boot 4.2.0 requires at least Java 17, supports up to and including Java 27, and
-requires Spring Framework 7.1.0 or later
-([System Requirements](https://docs.spring.io/spring-boot/system-requirements.html)).
+Spring Boot 4.2 (current patch 4.2.1, managing Spring Framework 7.1.1) requires at least
+Java 17, supports up to and including Java 27, and requires Spring Framework 7.1.0 or
+later ([System Requirements](https://docs.spring.io/spring-boot/system-requirements.html);
+[Boot 4.2.1 release](https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1)).
 Recommended build setup: Gradle 9.x (supported range 8.14+ and 9.x), Maven 3.6.3+.
 
 ### 3.1 A request scope with Scoped Values
@@ -393,7 +400,7 @@ The migration guide documents this command to list APIs marked for removal in JD
       measure.
 - [ ] On Spring Boot 4.2, replace `RestTemplate` and `TestRestTemplate` with `RestClient`
       and `RestTestClient`.
-- [ ] Use Gradle 8.14+ or 9.x, or Maven 3.6.3+, as required by Spring Boot 4.2.0.
+- [ ] Use Gradle 8.14+ or 9.x, or Maven 3.6.3+, as required by the Spring Boot 4.2 line.
 - [ ] Keep `versions.yaml` updated when the next patch or LTS ships.
 
 ## 8. Pitfalls
@@ -426,7 +433,8 @@ Path: `code/java25-overview/`
 - `ModuleImportDemo.java` — `import module java.base;`.
 - `examples/CompactHello.java` — compact source file + instance `main` + `IO.println`.
 
-Build and test (run on 2026-12-17 with Temurin 25.0.5.1 and Gradle 9.9.4):
+Build and test (run on 2026-12-17 with Temurin 25.0.5.1 and Gradle 9.9.4;
+re-checked 2026-12-22):
 
 ```bash
 cd code/java25-overview
@@ -463,10 +471,11 @@ java examples/CompactHello.java
 | 7 | [JEP 519 Compact Object Headers](https://openjdk.org/jeps/519) | official | Summary, Description | 2026-12-17 |
 | 8 | [Consolidated JDK 25 Release Notes](https://www.oracle.com/java/technologies/javase/25all-relnotes.html) | official | Removed / Deprecated | 2026-12-17 |
 | 9 | [Oracle JDK 25 Migration Guide — Removed APIs](https://docs.oracle.com/en/java/javase/25/migrate/removed-apis.html) | official | Section 4 | 2026-12-17 |
-| 10 | [Spring Boot System Requirements](https://docs.spring.io/spring-boot/system-requirements.html) | official | Version requirements | 2026-12-17 |
+| 10 | [Spring Boot System Requirements](https://docs.spring.io/spring-boot/system-requirements.html) | official | Version requirements | 2026-12-22 |
 | 11 | [Spring Boot 4.2.0 announcement](https://spring.io/blog/2026/11/19/spring-boot-4-2-0-available-now) | official | Release post | 2026-12-17 |
+| 11a | [Spring Boot 4.2.1 release](https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1) | official | Dependency Upgrades | 2026-12-22 |
 | 12 | [Spring Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes) | official | New and Noteworthy; Deprecations | 2026-12-17 |
-| 13 | Research packet `sources/excerpts/01-java-25-overview.md` | internal | full excerpts | 2026-12-17 |
+| 13 | Research packet `sources/excerpts/01-java-25-overview.md` | internal | full excerpts (updated 2026-12-22) | 2026-12-22 |
 
 ## 12. Changelog
 
@@ -474,3 +483,5 @@ java examples/CompactHello.java
 - 2026-12-17: research packet and draft authored; verified example built and tested.
 - 2026-12-17: independent verification passed (see
   `meta/verifications/01-java-25-overview.md`); status set to verified.
+- 2026-12-22: refreshed Spring Boot pin to 4.2.1 (manages Spring Framework 7.1.1),
+  re-verified requirements, and rebuilt the Java example.

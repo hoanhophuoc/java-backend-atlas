@@ -1,20 +1,21 @@
 # STATE
 
-**Last updated:** 2026-12-21
+**Last updated:** 2026-12-22
 **Branch:** `phase-0-foundation`
-**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (7 verified chapters).
+**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (7 verified chapters; refreshed to Spring Boot 4.2.1 / Spring Framework 7.1.1 on 2026-12-22).
 
-## Verified snapshot (2026-12-19)
+## Verified snapshot (2026-12-22)
 
 See `sources/registry/versions.yaml` for the full matrix and source URLs (most rows
-verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
-2026-12-18).
+verified 2026-12-17; Spring rows, Java, and the two version-pinned verified chapters
+re-verified 2026-12-22; Maven verified 2026-12-18).
 
 - Java 25 LTS (Java 27 non-LTS; JDK 27.0.1.1 GA verified 2026-12-20)
 - Spring Boot 4.2.1; Spring Framework 7.1.1; Spring Data JPA 4.2.1
 - Spring Security 7.2.1; Spring Kafka 4.2.1; Spring AI 2.1.1
-  (all re-verified 2026-12-20 from Maven Central metadata; verified chapters were
-  drafted against Boot 4.2.0 / Framework 7.1.0 and need a 4.2.1 refresh)
+  (all re-verified from Maven Central metadata; the 2026-12-22 refresh updated the two
+  version-pinned verified chapters and `code/spring-boot-4-2-overview` to Boot 4.2.1 /
+  Framework 7.1.1)
 - Hibernate ORM 7.4.18.Final; JUnit Jupiter 6.1.3; Testcontainers 2.0.5
 - PostgreSQL 19.0; Redis 8.12.2; MongoDB 9.0.9; MongoDB Java Driver 5.17.0; Kafka clients 4.4.0
 - Gradle 9.9.4; qmd 2.9.0; Zensical 0.1.6; Node.js 26.15.0; Python 3.14.10
@@ -109,7 +110,8 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
   report: `audits/bookmarks/YOUTUBE_TRANSCRIPTS.md`.
 - **Registries:** `sources/registry/versions.yaml` (22 rows, all verified; Spring rows
   and Java re-verified 2026-12-20; Maven 3.10.3 verified 2026-12-18),
-  `sources/registry/official-sources.yaml` (77 tier-1 sources).
+  `sources/registry/official-sources.yaml` (79 tier-1 sources; added Boot 4.2.1 and
+  Framework 7.1.1 release notes 2026-12-22).
 - **GitHub stars audit (2026-12-20 snapshot, read-only):** 2,381 starred repos classified
   into 21 categories (`audits/stars/categories/`, `audits/stars/star-categories.json`);
   `audits/stars/STARS_AUDIT.md`, `meta/star-guidelines.md`, local star dump
@@ -131,7 +133,8 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
   - `book/01-java-25-lts/01-java-25-overview.md` + packet `sources/excerpts/01-java-25-overview.md`
     + verification `meta/verifications/01-java-25-overview.md`; code
     `code/java25-overview/` (Gradle 9.9.4, Java 25, JUnit 6.1.3; 6 tests; compact
-    source example runs).
+    source example runs). Refreshed to Boot 4.2.1 on 2026-12-22 (packet has 13 official
+    source ids, 18 JEPs; added release/BOM/system-requirements evidence).
   - `book/01-java-25-lts/02-language-features.md` + packet
     `sources/excerpts/02-language-features.md` + verification
     `meta/verifications/02-language-features.md`; code `code/java-language-features/`
@@ -161,10 +164,10 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
   - `book/02-spring-boot-4-2/01-spring-7-1-boot-4-2-overview.md` + packet
     `sources/excerpts/02-spring-7-1-boot-4-2-overview.md` + verification
     `meta/verifications/02-spring-7-1-boot-4-2-overview.md`; code
-    `code/spring-boot-4-2-overview/` (Boot 4.2.0 BOM, `spring-boot-starter-webmvc`,
-    MockMvc test).
+    `code/spring-boot-4-2-overview/` (Boot 4.2.1 BOM, `spring-boot-starter-webmvc`,
+    MockMvc test; resolves Framework 7.1.1; refreshed 2026-12-22).
 - **Tooling:** `scripts/` — audit_books, audit_bookmarks, check_links, diagnose_links,
-  apply_archive, verify_sources, verify_kb, kb_search, build_book_index; 66 unit tests
+  apply_archive, verify_sources, verify_kb, kb_search, build_book_index; 69 unit tests
   in `tests/`.
 - **Search/site:** qmd 2.9.0 local install, collections in `.qmd/index.yml` (book,
   excerpts, official, registry, booktexts); Zensical 0.1.6 in `.venv`, `.site/` builds.

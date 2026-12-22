@@ -23,7 +23,7 @@ _Books: Core Java 14e (2026), Effective Java 3e, Modern Concurrency (2025), Java
 
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
-| 1 | Java 25 LTS: What's New and What Changed | `01.java-25-overview` | middle | `java=25`, `spring-boot=4.2.0` | `sources/excerpts/01-java-25-overview.md` (12 official source ids, 18 JEPs) | verified |
+| 1 | Java 25 LTS: What's New and What Changed | `01.java-25-overview` | middle | `java=25`, `spring-boot=4.2.1` | `sources/excerpts/01-java-25-overview.md` (13 official source ids, 18 JEPs) | verified |
 | 2 | Modern Java Language: Records, Sealed Types, Pattern Matching, Switch | `01.language-features` | middle | `java=25` | `sources/excerpts/02-language-features.md` | verified |
 | 3 | Virtual Threads in Java 25 LTS | `01.virtual-threads` | middle | `java=25` | `sources/excerpts/03-virtual-threads.md` | verified |
 | 4 | Structured Concurrency and Scoped Values | `01.structured-concurrency-scoped-values` | senior | `java=25` | `sources/excerpts/04-structured-concurrency-scoped-values.md` | verified |
@@ -37,7 +37,7 @@ _Books: Pro Spring Boot 4 (2026), Learning Spring Boot 4 (2026), Spring Start He
 
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
-| 1 | Spring Framework 7.1 and Spring Boot 4.2: What's New | `02.spring-7-1-boot-4-2-overview` | middle | `java=25`, `spring-framework=7.1.0`, `spring-boot=4.2.0` | `sources/excerpts/02-spring-7-1-boot-4-2-overview.md` | verified |
+| 1 | Spring Framework 7.1 and Spring Boot 4.2: What's New | `02.spring-7-1-boot-4-2-overview` | middle | `java=25`, `spring-framework=7.1.1`, `spring-boot=4.2.1` | `sources/excerpts/02-spring-7-1-boot-4-2-overview.md` | verified |
 | 2 | IoC Container, Dependency Injection, and Bean Lifecycle | `02.ioc-container-and-beans` | junior | `java=25`, `spring-framework=7.1.0`, `spring-boot=4.2.0` | — | outline |
 | 3 | Auto-Configuration and Starters | `02.auto-configuration-and-starters` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |
 | 4 | Spring MVC and REST Controllers | `02.web-mvc-and-rest` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |

@@ -44,3 +44,23 @@ result: pass
 ## Verdict
 
 pass — all claims supported after the three wording fixes.
+
+## Refresh re-verification (2026-12-22)
+
+- **Trigger:** Spring Boot 4.2.1 (18 December 2026) and Spring Framework 7.1.1
+  (17 December 2026) released; chapter pinned Spring Boot 4.2.0.
+- **Verifier:** fresh-context subagent (`general`, session
+  `ses_d648810d9ffeUxwlN337le8tDI`), read-only.
+- **Result:** pass.
+- **Claims re-checked:** Boot 4.2.1 release date and dependency upgrades (Framework
+  7.1.1, Security 7.2.1, Kafka 4.2.1, Data 2026.1.1, Hibernate 7.4.18.Final, Jackson
+  3.1.9, Tomcat 11.0.30) from GitHub release and the 4.2.1 BOM POM; Maven Central
+  `spring-boot-starter-parent` release 4.2.1; System Requirements re-checked on
+  2026-12-22 (still labelled Spring Boot 4.2.0; Java 17–27, Framework 7.1.0+,
+  Gradle 8.14+/9.x, Maven 3.6.3+, Tomcat 11.0.x/Jetty 12.1.x, GraalVM 25+);
+  historical 4.2.0/7.1.0 facts kept.
+- **Code:** `code/java25-overview` `./gradlew build` -> BUILD SUCCESSFUL on
+  Temurin 25.0.5.1 (no code changes needed).
+- **Gates:** `python3 scripts/verify_kb.py`, `python3 scripts/verify_sources.py`,
+  `python3 -m unittest discover -s tests`, `.venv/bin/zensical build` -> pass.
+- **Findings:** none blocking; source locator tightened, build re-check noted.

@@ -14,6 +14,6 @@ public class GreetingController {
 
     @GetMapping("/hello/{name}")
     public Greeting hello(@PathVariable String name) {
-        return new Greeting("Hello, " + name, "Spring Boot 4.2.0");
+        return new Greeting("Hello, " + name, "Spring Boot 4.2.1");
     }
 }

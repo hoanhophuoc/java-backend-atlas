@@ -17,17 +17,17 @@ versions:
   - key: spring-framework
     name: Spring Framework
     current: "7.1.1"
-    verified_at: "2026-12-20"
+    verified_at: "2026-12-22"
     source_url: "https://repo1.maven.org/maven2/org/springframework/spring-core/maven-metadata.xml"
-    note: "Maven Central release=7.1.1 (verified 2026-12-20; 7.1.0 was published 2026-11-19)."
+    note: "Maven Central release=7.1.1 (verified 2026-12-22; GitHub release 2026-12-17)."
     affects: ["02-spring-boot-4-2"]
 
   - key: spring-boot
     name: Spring Boot
     current: "4.2.1"
-    verified_at: "2026-12-20"
+    verified_at: "2026-12-22"
     source_url: "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-starter-parent/maven-metadata.xml"
-    note: "Maven Central release=4.2.1 (metadata lastUpdated 2026-12-17; 4.2.0 was published 2026-11-19). Requires Spring Framework 7.1+, Java 17-27. Verified chapters were drafted against 4.2.0 and need a 4.2.1 refresh in Phase 1."
+    note: "Maven Central release=4.2.1 (verified 2026-12-22; GitHub release 2026-12-18); BOM manages Spring Framework 7.1.1. Requires Spring Framework 7.1+, Java 17-27. Verified chapters pinned 4.2.1 / Framework 7.1.1 on 2026-12-22."
     affects: ["02-spring-boot-4-2"]
 
   - key: spring-data-jpa

@@ -43,3 +43,33 @@ result: pass
 ## Verdict
 
 pass — all claims supported after fixes.
+
+## Refresh re-verification (2026-12-22)
+
+- **Trigger:** Spring Boot 4.2.1 / Spring Framework 7.1.1 patch releases.
+- **Verifier:** fresh-context subagent (`general`, session
+  `ses_d648810d9ffeUxwlN337le8tDI`), read-only.
+- **Result:** pass.
+- **Claims re-checked:**
+  - Spring Boot 4.2.1 published 2026-12-18T09:49:46Z; gRPC reflection disabled by
+    default (`spring.grpc.server.reflection.enabled=true` restores it);
+    `spring.grpc.server.inbound.message.max-size` and `inbound.metadata.max-size`
+    accept `-1` for unlimited; dependency upgrades match the 4.2.1 BOM POM.
+  - Spring Framework 7.1.1 published 2026-12-17T18:01:15Z; web data-binding
+    default nesting depth 5 (was 100 in 7.1.0), plain `DataBinder`/`BeanWrapper`
+    and constructor binding default 100; excess request parameters that match a
+    target property yield 400 in MVC/WebFlux (7.1.0 ignored property paths and
+    returned 500 for constructor binding); `setMaxNestedPathDepth()` /
+    `setMaxNestedConstructorDepth()`; Hibernate Validator 9.2 `BeanProvider` SPI
+    support; `@ConcurrencyLimit` timeout support.
+  - System Requirements page re-checked 2026-12-22: still labels Spring Boot
+    4.2.0; Java 17–27, Framework 7.1.0+, Gradle 8.14+/9.x, Maven 3.6.3+,
+    Tomcat 11.0.x/Jetty 12.1.x, GraalVM 25+. Wording kept as "4.2 line requires
+    Framework 7.1.0+; 4.2.1 manages 7.1.1".
+- **Code:** `(cd code/spring-boot-4-2-overview && ./gradlew clean build)` ->
+  BUILD SUCCESSFUL (1 MockMvc test, 0 failures); `dependencies` resolves
+  `spring-boot-dependencies:4.2.1`, `spring-core:7.1.1`, `spring-webmvc:7.1.1`.
+- **Gates:** `python3 scripts/verify_kb.py`, `python3 scripts/verify_sources.py`,
+  `python3 -m unittest discover -s tests`, `.venv/bin/zensical build` -> pass.
+- **Findings:** no blocking findings; locator updated to include
+  `Attention Required`.

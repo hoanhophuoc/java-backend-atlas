@@ -2,7 +2,8 @@
 id: packet.01-java-25-overview
 chapter: 01.java-25-overview
 created: 2026-12-17
-versions: { java: "25", spring_boot: "4.2.0" }
+updated: 2026-12-22
+versions: { java: "25", spring_boot: "4.2.1" }
 status: complete
 ---
 
@@ -241,3 +242,34 @@ None used for this chapter. Official JEPs and release pages cover every claim.
   is on by default.
 - Local runtime is Temurin `25.0.5.1` (2026-11-17) while the JDK 25 project page shows GA
   on 2025-09-16; both refer to the same feature release 25, patched.
+
+## 2026-12-22 refresh (Spring Boot 4.2.1)
+
+### spring-boot-4-2-1-release-notes: GitHub release v4.2.1
+- URL: https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1
+- Version: Spring Boot 4.2.1
+- Published: 2026-12-18T09:49:46Z
+- Accessed: 2026-12-22
+- Locator: Attention Required; Dependency Upgrades
+- Verbatim excerpt:
+  > "Spring Boot no longer enables gRPC reflection by default. If you're upgrading an
+  > application that uses gRPC reflection you now need to set
+  > `spring.grpc.server.reflection.enabled` to `true`."
+  > Dependency upgrades include "Spring Framework 7.1.1", "Spring Security 7.2.1",
+  > "Spring Kafka 4.2.1", "Spring Data Bom 2026.1.1", "Hibernate 7.4.18.Final",
+  > "Jackson Bom 3.1.9", and "Tomcat 11.0.30".
+
+### Maven Central metadata
+- URLs: https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-starter-parent/maven-metadata.xml ;
+  https://repo1.maven.org/maven2/org/springframework/spring-core/maven-metadata.xml
+- Accessed: 2026-12-22
+- Excerpt: `spring-boot-starter-parent` lists `<release>4.2.1</release>`; `spring-core`
+  lists `<release>7.1.1</release>`.
+
+### spring-boot-system-requirements (re-checked 2026-12-22)
+- URL: https://docs.spring.io/spring-boot/system-requirements.html
+- Accessed: 2026-12-22
+- Note: page still labels "Spring Boot 4.2.0" and states Java 17+, compatible up to and
+  including Java 27; Spring Framework 7.1.0 or above required; Gradle 8.14+ / 9.x; Maven
+  3.6.3+; Tomcat 11.0.x / Jetty 12.1.x (Servlet 6.1); GraalVM 25 or above. The 4.2.1
+  patch release upgrades to Spring Framework 7.1.1; the 4.2 line requirements stand.

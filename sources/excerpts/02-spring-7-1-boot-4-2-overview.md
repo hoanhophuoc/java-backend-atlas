@@ -2,7 +2,8 @@
 id: packet.02-spring-7-1-boot-4-2-overview
 chapter: 02.spring-7-1-boot-4-2-overview
 created: 2026-12-17
-versions: { java: "25", spring-framework: "7.1.0", spring-boot: "4.2.0" }
+updated: 2026-12-22
+versions: { java: "25", spring-framework: "7.1.1", spring-boot: "4.2.1" }
 status: complete
 ---
 
@@ -138,3 +139,75 @@ None used.
   javadoc: "By default, this is set to false." Boot property
   `spring.mvc.problemdetails.enabled` auto-configures a `ResponseEntityExceptionHandler`
   for built-in exceptions.
+
+## 2026-12-22 refresh (Spring Boot 4.2.1 / Spring Framework 7.1.1)
+
+### Maven Central metadata and BOM POM
+- URLs: https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-starter-parent/maven-metadata.xml ;
+  https://repo1.maven.org/maven2/org/springframework/spring-core/maven-metadata.xml ;
+  https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-dependencies/4.2.1/spring-boot-dependencies-4.2.1.pom
+- Accessed: 2026-12-22
+- Excerpt: `spring-boot-starter-parent` `<release>4.2.1</release>`; `spring-core`
+  `<release>7.1.1</release>`; `spring-boot-dependencies` 4.2.1 POM properties:
+  `<spring-framework.version>7.1.1</spring-framework.version>`,
+  `<spring-security.version>7.2.1</spring-security.version>`,
+  `<spring-kafka.version>4.2.1</spring-kafka.version>`,
+  `<spring-data-bom.version>2026.1.1</spring-data-bom.version>`,
+  `<hibernate.version>7.4.18.Final</hibernate.version>`,
+  `<jackson-bom.version>3.1.9</jackson-bom.version>`.
+
+### spring-boot-4-2-1-release-notes: GitHub release v4.2.1
+- URL: https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1
+- Version: Spring Boot 4.2.1
+- Published: 2026-12-18T09:49:46Z
+- Accessed: 2026-12-22
+- Locator: Attention Required; Bug Fixes; Dependency Upgrades
+- Verbatim excerpt:
+  > "Spring Boot no longer enables gRPC reflection by default. If you're upgrading an
+  > application that uses gRPC reflection you now need to set
+  > `spring.grpc.server.reflection.enabled` to `true`."
+  > "The `spring.grpc.server.inbound.message.max-size` and
+  > `spring.grpc.server.inbound.metadata.max-size` properties now support `-1` for unlimited."
+  > Dependency upgrades include "Spring Framework 7.1.1", "Spring Security 7.2.1",
+  > "Spring Kafka 4.2.1", "Spring Data Bom 2026.1.1", "Hibernate 7.4.18.Final",
+  > "Jackson Bom 3.1.9", and "Tomcat 11.0.30".
+
+### spring-framework-7-1-1-release-notes: GitHub release v7.1.1
+- URL: https://github.com/spring-projects/spring-framework/releases/tag/v7.1.1
+- Version: Spring Framework 7.1.1
+- Published: 2026-12-17T18:01:15Z
+- Accessed: 2026-12-22
+- Locator: New Features; Bug Fixes
+- Verbatim excerpt:
+  > "Lower default maximum nesting depth for web data binding (#37845)"
+  > "Reject property paths that exceed the maximum nesting depth as a client error (#37844)"
+  > "Introduce separate nesting depth limit for constructor binding in `DataBinder` (#37842)"
+  > "Support for Hibernate Validator 9.2 BeanProvider SPI (#37562)"
+  > "Add timeout support to `@ConcurrencyLimit` (#37827)"
+
+### spring-framework-7-1-release-notes (7.1.1 details, re-checked 2026-12-22)
+- URL: https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes
+- Accessed: 2026-12-22
+- Locator: Maximum nesting depth for data binding; Hibernate Validator 9.2 support
+- Excerpt:
+  > "For web data binding via a `WebDataBinder`, the name of a request parameter may have
+  > a nesting depth of at most 5 by default."
+  > "For a plain `DataBinder` or `BeanWrapper`, as well as for constructor binding, the
+  > default limit is 100."
+  > "A request parameter that exceeds the limit and begins with a property of the target
+  > object results in a `400 Bad Request` response in Spring MVC and WebFlux"
+  > "Note that the default of 5 for web data binding and the `400` response apply as of
+  > 7.1.1. In 7.1.0, the default limit was 100 in all cases, and a request parameter that
+  > exceeded it was ignored for property binding and resulted in a `500` response for
+  > constructor binding."
+  > "Spring Framework 7.1.1 supports the just-released Hibernate Validator 9.2 including
+  > its new `BeanProvider` mechanism, automatically adapted to the containing
+  > `ApplicationContext`".
+
+### spring-boot-system-requirements (re-checked 2026-12-22)
+- URL: https://docs.spring.io/spring-boot/system-requirements.html
+- Accessed: 2026-12-22
+- Note: page still labels "Spring Boot 4.2.0" and states Java 17+, compatible up to and
+  including Java 27; Spring Framework 7.1.0 or above required; Gradle 8.14+ / 9.x; Maven
+  3.6.3+; Tomcat 11.0.x / Jetty 12.1.x (Servlet 6.1); GraalVM 25 or above. The 4.2.1
+  release upgrades to Spring Framework 7.1.1; the 4.2 line requirements stand.

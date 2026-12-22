@@ -15,7 +15,7 @@ from verify_kb import (  # noqa: E402
     validate_kb,
 )
 
-TODAY = date(2026, 12, 19)
+TODAY = date(2026, 12, 22)
 
 
 def _versions(tmp: Path) -> Path:

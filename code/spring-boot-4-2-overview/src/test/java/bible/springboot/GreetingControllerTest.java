@@ -16,6 +16,6 @@ class GreetingControllerTest {
         mvc.perform(get("/api/hello/Backend"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.message").value("Hello, Backend"))
-                .andExpect(jsonPath("$.framework").value("Spring Boot 4.2.0"));
+                .andExpect(jsonPath("$.framework").value("Spring Boot 4.2.1"));
     }
 }
