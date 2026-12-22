@@ -788,3 +788,73 @@ sources:
     tier: 1
     verified_at: "2026-12-22"
     status: verified
+  - id: spring-boot-4-2-auto-configuration
+    name: "Spring Boot 4.2 Reference: Auto-configuration"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/using/auto-configuration.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-developing-auto-configuration
+    name: "Spring Boot 4.2 Reference: Creating Your Own Auto-configuration"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/features/developing-auto-configuration.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-0-migration-guide
+    name: "Spring Boot 4.0 Migration Guide (GitHub wiki)"
+    url: "https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-1-autoconfiguration-javadoc
+    name: "Spring Boot 4.2.1 API: AutoConfiguration"
+    url: "https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/autoconfigure/AutoConfiguration.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-1-enableautoconfiguration-javadoc
+    name: "Spring Boot 4.2.1 API: EnableAutoConfiguration"
+    url: "https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/autoconfigure/EnableAutoConfiguration.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-1-conditional-on-boolean-property-javadoc
+    name: "Spring Boot 4.2.1 API: ConditionalOnBooleanProperty"
+    url: "https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/autoconfigure/condition/ConditionalOnBooleanProperty.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-1-conditional-on-property-javadoc
+    name: "Spring Boot 4.2.1 API: ConditionalOnProperty"
+    url: "https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/autoconfigure/condition/ConditionalOnProperty.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-1-conditional-on-class-javadoc
+    name: "Spring Boot 4.2.1 API: ConditionalOnClass"
+    url: "https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/autoconfigure/condition/ConditionalOnClass.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-1-conditional-on-missing-bean-javadoc
+    name: "Spring Boot 4.2.1 API: ConditionalOnMissingBean"
+    url: "https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/autoconfigure/condition/ConditionalOnMissingBean.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-1-application-context-runner-javadoc
+    name: "Spring Boot 4.2.1 API: ApplicationContextRunner"
+    url: "https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/test/context/runner/ApplicationContextRunner.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
