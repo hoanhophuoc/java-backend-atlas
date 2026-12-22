@@ -1,0 +1,265 @@
+{
+  "reviewed_at": "2026-12-22",
+  "snapshot": "2026-12-20",
+  "note": "Manual (subjective) review of the 2026-12-20 GitHub star snapshot: 4 fork flags, 30 stale/archived review candidates, 11 other-category repos and 36 duplicate-name groups. Read-only proposals; nothing has been unstarred. Owner approval is required before any unstar action.",
+  "repos": [
+    {
+      "full_name": "localstack/localstack",
+      "verdict": "unstar",
+      "reason": "Archived (last push 2026-03-23); LocalStack consolidated development into the unified image, so this repo is read-only."
+    },
+    {
+      "full_name": "pocketbase/pocketbase",
+      "verdict": "unstar",
+      "reason": "Archived 2026-10-26; development moved to https://ganigeorgiev.com/pocketbase/pocketbase (maintainer announcement, no GitHub mirror)."
+    },
+    {
+      "full_name": "FlowiseAI/Flowise",
+      "verdict": "unstar",
+      "reason": "Archived 2026-08-13; project wound down (flowiseai.com/sunset), no active development."
+    },
+    {
+      "full_name": "p-e-w/heretic",
+      "verdict": "unstar",
+      "reason": "Archived 2026-11-28 after maintainer farewell (issue #601); no successor named."
+    },
+    {
+      "full_name": "esengine/DeepSeek-Reasonix",
+      "verdict": "unstar",
+      "reason": "Archived 2026-11-12; maintenance ended by announcement (final release v2.61.0), no successor named."
+    },
+    {
+      "full_name": "hashicorp/boundary",
+      "verdict": "unstar",
+      "reason": "Archived 2026-10-09; Boundary Community Edition deprecated, no further releases or security patches planned."
+    },
+    {
+      "full_name": "linkedin/rest.li",
+      "verdict": "unstar",
+      "reason": "Archived 2026-07-22; deprecated and no longer maintained, no fixes or security patches; LinkedIn moved to gRPC."
+    },
+    {
+      "full_name": "docker/mcp-gateway",
+      "verdict": "unstar",
+      "reason": "Archived 2026-12-17; frozen at v0.44.3 with no named successor."
+    },
+    {
+      "full_name": "jixserver/free-for-dev",
+      "verdict": "unstar",
+      "reason": "Stale copy of ripienaar/free-for-dev (same description; commits 2016-2017, last push 2024-08-15); keep the canonical active list."
+    },
+    {
+      "full_name": "TestFX/TestFX",
+      "verdict": "unstar",
+      "reason": "Stale since 2024-02-12; no release since v4.0.17 (2023-08) and 160 open issues; abandoned JavaFX test tool."
+    },
+    {
+      "full_name": "google/dagger",
+      "verdict": "keep",
+      "reason": "Fork false positive: canonical Dagger (Java) repository; parent square/dagger is archived (7,260 stars, last push 2021-08-26)."
+    },
+    {
+      "full_name": "pizlonator/fil-c",
+      "verdict": "keep",
+      "reason": "Fork false positive: author's canonical Fil-C project (GitHub marks it a fork of llvm/llvm-project); not a duplicate of an active upstream repo."
+    },
+    {
+      "full_name": "spf13/pflag",
+      "verdict": "keep",
+      "reason": "Fork false positive: canonical Go pflag; parent ogier/pflag is dormant (553 stars, last push 2020-10-25)."
+    },
+    {
+      "full_name": "jgrapht/jgrapht",
+      "verdict": "keep",
+      "reason": "Fork false positive: canonical JGraphT; parent lingeringsocket/jgrapht has 10 stars."
+    },
+    {
+      "full_name": "trimstray/the-book-of-secret-knowledge",
+      "verdict": "keep",
+      "reason": "Timeless curated security reference list; slow-moving content is expected."
+    },
+    {
+      "full_name": "jlevy/the-art-of-command-line",
+      "verdict": "keep",
+      "reason": "Finished classic command-line guide; no updates needed."
+    },
+    {
+      "full_name": "ryanmcdermott/clean-code-javascript",
+      "verdict": "keep",
+      "reason": "Classic clean-code reference with translations; stable content."
+    },
+    {
+      "full_name": "DopplerHQ/awesome-interview-questions",
+      "verdict": "keep",
+      "reason": "Archived 2024-07-29 ('no longer actively supported') but still a widely used classic index of interview-question lists; reference value."
+    },
+    {
+      "full_name": "tiimgreen/github-cheat-sheet",
+      "verdict": "keep",
+      "reason": "Classic Git/GitHub cheatsheet; timeless reference."
+    },
+    {
+      "full_name": "DovAmir/awesome-design-patterns",
+      "verdict": "keep",
+      "reason": "Curated design-pattern reference list; keep as reference."
+    },
+    {
+      "full_name": "dypsilon/frontend-dev-bookmarks",
+      "verdict": "keep",
+      "reason": "Classic frontend learning list; keep as reference."
+    },
+    {
+      "full_name": "goabstract/Awesome-Design-Tools",
+      "verdict": "keep",
+      "reason": "Curated design-tools list; keep as reference despite being stale."
+    },
+    {
+      "full_name": "sdras/awesome-actions",
+      "verdict": "keep",
+      "reason": "Curated GitHub Actions reference list; keep."
+    },
+    {
+      "full_name": "tmrts/go-patterns",
+      "verdict": "keep",
+      "reason": "Timeless Go design-pattern reference."
+    },
+    {
+      "full_name": "TheAlgorithms/C",
+      "verdict": "keep",
+      "reason": "Educational algorithms reference; content stays useful."
+    },
+    {
+      "full_name": "css-modules/css-modules",
+      "verdict": "keep",
+      "reason": "CSS Modules documentation/spec reference; still the canonical docs."
+    },
+    {
+      "full_name": "lnishan/awesome-competitive-programming",
+      "verdict": "keep",
+      "reason": "Curated competitive-programming reference list; keep."
+    },
+    {
+      "full_name": "donnemartin/awesome-aws",
+      "verdict": "keep",
+      "reason": "Curated AWS reference list; keep as reference despite link rot."
+    },
+    {
+      "full_name": "kgrzybek/modular-monolith-with-ddd",
+      "verdict": "keep",
+      "reason": "Finished DDD modular-monolith sample; classic architecture reference for this KB."
+    },
+    {
+      "full_name": "golang/groupcache",
+      "verdict": "keep",
+      "reason": "Official Go caching library; stable reference implementation."
+    },
+    {
+      "full_name": "JoeyDeVries/LearnOpenGL",
+      "verdict": "keep",
+      "reason": "Classic OpenGL tutorial reference; finished content."
+    },
+    {
+      "full_name": "gunnarmorling/1brc",
+      "verdict": "keep",
+      "reason": "Finished Java concurrency benchmark challenge; lasting Java performance reference."
+    },
+    {
+      "full_name": "TheAlgorithms/TypeScript",
+      "verdict": "keep",
+      "reason": "Educational algorithms reference; content stays useful."
+    },
+    {
+      "full_name": "luk4z7/go-concurrency-guide",
+      "verdict": "keep",
+      "reason": "Go concurrency reference guide; timeless notes."
+    },
+    {
+      "full_name": "penpot/penpot",
+      "verdict": "keep",
+      "reason": "Active open-source design tool (non-backend); keep in other."
+    },
+    {
+      "full_name": "tandpfun/skill-icons",
+      "verdict": "keep",
+      "reason": "README icon collection tool; keep in other."
+    },
+    {
+      "full_name": "php-fig/fig-standards",
+      "verdict": "keep",
+      "reason": "PHP-FIG standards reference; keep in other."
+    },
+    {
+      "full_name": "FFmpeg/asm-lessons",
+      "verdict": "keep",
+      "reason": "Assembly lessons reference; keep in other."
+    },
+    {
+      "full_name": "leanprover/lean4",
+      "verdict": "keep",
+      "reason": "Active Lean 4 language/prover; keep in other."
+    },
+    {
+      "full_name": "discord/discord-api-docs",
+      "verdict": "keep",
+      "reason": "Official Discord API docs; active; keep in other."
+    },
+    {
+      "full_name": "gpuweb/gpuweb",
+      "verdict": "keep",
+      "reason": "WebGPU specification; active; keep in other."
+    },
+    {
+      "full_name": "netwide-assembler/nasm",
+      "verdict": "keep",
+      "reason": "Active x86 assembler; keep in other."
+    },
+    {
+      "full_name": "latex3/latex2e",
+      "verdict": "keep",
+      "reason": "Active LaTeX kernel; keep in other."
+    },
+    {
+      "full_name": "Perl/perl5",
+      "verdict": "keep",
+      "reason": "Active Perl language; keep in other."
+    }
+  ],
+  "duplicate_groups": {
+    "agent-skills": "distinct skill collections (addyosmani, vercel-labs, supabase) - keep all",
+    "atlas": "Atlas-OS Windows tool vs ariga/atlas schema migration - distinct",
+    "bun": "oven-sh/bun JS runtime vs uptrace/bun Go ORM - distinct",
+    "carbon": "carbon-app code screenshots vs dromara/carbon Go time library - distinct",
+    "cleanarchitecture": "two independent ASP.NET Clean Architecture templates (jasontaylordev, ardalis) - distinct",
+    "cli": "six different CLIs (GitHub, urfave, Lark, npm, Docker, Entire) - distinct",
+    "community": "kubernetes/community docs vs community/community GitHub feedback - distinct",
+    "core": "seven unrelated projects (home-assistant, vuejs, dotnet, adonisjs, LibreOffice, cogentcore, metacall) - distinct",
+    "crystal": "crystal-lang language vs graphile/crystal monorepo - distinct",
+    "dagger": "google/dagger Java DI (canonical) vs dagger/dagger CI engine - distinct products",
+    "delta": "dandavison/delta diff viewer vs delta-io/delta lakehouse - distinct",
+    "dns": "miekg/dns library vs kubernetes/dns service - distinct",
+    "dotnet": "microsoft/dotnet announcement home vs dotnet/dotnet VMR - distinct roles, keep both",
+    "free-for-dev": "jixserver/free-for-dev is a stale copy (commits 2016-2017) of canonical ripienaar/free-for-dev - unstar jixserver, keep ripienaar",
+    "fx": "antonmedv/fx JSON viewer vs uber-go/fx DI framework - distinct",
+    "go": "golang/go language vs TheAlgorithms/Go - distinct",
+    "go-sqlite3": "mattn/go-sqlite3 (cgo) vs ncruces/go-sqlite3 (wasm2go) - distinct drivers, keep both",
+    "goose": "aaif-goose/goose AI agent vs pressly/goose migration tool - distinct",
+    "javascript": "airbnb/javascript style guide vs TheAlgorithms/JavaScript - distinct",
+    "jet": "go-jet/jet SQL builder vs CloudyKit/jet template engine - distinct",
+    "kong": "Kong/kong API gateway vs alecthomas/kong CLI parser - distinct",
+    "kratos": "go-kratos/kratos microservice framework vs ory/kratos identity - distinct",
+    "orm": "prisma/orm (TypeScript) vs doctrine/orm (PHP) - distinct",
+    "pebble": "cockroachdb/pebble KV store vs PebbleTemplates/pebble Java template engine - distinct",
+    "plugins": "cursor/plugins vs openai/plugins agent plugin collections - distinct",
+    "protobuf": "protocolbuffers/protobuf (C++ core) vs golang/protobuf (Go support) - distinct",
+    "raft": "hashicorp/raft vs etcd-io/raft implementations - distinct",
+    "rust": "rust-lang/rust vs TheAlgorithms/Rust - distinct",
+    "sdk": "dart-lang/sdk vs dotnet/sdk - distinct",
+    "server": "nextcloud/server, bitwarden/server, MariaDB/server - distinct",
+    "skills": "nine independent agent-skill collections from different authors/orgs - distinct",
+    "spec": "score, cloudevents, WebAssembly, oam, openfeature specs - distinct",
+    "strata": "Niko1221/Strata AI models vs lgse/strata file manager - distinct",
+    "typescript": "microsoft/TypeScript vs TheAlgorithms/TypeScript - distinct",
+    "uuid": "gofrs/uuid (Go) vs uuid-rs/uuid (Rust) - distinct",
+    "warp": "warpdotdev/warp terminal vs seanmonstar/warp web framework - distinct"
+  }
+}

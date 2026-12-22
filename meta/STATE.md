@@ -110,11 +110,15 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
 - **Registries:** `sources/registry/versions.yaml` (22 rows, all verified; Spring rows
   and Java re-verified 2026-12-20; Maven 3.10.3 verified 2026-12-18),
   `sources/registry/official-sources.yaml` (77 tier-1 sources).
-- **GitHub stars audit (2026-12-20, read-only):** 2,381 starred repos classified into
-  21 categories (`audits/stars/categories/`, `audits/stars/star-categories.json`);
-  `audits/stars/STARS_AUDIT.md`, `unstar-proposal.json`/`.md` (4 forks recommended,
-  30 review, 36 duplicate-name groups), `meta/star-guidelines.md`. Local star dump
-  `sources/stars/starred.json` (gitignored). No stars removed.
+- **GitHub stars audit (2026-12-20 snapshot, read-only):** 2,381 starred repos classified
+  into 21 categories (`audits/stars/categories/`, `audits/stars/star-categories.json`);
+  `audits/stars/STARS_AUDIT.md`, `meta/star-guidelines.md`, local star dump
+  `sources/stars/starred.json` (gitignored). **Track D step 2 (2026-12-22):** manual
+  review recorded in `audits/stars/subjective-review.json` (11 `other`-category repos,
+  4 fork false positives, 30 stale/archived review candidates, 36 duplicate-name groups);
+  `scripts/audit_stars.py` merges it into `unstar-proposal.json`/`.md`: **10 proposed
+  unstar** (8 archived/superseded repos, stale copy `jixserver/free-for-dev`, abandoned
+  `TestFX/TestFX`), **34 kept**, 0 unresolved. No stars removed; owner approval pending.
 - **Agent memory (2026-12-20):** Basic Memory 0.18.5 project `central` at
   `~/.agents/memory`; MCP added to OpenCode, Codex, Freebuff; shared global AGENTS
   section added. Backups `*.bak-2026-12-20`.
@@ -186,7 +190,8 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
 0. **Tracks B–F (roadmap):** Track A refresh done 2026-12-20 (Java 27 GA / Boot 4.2.1 /
    bookmark source moved to `Projects/Bookmark`; book registry reconciled to 177 active
    + 87 archived; all gates pass). Track D first pass done (2,381 stars audited
-   read-only; proposals need owner approval; manual duplicate/`other` review pending).
+   read-only; proposals need owner approval; manual duplicate/`other` review done
+   2026-12-22: 10 proposed unstar, 34 kept, 0 unresolved, still pending owner approval).
    Track F memory done (Basic Memory project `central` at `~/.agents/memory`, MCP
    configured for OpenCode/Codex/Freebuff, global AGENTS updated). Tools are installed
    and smoke-tested: Vale 3.32.0, lychee 0.24.2 (mise), markdownlint-cli2 0.25.0
@@ -197,8 +202,9 @@ verified 2026-12-17; Spring rows and Java re-verified 2026-12-20; Maven verified
    new `_Review` links triaged across the 20/12 and 21/12 exports, 53/53 pipeline
    verify). See
    `meta/sessions/2026-12-20-audit-refresh-stars-memory.md`,
-   `meta/sessions/2026-12-21-bookmark-triage.md`, and
-   `meta/sessions/2026-12-21-track-b-book-ratings.md`.
+   `meta/sessions/2026-12-21-bookmark-triage.md`,
+   `meta/sessions/2026-12-21-track-b-book-ratings.md`, and
+   `meta/sessions/2026-12-22-track-d-stars-review.md`.
 1. **Phase 1 next chapter:** `01-java-25-lts/07-jvm-performance-profiling.md`
    (`01.jvm-performance-profiling`) — JVM performance and profiling, then volume 02
    Spring chapters. See `meta/sessions/NEXT-SESSION.md`.

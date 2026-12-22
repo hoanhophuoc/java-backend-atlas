@@ -34,7 +34,9 @@ current, and distinct.
 
 ## Process
 1. Refresh metadata: `gh api 'user/starred?per_page=100' --paginate -H 'Accept: application/vnd.github.star+json' > sources/stars/starred.json`.
-2. Run `python3 scripts/audit_stars.py` to refresh `audits/stars/` reports and category lists.
+2. Run `python3 scripts/audit_stars.py` to refresh `audits/stars/` reports, category
+   lists and `unstar-proposal.json` / `.md` (objective flags merged with manual verdicts
+   from `audits/stars/subjective-review.json`).
 3. Owner reviews `audits/stars/unstar-proposal.md` and approves a manifest.
 4. Back up the star list (`sources/stars/starred.json` + unstar manifest) before any
    unstar action.

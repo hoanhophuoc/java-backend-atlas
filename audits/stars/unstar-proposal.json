@@ -1,65 +1,180 @@
 {
   "snapshot": "2026-12-20",
   "approved": false,
-  "recommend_unstar": [
+  "reviewed_at": "2026-12-22",
+  "proposed_unstar": [
     {
-      "id": "bcd3cb2a3db1",
-      "full_name": "google/dagger",
-      "url": "https://github.com/google/dagger",
-      "stars": 17690,
-      "language": "Java",
-      "pushed_at": "2026-12-19T19:11:00Z",
-      "archived": false,
-      "fork": true,
-      "action": "recommend_unstar",
+      "id": "a71c4e4f6990",
+      "full_name": "localstack/localstack",
+      "url": "https://github.com/localstack/localstack",
+      "stars": 65077,
+      "language": "Python",
+      "pushed_at": "2026-03-23T08:52:01Z",
+      "archived": true,
+      "fork": false,
+      "action": "review",
       "reasons": [
-        "R2 fork: starred repo is a fork; the upstream project is the canonical star"
-      ]
+        "R1 archived: repository is archived; confirm it is not a reference/classic"
+      ],
+      "verdict": "unstar",
+      "verdict_reason": "Archived (last push 2026-03-23); LocalStack consolidated development into the unified image, so this repo is read-only.",
+      "reviewed_at": "2026-12-22"
     },
     {
-      "id": "b5d9cd6a83ac",
-      "full_name": "pizlonator/fil-c",
-      "url": "https://github.com/pizlonator/fil-c",
-      "stars": 4004,
-      "language": null,
-      "pushed_at": "2026-12-17T23:21:49Z",
-      "archived": false,
-      "fork": true,
-      "action": "recommend_unstar",
-      "reasons": [
-        "R2 fork: starred repo is a fork; the upstream project is the canonical star"
-      ]
-    },
-    {
-      "id": "5cd83a909bed",
-      "full_name": "spf13/pflag",
-      "url": "https://github.com/spf13/pflag",
-      "stars": 2791,
+      "id": "9e061c5d481b",
+      "full_name": "pocketbase/pocketbase",
+      "url": "https://github.com/pocketbase/pocketbase",
+      "stars": 61562,
       "language": "Go",
-      "pushed_at": "2026-12-17T23:10:31Z",
-      "archived": false,
-      "fork": true,
-      "action": "recommend_unstar",
+      "pushed_at": "2026-10-26T18:07:11Z",
+      "archived": true,
+      "fork": false,
+      "action": "review",
       "reasons": [
-        "R2 fork: starred repo is a fork; the upstream project is the canonical star"
-      ]
+        "R1 archived: repository is archived; confirm it is not a reference/classic"
+      ],
+      "verdict": "unstar",
+      "verdict_reason": "Archived 2026-10-26; development moved to https://ganigeorgiev.com/pocketbase/pocketbase (maintainer announcement, no GitHub mirror).",
+      "reviewed_at": "2026-12-22"
     },
     {
-      "id": "5ce17d58011d",
-      "full_name": "jgrapht/jgrapht",
-      "url": "https://github.com/jgrapht/jgrapht",
-      "stars": 2785,
-      "language": "Java",
-      "pushed_at": "2026-12-14T09:03:48Z",
-      "archived": false,
-      "fork": true,
-      "action": "recommend_unstar",
+      "id": "5e8978ad9414",
+      "full_name": "FlowiseAI/Flowise",
+      "url": "https://github.com/FlowiseAI/Flowise",
+      "stars": 55625,
+      "language": "TypeScript",
+      "pushed_at": "2026-08-13T12:38:19Z",
+      "archived": true,
+      "fork": false,
+      "action": "review",
       "reasons": [
-        "R2 fork: starred repo is a fork; the upstream project is the canonical star"
-      ]
+        "R1 archived: repository is archived; confirm it is not a reference/classic"
+      ],
+      "verdict": "unstar",
+      "verdict_reason": "Archived 2026-08-13; project wound down (flowiseai.com/sunset), no active development.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "id": "64c682c2a371",
+      "full_name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "stars": 48209,
+      "language": "Python",
+      "pushed_at": "2026-11-28T10:32:25Z",
+      "archived": true,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R1 archived: repository is archived; confirm it is not a reference/classic"
+      ],
+      "verdict": "unstar",
+      "verdict_reason": "Archived 2026-11-28 after maintainer farewell (issue #601); no successor named.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "id": "1b64e4a6c9f9",
+      "full_name": "esengine/DeepSeek-Reasonix",
+      "url": "https://github.com/esengine/DeepSeek-Reasonix",
+      "stars": 35918,
+      "language": "Go",
+      "pushed_at": "2026-11-12T08:30:31Z",
+      "archived": true,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R1 archived: repository is archived; confirm it is not a reference/classic"
+      ],
+      "verdict": "unstar",
+      "verdict_reason": "Archived 2026-11-12; maintenance ended by announcement (final release v2.61.0), no successor named.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "id": "c7eae812ba2f",
+      "full_name": "jixserver/free-for-dev",
+      "url": "https://github.com/jixserver/free-for-dev",
+      "stars": 5716,
+      "language": null,
+      "pushed_at": "2024-08-15T23:40:25Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-08-15 (over 2 years)"
+      ],
+      "verdict": "unstar",
+      "verdict_reason": "Stale copy of ripienaar/free-for-dev (same description; commits 2016-2017, last push 2024-08-15); keep the canonical active list.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "id": "0d63d2fd0b86",
+      "full_name": "hashicorp/boundary",
+      "url": "https://github.com/hashicorp/boundary",
+      "stars": 4059,
+      "language": "Go",
+      "pushed_at": "2026-11-16T19:16:07Z",
+      "archived": true,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R1 archived: repository is archived; confirm it is not a reference/classic"
+      ],
+      "verdict": "unstar",
+      "verdict_reason": "Archived 2026-10-09; Boundary Community Edition deprecated, no further releases or security patches planned.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "id": "5ea89427459b",
+      "full_name": "linkedin/rest.li",
+      "url": "https://github.com/linkedin/rest.li",
+      "stars": 2533,
+      "language": "Java",
+      "pushed_at": "2026-07-22T16:32:14Z",
+      "archived": true,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R1 archived: repository is archived; confirm it is not a reference/classic"
+      ],
+      "verdict": "unstar",
+      "verdict_reason": "Archived 2026-07-22; deprecated and no longer maintained, no fixes or security patches; LinkedIn moved to gRPC.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "id": "de69fd56fe1f",
+      "full_name": "docker/mcp-gateway",
+      "url": "https://github.com/docker/mcp-gateway",
+      "stars": 1673,
+      "language": "Go",
+      "pushed_at": "2026-11-19T17:01:41Z",
+      "archived": true,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R1 archived: repository is archived; confirm it is not a reference/classic"
+      ],
+      "verdict": "unstar",
+      "verdict_reason": "Archived 2026-12-17; frozen at v0.44.3 with no named successor.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "id": "df6120c31c0f",
+      "full_name": "TestFX/TestFX",
+      "url": "https://github.com/TestFX/TestFX",
+      "stars": 980,
+      "language": "Java",
+      "pushed_at": "2024-02-12T00:09:38Z",
+      "archived": false,
+      "fork": false,
+      "action": "review",
+      "reasons": [
+        "R3 stale: no push since 2024-02-12 (over 2 years)"
+      ],
+      "verdict": "unstar",
+      "verdict_reason": "Stale since 2024-02-12; no release since v4.0.17 (2023-08) and 160 open issues; abandoned JavaFX test tool.",
+      "reviewed_at": "2026-12-22"
     }
   ],
-  "review": [
+  "keep": [
     {
       "id": "b28c1484de35",
       "full_name": "trimstray/the-book-of-secret-knowledge",
@@ -72,7 +187,10 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-11-19 (over 2 years)"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Timeless curated security reference list; slow-moving content is expected.",
+      "reviewed_at": "2026-12-22"
     },
     {
       "id": "c460f23c8dd5",
@@ -86,7 +204,10 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-06-25 (over 2 years)"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Finished classic command-line guide; no updates needed.",
+      "reviewed_at": "2026-12-22"
     },
     {
       "id": "1ebaeed0fa2b",
@@ -100,7 +221,10 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-07-29 (over 2 years)"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Classic clean-code reference with translations; stable content.",
+      "reviewed_at": "2026-12-22"
     },
     {
       "id": "dd2adb9a7cb7",
@@ -115,35 +239,24 @@
       "reasons": [
         "R1 archived: repository is archived; confirm it is not a reference/classic",
         "R3 stale: no push since 2024-07-29 (over 2 years)"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Archived 2024-07-29 ('no longer actively supported') but still a widely used classic index of interview-question lists; reference value.",
+      "reviewed_at": "2026-12-22"
     },
     {
-      "id": "a71c4e4f6990",
-      "full_name": "localstack/localstack",
-      "url": "https://github.com/localstack/localstack",
-      "stars": 65077,
-      "language": "Python",
-      "pushed_at": "2026-03-23T08:52:01Z",
-      "archived": true,
+      "full_name": "penpot/penpot",
+      "url": "https://github.com/penpot/penpot",
+      "stars": 63642,
+      "language": "Clojure",
+      "pushed_at": "2026-12-19T07:59:34Z",
+      "archived": false,
       "fork": false,
-      "action": "review",
-      "reasons": [
-        "R1 archived: repository is archived; confirm it is not a reference/classic"
-      ]
-    },
-    {
-      "id": "9e061c5d481b",
-      "full_name": "pocketbase/pocketbase",
-      "url": "https://github.com/pocketbase/pocketbase",
-      "stars": 61562,
-      "language": "Go",
-      "pushed_at": "2026-10-26T18:07:11Z",
-      "archived": true,
-      "fork": false,
-      "action": "review",
-      "reasons": [
-        "R1 archived: repository is archived; confirm it is not a reference/classic"
-      ]
+      "category": "other",
+      "verdict": "keep",
+      "verdict_reason": "Active open-source design tool (non-backend); keep in other.",
+      "reviewed_at": "2026-12-22",
+      "reasons": []
     },
     {
       "id": "b9529a6df34c",
@@ -157,21 +270,10 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-04-15 (over 2 years)"
-      ]
-    },
-    {
-      "id": "5e8978ad9414",
-      "full_name": "FlowiseAI/Flowise",
-      "url": "https://github.com/FlowiseAI/Flowise",
-      "stars": 55625,
-      "language": "TypeScript",
-      "pushed_at": "2026-08-13T12:38:19Z",
-      "archived": true,
-      "fork": false,
-      "action": "review",
-      "reasons": [
-        "R1 archived: repository is archived; confirm it is not a reference/classic"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Classic Git/GitHub cheatsheet; timeless reference.",
+      "reviewed_at": "2026-12-22"
     },
     {
       "id": "0bd054c3fb5b",
@@ -185,21 +287,10 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-10-25 (over 2 years)"
-      ]
-    },
-    {
-      "id": "64c682c2a371",
-      "full_name": "p-e-w/heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "stars": 48209,
-      "language": "Python",
-      "pushed_at": "2026-11-28T10:32:25Z",
-      "archived": true,
-      "fork": false,
-      "action": "review",
-      "reasons": [
-        "R1 archived: repository is archived; confirm it is not a reference/classic"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Curated design-pattern reference list; keep as reference.",
+      "reviewed_at": "2026-12-22"
     },
     {
       "id": "aaa9536e67b0",
@@ -213,7 +304,10 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-05-21 (over 2 years)"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Classic frontend learning list; keep as reference.",
+      "reviewed_at": "2026-12-22"
     },
     {
       "id": "5cc70d63bccf",
@@ -227,21 +321,10 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-07-28 (over 2 years)"
-      ]
-    },
-    {
-      "id": "1b64e4a6c9f9",
-      "full_name": "esengine/DeepSeek-Reasonix",
-      "url": "https://github.com/esengine/DeepSeek-Reasonix",
-      "stars": 35918,
-      "language": "Go",
-      "pushed_at": "2026-11-12T08:30:31Z",
-      "archived": true,
-      "fork": false,
-      "action": "review",
-      "reasons": [
-        "R1 archived: repository is archived; confirm it is not a reference/classic"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Curated design-tools list; keep as reference despite being stale.",
+      "reviewed_at": "2026-12-22"
     },
     {
       "id": "62c5c7bb92d8",
@@ -255,7 +338,10 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-09-01 (over 2 years)"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Curated GitHub Actions reference list; keep.",
+      "reviewed_at": "2026-12-22"
     },
     {
       "id": "df9d1a1366a4",
@@ -269,7 +355,10 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-05-14 (over 2 years)"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Timeless Go design-pattern reference.",
+      "reviewed_at": "2026-12-22"
     },
     {
       "id": "44d62b7b6cde",
@@ -283,7 +372,10 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-08-07 (over 2 years)"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Educational algorithms reference; content stays useful.",
+      "reviewed_at": "2026-12-22"
     },
     {
       "id": "c155c453ee78",
@@ -297,7 +389,27 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-05-30 (over 2 years)"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "CSS Modules documentation/spec reference; still the canonical docs.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "id": "bcd3cb2a3db1",
+      "full_name": "google/dagger",
+      "url": "https://github.com/google/dagger",
+      "stars": 17690,
+      "language": "Java",
+      "pushed_at": "2026-12-19T19:11:00Z",
+      "archived": false,
+      "fork": true,
+      "action": "recommend_unstar",
+      "reasons": [
+        "R2 fork: starred repo is a fork; the upstream project is the canonical star"
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Fork false positive: canonical Dagger (Java) repository; parent square/dagger is archived (7,260 stars, last push 2021-08-26).",
+      "reviewed_at": "2026-12-22"
     },
     {
       "id": "10f08f199126",
@@ -311,7 +423,10 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-12-08 (over 2 years)"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Curated competitive-programming reference list; keep.",
+      "reviewed_at": "2026-12-22"
     },
     {
       "id": "ba3e0b2fb98b",
@@ -325,7 +440,10 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-03-12 (over 2 years)"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Curated AWS reference list; keep as reference despite link rot.",
+      "reviewed_at": "2026-12-22"
     },
     {
       "id": "19b88391fe4d",
@@ -339,7 +457,24 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-06-04 (over 2 years)"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Finished DDD modular-monolith sample; classic architecture reference for this KB.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "full_name": "tandpfun/skill-icons",
+      "url": "https://github.com/tandpfun/skill-icons",
+      "stars": 13539,
+      "language": "SVG",
+      "pushed_at": "2026-02-27T03:42:02Z",
+      "archived": false,
+      "fork": false,
+      "category": "other",
+      "verdict": "keep",
+      "verdict_reason": "README icon collection tool; keep in other.",
+      "reviewed_at": "2026-12-22",
+      "reasons": []
     },
     {
       "id": "c810a4bba44a",
@@ -353,7 +488,10 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-11-29 (over 2 years)"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Official Go caching library; stable reference implementation.",
+      "reviewed_at": "2026-12-22"
     },
     {
       "id": "05248227f355",
@@ -367,7 +505,52 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-08-06 (over 2 years)"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Classic OpenGL tutorial reference; finished content.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "full_name": "php-fig/fig-standards",
+      "url": "https://github.com/php-fig/fig-standards",
+      "stars": 12508,
+      "language": null,
+      "pushed_at": "2026-07-03T10:58:13Z",
+      "archived": false,
+      "fork": false,
+      "category": "other",
+      "verdict": "keep",
+      "verdict_reason": "PHP-FIG standards reference; keep in other.",
+      "reviewed_at": "2026-12-22",
+      "reasons": []
+    },
+    {
+      "full_name": "FFmpeg/asm-lessons",
+      "url": "https://github.com/FFmpeg/asm-lessons",
+      "stars": 12208,
+      "language": null,
+      "pushed_at": "2026-02-22T16:52:19Z",
+      "archived": false,
+      "fork": false,
+      "category": "other",
+      "verdict": "keep",
+      "verdict_reason": "Assembly lessons reference; keep in other.",
+      "reviewed_at": "2026-12-22",
+      "reasons": []
+    },
+    {
+      "full_name": "leanprover/lean4",
+      "url": "https://github.com/leanprover/lean4",
+      "stars": 11096,
+      "language": "Lean",
+      "pushed_at": "2026-12-20T08:30:13Z",
+      "archived": false,
+      "fork": false,
+      "category": "other",
+      "verdict": "keep",
+      "verdict_reason": "Active Lean 4 language/prover; keep in other.",
+      "reviewed_at": "2026-12-22",
+      "reasons": []
     },
     {
       "id": "4dd6618168c9",
@@ -381,35 +564,69 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-08-20 (over 2 years)"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Finished Java concurrency benchmark challenge; lasting Java performance reference.",
+      "reviewed_at": "2026-12-22"
     },
     {
-      "id": "c7eae812ba2f",
-      "full_name": "jixserver/free-for-dev",
-      "url": "https://github.com/jixserver/free-for-dev",
-      "stars": 5716,
-      "language": null,
-      "pushed_at": "2024-08-15T23:40:25Z",
+      "full_name": "discord/discord-api-docs",
+      "url": "https://github.com/discord/discord-api-docs",
+      "stars": 6554,
+      "language": "MDX",
+      "pushed_at": "2026-12-18T19:32:57Z",
       "archived": false,
       "fork": false,
-      "action": "review",
-      "reasons": [
-        "R3 stale: no push since 2024-08-15 (over 2 years)"
-      ]
+      "category": "other",
+      "verdict": "keep",
+      "verdict_reason": "Official Discord API docs; active; keep in other.",
+      "reviewed_at": "2026-12-22",
+      "reasons": []
     },
     {
-      "id": "0d63d2fd0b86",
-      "full_name": "hashicorp/boundary",
-      "url": "https://github.com/hashicorp/boundary",
-      "stars": 4059,
-      "language": "Go",
-      "pushed_at": "2026-11-16T19:16:07Z",
-      "archived": true,
+      "full_name": "gpuweb/gpuweb",
+      "url": "https://github.com/gpuweb/gpuweb",
+      "stars": 5562,
+      "language": "Bikeshed",
+      "pushed_at": "2026-12-18T19:34:50Z",
+      "archived": false,
       "fork": false,
-      "action": "review",
+      "category": "other",
+      "verdict": "keep",
+      "verdict_reason": "WebGPU specification; active; keep in other.",
+      "reviewed_at": "2026-12-22",
+      "reasons": []
+    },
+    {
+      "id": "b5d9cd6a83ac",
+      "full_name": "pizlonator/fil-c",
+      "url": "https://github.com/pizlonator/fil-c",
+      "stars": 4004,
+      "language": null,
+      "pushed_at": "2026-12-17T23:21:49Z",
+      "archived": false,
+      "fork": true,
+      "action": "recommend_unstar",
       "reasons": [
-        "R1 archived: repository is archived; confirm it is not a reference/classic"
-      ]
+        "R2 fork: starred repo is a fork; the upstream project is the canonical star"
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Fork false positive: author's canonical Fil-C project (GitHub marks it a fork of llvm/llvm-project); not a duplicate of an active upstream repo.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "full_name": "netwide-assembler/nasm",
+      "url": "https://github.com/netwide-assembler/nasm",
+      "stars": 3391,
+      "language": "Assembly",
+      "pushed_at": "2026-08-19T23:47:10Z",
+      "archived": false,
+      "fork": false,
+      "category": "other",
+      "verdict": "keep",
+      "verdict_reason": "Active x86 assembler; keep in other.",
+      "reviewed_at": "2026-12-22",
+      "reasons": []
     },
     {
       "id": "35f22f169e14",
@@ -423,7 +640,10 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2024-10-16 (over 2 years)"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Educational algorithms reference; content stays useful.",
+      "reviewed_at": "2026-12-22"
     },
     {
       "id": "2607d62d551c",
@@ -437,49 +657,111 @@
       "action": "review",
       "reasons": [
         "R3 stale: no push since 2023-04-25 (over 2 years)"
-      ]
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Go concurrency reference guide; timeless notes.",
+      "reviewed_at": "2026-12-22"
     },
     {
-      "id": "5ea89427459b",
-      "full_name": "linkedin/rest.li",
-      "url": "https://github.com/linkedin/rest.li",
-      "stars": 2533,
-      "language": "Java",
-      "pushed_at": "2026-07-22T16:32:14Z",
-      "archived": true,
-      "fork": false,
-      "action": "review",
-      "reasons": [
-        "R1 archived: repository is archived; confirm it is not a reference/classic"
-      ]
-    },
-    {
-      "id": "de69fd56fe1f",
-      "full_name": "docker/mcp-gateway",
-      "url": "https://github.com/docker/mcp-gateway",
-      "stars": 1673,
+      "id": "5cd83a909bed",
+      "full_name": "spf13/pflag",
+      "url": "https://github.com/spf13/pflag",
+      "stars": 2791,
       "language": "Go",
-      "pushed_at": "2026-11-19T17:01:41Z",
-      "archived": true,
-      "fork": false,
-      "action": "review",
+      "pushed_at": "2026-12-17T23:10:31Z",
+      "archived": false,
+      "fork": true,
+      "action": "recommend_unstar",
       "reasons": [
-        "R1 archived: repository is archived; confirm it is not a reference/classic"
-      ]
+        "R2 fork: starred repo is a fork; the upstream project is the canonical star"
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Fork false positive: canonical Go pflag; parent ogier/pflag is dormant (553 stars, last push 2020-10-25).",
+      "reviewed_at": "2026-12-22"
     },
     {
-      "id": "df6120c31c0f",
-      "full_name": "TestFX/TestFX",
-      "url": "https://github.com/TestFX/TestFX",
-      "stars": 980,
+      "id": "5ce17d58011d",
+      "full_name": "jgrapht/jgrapht",
+      "url": "https://github.com/jgrapht/jgrapht",
+      "stars": 2785,
       "language": "Java",
-      "pushed_at": "2024-02-12T00:09:38Z",
+      "pushed_at": "2026-12-14T09:03:48Z",
+      "archived": false,
+      "fork": true,
+      "action": "recommend_unstar",
+      "reasons": [
+        "R2 fork: starred repo is a fork; the upstream project is the canonical star"
+      ],
+      "verdict": "keep",
+      "verdict_reason": "Fork false positive: canonical JGraphT; parent lingeringsocket/jgrapht has 10 stars.",
+      "reviewed_at": "2026-12-22"
+    },
+    {
+      "full_name": "latex3/latex2e",
+      "url": "https://github.com/latex3/latex2e",
+      "stars": 2543,
+      "language": "TeX",
+      "pushed_at": "2026-12-18T14:36:08Z",
       "archived": false,
       "fork": false,
-      "action": "review",
-      "reasons": [
-        "R3 stale: no push since 2024-02-12 (over 2 years)"
-      ]
+      "category": "other",
+      "verdict": "keep",
+      "verdict_reason": "Active LaTeX kernel; keep in other.",
+      "reviewed_at": "2026-12-22",
+      "reasons": []
+    },
+    {
+      "full_name": "Perl/perl5",
+      "url": "https://github.com/Perl/perl5",
+      "stars": 2377,
+      "language": "Perl",
+      "pushed_at": "2026-12-19T10:39:28Z",
+      "archived": false,
+      "fork": false,
+      "category": "other",
+      "verdict": "keep",
+      "verdict_reason": "Active Perl language; keep in other.",
+      "reviewed_at": "2026-12-22",
+      "reasons": []
     }
-  ]
+  ],
+  "unresolved": [],
+  "duplicate_groups": {
+    "agent-skills": "distinct skill collections (addyosmani, vercel-labs, supabase) - keep all",
+    "atlas": "Atlas-OS Windows tool vs ariga/atlas schema migration - distinct",
+    "bun": "oven-sh/bun JS runtime vs uptrace/bun Go ORM - distinct",
+    "carbon": "carbon-app code screenshots vs dromara/carbon Go time library - distinct",
+    "cleanarchitecture": "two independent ASP.NET Clean Architecture templates (jasontaylordev, ardalis) - distinct",
+    "cli": "six different CLIs (GitHub, urfave, Lark, npm, Docker, Entire) - distinct",
+    "community": "kubernetes/community docs vs community/community GitHub feedback - distinct",
+    "core": "seven unrelated projects (home-assistant, vuejs, dotnet, adonisjs, LibreOffice, cogentcore, metacall) - distinct",
+    "crystal": "crystal-lang language vs graphile/crystal monorepo - distinct",
+    "dagger": "google/dagger Java DI (canonical) vs dagger/dagger CI engine - distinct products",
+    "delta": "dandavison/delta diff viewer vs delta-io/delta lakehouse - distinct",
+    "dns": "miekg/dns library vs kubernetes/dns service - distinct",
+    "dotnet": "microsoft/dotnet announcement home vs dotnet/dotnet VMR - distinct roles, keep both",
+    "free-for-dev": "jixserver/free-for-dev is a stale copy (commits 2016-2017) of canonical ripienaar/free-for-dev - unstar jixserver, keep ripienaar",
+    "fx": "antonmedv/fx JSON viewer vs uber-go/fx DI framework - distinct",
+    "go": "golang/go language vs TheAlgorithms/Go - distinct",
+    "go-sqlite3": "mattn/go-sqlite3 (cgo) vs ncruces/go-sqlite3 (wasm2go) - distinct drivers, keep both",
+    "goose": "aaif-goose/goose AI agent vs pressly/goose migration tool - distinct",
+    "javascript": "airbnb/javascript style guide vs TheAlgorithms/JavaScript - distinct",
+    "jet": "go-jet/jet SQL builder vs CloudyKit/jet template engine - distinct",
+    "kong": "Kong/kong API gateway vs alecthomas/kong CLI parser - distinct",
+    "kratos": "go-kratos/kratos microservice framework vs ory/kratos identity - distinct",
+    "orm": "prisma/orm (TypeScript) vs doctrine/orm (PHP) - distinct",
+    "pebble": "cockroachdb/pebble KV store vs PebbleTemplates/pebble Java template engine - distinct",
+    "plugins": "cursor/plugins vs openai/plugins agent plugin collections - distinct",
+    "protobuf": "protocolbuffers/protobuf (C++ core) vs golang/protobuf (Go support) - distinct",
+    "raft": "hashicorp/raft vs etcd-io/raft implementations - distinct",
+    "rust": "rust-lang/rust vs TheAlgorithms/Rust - distinct",
+    "sdk": "dart-lang/sdk vs dotnet/sdk - distinct",
+    "server": "nextcloud/server, bitwarden/server, MariaDB/server - distinct",
+    "skills": "nine independent agent-skill collections from different authors/orgs - distinct",
+    "spec": "score, cloudevents, WebAssembly, oam, openfeature specs - distinct",
+    "strata": "Niko1221/Strata AI models vs lgse/strata file manager - distinct",
+    "typescript": "microsoft/TypeScript vs TheAlgorithms/TypeScript - distinct",
+    "uuid": "gofrs/uuid (Go) vs uuid-rs/uuid (Rust) - distinct",
+    "warp": "warpdotdev/warp terminal vs seanmonstar/warp web framework - distinct"
+  }
 }

@@ -2,9 +2,10 @@
 
 - Audited starred repos: **2381** (snapshot 2026-12-20)
 - Categories used: **21**
-- Unstar candidates (`recommend_unstar`): **4**
-- Review candidates (`review`): **30**
+- Objective unstar candidates (`recommend_unstar`): **4**
+- Objective review candidates (`review`): **30**
 - Duplicate-name groups to inspect: **36**
+- Manual review (2026-12-22): **10** proposed unstar, **34** kept, **0** unresolved
 
 > No GitHub state was changed. `unstar-proposal.json` / `.md` are proposals that
 > require owner approval; a backup of the full star list is exported before any
@@ -72,10 +73,12 @@ Category folders: `audits/stars/categories/<category>.md` (one list per category
 - **R5 duplicate names** — same repo basename from different owners; inspect for replaced/superseded tools.
 
 Subjective duplicate/quality review (better alternative exists, obsolete tool, low value)
-is done manually and recorded in `unstar-proposal.json` after owner approval.
+lives in `subjective-review.json` and is merged into `unstar-proposal.json` / `.md`;
+nothing is unstarred before owner approval.
 
 ## Status
 
 - Step 1 (this report): metadata audit and category folders, read-only — done 2026-12-20.
-- Step 2: owner reviews unstar proposals and approves a manifest — pending.
-- Step 3: backup star list, then unstar approved items — pending owner approval.
+- Step 2: manual review recorded in `subjective-review.json` (2026-12-22) — done;
+  owner approval pending.
+- Step 3: backup star list, then unstar only the owner-approved manifest — pending owner approval.
