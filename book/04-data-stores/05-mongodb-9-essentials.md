@@ -8,7 +8,7 @@ status: outline
 verified_at: null
 versions:
   java: '25'
-  spring-boot: 4.2.0
+  spring-boot: 4.2.1
   mongodb: 9.0.9
 sources: []
 prerequisites: []
@@ -27,7 +27,7 @@ tags:
 
 ## 2. How it works (deep dive)
 
-## 3. Modern usage (java 25 / spring-boot 4.2.0 / mongodb 9.0.9)
+## 3. Modern usage (java 25 / spring-boot 4.2.1 / mongodb 9.0.9)
 
 ## 4. What changed, deprecated, or removed
 

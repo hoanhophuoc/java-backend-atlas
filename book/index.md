@@ -4,7 +4,7 @@ A living, version-aware, source-cited English knowledge base for backend develop
 with **Java 25 LTS** and **Spring Boot 4.2**.
 
 > **Status:** Phase 1 in progress — Phase 0 foundation, sources registry, and audits are
-> in place; 5 chapters are `verified` and 81 remain `outline`. Chapters ship through the
+> in place; 9 chapters are `verified` and 77 remain `outline`. Chapters ship through the
 > research-packet → draft → independent verification pipeline
 > (`meta/authoring-protocol.md`).
 

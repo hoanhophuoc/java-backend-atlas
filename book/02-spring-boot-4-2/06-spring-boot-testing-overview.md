@@ -8,7 +8,7 @@ status: outline
 verified_at: null
 versions:
   java: '25'
-  spring-boot: 4.2.0
+  spring-boot: 4.2.1
   junit: 6.1.3
   testcontainers: 2.0.5
 sources: []
@@ -28,7 +28,7 @@ tags:
 
 ## 2. How it works (deep dive)
 
-## 3. Modern usage (java 25 / spring-boot 4.2.0 / junit 6.1.3 / testcontainers 2.0.5)
+## 3. Modern usage (java 25 / spring-boot 4.2.1 / junit 6.1.3 / testcontainers 2.0.5)
 
 ## 4. What changed, deprecated, or removed
 

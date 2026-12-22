@@ -8,7 +8,7 @@ status: outline
 verified_at: null
 versions:
   java: '25'
-  spring-boot: 4.2.0
+  spring-boot: 4.2.1
   hibernate-orm: 7.4.18.Final
 sources: []
 prerequisites: []
@@ -27,7 +27,7 @@ tags:
 
 ## 2. How it works (deep dive)
 
-## 3. Modern usage (java 25 / spring-boot 4.2.0 / hibernate-orm 7.4.18.Final)
+## 3. Modern usage (java 25 / spring-boot 4.2.1 / hibernate-orm 7.4.18.Final)
 
 ## 4. What changed, deprecated, or removed
 

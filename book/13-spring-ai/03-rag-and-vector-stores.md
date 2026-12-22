@@ -8,8 +8,8 @@ status: outline
 verified_at: null
 versions:
   java: '25'
-  spring-boot: 4.2.0
-  spring-ai: 2.1.0
+  spring-boot: 4.2.1
+  spring-ai: 2.1.1
   postgresql: '19.0'
 sources: []
 prerequisites: []
@@ -28,7 +28,7 @@ tags:
 
 ## 2. How it works (deep dive)
 
-## 3. Modern usage (java 25 / spring-boot 4.2.0 / spring-ai 2.1.0 / postgresql 19.0)
+## 3. Modern usage (java 25 / spring-boot 4.2.1 / spring-ai 2.1.1 / postgresql 19.0)
 
 ## 4. What changed, deprecated, or removed
 

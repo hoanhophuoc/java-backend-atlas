@@ -8,7 +8,7 @@ status: outline
 verified_at: null
 versions:
   java: '25'
-  spring-boot: 4.2.0
+  spring-boot: 4.2.1
   redis: 8.12.2
 sources: []
 prerequisites: []
@@ -27,7 +27,7 @@ tags:
 
 ## 2. How it works (deep dive)
 
-## 3. Modern usage (java 25 / spring-boot 4.2.0 / redis 8.12.2)
+## 3. Modern usage (java 25 / spring-boot 4.2.1 / redis 8.12.2)
 
 ## 4. What changed, deprecated, or removed
 

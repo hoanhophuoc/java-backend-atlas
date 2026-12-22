@@ -315,6 +315,36 @@ class VerifyKbTests(unittest.TestCase):
             matched2, _ = affected_chapters(_versions(tmp), book, "java")
             self.assertEqual(len(matched2), 1)
 
+    def test_navigation_count_mismatch(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            book = tmp / "book"
+            _page(
+                book,
+                "01-java/01-a.md",
+                cid="01.a",
+                status="verified",
+                verified_at="2026-12-01",
+                sources=["openjdk-jdk25"],
+            )
+            _page(book, "01-java/02-b.md", cid="01.b", chapter=2)
+            (book / "index.md").write_text(
+                "5 chapters are `verified` and 81 remain `outline`.\n", encoding="utf-8"
+            )
+            (tmp / "README.md").write_text(
+                "locally for all 115 active in-scope books.\n", encoding="utf-8"
+            )
+            reg = tmp / "sources/registry"
+            reg.mkdir(parents=True)
+            (reg / "books.json").write_text(
+                '{"books": [{"scope": "core-backend"}, {"scope": "adjacent"}]}',
+                encoding="utf-8",
+            )
+            errors = self._run(book, _versions(tmp), _sources(tmp))["errors"]
+            joined = "\n".join(errors)
+            self.assertIn("index.md: states 5 verified / 81 outline", joined)
+            self.assertIn("README.md: states 115 active in-scope books", joined)
+
     def test_real_kb_is_valid(self):
         root = Path(__file__).resolve().parent.parent
         res = validate_kb(

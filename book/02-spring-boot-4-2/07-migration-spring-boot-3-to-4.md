@@ -8,8 +8,8 @@ status: outline
 verified_at: null
 versions:
   java: '25'
-  spring-framework: 7.1.0
-  spring-boot: 4.2.0
+  spring-framework: 7.1.1
+  spring-boot: 4.2.1
 sources: []
 prerequisites: []
 related: []
@@ -27,7 +27,7 @@ tags:
 
 ## 2. How it works (deep dive)
 
-## 3. Modern usage (java 25 / spring-framework 7.1.0 / spring-boot 4.2.0)
+## 3. Modern usage (java 25 / spring-framework 7.1.1 / spring-boot 4.2.1)
 
 ## 4. What changed, deprecated, or removed
 

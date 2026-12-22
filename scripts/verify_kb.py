@@ -9,6 +9,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sys
 from datetime import date
@@ -252,7 +253,53 @@ def validate_kb(
                             f"{rel}: {field} references unknown chapter {ref!r}"
                         )
 
+    errors.extend(_navigation_count_errors(book_dir, pages))
+
     return {"errors": errors, "pages": pages, "chapter_count": len(chapter_files)}
+
+
+def _navigation_count_errors(book_dir: Path, pages: list[dict]) -> list[str]:
+    """Check that live counts in navigation pages match the actual KB/registry."""
+    errors: list[str] = []
+    statuses: dict[str, int] = {}
+    for page in pages:
+        status = page["frontmatter"].get("status", "unknown")
+        statuses[status] = statuses.get(status, 0) + 1
+
+    index = book_dir / "index.md"
+    if index.exists():
+        match = re.search(
+            r"(\d+) chapters are `verified` and (\d+) remain `outline`",
+            index.read_text(encoding="utf-8"),
+        )
+        if match:
+            actual = (statuses.get("verified", 0), statuses.get("outline", 0))
+            stated = (int(match.group(1)), int(match.group(2)))
+            if stated != actual:
+                errors.append(
+                    f"index.md: states {stated[0]} verified / {stated[1]} outline, "
+                    f"actual is {actual[0]} verified / {actual[1]} outline"
+                )
+
+    readme = book_dir.parent / "README.md"
+    books = book_dir.parent / "sources/registry/books.json"
+    if readme.exists() and books.exists():
+        match = re.search(
+            r"all (\d+) active in-scope books", readme.read_text(encoding="utf-8")
+        )
+        if match:
+            data = json.loads(books.read_text(encoding="utf-8"))
+            actual = sum(
+                1
+                for book in data.get("books", [])
+                if book.get("scope") in ("core-backend", "foundational-se")
+            )
+            if int(match.group(1)) != actual:
+                errors.append(
+                    f"README.md: states {match.group(1)} active in-scope books, "
+                    f"actual is {actual}"
+                )
+    return errors
 
 
 def affected_chapters(
