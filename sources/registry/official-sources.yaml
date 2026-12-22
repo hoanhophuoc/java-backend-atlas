@@ -606,3 +606,185 @@ sources:
     tier: 1
     verified_at: "2026-12-22"
     status: verified
+  - id: spring-framework-beans-introduction
+    name: "Spring Framework 7.1 Reference: Introduction to the Spring IoC Container and Beans"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/introduction.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-beans-basics
+    name: "Spring Framework 7.1 Reference: Container Overview"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/basics.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-bean-definition
+    name: "Spring Framework 7.1 Reference: Bean Overview"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/definition.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-di-collaborators
+    name: "Spring Framework 7.1 Reference: Dependency Injection"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-collaborators.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-annotation-config
+    name: "Spring Framework 7.1 Reference: Annotation-based Container Configuration"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/annotation-config.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-autowired
+    name: "Spring Framework 7.1 Reference: Using @Autowired"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/autowired.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-autowired-primary
+    name: "Spring Framework 7.1 Reference: Fine-tuning Annotation-based Autowiring with @Primary or @Fallback"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/autowired-primary.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-autowired-qualifiers
+    name: "Spring Framework 7.1 Reference: Fine-tuning Annotation-based Autowiring with Qualifiers"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/autowired-qualifiers.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-postconstruct-predestroy
+    name: "Spring Framework 7.1 Reference: Using @PostConstruct and @PreDestroy"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/postconstruct-and-predestroy-annotations.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-bean-lifecycle
+    name: "Spring Framework 7.1 Reference: Customizing the Nature of a Bean"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/factory-nature.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-bean-scopes
+    name: "Spring Framework 7.1 Reference: Bean Scopes"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/factory-scopes.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-java-basic-concepts
+    name: "Spring Framework 7.1 Reference: Basic Concepts: @Bean and @Configuration"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/java/basic-concepts.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-configuration-annotation
+    name: "Spring Framework 7.1 Reference: Using @Configuration"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/java/configuration-annotation.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-bean-annotation
+    name: "Spring Framework 7.1 Reference: Using the @Bean Annotation"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/java/bean-annotation.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-classpath-scanning
+    name: "Spring Framework 7.1 Reference: Classpath Scanning and Managed Components"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/classpath-scanning.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-standard-annotations
+    name: "Spring Framework 7.1 Reference: Using JSR-330 Standard Annotations"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/standard-annotations.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-programmatic-bean-registration
+    name: "Spring Framework 7.1 Reference: Programmatic Bean Registration"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/java/programmatic-bean-registration.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-factory-extension
+    name: "Spring Framework 7.1 Reference: Container Extension Points"
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/factory-extension.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-7-0-release-notes
+    name: "Spring Framework 7.0 Release Notes (GitHub wiki)"
+    url: "https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-7-1-1-bean-registrar-javadoc
+    name: "Spring Framework 7.1.1 Javadoc: BeanRegistrar"
+    url: "https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/beans/factory/BeanRegistrar.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-7-1-1-bean-registry-javadoc
+    name: "Spring Framework 7.1.1 Javadoc: BeanRegistry"
+    url: "https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/beans/factory/BeanRegistry.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-7-1-1-fallback-javadoc
+    name: "Spring Framework 7.1.1 Javadoc: Fallback"
+    url: "https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/context/annotation/Fallback.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-spring-beans-di
+    name: "Spring Boot 4.2 Reference: Spring Beans and Dependency Injection"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/using/spring-beans-and-dependency-injection.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-springbootapplication
+    name: "Spring Boot 4.2 Reference: Using the @SpringBootApplication Annotation"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/using/using-the-springbootapplication-annotation.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-structuring-your-code
+    name: "Spring Boot 4.2 Reference: Structuring Your Code"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/using/structuring-your-code.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-application-properties
+    name: "Spring Boot 4.2 Application Properties"
+    url: "https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified

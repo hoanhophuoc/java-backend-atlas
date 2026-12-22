@@ -8,32 +8,36 @@ Read AGENTS.md, meta/STATE.md, meta/star-guidelines.md,
 audits/gaps/GAP_ANALYSIS.md, audits/books/BOOKS_AUDIT.md, and
 meta/sessions/NEXT-SESSION.md.
 
-Context: As of 2026-12-22 there are 8 verified chapters (78 outline remain):
-chapter 07 `book/01-java-25-lts/07-jvm-performance-profiling.md`
-(`01.jvm-performance-profiling`) was authored with research packet
-`sources/excerpts/07-jvm-performance-profiling.md`, verification record
-`meta/verifications/07-jvm-performance-profiling.md`, and runnable example
-`code/java-jvm-performance-profiling/` (3 deterministic tests). Official
-sources registry now has 86 tier-1 entries (added JEP 328/349/483, JDK 25
-`jfr`/`jcmd`/Tools index, OpenJDK JMH page). Chapter 07 status is verified
-with `verified_at: 2026-12-22`; all gates pass. Track A/D/F and Track B/C
-from the earlier roadmap are done; Track D unstar proposal still needs owner
-approval; no stars removed. Bookmark repo `Projects/Bookmark` is at local
-commit e657c56 (not pushed). The 2026-12-22 export
-`Projects/Bookmark/bookmarks_12_22_26.html` has been synced (2,121 anchors:
-2,074 real + 47 suggested; 10 new `_Review` links pinned; 4 prior items left
-export; deletion-list IDs 1184/83 still in raw export and dropped at build).
-KB registry/report show 2,119 anchors = 2,072 real bookmarks + 47
-`_Review/Suggested`; link health 2,119/2,119 cached (1,990 ok, 129 non-OK, 0
-dead). Raw Chrome exports and `/home/phuochoan/BOOKS` are read-only. Owner
-approved continuing on phase-0-foundation with local commits (no push),
-archive moves only via approved manifest, unstar only via approved manifest.
+Context: As of 2026-12-22 there are 9 verified chapters (77 outline remain):
+chapter 02 `book/02-spring-boot-4-2/02-ioc-container-and-beans.md`
+(`02.ioc-container-and-beans`, junior) was authored and independently verified
+with research packet `sources/excerpts/02-ioc-container-and-beans.md`,
+verification record `meta/verifications/02-ioc-container-and-beans.md`, and
+runnable example `code/java-ioc-container-and-beans/` (12 deterministic tests,
+Boot 4.2.1 BOM resolving Spring Framework 7.1.1, Temurin 25.0.5.1). Chapter 07
+`book/01-java-25-lts/07-jvm-performance-profiling.md` was verified in the
+same day with `code/java-jvm-performance-profiling/` (3 tests). Official
+sources registry now has 112 tier-1 entries (added 26 Spring Framework/Boot
+sources for chapter 02: reference pages, 7.0/7.1 release notes, javadocs,
+Boot 4.2 docs). Chapter 02 is verified with `verified_at: 2026-12-22`; all
+gates pass. Track A/D/F and Track B/C from the earlier roadmap are done;
+Track D unstar proposal still needs owner approval; no stars removed.
+Bookmark repo `Projects/Bookmark` is at local commit e657c56 (not pushed).
+The 2026-12-22 export `Projects/Bookmark/bookmarks_12_22_26.html` has been
+synced (2,121 anchors: 2,074 real + 47 suggested; 10 new `_Review` links
+pinned; 4 prior items left export; deletion-list IDs 1184/83 still in raw
+export and dropped at build). KB registry/report show 2,119 anchors =
+2,072 real bookmarks + 47 `_Review/Suggested`; link health 2,119/2,119 cached
+(1,990 ok, 129 non-OK, 0 dead). Raw Chrome exports and `/home/phuochoan/BOOKS`
+are read-only. Owner approved continuing on phase-0-foundation with local
+commits (no push), archive moves only via approved manifest, unstar only
+via approved manifest.
 
 Tasks this session, in order:
-1. Write the next chapter: `book/02-spring-boot-4-2/02-ioc-container-and-beans.md`
-   (id `02.ioc-container-and-beans`, junior) following the full chapter
-   workflow: research packet from official Spring Framework 7.1 / Spring Boot
-   4.2 docs + in-scope books, draft, runnable Gradle module with deterministic
+1. Write the next chapter: `book/02-spring-boot-4-2/03-auto-configuration-and-starters.md`
+   (id `02.auto-configuration-and-starters`, middle) following the full chapter
+   workflow: research packet from official Spring Boot 4.2 / Spring Framework
+   7.1 docs + in-scope books, draft, runnable Gradle module with deterministic
    tests, fresh-context independent verifier, verification record, coverage
    matrix/STATE update, local commit. Then continue the remaining volume 02
    Spring chapters and other outline volumes.

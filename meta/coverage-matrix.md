@@ -38,7 +38,7 @@ _Books: Pro Spring Boot 4 (2026), Learning Spring Boot 4 (2026), Spring Start He
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
 | 1 | Spring Framework 7.1 and Spring Boot 4.2: What's New | `02.spring-7-1-boot-4-2-overview` | middle | `java=25`, `spring-framework=7.1.1`, `spring-boot=4.2.1` | `sources/excerpts/02-spring-7-1-boot-4-2-overview.md` | verified |
-| 2 | IoC Container, Dependency Injection, and Bean Lifecycle | `02.ioc-container-and-beans` | junior | `java=25`, `spring-framework=7.1.0`, `spring-boot=4.2.0` | — | outline |
+| 2 | IoC Container, Dependency Injection, and Bean Lifecycle | `02.ioc-container-and-beans` | junior | `java=25`, `spring-framework=7.1.1`, `spring-boot=4.2.1` | `sources/excerpts/02-ioc-container-and-beans.md` (27 official source ids + 3 books) | verified |
 | 3 | Auto-Configuration and Starters | `02.auto-configuration-and-starters` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |
 | 4 | Spring MVC and REST Controllers | `02.web-mvc-and-rest` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |
 | 5 | Configuration Properties, Profiles, and Validation | `02.configuration-and-profiles` | middle | `java=25`, `spring-boot=4.2.0` | — | outline |
