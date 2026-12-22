@@ -552,10 +552,10 @@ sources:
     status: verified
   - id: spring-framework-error-responses
     name: Spring Framework 7.1 Error Responses (RFC 9457)
-    url: "https://docs.spring.io/spring/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html"
+    url: "https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html"
     topic: api-design
     tier: 1
-    verified_at: "2026-12-17"
+    verified_at: "2026-12-22"
     status: verified
   - id: openjdk-jep328
     name: JEP 328 Flight Recorder
@@ -855,6 +855,111 @@ sources:
     name: "Spring Boot 4.2.1 API: ApplicationContextRunner"
     url: "https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/test/context/runner/ApplicationContextRunner.html"
     topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-web-mvc
+    name: "Spring Framework 7.1 Reference: Spring Web MVC"
+    url: "https://docs.spring.io/spring-framework/reference/7.1/web/webmvc.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-mvc-servlet
+    name: "Spring Framework 7.1 Reference: DispatcherServlet"
+    url: "https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-servlet.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-mvc-controller-declaration
+    name: "Spring Framework 7.1 Reference: Annotated Controllers - Declaration"
+    url: "https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-mvc-request-mapping
+    name: "Spring Framework 7.1 Reference: Mapping Requests"
+    url: "https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-requestmapping.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-mvc-method-arguments
+    name: "Spring Framework 7.1 Reference: Handler Method Arguments"
+    url: "https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-methods/arguments.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-mvc-return-values
+    name: "Spring Framework 7.1 Reference: Handler Method Return Values"
+    url: "https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-methods/return-types.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-mvc-request-body
+    name: "Spring Framework 7.1 Reference: @RequestBody"
+    url: "https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-methods/requestbody.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-mvc-message-converters
+    name: "Spring Framework 7.1 Reference: HTTP Message Conversion"
+    url: "https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/message-converters.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-mvc-controller-advice
+    name: "Spring Framework 7.1 Reference: Controller Advice"
+    url: "https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-advice.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-mvc-validation
+    name: "Spring Framework 7.1 Reference: Validation (Spring MVC)"
+    url: "https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-validation.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-mvc-api-versioning
+    name: "Spring Framework 7.1 Reference: API Versioning"
+    url: "https://docs.spring.io/spring-framework/reference/7.1/web/webmvc-versioning.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-servlet-web-applications
+    name: "Spring Boot 4.2 Reference: Servlet Web Applications"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/web/servlet.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-validation
+    name: "Spring Boot 4.2 Reference: Validation"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/io/validation.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-testing-spring-boot-applications
+    name: "Spring Boot 4.2 Reference: Testing Spring Boot Applications"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-7-1-1-problemdetail-javadoc
+    name: "Spring Framework 7.1.1 API: ProblemDetail"
+    url: "https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/http/ProblemDetail.html"
+    topic: api-design
     tier: 1
     verified_at: "2026-12-22"
     status: verified

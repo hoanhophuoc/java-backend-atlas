@@ -55,11 +55,12 @@ Read `AGENTS.md` before editing. Non-negotiables:
 
 Phase 0 (foundation) complete. Book verdicts re-verified against live sources
 (`audits/books/BOOK_VERIFICATION.md`), coverage sheet added, and book text extracted
-locally for all 104 active in-scope books. Phase 1 is in progress: ten chapters are
+locally for all 104 active in-scope books. Phase 1 is in progress: eleven chapters are
 verified with runnable code (`code/java25-overview/`, `code/java-language-features/`,
 `code/java-virtual-threads/`, `code/java-structured-concurrency/`,
 `code/java-collections-streams/`, `code/java-jvm-memory-and-gc/`,
 `code/java-jvm-performance-profiling/`, `code/spring-boot-4-2-overview/`,
-`code/java-ioc-container-and-beans/`, and `code/java-auto-configuration-and-starters/`);
-76 chapters remain `outline`. See `meta/STATE.md`
+`code/java-ioc-container-and-beans/`, `code/java-auto-configuration-and-starters/`,
+and `code/java-web-mvc-and-rest/`);
+75 chapters remain `outline`. See `meta/STATE.md`
 for live status and `meta/sessions/NEXT-SESSION.md` for the next resume prompt.

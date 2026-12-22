@@ -2,12 +2,12 @@
 
 **Last updated:** 2026-12-22
 **Branch:** `phase-0-foundation`
-**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (10 verified chapters; refreshed to Spring Boot 4.2.1 / Spring Framework 7.1.1 on 2026-12-22; JVM performance and profiling verified 2026-12-22; IoC container and auto-configuration chapters verified 2026-12-22).
+**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (11 verified chapters; refreshed to Spring Boot 4.2.1 / Spring Framework 7.1.1 on 2026-12-22; JVM performance and profiling verified 2026-12-22; IoC container, auto-configuration, and web MVC/REST chapters verified 2026-12-22).
 
 ## Verified snapshot (2026-12-22)
 
 See `sources/registry/versions.yaml` for the full matrix and source URLs (most rows
-verified 2026-12-17; Spring rows, Java, and the two version-pinned verified chapters
+verified 2026-12-17; Spring rows, Java, and the version-pinned verified chapters
 re-verified 2026-12-22; Maven verified 2026-12-18).
 
 - Java 25 LTS (Java 27 non-LTS; JDK 27.0.1.1 GA verified 2026-12-20)
@@ -108,11 +108,13 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   report: `audits/bookmarks/YOUTUBE_TRANSCRIPTS.md`.
 - **Registries:** `sources/registry/versions.yaml` (22 rows, all verified; Spring rows
   and Java re-verified 2026-12-20; Maven 3.10.3 verified 2026-12-18),
-  `sources/registry/official-sources.yaml` (122 tier-1 sources; added Boot 4.2.1 and
+  `sources/registry/official-sources.yaml` (137 tier-1 sources; added Boot 4.2.1 and
   Framework 7.1.1 release notes 2026-12-22, JFR/JMH/JDK 25 JFR tool sources for
   chapter 07 on 2026-12-22, 26 official Spring Framework/Boot source entries for
-  chapter 02 on 2026-12-22, and 10 official auto-configuration reference/Javadoc/
-  migration sources for chapter 03 on 2026-12-22).
+  chapter 02 on 2026-12-22, 10 official auto-configuration reference/Javadoc/
+  migration sources for chapter 03 on 2026-12-22, and 15 official MVC/REST,
+  ProblemDetail, API versioning, and Jackson 3 reference/Javadoc/migration sources
+  for chapter 04 on 2026-12-22, plus a corrected error-responses URL).
 - **GitHub stars audit (2026-12-20 snapshot, read-only):** 2,381 starred repos classified
   into 21 categories (`audits/stars/categories/`, `audits/stars/star-categories.json`);
   `audits/stars/STARS_AUDIT.md`, `meta/star-guidelines.md`, local star dump
@@ -125,12 +127,12 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
 - **Agent memory (2026-12-20):** Basic Memory 0.18.5 project `central` at
   `~/.agents/memory`; MCP added to OpenCode, Codex, Freebuff; shared global AGENTS
   section added. Backups `*.bak-2026-12-20`.
-- **Book outline:** 16 volumes, 86 chapter stubs; **10 verified**
+- **Book outline:** 16 volumes, 86 chapter stubs; **11 verified**
   (`01.java-25-overview`, `01.language-features`, `01.virtual-threads`,
   `01.structured-concurrency-scoped-values`, `01.collections-streams-generics`,
   `01.jvm-memory-and-gc`, `01.jvm-performance-profiling`,
   `02.spring-7-1-boot-4-2-overview`, `02.ioc-container-and-beans`,
-  `02.auto-configuration-and-starters`), 76 outline.
+  `02.auto-configuration-and-starters`, `02.web-mvc-and-rest`), 75 outline.
   Coverage matrix and volume READMEs updated.
 - **Verified chapters and code:**
   - `book/01-java-25-lts/01-java-25-overview.md` + packet `sources/excerpts/01-java-25-overview.md`
@@ -190,6 +192,13 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
     + `spring-boot-autoconfigure-processor`; 9 tests covering imports-file discovery,
     user-bean back-off, boolean property, missing class, exclusions, and generated
     metadata; verified 2026-12-22).
+  - `book/02-spring-boot-4-2/04-web-mvc-and-rest.md` + packet
+    `sources/excerpts/04-web-mvc-and-rest.md` + verification
+    `meta/verifications/04-web-mvc-and-rest.md`; code `code/java-web-mvc-and-rest/`
+    (Boot 4.2.1 + `spring-boot-starter-webmvc` + `spring-boot-starter-validation` +
+    `spring-boot-starter-webmvc-test`; 13 tests covering MVC routing, JSON conversion,
+    validation, ProblemDetail/advice, 201 Location, 204, 406/415, and API behavior;
+    verified 2026-12-22).
 - **Tooling:** `scripts/` — audit_books, audit_bookmarks, check_links, diagnose_links,
   apply_archive, verify_sources, verify_kb, kb_search, build_book_index; 70 unit tests
   in `tests/`.
@@ -203,12 +212,13 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   excerpts, official, registry, and booktexts 104 active books, and dropped the 13
   stale off-stack booktexts docs from the qmd collection (local extracted files
   remain).
-  **Vector embeddings:** a full re-embed run started 2026-12-22 and was still running
-  in background at session end (72,508+ vectors in `.qmd/index.sqlite` about 603.5 MB;
-  5 documents pending embedding). Before that run, 244 documents / 71,056 vectors were
-  embedded from the 2026-12-19 index. The original Kaggle T4 run embedded 68,214 chunks
-  from 110 documents in 59m 07s; Kaggle snapshot dataset and temporary kernels were
-  deleted after that run.
+  **Vector embeddings (updated 2026-12-22):** the background `qmd embed` run finished
+  with exit 0: 4,719 chunks from 67 documents embedded; 37 chunks failed after retries
+  because the LLM session expired (`bc99872a72dc.md#657-664` and 29 more), leaving 4
+  documents pending. `qmd status` at end: 235 files indexed, 73,227 embedded vectors,
+  610.5 MB (`.qmd/index.sqlite`), 4 pending. Re-run `npx qmd embed` to finish pending
+  chunks; no cloud jobs active. The original Kaggle T4 run embedded 68,214 chunks from
+  110 documents in 59m 07s; Kaggle snapshot dataset and temporary kernels were deleted.
 - **Cloud:** Kaggle GPU embedding run completed 2026-12-18; no active cloud jobs.
   Templates, runbooks, and the working setup in
   `cloud/qmd-booktexts-embedding-gpu.md` remain for future approved jobs.
@@ -234,10 +244,10 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   `meta/sessions/2026-12-22-bookmark-triage.md`,
   `meta/sessions/2026-12-21-track-b-book-ratings.md`, and
   `meta/sessions/2026-12-22-track-d-stars-review.md`.
-1. **Phase 1 next chapter:** `02-spring-boot-4-2/04-web-mvc-and-rest.md`
-   (`02.web-mvc-and-rest`) — then the remaining volume 02 Spring chapters
+1. **Phase 1 next chapter:** `02-spring-boot-4-2/05-configuration-and-profiles.md`
+   (`02.configuration-and-profiles`) — then the remaining volume 02 Spring chapters
    and subsequent volumes. See `meta/sessions/NEXT-SESSION.md`.
-2. **76 outline chapters** remain to be researched, drafted, independently verified,
+2. **75 outline chapters** remain to be researched, drafted, independently verified,
    and given runnable Gradle examples.
 3. **YouTube retry (optional):** 93 videos remain IP-rate-limited (HTTP 429) after the
    2026-12-18 IPv4 retry; fetch later or via a caption API. These are tier-3 sources only.
@@ -269,6 +279,7 @@ python3 -m unittest discover -s tests -v
 (cd code/java-jvm-performance-profiling && ./gradlew build)
 (cd code/java-ioc-container-and-beans && ./gradlew build)
 (cd code/java-auto-configuration-and-starters && ./gradlew build)
+(cd code/java-web-mvc-and-rest && ./gradlew build)
 vale book/01-java-25-lts/01-java-25-overview.md          # smoke
 ./node_modules/.bin/markdownlint-cli2 'book/01-java-25-lts/*.md'  # smoke
 lychee --config lychee.toml book/00-orientation/README.md # smoke
