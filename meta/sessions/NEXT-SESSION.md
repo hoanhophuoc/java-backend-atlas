@@ -37,13 +37,20 @@ chunks. Raw Chrome exports and `/home/phuochoan/BOOKS` are read-only. Owner
 approved continuing on phase-0-foundation with local commits (no push), archive
 moves only via approved manifest, unstar only via approved manifest.
 
+Context update (2026-12-22 outline deepening): all 75 remaining outline files now
+contain chapter-specific detailed outlines, and `meta/style-guide.md` +
+`meta/authoring-protocol.md` require deeper chapters (core technical 6,000–10,000
+prose words; conceptual/craft/career 4,000–8,000; mandatory internals, labs/anchor
+files, failure paths, trade-offs, self-checks, annotated sources). Read
+`meta/sessions/2026-12-22-outline-deepening.md` before drafting.
+
 Tasks this session, in order:
 1. Write the next chapter: `book/02-spring-boot-4-2/05-configuration-and-profiles.md`
-   (id `02.configuration-and-profiles`, middle) following the full chapter workflow:
-   research packet from official Spring Framework 7.1 / Spring Boot 4.2 docs
-   + in-scope books, draft, runnable Gradle module with deterministic tests,
-   fresh-context independent verifier, verification record, coverage
-   matrix/STATE update, local commit. Then continue the remaining volume 02
+   (id `02.configuration-and-profiles`, middle) following the full chapter workflow
+   and the deeper standard/outline: research packet from official Spring Framework
+   7.1 / Spring Boot 4.2 docs + in-scope books, draft, runnable Gradle module with
+   deterministic tests, fresh-context independent verifier, verification record,
+   coverage matrix/STATE update, local commit. Then continue the remaining volume 02
    Spring chapters and other outline volumes.
 2. Bookmark backlog: review the 47 `_Review/Suggested` links (promote/drop)
    using the curated pipeline and owner-approved rules; if the owner re-imports

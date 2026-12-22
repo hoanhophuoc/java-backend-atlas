@@ -127,12 +127,18 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
 - **Agent memory (2026-12-20):** Basic Memory 0.18.5 project `central` at
   `~/.agents/memory`; MCP added to OpenCode, Codex, Freebuff; shared global AGENTS
   section added. Backups `*.bak-2026-12-20`.
-- **Book outline:** 16 volumes, 86 chapter stubs; **11 verified**
+- **Book outline:** 16 volumes, 86 chapters; **11 verified**
   (`01.java-25-overview`, `01.language-features`, `01.virtual-threads`,
   `01.structured-concurrency-scoped-values`, `01.collections-streams-generics`,
   `01.jvm-memory-and-gc`, `01.jvm-performance-profiling`,
   `02.spring-7-1-boot-4-2-overview`, `02.ioc-container-and-beans`,
   `02.auto-configuration-and-starters`, `02.web-mvc-and-rest`), 75 outline.
+  On 2026-12-22 all 75 outline files received chapter-specific detailed outlines,
+  and `meta/style-guide.md` + `meta/authoring-protocol.md` were raised to a deeper
+  chapter standard (core technical 6,000–10,000 prose words; conceptual/craft/career
+  4,000–8,000; mandatory internals, labs/anchor files, failures, trade-offs, checks,
+  and annotated sources). Observed gates: 75 outlines / 0 template bodies,
+  verify_kb 86 pages / 0 errors, 137 sources valid, 70 tests OK, zensical build OK.
   Coverage matrix and volume READMEs updated.
 - **Verified chapters and code:**
   - `book/01-java-25-lts/01-java-25-overview.md` + packet `sources/excerpts/01-java-25-overview.md`
@@ -247,8 +253,10 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
 1. **Phase 1 next chapter:** `02-spring-boot-4-2/05-configuration-and-profiles.md`
    (`02.configuration-and-profiles`) — then the remaining volume 02 Spring chapters
    and subsequent volumes. See `meta/sessions/NEXT-SESSION.md`.
-2. **75 outline chapters** remain to be researched, drafted, independently verified,
-   and given runnable Gradle examples.
+2. **75 detailed-outline chapters** remain to be researched, drafted, independently
+   verified, and given runnable Gradle examples. Their detailed outlines are ready
+   (see `meta/sessions/2026-12-22-outline-deepening.md`); draft to the deeper
+   standard in `meta/style-guide.md` and `meta/authoring-protocol.md`.
 3. **YouTube retry (optional):** 93 videos remain IP-rate-limited (HTTP 429) after the
    2026-12-18 IPv4 retry; fetch later or via a caption API. These are tier-3 sources only.
 4. **Bookmark link follow-up (optional):** 17 non-(bot/WAF/local DNS) links were

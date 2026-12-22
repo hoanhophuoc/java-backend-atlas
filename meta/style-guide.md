@@ -19,7 +19,7 @@
 6. Decision guide (when to use which)
 7. Production checklist
 8. Pitfalls
-9. Verified example (link to `code/`)
+9. Verified example / worked artifact (link to `code/` or reusable templates, checklists, case studies)
 10. Self-check questions
 11. Sources
 12. Changelog
@@ -49,5 +49,21 @@
 
 ## Length and depth
 
-- Each chapter should be deep enough to be a standalone reference (typically 1,500–4,000
-  words), but completeness beats padding. Split when a chapter exceeds ~5,000 words.
+- Depth beats brevity. Core technical chapters target 6,000–10,000 words of prose; code
+  blocks, tables, and source lists are extra. Conceptual, craft, and career chapters
+  target 4,000–8,000 words. Split a topic only when it exceeds about 12,000 words or
+  mixes distinct responsibilities.
+- Every technical chapter must include:
+  - clear learning outcomes and prerequisites;
+  - a mental model with at least one diagram or flow table;
+  - internals and lifecycle details beyond API usage;
+  - at least two runnable scenarios or one multi-case lab wired to `code/`, with
+    deterministic tests on the pinned toolchain;
+  - failure modes, debugging steps, observability, and production implications;
+  - alternatives, trade-offs, a decision guide, pitfalls, self-check questions, and
+    practice exercises;
+  - annotated official sources, book locators, and research-packet evidence.
+- Chapters without runnable code must include concrete templates, worked examples,
+  checklists, case studies, and review exercises instead of empty headings.
+- Do not pad with repetition. Every section must add new information, examples, or
+  decisions that the reader can apply.
