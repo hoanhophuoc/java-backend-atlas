@@ -14,6 +14,6 @@ Site overview: [`index.md`](index.md)
 | 4 | [Structured Concurrency and Scoped Values](04-structured-concurrency-scoped-values.md) | `01.structured-concurrency-scoped-values` | senior | verified |
 | 5 | [Collections, Generics, and Streams in Practice](05-collections-streams-generics.md) | `01.collections-streams-generics` | middle | verified |
 | 6 | [JVM Memory Model and Garbage Collection](06-jvm-memory-and-gc.md) | `01.jvm-memory-and-gc` | senior | verified |
-| 7 | [JVM Performance and Profiling](07-jvm-performance-profiling.md) | `01.jvm-performance-profiling` | senior | outline |
+| 7 | [JVM Performance and Profiling](07-jvm-performance-profiling.md) | `01.jvm-performance-profiling` | senior | verified |
 
 Authoring workflow: `meta/authoring-protocol.md`. Live status: `meta/STATE.md`.

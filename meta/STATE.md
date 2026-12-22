@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-22
 **Branch:** `phase-0-foundation`
-**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (7 verified chapters; refreshed to Spring Boot 4.2.1 / Spring Framework 7.1.1 on 2026-12-22).
+**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (8 verified chapters; refreshed to Spring Boot 4.2.1 / Spring Framework 7.1.1 on 2026-12-22; JVM performance and profiling verified 2026-12-22).
 
 ## Verified snapshot (2026-12-22)
 
@@ -110,8 +110,9 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   report: `audits/bookmarks/YOUTUBE_TRANSCRIPTS.md`.
 - **Registries:** `sources/registry/versions.yaml` (22 rows, all verified; Spring rows
   and Java re-verified 2026-12-20; Maven 3.10.3 verified 2026-12-18),
-  `sources/registry/official-sources.yaml` (79 tier-1 sources; added Boot 4.2.1 and
-  Framework 7.1.1 release notes 2026-12-22).
+  `sources/registry/official-sources.yaml` (86 tier-1 sources; added Boot 4.2.1 and
+  Framework 7.1.1 release notes 2026-12-22 and JFR/JMH/JDK 25 JFR tool sources for
+  chapter 07 on 2026-12-22).
 - **GitHub stars audit (2026-12-20 snapshot, read-only):** 2,381 starred repos classified
   into 21 categories (`audits/stars/categories/`, `audits/stars/star-categories.json`);
   `audits/stars/STARS_AUDIT.md`, `meta/star-guidelines.md`, local star dump
@@ -124,11 +125,12 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
 - **Agent memory (2026-12-20):** Basic Memory 0.18.5 project `central` at
   `~/.agents/memory`; MCP added to OpenCode, Codex, Freebuff; shared global AGENTS
   section added. Backups `*.bak-2026-12-20`.
-- **Book outline:** 16 volumes, 86 chapter stubs; **7 verified**
+- **Book outline:** 16 volumes, 86 chapter stubs; **8 verified**
   (`01.java-25-overview`, `01.language-features`, `01.virtual-threads`,
   `01.structured-concurrency-scoped-values`, `01.collections-streams-generics`,
-  `01.jvm-memory-and-gc`, `02.spring-7-1-boot-4-2-overview`), 79 outline. Coverage
-  matrix and volume READMEs updated.
+  `01.jvm-memory-and-gc`, `01.jvm-performance-profiling`,
+  `02.spring-7-1-boot-4-2-overview`), 78 outline. Coverage matrix and volume READMEs
+  updated.
 - **Verified chapters and code:**
   - `book/01-java-25-lts/01-java-25-overview.md` + packet `sources/excerpts/01-java-25-overview.md`
     + verification `meta/verifications/01-java-25-overview.md`; code
@@ -161,6 +163,14 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
     `meta/verifications/06-jvm-memory-and-gc.md`; code
     `code/java-jvm-memory-and-gc/` (JVM memory and GC facts via
     `java.lang.management` MXBeans; deterministic tests only; 4 tests).
+  - `book/01-java-25-lts/07-jvm-performance-profiling.md` + packet
+    `sources/excerpts/07-jvm-performance-profiling.md` + verification
+    `meta/verifications/07-jvm-performance-profiling.md`; code
+    `code/java-jvm-performance-profiling/` (custom JFR event, programmatic `Recording`,
+    `RecordingFile.readAllEvents`, `EventStream.openFile`; deterministic tests only;
+    3 tests). Covers JIT warmup/tiered compilation, sampling/safepoint bias, JFR
+    architecture/APIs/streaming, JDK 25 JEP 518/509/520/515 changes, JDK 25 tooling,
+    and JMH trade-offs.
   - `book/02-spring-boot-4-2/01-spring-7-1-boot-4-2-overview.md` + packet
     `sources/excerpts/02-spring-7-1-boot-4-2-overview.md` + verification
     `meta/verifications/02-spring-7-1-boot-4-2-overview.md`; code
@@ -208,10 +218,10 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
    `meta/sessions/2026-12-21-bookmark-triage.md`,
    `meta/sessions/2026-12-21-track-b-book-ratings.md`, and
    `meta/sessions/2026-12-22-track-d-stars-review.md`.
-1. **Phase 1 next chapter:** `01-java-25-lts/07-jvm-performance-profiling.md`
-   (`01.jvm-performance-profiling`) — JVM performance and profiling, then volume 02
-   Spring chapters. See `meta/sessions/NEXT-SESSION.md`.
-2. **79 outline chapters** remain to be researched, drafted, independently verified,
+1. **Phase 1 next chapter:** `02-spring-boot-4-2/02-ioc-container-and-beans.md`
+   (`02.ioc-container-and-beans`) — then the remaining volume 02 Spring chapters and
+   subsequent volumes. See `meta/sessions/NEXT-SESSION.md`.
+2. **78 outline chapters** remain to be researched, drafted, independently verified,
    and given runnable Gradle examples.
 3. **YouTube retry (optional):** 93 videos remain IP-rate-limited (HTTP 429) after the
    2026-12-18 IPv4 retry; fetch later or via a caption API. These are tier-3 sources only.
@@ -238,6 +248,7 @@ python3 -m unittest discover -s tests -v
 (cd code/java-structured-concurrency && ./gradlew build)
 (cd code/java-collections-streams && ./gradlew build)
 (cd code/java-jvm-memory-and-gc && ./gradlew build)
+(cd code/java-jvm-performance-profiling && ./gradlew build)
 vale book/01-java-25-lts/01-java-25-overview.md          # smoke
 ./node_modules/.bin/markdownlint-cli2 'book/01-java-25-lts/*.md'  # smoke
 lychee --config lychee.toml book/00-orientation/README.md # smoke

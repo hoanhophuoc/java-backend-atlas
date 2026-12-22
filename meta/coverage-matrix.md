@@ -29,7 +29,7 @@ _Books: Core Java 14e (2026), Effective Java 3e, Modern Concurrency (2025), Java
 | 4 | Structured Concurrency and Scoped Values | `01.structured-concurrency-scoped-values` | senior | `java=25` | `sources/excerpts/04-structured-concurrency-scoped-values.md` | verified |
 | 5 | Collections, Generics, and Streams in Practice | `01.collections-streams-generics` | middle | `java=25` | `sources/excerpts/05-collections-streams-generics.md` | verified |
 | 6 | JVM Memory Model and Garbage Collection | `01.jvm-memory-and-gc` | senior | `java=25` | `sources/excerpts/06-jvm-memory-and-gc.md` | verified |
-| 7 | JVM Performance and Profiling | `01.jvm-performance-profiling` | senior | `java=25` | — | outline |
+| 7 | JVM Performance and Profiling | `01.jvm-performance-profiling` | senior | `java=25` | `sources/excerpts/07-jvm-performance-profiling.md` (13 official source ids + 3 books) | verified |
 
 ## Spring Boot 4.2
 

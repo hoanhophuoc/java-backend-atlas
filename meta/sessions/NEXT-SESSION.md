@@ -8,33 +8,41 @@ Read AGENTS.md, meta/STATE.md, meta/star-guidelines.md,
 audits/gaps/GAP_ANALYSIS.md, audits/books/BOOKS_AUDIT.md, and
 meta/sessions/NEXT-SESSION.md.
 
-Context: Track A (version + bookmark source refresh), Track B (book ratings +
-gap audit, new books extracted/indexed), Track C (bookmark triage and cleanup),
-Track D steps 1-2 (read-only GitHub stars audit + manual review: 10 proposed
-unstar, 34 kept, 0 unresolved; owner approval pending), and Track F (Basic
-Memory + global AGENTS) are done. The 7 verified chapters were refreshed on
-2026-12-22: the version-pinned chapters (`01-java-25-overview`,
-`02-spring-7-1-boot-4-2-overview`) and `code/spring-boot-4-2-overview` now pin
-Spring Boot 4.2.1 / Spring Framework 7.1.1; source packets and registries
-updated; independent verifier passed; all gates pass. 79 outline chapters
-remain. Bookmark repo `Projects/Bookmark` is at local commit 89cc506 (not
-pushed). KB registry/report show 2,109 anchors = 2,062 real bookmarks + 47
-suggested. Owner approved continuing on phase-0-foundation with local commits
-(no push), archive moves only via approved manifest, unstar only via approved
-manifest.
+Context: As of 2026-12-22 there are 8 verified chapters (79 outline remain
+before this session's chapter 07 work; 78 outline remain after chapter 07):
+chapter 07 `book/01-java-25-lts/07-jvm-performance-profiling.md`
+(`01.jvm-performance-profiling`) was authored with research packet
+`sources/excerpts/07-jvm-performance-profiling.md`, verification record
+`meta/verifications/07-jvm-performance-profiling.md`, and runnable example
+`code/java-jvm-performance-profiling/` (3 deterministic tests). Official
+sources registry now has 86 tier-1 entries (added JEP 328/349/483, JDK 25
+`jfr`/`jcmd`/Tools index, OpenJDK JMH page). Chapter 07 status is verified
+with `verified_at: 2026-12-22`; all gates pass. Track A/D/F and Track B/C
+from the earlier roadmap are done; Track D unstar proposal still needs owner
+approval; no stars removed. Bookmark repo `Projects/Bookmark` is at local
+commit 89cc506 (not pushed). KB registry/report show 2,109 anchors = 2,062
+real bookmarks + 47 `_Review/Suggested`. A raw export
+`Projects/Bookmark/bookmarks_12_22_26.html` appeared on 2026-12-22 08:46 and
+has not yet been processed; raw Chrome exports and `/home/phuochoan/BOOKS`
+are read-only. Owner approved continuing on phase-0-foundation with local
+commits (no push), archive moves only via approved manifest, unstar only via
+approved manifest.
 
 Tasks this session, in order:
-1. Write the next chapter: book/01-java-25-lts/07-jvm-performance-profiling.md
-   (id 01.jvm-performance-profiling) following the chapter workflow: research
-   packet from official JDK/JEP/JFR/JMH docs + in-scope books (Java Performance
-   2e, Troubleshooting Java 2e, Optimizing Cloud Native Java 2e), draft, Gradle
-   code + deterministic tests, fresh-context independent verifier,
-   matrix/STATE update. Then continue the remaining volume 01/02 chapters.
-2. Bookmark follow-up: review the 47 _Review/Suggested links (promote/drop);
-   when the owner re-imports bookmarks_organized.html into Chrome and exports a
-   new dated file, run sync.py + pipeline in Projects/Bookmark and refresh KB
-   audit. Never modify raw Chrome exports or /home/phuochoan/BOOKS.
-3. Optional: retry 93 YouTube transcripts rate-limited (HTTP 429) after the
+1. Write the next chapter: `book/02-spring-boot-4-2/02-ioc-container-and-beans.md`
+   (id `02.ioc-container-and-beans`, junior) following the full chapter
+   workflow: research packet from official Spring Framework 7.1 / Spring Boot
+   4.2 docs + in-scope books, draft, runnable Gradle module with deterministic
+   tests, fresh-context independent verifier, verification record, coverage
+   matrix/STATE update, local commit. Then continue the remaining volume 02
+   Spring chapters and other outline volumes.
+2. Bookmark backlog: inspect raw `Projects/Bookmark/bookmarks_12_22_26.html`
+   (read-only) and curated `bookmarks_organized.html`; if the owner re-imported
+   the curated file and exported a new raw file, run the Bookmark pipeline
+   (`sync.py` + verify) and refresh the KB bookmark audit. Review the 47
+   `_Review/Suggested` links (promote/drop) using the curated pipeline and
+   owner-approved rules; never modify raw exports or `/home/phuochoan/BOOKS`.
+3. Optional: retry the 93 YouTube transcripts rate-limited (HTTP 429) after the
    2026-12-18 IPv4 retry; tier-3 sources only.
 4. Update meta/STATE.md, meta/coverage-matrix.md, session log, NEXT-SESSION; run
    python3 scripts/verify_kb.py, python3 scripts/verify_sources.py,

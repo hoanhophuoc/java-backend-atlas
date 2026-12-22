@@ -557,3 +557,52 @@ sources:
     tier: 1
     verified_at: "2026-12-17"
     status: verified
+  - id: openjdk-jep328
+    name: JEP 328 Flight Recorder
+    url: "https://openjdk.org/jeps/328"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: openjdk-jep349
+    name: JEP 349 JFR Event Streaming
+    url: "https://openjdk.org/jeps/349"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: openjdk-jep483
+    name: JEP 483 Ahead-of-Time Class Loading & Linking
+    url: "https://openjdk.org/jeps/483"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: jdk25-jfr-man
+    name: Java SE 25 jfr Command Reference
+    url: "https://docs.oracle.com/en/java/javase/25/docs/specs/man/jfr.html"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: jdk25-jcmd-man
+    name: Java SE 25 jcmd Command Reference
+    url: "https://docs.oracle.com/en/java/javase/25/docs/specs/man/jcmd.html"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: jdk25-tools-index
+    name: Java SE 25 JDK Tools and Utilities Index
+    url: "https://docs.oracle.com/en/java/javase/25/docs/specs/man/index.html"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: openjdk-jmh
+    name: OpenJDK JMH Project
+    url: "https://openjdk.org/projects/code-tools/jmh/"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
