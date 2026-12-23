@@ -1,4 +1,4 @@
-package bible.java25.lang;
+package bible.java27.lang;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotEquals;

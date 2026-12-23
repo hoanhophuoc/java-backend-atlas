@@ -1,4 +1,4 @@
-package bible.java25.streams;
+package bible.java27.streams;
 
 import java.util.List;
 import java.util.Map;
@@ -7,7 +7,7 @@ import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
 /**
- * Final Java 25 Stream patterns: laziness, single-use pipelines, mapMulti,
+ * Final Java 27 Stream patterns: laziness, single-use pipelines, mapMulti,
  * toList, and representative collectors.
  */
 public final class StreamPatterns {

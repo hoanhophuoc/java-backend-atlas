@@ -1,4 +1,4 @@
-package bible.java25.jvm;
+package bible.java27.jvm;
 
 import java.lang.management.GarbageCollectorMXBean;
 import java.lang.management.ManagementFactory;

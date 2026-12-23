@@ -5,7 +5,7 @@
 - Committed the previous outline-deepening work separately as local commit `5740fab`
   (`docs(kb): enrich all chapter outlines and raise depth standard`; no push).
 - Authored and independently verified `book/02-spring-boot-4-2/05-configuration-and-profiles.md`
-  (`02.configuration-and-profiles`, middle, Java 25 / Spring Framework 7.1.1 /
+  (`02.configuration-and-profiles`, middle, Java 27 / Spring Framework 7.1.1 /
   Spring Boot 4.2.1):
   - Research packet `sources/excerpts/02-configuration-and-profiles.md` built from
     live Spring Boot 4.2 Externalized Configuration, Profiles, Application
@@ -33,7 +33,7 @@
     BindValidationException 4.2.1 Javadoc, and Spring Framework 7.1 Bean Definition
     Profiles.
 - Built verified example `code/java-configuration-and-profiles/`:
-  - Gradle 9.9.4 wrapper (Kotlin DSL), Java 25 toolchain, Boot 4.2.1 BOM,
+  - Gradle 9.9.4 wrapper (Kotlin DSL), Java 27 toolchain, Boot 4.2.1 BOM,
     `spring-boot-starter`, `spring-boot-starter-validation`,
     `spring-boot-configuration-processor` (`annotationProcessor`),
     `spring-boot-starter-test`, `spring-boot-starter-validation-test`.
@@ -53,7 +53,7 @@
     `ConfigurationMetadataTest` (1: generated metadata names/description/nested key).
     9 tests, 0 failures/errors/skipped.
   - `(cd code/java-configuration-and-profiles && ./gradlew clean build --console=plain)`
-    -> BUILD SUCCESSFUL on the Java 25 toolchain / Gradle 9.9.4.
+    -> BUILD SUCCESSFUL on the Java 27 toolchain / Gradle 9.9.4.
 - Independent fresh-context `researcher-web` subagent verified 16 enumerated claim
   groups against live official sources: pass with fixes. Applied:
   1. Updated `EnvironmentPostProcessor` guidance for Boot 4.2 (old 4.0 form

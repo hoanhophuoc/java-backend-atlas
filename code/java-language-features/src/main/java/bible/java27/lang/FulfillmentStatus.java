@@ -1,4 +1,4 @@
-package bible.java25.lang;
+package bible.java27.lang;
 
 /** Sealed hierarchy: only the nested records below may implement it. */
 public sealed interface FulfillmentStatus

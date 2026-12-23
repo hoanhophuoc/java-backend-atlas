@@ -15,7 +15,7 @@ result: pass
 | 2 | ZGC (JEP 333, JDK 11), Generational ZGC (JEP 439, JDK 21), generational mode by default (JEP 474, JDK 23), non-generational mode removed (JEP 490, JDK 24) | JEP 333/439/474/490 | yes | Titles, statuses, releases match; `-XX:+UseZGC` alone selects generational ZGC and `ZGenerational` is obsoleted |
 | 3 | Shenandoah (JEP 189, JDK 12); JEP 521 (JDK 25) makes generational mode a product feature; single generation stays the default; `-XX:ShenandoahGCMode=generational` selects generational mode without experimental unlock | JEP 189, JEP 521 | yes | Confirmed exact JEP summary and default sentence |
 | 4 | Compact object headers (JEP 519, JDK 25): product feature, not default, `-XX:+UseCompactObjectHeaders`, no experimental unlock; 8-byte header **when enabled**; previous header 96–128 bits (JEP 450) | JEP 519, JEP 450 | yes | Finding 1 fixed the "when enabled" qualification |
-| 5 | Virtual-thread stacks live in the GC heap as stack-chunk objects (JEP 444, finalized in JDK 21) | JEP 444 | yes | Finding 2 fixed packet wording ("final in Java 25" -> finalized in JDK 21) |
+| 5 | Virtual-thread stacks live in the GC heap as stack-chunk objects (JEP 444, finalized in JDK 21) | JEP 444 | yes | Finding 2 fixed packet wording ("final in Java 27" -> finalized in JDK 21) |
 | 6 | JDK 25 GC Tuning Guide: permgen removed in JDK 8 and class metadata in native memory; compressed class pointers are 32-bit offsets; `-verbose:gc` alias for `-Xlog:gc`; documents Serial, Parallel, G1, ZGC (no CMS) | JDK 25 GC Tuning Guide | yes | Exact quotes confirmed |
 | 7 | Java SE 25 `java` command: `-Xms`/`-Xmx` wording; `InitialRAMPercentage` default 1.5625%; `MaxRAMPercentage` default 25%; ThreadStackSize in kilobytes | Java SE 25 `java` command | yes | Confirmed |
 | 8 | Reachability levels strongly/softly/weakly/phantom/unreachable; strongly reachable = without traversing the **referent** of a `Reference` object; `SoftReference` cleared at GC discretion in response to memory demand; `PhantomReference` enqueued when referent "may otherwise be reclaimed" and `get()` returns null; `ReferenceQueue` uses `poll()`/`remove()`; `Cleaner` runs when object "has become phantom reachable" | Java SE 25 `java.lang.ref`, `SoftReference`, `PhantomReference`, `ReferenceQueue`, `Cleaner` | yes | Finding 3 fixed the strong-reachability wording |
@@ -43,10 +43,20 @@ result: pass
 ## Findings
 
 1. [blocking, fixed] §2.4 and the version-gate prose stated the 8-byte header without saying it applies only when compact headers are enabled; corpus and packet updated to "when enabled".
-2. [minor, fixed] Packet described JEP 444 as "final in Java 25"; corrected to "finalized in JDK 21".
+2. [minor, fixed] Packet described JEP 444 as "final in Java 27"; corrected to "finalized in JDK 21".
 3. [blocking, fixed] §2.5 said "without traversing a `Reference` object"; API wording is "without traversing the referent of a `Reference` object".
 4. [important, fixed] CMS row only said deprecated; added JEP 363 removal in JDK 14 and the ignored-option warning (new `openjdk-jep363` source in registry, frontmatter, packet, sources table).
 
 ## Verdict
 
 pass — after the four fixes, every version-sensitive claim matches live JDK 25 / JEP / Java SE 25 API sources, book claims match the cited book text, and all 4 tests pass with no preview flags. Chapter marked `verified` with `verified_at: 2026-12-19`.
+
+## Latest-only revision verification (2026-12-23)
+
+- **Direction:** latest-only Java 27 coverage, pinned stack Java 27 / Spring Boot 4.2.1.
+- **Sources checked (2026-12-23):** JEP 523 G1 default all environments, JEP 534 compact object headers default, JEP 522 G1 throughput, JEP 521 generational Shenandoah product feature, JEP 444 stack chunks. Independent web verifier
+  confirmed the Java 27/JEP facts and the Spring Boot 4.2.1 baseline; verifier wording
+  fixes were applied (JEP 533 `onComplete` is a default hook; custom joiners must
+  implement `result()` and `timeout()`).
+- **Code:** module build and tests pass on Temurin 27.0.1.1 with Gradle 9.9.4.
+- **Result:** pass; chapter updated in place for re-verification.

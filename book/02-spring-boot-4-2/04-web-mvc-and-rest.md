@@ -5,9 +5,9 @@ part: 02-spring-boot-4-2
 chapter: 4
 level: middle
 status: verified
-verified_at: "2026-12-22"
+verified_at: "2026-12-23"
 versions:
-  java: "25"
+  java: "27"
   spring-framework: "7.1.1"
   spring-boot: "4.2.1"
 sources:
@@ -57,19 +57,15 @@ sources:
     url: "https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html"
   - id: spring-framework-mvc-api-versioning
     type: official
-    locator: "API Versioning; ApiVersionStrategy; Resolution; Validation; Deprecation"
+    locator: "API Versioning; ApiVersionStrategy; Resolution; Validation; Sunset"
     url: "https://docs.spring.io/spring-framework/reference/7.1/web/webmvc-versioning.html"
   - id: spring-framework-7-1-1-problemdetail-javadoc
     type: official
     locator: "ProblemDetail; setInstance; setProperty"
     url: "https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/http/ProblemDetail.html"
-  - id: spring-framework-7-0-release-notes
-    type: official
-    locator: "Baseline Upgrades; Removed APIs; Deprecations; API Versioning; Jackson 3; PathPattern; mvc XML"
-    url: "https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes"
   - id: spring-framework-7-1-release-notes
     type: official
-    locator: "Baseline Upgrades; Removed APIs; Breaking Changes; Deprecations; New and Noteworthy"
+    locator: "Baseline Upgrades; New and Noteworthy"
     url: "https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes"
   - id: spring-framework-7-1-1-release-notes
     type: official
@@ -95,13 +91,9 @@ sources:
     type: official
     locator: "Web Properties: spring.mvc.problemdetails.enabled; spring.mvc.apiversion.*"
     url: "https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html"
-  - id: spring-boot-4-0-migration-guide
-    type: official
-    locator: "Module Dependencies; Test Code; Starters; Upgrading Jackson; Using MockMVC and @SpringBootTest; @MockBean and @SpyBean Removal; HttpMessageConverters Deprecation"
-    url: "https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide"
   - id: spring-boot-4-2-release-notes
     type: official
-    locator: "Deprecation of (Test)RestTemplate Support; Deprecations in Spring Boot 4.2.0"
+    locator: "New and Noteworthy"
     url: "https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes"
   - id: 1e6da264347e
     type: book
@@ -109,24 +101,17 @@ sources:
   - id: cb5f0f7eb327
     type: book
     locator: "Ch. 2 PDF pp. 56, 84-86; Ch. 5 PDF pp. 187-188"
-  - id: ea537ad8d955
-    type: book
-    locator: "Ch. 10 PDF pp. 252, 259, 265"
-  - id: 7989556559b4
-    type: book
-    locator: "Ch. 3 PDF pp. 112, 121-126"
   - id: research-packet-04-web-mvc-and-rest
     type: internal
     locator: "sources/excerpts/04-web-mvc-and-rest.md"
 prerequisites:
-  - 01.java-25-overview
+  - 01.java-27-overview
   - 02.spring-7-1-boot-4-2-overview
   - 02.ioc-container-and-beans
 related:
   - 02.auto-configuration-and-starters
   - 02.configuration-and-profiles
   - 02.spring-boot-testing-overview
-  - 02.migration-spring-boot-3-to-4
 tags:
   - spring-boot
   - spring-mvc
@@ -167,10 +152,6 @@ provides the shared request-processing algorithm while configurable delegate
 components do the actual work. The `DispatcherServlet` uses Spring configuration to
 discover delegates for request mapping, view resolution, exception handling, and more
 ([DispatcherServlet](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-servlet.html)).
-Cloud Native Spring in Action describes the same flow: the `DispatcherServlet` is the
-central entry point and delegates request processing to a controller identified by
-`HandlerMapping` for the endpoint (Book: Cloud Native Spring in Action, 2023, Ch. 3
-PDF p. 112).
 
 The request path in a REST application looks like this:
 
@@ -212,8 +193,7 @@ meta-annotated with `@Controller` and `@ResponseBody`, so every method inherits
 view ([Declaration](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann.html)).
 Pro Spring Boot 4 makes the same point: `@RestController` combines `@Controller` and
 `@ResponseBody` and tells Spring that methods return data directly
-(Book: Pro Spring Boot 4, 4th ed., 2026, Ch. 3 PDF p. 84; Book: Spring Start Here,
-2021, Ch. 10 PDF p. 252). With interface-based AOP proxies, Spring MVC no longer
+(Book: Pro Spring Boot 4, 4th ed., 2026, Ch. 3 PDF p. 84). With interface-based AOP proxies, Spring MVC does not
 detects a controller only from a type-level `@RequestMapping` on the interface; enable
 class-based proxying or add `@Controller` to the interface
 ([Declaration](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann.html)).
@@ -267,10 +247,7 @@ read again
 ([@RequestBody](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-methods/requestbody.html)).
 `@PathVariable` binds a URI template variable; Pro Spring Boot 4 describes the
 handler adapter extracting the variable and binding it to the parameter
-(Book: Pro Spring Boot 4, 4th ed., 2026, Ch. 3 PDF p. 85). Cloud Native Spring in
-Action similarly shows `@RequestBody` binding a method parameter to the web request
-body and `@PathVariable` binding a URI variable
-(Book: Cloud Native Spring in Action, 2023, Ch. 3 PDF p. 122).
+(Book: Pro Spring Boot 4, 4th ed., 2026, Ch. 3 PDF p. 85).
 
 If you want to inspect validation errors inside the handler instead of raising an
 exception, declare `Errors` or `BindingResult` **immediately after** the validated
@@ -291,18 +268,16 @@ For JSON, `JacksonJsonHttpMessageConverter` reads and writes with Jackson's
 `JsonMapper`, supports `application/json` by default, and requires the
 `tools.jackson.core:jackson-databind` dependency
 ([HTTP Message Conversion](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/message-converters.html)).
-That `tools.jackson` package is the Jackson 3 namespace; Jackson 3 is the default in
-Spring Framework 7.0, while Jackson 2 support is deprecated (Jackson 2.x was the old
-default in the Boot 3 era)
-([Spring Framework 7.0 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes)).
+That `tools.jackson` package is the Jackson 3 namespace used by Spring Boot 4.2.1;
+Jackson annotations stay in `com.fasterxml.jackson.annotation`
+([HTTP Message Conversion](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/message-converters.html)).
 
 Content selection is two-sided. The client's `Content-Type` describes the request body
 and drives `consumes` matching and request-body converter selection. The client's
 `Accept` header describes acceptable response media types and drives `produces`
-matching and response converter selection. Cloud Native Spring in Action explains that
-Spring MVC relies on `HttpMessageConverter` to convert a returned object into a
-representation the client supports, and that the client communicates supported content
-types with `Accept` (Book: Cloud Native Spring in Action, 2023, Ch. 3 PDF p. 123).
+matching and response converter selection. Spring MVC uses `HttpMessageConverter` to convert a returned object into a
+representation the client supports, and the client communicates supported content types
+with `Accept` ([HTTP Message Conversion](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/message-converters.html)).
 When no converter or mapping matches, the request fails with 415 (unsupported request
 media type) or 406 (not acceptable response media type). In Spring Framework 7.1, MIME
 parsing is stricter: duplicate parameters, parameters without values, and other
@@ -328,13 +303,11 @@ A controller method can return several shapes, each with a distinct behavior
 `ResponseEntity` is consistently described across the books as full response control.
 Pro Spring Boot 4 says `ResponseEntity<T>` gives full control over status code,
 headers, and body (Book: Pro Spring Boot 4, 4th ed., 2026, Ch. 3 PDF p. 90), and
-Spring Start Here says `ResponseEntity` lets you specify the response body, status,
-and headers (Book: Spring Start Here, 2021, Ch. 10 PDF p. 259). Cloud Native Spring in
-Action shows `@ResponseStatus(HttpStatus.CREATED)` for 201 and
-`@ResponseStatus(HttpStatus.NO_CONTENT)` for 204 on delete
-(Book: Cloud Native Spring in Action, 2023, Ch. 3 PDF p. 122). Use whichever is
-clearer: annotations for fixed statuses, `ResponseEntity` when status, location, or
-headers depend on runtime values.
+`ResponseEntity` lets you specify the response body, status, and headers, while
+`@ResponseStatus(HttpStatus.CREATED)` and `@ResponseStatus(HttpStatus.NO_CONTENT)` set
+fixed statuses on delete ([Return Values](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-methods/return-types.html)).
+Use whichever is clearer: annotations for fixed statuses, `ResponseEntity` when status,
+location, or headers depend on runtime values.
 
 Typical REST choices:
 
@@ -355,7 +328,7 @@ Spring Boot automatically enables method validation when a JSR-303 implementatio
 as Hibernate Validator is on the classpath, typically via
 `spring-boot-starter-validation`
 ([Validation (Spring MVC)](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-validation.html);
-[Spring Boot 4.2: Validation](https://docs.spring.io/spring-boot/4.2/reference/io/validation.html)).
+[Spring Boot 4.2.1: Validation](https://docs.spring.io/spring-boot/4.2/reference/io/validation.html)).
 Two validation paths exist, and they raise different exceptions:
 
 1. **Argument-level Bean Validation.** Annotate an `@ModelAttribute`, `@RequestBody`,
@@ -388,7 +361,7 @@ Also note two subtleties from the same reference:
 Boot's validation reference adds that inline constraint annotations on target methods
 require `@Validated` at the type level for method validation to search those methods,
 and that the application's `MessageSource` resolves `{parameters}` in constraint
-messages ([Spring Boot 4.2: Validation](https://docs.spring.io/spring-boot/4.2/reference/io/validation.html)).
+messages ([Spring Boot 4.2.1: Validation](https://docs.spring.io/spring-boot/4.2/reference/io/validation.html)).
 Keep those two mechanisms in mind: MVC controller arguments use the MVC validation
 integration, while ordinary Spring beans with `@Validated` use method validation
 proxies.
@@ -407,9 +380,6 @@ ones ([Controller Advice](https://docs.spring.io/spring-framework/reference/7.1/
 The reference also warns that advice selectors are evaluated at runtime and may affect
 performance if used extensively
 ([Controller Advice](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-advice.html)).
-Spring Start Here describes the same pattern: `@RestControllerAdvice` marks a class as
-controller advice and `@ExceptionHandler` selects the exceptions a method handles
-(Book: Spring Start Here, 2021, Ch. 10 PDF p. 265).
 
 RFC 9457 ("Problem Details for HTTP APIs") is the standard error body shape in Spring
 Framework 7.1. The framework provides three building blocks
@@ -434,8 +404,8 @@ Framework 7.1 (Book: Pro Spring Boot 4, 4th ed., 2026, Ch. 3 PDF pp. 91-93;
 
 Two 7.1 details matter in production:
 
-- **`instance` is no longer set automatically.** As of 7.1, `ProblemDetail.instance` is
-  no longer set to the request path; the spec expects it to identify the specific
+- **Set `instance` explicitly.** In Framework 7.1.1, `ProblemDetail.instance` is not
+  set to the request path automatically; the spec expects it to identify the specific
   problem occurrence and, if dereferenceable, describe the problem. Set it directly or
   through an `ErrorResponse` interceptor/configuration if you need it
   ([Error Responses](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html);
@@ -445,12 +415,12 @@ Two 7.1 details matter in production:
   7.1 reference and release notes; follow the reference/release notes and set
   `instance` explicitly if clients depend on it
   ([ProblemDetail Javadoc](https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/http/ProblemDetail.html)).
-- **Spring Boot's property is opt-in and off by default.** In Boot 4.2,
+- **Spring Boot's property is opt-in and off by default.** In Boot 4.2.1,
   `spring.mvc.problemdetails.enabled` defaults to `false`. Setting it to `true`
   auto-configures a `ResponseEntityExceptionHandler` that handles built-in MVC
   exceptions with ProblemDetail bodies
-  ([Spring Boot 4.2: Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html);
-  [Spring Boot 4.2: Servlet Web Applications](https://docs.spring.io/spring-boot/4.2/reference/web/servlet.html)).
+  ([Spring Boot 4.2.1: Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html);
+  [Spring Boot 4.2.1: Servlet Web Applications](https://docs.spring.io/spring-boot/4.2/reference/web/servlet.html)).
   If you want to take over one built-in exception, the reference recommends creating
   another `@ControllerAdvice` and ordering it ahead of the Boot-configured handler,
   whose order is 0
@@ -465,11 +435,11 @@ other exception to a generic 500 response without ever exposing the exception me
 type, title, and detail can be customized through `MessageSource`
 ([Spring Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)).
 
-### 2.7 API versioning in Spring Framework 7.1 and Boot 4.2
+### 2.7 API versioning in Spring Framework 7.1 and Boot 4.2.1
 
-Spring Framework 7.0 introduced first-class API versioning for Spring MVC and WebFlux,
+Spring Framework 7.1.1 provides first-class API versioning for Spring MVC and WebFlux,
 including request mapping, functional endpoints, clients, and tests
-([Spring Framework 7.0 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes)).
+([API Versioning](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc-versioning.html)).
 In Spring Framework 7.1, `@RequestMapping` has a `version` attribute with three shapes
 ([Mapping Requests](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-requestmapping.html)):
 
@@ -481,7 +451,7 @@ In Spring Framework 7.1, `@RequestMapping` has a `version` attribute with three 
 
 The central `ApiVersionStrategy` resolves versions from the request using an
 `ApiVersionResolver`, parses raw values with an `ApiVersionParser`, validates request
-versions, and sends deprecation hints
+versions, and sends sunset hints
 ([API Versioning](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc-versioning.html)).
 MVC config provides built-in resolvers for a header, query parameter, media type
 parameter, or URL path segment, and you can supply a custom `ApiVersionResolver`.
@@ -500,8 +470,8 @@ Spring Boot exposes these settings through properties such as
 `.use.header`, `.use.media-type-parameter.*`, `.use.path-segment`, and
 `.use.query-parameter`; Boot also injects `ApiVersionDeprecationHandler` beans into the
 auto-configured MVC configuration
-([Spring Boot 4.2: Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html);
-[Spring Boot 4.2: Servlet Web Applications](https://docs.spring.io/spring-boot/4.2/reference/web/servlet.html)).
+([Spring Boot 4.2.1: Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html);
+[Spring Boot 4.2.1: Servlet Web Applications](https://docs.spring.io/spring-boot/4.2/reference/web/servlet.html)).
 Learning Spring Boot 4 walks through four common versioning strategies — URI path,
 request header, query parameter, and media type parameter — and shows Boot properties
 such as `spring.mvc.apiversion.use.path-segment=1`,
@@ -518,13 +488,13 @@ Client-side support exists in `RestClient`, `WebClient`, HTTP Service clients,
 `MockMvc`, and `WebTestClient`
 ([API Versioning](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc-versioning.html)).
 
-## 3. Modern usage (Java 25 / Spring Framework 7.1.1 / Spring Boot 4.2.1)
+## 3. Modern usage (Java 27 / Spring Framework 7.1.1 / Spring Boot 4.2.1)
 
-The verified module uses the Boot 4.2.1 BOM, the focused Boot 4 web starters, Java 25
+The verified module uses the Boot 4.2.1 BOM, the focused Boot 4 web starters, Java 27
 toolchain, and only `spring-boot-starter-webmvc-test` for tests (the test starter brings
 `spring-boot-starter-test` transitively)
-([Spring Boot 4.2: Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html);
-[Spring Boot 4.0 Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)):
+([Spring Boot 4.2.1: Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html);
+):
 
 ```kotlin
 // code/java-web-mvc-and-rest/build.gradle.kts (excerpt)
@@ -661,7 +631,7 @@ The controller tests use the Boot 4 web slice. `@WebMvcTest` lives in the
 infrastructure and `MockMvc`, limits scanned beans to `@Controller`, `@ControllerAdvice`,
 `@JacksonComponent`, and related web beans, and pairs with `@MockitoBean` to replace
 the service collaborator
-([Spring Boot 4.2: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html);
+([Spring Boot 4.2.1: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html);
 Book: Learning Spring Boot 4, 4th ed., 2026, Ch. 5 PDF pp. 187-188):
 
 ```java
@@ -704,35 +674,27 @@ class BookControllerTest {
 `BookNotFoundException`, and the complete test class live next to these files under
 `code/java-web-mvc-and-rest/src/`.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in Spring Framework 7.1.1 / Spring Boot 4.2.1
 
-The chapter targets Java 25, Spring Framework 7.1.1 (managed by Boot 4.2.1), and
-Spring Boot 4.2.1. The table covers MVC/REST changes that affect code, tests, and
-migrations in this line.
+The chapter targets Java 27, Spring Framework 7.1.1 (managed by Boot 4.2.1), and
+Spring Boot 4.2.1. This table maps the current MVC and REST surface:
 
-| Feature / behavior | Status | Since | Replacement / notes |
-|---|---|---|---|
-| `spring-boot-starter-webmvc` and `spring-boot-starter-webmvc-test` | **New** | Boot 4.0 | Use the focused MVC starter and its test companion; the MVC test module is `spring-boot-webmvc-test` with package `org.springframework.boot.webmvc.test.autoconfigure` ([Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide); [Testing](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html); [Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html)). |
-| `spring-boot-starter-web` | **Deprecated** | Boot 4.0 | Use `spring-boot-starter-webmvc` for Servlet MVC; WebFlux remains a separate starter ([Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html); [Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)). |
-| `spring-boot-starter-validation` and `spring-boot-starter-validation-test` | **New / focused** | Boot 4.0 | Validation has its own starter and test starter; test starters bring `spring-boot-starter-test` transitively ([Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)). |
-| `@MockBean` / `@SpyBean` | **Removed** | Boot 4.0 | Use Spring Framework's `@MockitoBean` / `@MockitoSpyBean` ([Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide); [Testing](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)). |
-| `@SpringBootTest` MockMvc support | **Removed** | Boot 4.0 | `@SpringBootTest` no longer provides MockMvc; add `@AutoConfigureMockMvc` ([Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)). |
-| Jackson 3 as preferred JSON library | **New default** | Framework 7.0 / Boot 4.0 | Package changes from `com.fasterxml.jackson` to `tools.jackson`; `jackson-annotations` stays in `com.fasterxml.jackson.annotation`. `@JsonComponent` → `@JacksonComponent`, `@JsonMixin` → `@JacksonMixin`, `Jackson2ObjectMapperBuilderCustomizer` → `JsonMapperBuilderCustomizer`; JSON properties move under `spring.jackson.json.read/write`; define `JsonMapper`/`XmlMapper` beans to replace auto-configured ones ([Framework 7.0 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes); [Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)). |
-| Jackson 2 support | **Deprecated** | Framework 7.0 | Default support is Jackson 3 with fallback to Jackson 2; Jackson 2 is deprecated ([Framework 7.0 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes)). |
-| Legacy path-mapping options (`suffixPatternMatch`, `trailingSlashMatch`, `favorPathExtension`, etc.) | **Removed** | Framework 7.0 | Use `PathPattern`; `AntPathMatcher` for HTTP request mappings is deprecated ([Framework 7.0 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes)). |
-| `@RequestMapping(version = ...)` and API versioning across MVC, WebFlux, clients, tests | **New** | Framework 7.0 | Configure resolvers/strategy and Boot `spring.mvc.apiversion.*` properties; unsupported/missing versions raise 400 exceptions ([Framework 7.0 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes); [API Versioning](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc-versioning.html)). |
-| `<mvc:*` XML configuration namespace | **Deprecated** | Framework 7.0 | Use Java configuration ([Framework 7.0 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes)). |
-| `HandlerMappingIntrospector` | **Removed** | Framework 7.1 | Remove references; no replacement is listed in the release notes ([Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)). |
-| JAXB server message converter auto-detection | **Removed** | Framework 7.1 | Server applications no longer auto-detect JAXB converters; clients still detect JAXB because CPU overhead is less important there ([Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)). |
-| Auto-populated `ProblemDetail.instance` | **Changed** | Framework 7.1 | `instance` is no longer set automatically; set it directly or with an `ErrorResponse` interceptor/config ([Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes); [Error Responses](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html)). |
-| Unhandled exception rendering as ProblemDetail | **New opt-in** | Framework 7.1 | `ProblemDetailsConfigurer.renderUnhandledExceptions(true)` in `WebMvcConfigurer`; generic 500 without exposing exception messages; separate from Boot's `spring.mvc.problemdetails.enabled` ([Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)). |
-| MIME type parsing | **Stricter** | Framework 7.1 | Duplicate/valueless parameters and similar invalid forms are rejected; invalid `Accept` headers on the server produce 406 ([Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)). |
-| Web data-binding nesting depth | **Changed** | Framework 7.1 / 7.1.1 | Default maximum nesting depth for web data binding is 5 as of 7.1.1 (it was 100 in 7.1.0); exceeding it results in 400 in MVC and WebFlux ([Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes); [Framework 7.1.1 Release Notes](https://github.com/spring-projects/spring-framework/releases/tag/v7.1.1)). |
-| HTTP `QUERY` | **New** | Framework 7.1 | RFC 10008 introduces an idempotent HTTP method with a request body ([Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)). |
-| `RestTemplate` and Spring Boot's `RestTemplate`/`TestRestTemplate` support | **Deprecated** | Framework 7.1 / Boot 4.2 | Use `RestClient`, `RestTestClient`, and `RestClientCustomizer` equivalents; removal of `RestTemplate` is planned for Framework 8.0 ([Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes); [Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes)). |
-| `AllEncompassingFormHttpMessageConverter` | **Deprecated** | Framework 7.1 | Use the new `MultipartHttpMessageConverter` ([Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)). |
-| `spring.mvc.pathmatch.matching-strategy` | **Deprecated** | Boot 4.2 | No replacement; path matching is no longer configurable in Boot 4.2 ([Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes)). |
-| `spring.mvc.problemdetails.enabled` | **Default `false`** | Boot 4.2 | Set to `true` to auto-configure a `ResponseEntityExceptionHandler` for built-in MVC exceptions ([Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html); [Servlet Web Applications](https://docs.spring.io/spring-boot/4.2/reference/web/servlet.html)). |
+| Capability | Current API / module | What it provides |
+|---|---|---|
+| Focused MVC starter | `spring-boot-starter-webmvc` | Servlet Spring MVC, Jackson 3 JSON, validation integration, embedded Tomcat ([Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html)) |
+| MVC test starter | `spring-boot-starter-webmvc-test`, `spring-boot-webmvc-test` | `@WebMvcTest`, `MockMvc`, `MockMvcTester`, and `org.springframework.boot.webmvc.test.autoconfigure` ([Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html); [Testing](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)) |
+| Validation starter | `spring-boot-starter-validation`, `spring-boot-starter-validation-test` | Jakarta Bean Validation and test support ([Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html)) |
+| Bean overrides in tests | `@MockitoBean`, `@MockitoSpyBean` | Context-local mocks and spies in `org.springframework.test.context.bean.override.mockito` ([Testing](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)) |
+| Full-context MVC tests | `@SpringBootTest` + `@AutoConfigureMockMvc` or `@AutoConfigureRestTestClient` | MockMvc or `RestTestClient` over the full application context ([Testing](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)) |
+| Jackson 3 JSON | `tools.jackson` databind/core, `com.fasterxml.jackson.annotation`, `@JacksonComponent`, `@JacksonMixin`, `JsonMapperBuilderCustomizer`, `spring.jackson.json.*` | Current JSON mapping and customization ([HTTP Message Conversion](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/message-converters.html)) |
+| Path matching | `PathPattern` | Parsed path patterns for MVC request mappings ([Mapping Requests](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-requestmapping.html)) |
+| API versioning | `@RequestMapping(version = ...)`, `spring.mvc.apiversion.*` | Version resolution, validation, and client/test support ([API Versioning](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc-versioning.html)) |
+| Problem details | `ProblemDetail`, `@RestControllerAdvice`, `spring.mvc.problemdetails.enabled`, `ProblemDetailsConfigurer.renderUnhandledExceptions(true)` | RFC 9457 responses for built-in exceptions and opt-in rendering for unhandled exceptions ([Error Responses](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html)) |
+| Explicit `ProblemDetail.instance` | `ProblemDetail#setInstance(URI)` | Set `instance` explicitly; Framework 7.1.1 does not populate it automatically ([ProblemDetail Javadoc](https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/http/ProblemDetail.html)) |
+| HTTP `QUERY` | Spring MVC and `RestClient` support for RFC 10008 | Idempotent method with a request body ([Framework 7.1 release notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)) |
+| Multipart messages | `MultipartHttpMessageConverter` | Read and write multipart payloads on server and client ([Framework 7.1 release notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)) |
+| Strict media types | `MimeType` / `MediaType` parsing, `InvalidMediaTypeException` | Duplicate/valueless parameters fail fast; invalid `Accept` returns 406 ([Framework 7.1 release notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)) |
+| Binding limits | `setMaxNestedPathDepth()`, `setMaxNestedConstructorDepth()` | Web binding defaults to 5 in 7.1.1 with HTTP 400 for excess nesting; plain binding stays at 100 ([Framework 7.1.1 release](https://github.com/spring-projects/spring-framework/releases/tag/v7.1.1)) |
 
 ## 5. Alternatives and trade-offs
 
@@ -759,8 +721,8 @@ migrations in this line.
   headers, and body for dynamic cases such as 201 + `Location`
   ([Return Values](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-methods/return-types.html)).
   `@ResponseStatus` is shorter for a fixed status such as 201 or 204
-  (Book: Cloud Native Spring in Action, 2023, Ch. 3 PDF p. 122). Mixing both styles
-  arbitrarily makes tests inconsistent; pick one convention.
+  ([Return Values](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-methods/return-types.html)).
+  Mixing both styles arbitrarily makes tests inconsistent; pick one convention.
 - **Custom `@RestControllerAdvice` vs Boot auto-configured ProblemDetail.** A custom
   advice controls error type/title/detail and custom fields, and is required for
   domain exceptions. Boot's `spring.mvc.problemdetails.enabled=true` covers built-in MVC
@@ -785,7 +747,7 @@ migrations in this line.
   are REST-friendly but harder for casual clients. Spring Framework 7.1 supports all
   four as built-in resolvers for `ApiVersionStrategy`
   ([API Versioning](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc-versioning.html)).
-  Pick one primary strategy and document deprecation via `Deprecation`/`Sunset`/`Link`
+  Pick one primary strategy and document retirements via `Deprecation`/`Sunset`/`Link`
   headers rather than inventing ad-hoc headers.
 - **`@WebMvcTest` slice vs standalone MockMvc vs full context.** `@WebMvcTest` loads
   the MVC infrastructure, controller advice, Jackson components, and a mocked service,
@@ -794,16 +756,14 @@ migrations in this line.
   Standalone MockMvc (no Spring Boot context) is even faster for a pure controller
   unit test but skips Boot auto-configuration such as
   `spring.mvc.problemdetails.enabled`. Full `@SpringBootTest` + `@AutoConfigureMockMvc`
-  is for integration paths that need real beans; remember Boot 4 no longer provides
-  MockMvc automatically in `@SpringBootTest`
-  ([Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)).
-- **`RestClient` vs `RestTemplate`.** `RestTemplate` is formally deprecated as of
-  Framework 7.1, with removal planned for Framework 8.0, and Boot 4.2 deprecates its
-  `RestTemplate`/`TestRestTemplate` support in favor of `RestClient`/`RestTestClient`
-  ([Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes);
-  [Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes)).
-  This chapter only covers the server side; client chapters should use `RestClient` and
-  `RestTestClient` for new code.
+  is for integration paths that need real beans; add `@AutoConfigureMockMvc` when using
+  MockMvc with `@SpringBootTest`
+  ([Testing](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)).
+- **`RestClient` vs `WebClient`.** Use `RestClient` for blocking, synchronous services;
+  use `WebClient` when the stack is reactive. Both are current Spring Framework 7.1.1
+  clients; this chapter covers the server side, and client code uses `RestClient` with
+  `RestTestClient` tests
+  ([Framework 7.1 release notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)).
 
 ## 6. Decision guide
 
@@ -816,22 +776,19 @@ migrations in this line.
 | Return 201 with a new resource URL | `ResponseEntity.created(location).body(created)` | Hard-coding a relative `Location` when the framework can build an absolute URI ([Return Values](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-methods/return-types.html)). |
 | Delete with an empty body | `ResponseEntity.noContent().build()` or 204 status | Returning a JSON body with 204 ([Return Values](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-methods/return-types.html)). |
 | Handle domain "not found" | Custom exception + `@RestControllerAdvice` returning `ProblemDetail` | Returning `null` with 200 ([Error Responses](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html)). |
-| Built-in MVC exceptions should be RFC 9457 | `spring.mvc.problemdetails.enabled=true` (Boot 4.2 default is `false`) | Assuming Boot enables ProblemDetail without the property ([Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html)). |
+| Built-in MVC exceptions should be RFC 9457 | `spring.mvc.problemdetails.enabled=true` (Boot 4.2.1 default is `false`) | Assuming Boot enables ProblemDetail without the property ([Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html)). |
 | Override one built-in exception response | Separate `@ControllerAdvice` ordered ahead of order 0 | Extending Boot's auto-configured `ResponseEntityExceptionHandler` and expecting to override it ([Error Responses](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html)). |
 | Even unhandled exceptions should be RFC 9457 | Framework 7.1 `ProblemDetailsConfigurer.renderUnhandledExceptions(true)` (opt-in) | Expecting Boot's property to render arbitrary unhandled exceptions without fallback handling ([Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)). |
 | Validation on controller parameters | DTO constraints + `@Valid @RequestBody`; handle `MethodArgumentNotValidException` and `HandlerMethodValidationException` | Handling only one exception type ([Validation (Spring MVC)](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-validation.html)). |
 | Inspect binding errors in the handler | `Errors`/`BindingResult` immediately after the validated parameter | Declaring it later in the signature ([Method Arguments](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-methods/arguments.html)). |
 | Expose a versioned API | `@RequestMapping(version = ...)` + one resolver strategy and `spring.mvc.apiversion.*` | Ad-hoc version headers without configuring the strategy ([API Versioning](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc-versioning.html)). |
-| Test controllers | `@WebMvcTest(Controller.class)` + `MockMvc` + `@MockitoBean` | Full `@SpringBootTest` for every controller test; it no longer auto-provides MockMvc in Boot 4 ([Testing](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html); [Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)). |
-| Call another HTTP service | `RestClient` + `RestTestClient` in tests | New code using deprecated `RestTemplate`/`TestRestTemplate` ([Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes)). |
+| Test controllers | `@WebMvcTest(Controller.class)` + `MockMvc` + `@MockitoBean` | Full `@SpringBootTest` for every controller test; add `@AutoConfigureMockMvc` when full-context MockMvc is required ([Testing](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)). |
+| Call another HTTP service | `RestClient` + `RestTestClient` in tests | Blocking code that hides timeouts or uses a different client stack ([Framework 7.1 release notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)). |
 
 ## 7. Production checklist
 
-- [ ] Use focused Boot 4 starters: `spring-boot-starter-webmvc` (not deprecated
-      `spring-boot-starter-web`), `spring-boot-starter-validation` when using Bean
-      Validation, and `spring-boot-starter-webmvc-test` for MVC tests
-      ([Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html);
-      [Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)).
+- [ ] Use focused Boot 4.2.1 starters: `spring-boot-starter-webmvc`, `spring-boot-starter-validation` when using Bean Validation, and `spring-boot-starter-webmvc-test` for MVC tests
+      ([Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html)).
 - [ ] Do not add `@EnableWebMvc` next to Boot's MVC auto-configuration; the two cannot
       be used together
       ([Servlet Web Applications](https://docs.spring.io/spring-boot/4.2/reference/web/servlet.html)).
@@ -847,7 +804,7 @@ migrations in this line.
       validated parameter
       ([Method Arguments](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-methods/arguments.html)).
 - [ ] Decide explicitly whether Boot's ProblemDetail support is enabled; it defaults to
-      `false` in Boot 4.2
+      `false` in Boot 4.2.1
       ([Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html)).
 - [ ] Order custom `@RestControllerAdvice` ahead of Boot's `ResponseEntityExceptionHandler`
       (order 0) when overriding built-in exception responses, and keep advice selectors
@@ -861,28 +818,23 @@ migrations in this line.
       ([Error Responses](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html);
       [Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)).
 - [ ] Set `ProblemDetail.instance` explicitly or via an `ErrorResponse` interceptor if
-      clients rely on it; Framework 7.1 no longer fills it automatically
+      clients rely on it; Framework 7.1.1 requires it to be set explicitly
       ([Error Responses](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html)).
 - [ ] Test positive and negative media negotiation: wrong `Content-Type` → 415,
       unacceptable `Accept` → 406, including 7.1's stricter MIME parsing
       ([Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)).
 - [ ] If API versioning is enabled, choose one resolver strategy, set supported/default
       versions, require versions deliberately, and test missing/unsupported versions
-      (400) plus deprecation headers
+      (400) plus sunset headers
       ([API Versioning](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc-versioning.html)).
 - [ ] Use Jackson 3 packages (`tools.jackson`) for `JsonMapper` and related types, keep
       `com.fasterxml.jackson.annotation` for annotations, and update renamed Boot
-      Jackson annotations/customizers during migration
-      ([Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)).
+      Jackson annotations and customizers with the current `tools.jackson` packages.
 - [ ] Test controllers with `@WebMvcTest` + `MockMvc` + `@MockitoBean`; cover 201
       `Location`, 204, 400 validation, 404/409 domain errors, 406, and 415
       ([Testing](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)).
-- [ ] Replace `RestTemplate`, `TestRestTemplate`, `@MockBean`, and `@SpyBean` usage in
-      new code/tests with `RestClient`, `RestTestClient`, `@MockitoBean`, and
-      `@MockitoSpyBean`
-      ([Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes);
-      [Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes);
-      [Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)).
+- [ ] Use `RestClient` and `RestTestClient` for HTTP, and `@MockitoBean`/`@MockitoSpyBean` for test overrides
+      ([Testing](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)).
 
 ## 8. Pitfalls
 
@@ -906,7 +858,7 @@ migrations in this line.
    Class-level `@Validated` applies method validation through an AOP proxy; remove it
    from controllers when you want Spring MVC's built-in method validation support
    ([Validation (Spring MVC)](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-validation.html)).
-6. **Forgetting `spring.mvc.problemdetails.enabled=true`.** Boot 4.2 defaults it to
+6. **Forgetting `spring.mvc.problemdetails.enabled=true`.** Boot 4.2.1 defaults it to
    `false`; without it, built-in MVC exceptions do not automatically become
    `application/problem+json` ProblemDetail responses
    ([Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html);
@@ -918,7 +870,7 @@ migrations in this line.
    ([Controller Advice](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-advice.html);
    [Error Responses](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html)).
 8. **Expecting `ProblemDetail.instance` to contain the request path in 7.1.** The 7.1
-   reference and release notes say it is no longer set automatically; set it directly
+   reference and release notes require it to be set directly
    or through an `ErrorResponse` interceptor. The 7.1.1 Javadoc still describes the old
    automatic path initialization, so do not rely on that conflicting note
    ([Error Responses](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html);
@@ -935,23 +887,17 @@ migrations in this line.
     failures. Framework 7.1's opt-in unhandled-exception renderer deliberately maps
     unknown exceptions to a generic 500 and never exposes the message
     ([Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)).
-12. **Copying Jackson 2 or Boot 3 imports into Boot 4.** Jackson 3 uses `tools.jackson`
-    for `JsonMapper` (annotations stay under `com.fasterxml.jackson.annotation`), and
-    Boot 4 renames `@JsonComponent` to `@JacksonComponent`, moves JSON properties under
-    `spring.jackson.json.*`, and requires a `JsonMapper`/`XmlMapper` bean rather than an
-    `ObjectMapper` bean to replace the auto-configured mapper
-    ([Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)).
-13. **Using `@MockBean` or expecting `@SpringBootTest` to supply MockMvc.** `@MockBean`
-    and `@SpyBean` are removed in Boot 4 (`@MockitoBean`/`@MockitoSpyBean` replace
-    them), and `@SpringBootTest` no longer provides MockMvc unless you add
-    `@AutoConfigureMockMvc`
-    ([Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)).
-14. **Trying to configure path matching with the old property.** Boot 4.2 deprecates
-    `spring.mvc.pathmatch.matching-strategy` with no replacement because path matching
-    is no longer configurable; legacy path-matching options were already removed in
-    Framework 7.0
-    ([Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes);
-    [Framework 7.0 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes)).
+12. **Confusing Jackson packages.** Databind and core classes use `tools.jackson.*`;
+    annotations stay in `com.fasterxml.jackson.annotation.*`; use `@JacksonComponent`,
+    `JacksonMixin`, `JsonMapperBuilderCustomizer`, and `JsonMapper`/`XmlMapper` beans
+    ([HTTP Message Conversion](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/message-converters.html)).
+13. **Forgetting `@AutoConfigureMockMvc` in a full-context test.** `@SpringBootTest` does
+    not auto-configure MockMvc by itself; use `@WebMvcTest` with `@MockitoBean` for
+    controller slices
+    ([Testing](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)).
+14. **Assuming permissive path matching.** MVC request mappings use `PathPattern`; do not
+    depend on suffix or trailing-slash matching
+    ([Mapping Requests](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-requestmapping.html)).
 
 ## 9. Verified example
 
@@ -978,7 +924,7 @@ Main files:
 - `src/main/resources/application.properties` — sets
   `spring.mvc.problemdetails.enabled=true`.
 - `build.gradle.kts` — Boot 4.2.1 BOM, `spring-boot-starter-webmvc`,
-  `spring-boot-starter-validation`, `spring-boot-starter-webmvc-test`; Java 25
+  `spring-boot-starter-validation`, `spring-boot-starter-webmvc-test`; Java 27
   toolchain.
 
 Tests (`BookControllerTest.java` with 12 tests, `InMemoryBookServiceTest.java` with 1
@@ -1012,7 +958,7 @@ test; 13 total):
 13. `createsFindsFiltersAndDeletesBooks` — the in-memory service trims titles, assigns
     ids, filters authors case-insensitively, and deletes books.
 
-Build (run on 2026-12-22 with the Java 25 toolchain and Gradle 9.9.4; test count checked
+Build (run on 2026-12-22 with the Java 27 toolchain and Gradle 9.9.4; test count checked
 in the JUnit XML report):
 
 ```bash
@@ -1031,7 +977,7 @@ cd code/java-web-mvc-and-rest
 5. How do `@PathVariable`, `@RequestParam`, and `@RequestBody` bind request data, and
    why is `@RequestBody` unreliable for form data?
 6. How does Spring choose an `HttpMessageConverter` for a JSON request/response in
-   Boot 4.2 / Framework 7.1?
+   Boot 4.2.1 / Framework 7.1?
 7. What exceptions are raised by argument-level validation versus method-level
    validation, and why should you handle both?
 8. Why is `Errors`/`BindingResult` position in the method signature important?
@@ -1040,12 +986,11 @@ cd code/java-web-mvc-and-rest
 10. What does `spring.mvc.problemdetails.enabled=true` enable, what is its default, and
     how does it differ from Framework 7.1's
     `ProblemDetailsConfigurer.renderUnhandledExceptions(true)`?
-11. What changed about `ProblemDetail.instance` and MIME parsing in Spring Framework
-    7.1?
+11. How are `ProblemDetail.instance` and MIME parsing handled in Spring Framework 7.1.1?
 12. How does API versioning work with `@RequestMapping(version = ...)` and Boot's
     `spring.mvc.apiversion.*` properties?
-13. Which Boot 4 starter, test annotation, and mocking annotation replace
-    `spring-boot-starter-web`, `@MockBean`, and `@SpringBootTest` MockMvc support?
+13. Which Spring Boot 4.2.1 starter, test annotation, and mocking annotations are current
+    for MVC controllers?
 14. What do the 13 verified tests prove about status codes, `Location`, content
     negotiation, validation, and ProblemDetail?
 
@@ -1053,35 +998,30 @@ cd code/java-web-mvc-and-rest
 
 | # | Source | Tier | Locator | Verified |
 |---|---|---|---|---|
-| 1 | [Spring Framework 7.1: Spring Web MVC](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc.html) | official | Overview; section summary | 2026-12-22 |
-| 2 | [Spring Framework 7.1: DispatcherServlet](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-servlet.html) | official | DispatcherServlet; Boot initialization | 2026-12-22 |
-| 3 | [Spring Framework 7.1: Annotated Controllers — Declaration](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann.html) | official | `@Controller`; `@RestController`; AOP proxies | 2026-12-22 |
-| 4 | [Spring Framework 7.1: Mapping Requests](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-requestmapping.html) | official | `@RequestMapping`; shortcuts; `consumes`/`produces`; API version; HEAD/OPTIONS; `@HttpExchange` | 2026-12-22 |
-| 5 | [Spring Framework 7.1: Handler Method Arguments](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-methods/arguments.html) | official | Method argument table; `Errors`/`BindingResult` position | 2026-12-22 |
-| 6 | [Spring Framework 7.1: Handler Method Return Values](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-methods/return-types.html) | official | `@ResponseBody`; `ResponseEntity`; `ProblemDetail`; `void` | 2026-12-22 |
-| 7 | [Spring Framework 7.1: @RequestBody](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-methods/requestbody.html) | official | Conversion; form data; `@Valid`/`@Validated`; exceptions | 2026-12-22 |
-| 8 | [Spring Framework 7.1: HTTP Message Conversion](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/message-converters.html) | official | `HttpMessageConverter`; `JacksonJsonHttpMessageConverter` | 2026-12-22 |
-| 9 | [Spring Framework 7.1: Controller Advice](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-advice.html) | official | Local vs global; `@RestControllerAdvice`; selector performance | 2026-12-22 |
-| 10 | [Spring Framework 7.1: Validation](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-validation.html) | official | Argument vs method validation; exceptions; `@Validated` | 2026-12-22 |
-| 11 | [Spring Framework 7.1: Error Responses](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html) | official | RFC 9457; `ProblemDetail`; `ResponseEntityExceptionHandler`; Boot order 0; `instance`; i18n | 2026-12-22 |
-| 12 | [Spring Framework 7.1: API Versioning](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc-versioning.html) | official | `ApiVersionStrategy`; resolvers; validation; deprecation headers; client support | 2026-12-22 |
-| 13 | [Spring Framework 7.0 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes) | official | Baselines; removed path options; Jackson 3; API versioning; `PathPattern`; XML deprecation | 2026-12-22 |
-| 14 | [Spring Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes) | official | Removed/deprecated APIs; ProblemDetail changes; MIME parsing; binding depth; HTTP QUERY; `RestTemplate` | 2026-12-22 |
-| 15 | [Spring Framework 7.1.1 Release Notes](https://github.com/spring-projects/spring-framework/releases/tag/v7.1.1) | official | Data binding nesting depth; client error on excess depth | 2026-12-22 |
-| 16 | [Spring Boot 4.2: Servlet Web Applications](https://docs.spring.io/spring-boot/4.2/reference/web/servlet.html) | official | MVC auto-config; message converters; error handling; API versioning | 2026-12-22 |
-| 17 | [Spring Boot 4.2: Validation](https://docs.spring.io/spring-boot/4.2/reference/io/validation.html) | official | Automatic method validation; `@Validated`; `MessageSource` | 2026-12-22 |
-| 18 | [Spring Boot 4.2: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html) | official | `@WebMvcTest`; scanned beans; `MockMvc`; `@MockitoBean` | 2026-12-22 |
-| 19 | [Spring Boot 4.2: Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html) | official | Starters for MVC, tests, validation | 2026-12-22 |
-| 20 | [Spring Boot 4.2: Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html) | official | `spring.mvc.problemdetails.enabled` default; `spring.mvc.apiversion.*` | 2026-12-22 |
-| 21 | [Spring Boot 4.0 Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide) | official | Starters/modules; test module packages; Jackson 3; `@MockitoBean`; `@SpringBootTest` MockMvc; `HttpMessageConverters` | 2026-12-22 |
-| 22 | [Spring Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes) | official | `RestTemplate`/`TestRestTemplate` deprecation; `spring.mvc.pathmatch.matching-strategy` | 2026-12-22 |
-| 23 | [ProblemDetail Javadoc (7.1.1 API)](https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/http/ProblemDetail.html) | official | `instance`; `setInstance`; `setProperty`; conflicting path-initialization note | 2026-12-22 |
-| 24 | Pro Spring Boot 4, 4th Edition (2026) | book | Ch. 3 PDF pp. 84-86, 88-93 | 2026-12-22 |
-| 25 | Learning Spring Boot 4, 4th Edition (2026) | book | Ch. 2 PDF pp. 56, 84-86; Ch. 5 PDF pp. 187-188 | 2026-12-22 |
-| 26 | Spring Start Here (2021) | book | Ch. 10 PDF pp. 252, 259, 265 | 2026-12-22 |
-| 27 | Cloud Native Spring in Action (2023) | book | Ch. 3 PDF pp. 112, 121-126 | 2026-12-22 |
-| 28 | Research packet `sources/excerpts/04-web-mvc-and-rest.md` | internal | Full excerpts, locators, caveats | 2026-12-22 |
-
+| 1 | [Spring Framework 7.1: Spring Web MVC](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc.html) | official | Overview; section summary | 2026-12-23 |
+| 2 | [Spring Framework 7.1: DispatcherServlet](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-servlet.html) | official | DispatcherServlet; Boot initialization | 2026-12-23 |
+| 3 | [Spring Framework 7.1: Annotated Controllers — Declaration](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann.html) | official | `@Controller`; `@RestController`; AOP proxies | 2026-12-23 |
+| 4 | [Spring Framework 7.1: Mapping Requests](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-requestmapping.html) | official | `@RequestMapping`; shortcuts; `consumes`/`produces`; API version; HEAD/OPTIONS; `@HttpExchange` | 2026-12-23 |
+| 5 | [Spring Framework 7.1: Handler Method Arguments](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-methods/arguments.html) | official | Method argument table; `Errors`/`BindingResult` position | 2026-12-23 |
+| 6 | [Spring Framework 7.1: Handler Method Return Values](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-methods/return-types.html) | official | `@ResponseBody`; `ResponseEntity`; `ProblemDetail`; `void` | 2026-12-23 |
+| 7 | [Spring Framework 7.1: @RequestBody](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-methods/requestbody.html) | official | Conversion; form data; `@Valid`/`@Validated`; exceptions | 2026-12-23 |
+| 8 | [Spring Framework 7.1: HTTP Message Conversion](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/message-converters.html) | official | `HttpMessageConverter`; `JacksonJsonHttpMessageConverter` | 2026-12-23 |
+| 9 | [Spring Framework 7.1: Controller Advice](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-advice.html) | official | Local vs global; `@RestControllerAdvice`; selector performance | 2026-12-23 |
+| 10 | [Spring Framework 7.1: Validation](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-validation.html) | official | Argument vs method validation; exceptions; `@Validated` | 2026-12-23 |
+| 11 | [Spring Framework 7.1: Error Responses](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html) | official | RFC 9457; `ProblemDetail`; `ResponseEntityExceptionHandler`; Boot order 0; `instance`; i18n | 2026-12-23 |
+| 12 | [Spring Framework 7.1: API Versioning](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc-versioning.html) | official | `ApiVersionStrategy`; resolvers; validation; sunset headers; client support | 2026-12-23 |
+| 13 | [Spring Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes) | official | New and Noteworthy; ProblemDetail; MIME parsing; binding depth; HTTP QUERY | 2026-12-23 |
+| 14 | [Spring Framework 7.1.1 Release Notes](https://github.com/spring-projects/spring-framework/releases/tag/v7.1.1) | official | Data binding nesting depth; client error on excess depth | 2026-12-23 |
+| 15 | [Spring Boot 4.2.1: Servlet Web Applications](https://docs.spring.io/spring-boot/4.2/reference/web/servlet.html) | official | MVC auto-config; message converters; error handling; API versioning | 2026-12-23 |
+| 16 | [Spring Boot 4.2.1: Validation](https://docs.spring.io/spring-boot/4.2/reference/io/validation.html) | official | Automatic method validation; `@Validated`; `MessageSource` | 2026-12-23 |
+| 17 | [Spring Boot 4.2.1: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html) | official | `@WebMvcTest`; scanned beans; `MockMvc`; `@MockitoBean` | 2026-12-23 |
+| 18 | [Spring Boot 4.2.1: Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html) | official | Starters for MVC, tests, validation | 2026-12-23 |
+| 19 | [Spring Boot 4.2.1: Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html) | official | `spring.mvc.problemdetails.enabled` default; `spring.mvc.apiversion.*` | 2026-12-23 |
+| 20 | [Spring Boot 4.2.1 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes) | official | New and Noteworthy | 2026-12-23 |
+| 21 | [ProblemDetail Javadoc (7.1.1 API)](https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/http/ProblemDetail.html) | official | `instance`; `setInstance`; `setProperty`; conflicting path-initialization note | 2026-12-23 |
+| 22 | Pro Spring Boot 4, 4th Edition (2026) | book | Ch. 3 PDF pp. 84-86, 88-93 | 2026-12-23 |
+| 23 | Learning Spring Boot 4, 4th Edition (2026) | book | Ch. 2 PDF pp. 56, 84-86; Ch. 5 PDF pp. 187-188 | 2026-12-23 |
+| 24 | Research packet `sources/excerpts/04-web-mvc-and-rest.md` | internal | Full excerpts, locators, caveats | 2026-12-23 |
 ## 12. Changelog
 
 - 2026-12-17: created (outline).
@@ -1091,3 +1031,4 @@ cd code/java-web-mvc-and-rest
   extracts/code build; `status: verified`. Verifier minor fixes applied: documented
   the conflicting 7.1.1 `ProblemDetail` Javadoc on `instance`, and distinguished
   `NotAcceptableApiVersionException` from version-validation exceptions.
+- 2026-12-23: updated to Java 27 and latest-only coverage; updated section 4 capabilities and sources for re-verification.

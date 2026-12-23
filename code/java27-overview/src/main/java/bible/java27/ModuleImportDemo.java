@@ -1,4 +1,4 @@
-package bible.java25;
+package bible.java27;
 
 // JEP 511: one import replaces many package on-demand imports.
 import module java.base;

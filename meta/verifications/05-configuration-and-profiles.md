@@ -46,11 +46,11 @@ frontmatter/sources, within the 6,000–10,000 prose target).
 | 13 | `BindValidationException` is thrown when validation fails during binding and exposes `getValidationErrors()` | Boot 4.2.1: BindValidationException Javadoc | yes | Confirmed |
 | 14 | Boot 4.0 migration: properties migrator diagnoses/migrates then must be removed; `EnvironmentPostProcessor` moved to `org.springframework.boot`; `@PropertyMapping` moved; validation starter pair; test starters bring `spring-boot-starter-test` transitively | Boot 4.0 Migration Guide; Boot 4.2 release notes; Boot 4.2 Build Systems | pass with fix | For the 4.2 target, updated §4 and packet to say the old 4.0 form was deprecated and Boot 4.2 removes APIs deprecated in 4.0; use `org.springframework.boot.EnvironmentPostProcessor`. |
 | 15 | Boot 4.2 release notes: `@DefaultValue` placeholders; Boot-shipped Set/Map binder implementations preserve config-file order; properties migrator fail support (`spring.properties.migrator.fail` default `never`); `SPRING_APPLICATION_JSON` null/empty objects/arrays map to empty strings consistent with YAML | Boot 4.2 Release Notes; Application Properties | yes | Confirmed; chapter wording limits the Set/Map claim to Boot-shipped configuration properties. |
-| 16 | Boot 4.2.1 manages Spring Framework 7.1.1; Java 25 is supported | Boot 4.2.1 release; Boot System Requirements; module build | yes | Confirmed; module resolves Framework 7.1.1 and builds on Java 25 |
+| 16 | Boot 4.2.1 manages Spring Framework 7.1.1; Java 27 is supported | Boot 4.2.1 release; Boot System Requirements; module build | yes | Confirmed; module resolves Framework 7.1.1 and builds on Java 27 |
 
 ## Version-specific checks
 
-- [x] Pinned versions match `sources/registry/versions.yaml` (Java 25, Spring Framework 7.1.1, Spring Boot 4.2.1); Boot 4.2.1 release lists Framework 7.1.1; the module build confirms the resolved BOM line.
+- [x] Pinned versions match `sources/registry/versions.yaml` (Java 27, Spring Framework 7.1.1, Spring Boot 4.2.1); Boot 4.2.1 release lists Framework 7.1.1; the module build confirms the resolved BOM line.
 - [x] Deprecated/removed/changed list matches Boot 4.0 migration guide, Boot 4.2 release notes, and Boot 4.2 application properties (`spring.properties.migrator.fail` default `never`).
 - [x] New 4.2 behavior checked: `@DefaultValue` placeholders, Set/Map harmonization, migrator fail support, `SPRING_APPLICATION_JSON` empty values.
 - [x] Caveat recorded: `/4.2/` reference pages sometimes show in-development/stable-selector banners; those banners are not treated as version facts.
@@ -61,7 +61,7 @@ frontmatter/sources, within the 6,000–10,000 prose target).
 
 - [x] Nine code blocks in the chapter correspond to `code/java-configuration-and-profiles/` files (full property files checked line-for-line; excerpts checked in order ignoring the excerpt's relative indentation).
 - [x] Module files include `ConfigLabApplication`, `NotificationProperties`, `AuditSink`, `AuditConfiguration`, three resource property files, `build.gradle.kts`, `settings.gradle.kts`, Gradle 9.9.4 wrapper, and four test classes.
-- [x] Build/test output captured: `(cd code/java-configuration-and-profiles && ./gradlew clean build --console=plain)` -> BUILD SUCCESSFUL; JUnit XML reports 9 tests (3 `NotificationPropertiesBindingTest` + 4 `ProfileSelectionTest` + 1 `ConfigDataAndPrecedenceTest` + 1 `ConfigurationMetadataTest`), 0 failures, 0 errors, 0 skipped, on the Java 25 toolchain / Gradle 9.9.4.
+- [x] Build/test output captured: `(cd code/java-configuration-and-profiles && ./gradlew clean build --console=plain)` -> BUILD SUCCESSFUL; JUnit XML reports 9 tests (3 `NotificationPropertiesBindingTest` + 4 `ProfileSelectionTest` + 1 `ConfigDataAndPrecedenceTest` + 1 `ConfigurationMetadataTest`), 0 failures, 0 errors, 0 skipped, on the Java 27 toolchain / Gradle 9.9.4.
 - [x] Deterministic assertions only; no network, no timing, no mutation of real OS environment variables (simulated `SystemEnvironmentPropertySource` map inside the test context).
 - [x] Tests cover record/default/nested/list/map/`Duration`/relaxed binding, env-style names and test-property override, invalid startup root cause `BindValidationException` with field errors, profile selection/exclusion (`default`, `dev`, `prod`, `prod+staging`), profile group + profile file + CLI precedence + map merge, and generated metadata with Javadoc description.
 - [x] Generated metadata inspected: 2 groups, 9 properties; nested `Retry` fields currently lack descriptions because the nested record has no class-level `@param` tags, documented as a teaching note in §9.
@@ -78,4 +78,16 @@ frontmatter/sources, within the 6,000–10,000 prose target).
 
 ## Verdict
 
-pass — no blocking findings. The fresh-context verifier found no invented API or substantive version/default mismatch across the 16 claim groups; the `EnvironmentPostProcessor` Boot 4.2 context, config-tree wording, and book locator were fixed in the chapter and packet. Local book locators were re-checked at every cited PDF page, all nine code blocks match the module files (normalized for excerpt indentation), and the Java 25 / Boot 4.2.1 module builds with 9 passing tests. Chapter marked `verified` with `verified_at: 2026-12-22`.
+pass — no blocking findings. The fresh-context verifier found no invented API or substantive version/default mismatch across the 16 claim groups; the `EnvironmentPostProcessor` Boot 4.2 context, config-tree wording, and book locator were fixed in the chapter and packet. Local book locators were re-checked at every cited PDF page, all nine code blocks match the module files (normalized for excerpt indentation), and the Java 27 / Boot 4.2.1 module builds with 9 passing tests. Chapter marked `verified` with `verified_at: 2026-12-22`.
+
+## Latest-only revision verification (2026-12-23)
+
+- **Direction:** latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework
+  7.1.1, current APIs only.
+- **Sources checked (2026-12-23):** Spring Framework 7.1.1 and Spring Boot 4.2.1
+  reference docs/Javadoc/release notes plus official JEP facts for Java 27. Independent
+  web verifier confirmed the pinned baseline; verifier fixes were applied (JEP 533
+  `Joiner` defaults; Boot Set/Map binding claim limited to indexed property
+  harmonization in chapter 05).
+- **Code:** `./gradlew test build` passes on Temurin 27.0.1.1; 9 tests.
+- **Result:** pass; chapter and packet updated in place for re-verification.

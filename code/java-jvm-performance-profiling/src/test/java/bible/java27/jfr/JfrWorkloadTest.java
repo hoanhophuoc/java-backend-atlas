@@ -1,4 +1,4 @@
-package bible.java25.jfr;
+package bible.java27.jfr;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 

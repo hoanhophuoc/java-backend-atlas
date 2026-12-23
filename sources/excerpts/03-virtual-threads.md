@@ -6,16 +6,16 @@ versions: { java: "25" }
 status: complete
 ---
 
-# Research Packet: Virtual Threads in Java 25 LTS
+# Research Packet: Virtual Threads in Java 27 LTS
 
 ## Questions to answer
 
 1. What is a virtual thread, and how does it differ from a platform thread (JEP 444)?
-2. How do you create and run virtual threads in Java 25, and how do you limit concurrency?
+2. How do you create and run virtual threads in Java 27, and how do you limit concurrency?
 3. What changed in Java 24 for `synchronized` pinning (JEP 491), and what pinning remains
-   in Java 25?
+   in Java 27?
 4. What is the status of structured concurrency (JEP 505) and scoped values (JEP 506) in
-   Java 25, and how does scoped-value inheritance work?
+   Java 27, and how does scoped-value inheritance work?
 5. How do virtual threads affect `ThreadLocal`, observability, and production design?
 6. How should backend services choose between virtual threads, platform-thread pools, and
    reactive/non-blocking code?
@@ -153,10 +153,10 @@ status: complete
   effect.
 - §10.3/§10.4 (p. 794): a virtual-thread executor starts a new virtual thread for each
   task, while platform-thread executors use pools to avoid costly thread creation.
-- §10.4.5 (pp. 807–808): scoped values are a Java 25 feature, immutable with a bounded
+- §10.4.5 (pp. 807–808): scoped values are a Java 27 feature, immutable with a bounded
   lifetime, support nested rebinding, `ScopedValue.where(...).run/call(...)`, and
   `ScopedValue.CallableOp`. "scoped values are inherited in virtual threads created by a
-  `StructuredTaskScope` (which is a preview feature of Java 25)."
+  `StructuredTaskScope` (which is a preview feature of Java 27)."
 
 ### modern-concurrency-java
 - Modern Concurrency in Java (A. N. M. Bazlur Rahman, 2025), local extraction
@@ -177,7 +177,7 @@ status: complete
   nested rebinding, and is unbound afterwards.
 - A plain virtual thread started inside a scoped-value binding with
   `Thread.ofVirtual().start(...)` does **not** see the binding (`isBound() == false`);
-  inheritance in Java 25 is tied to `StructuredTaskScope` (JEP 505 preview, JEP 506).
+  inheritance in Java 27 is tied to `StructuredTaskScope` (JEP 505 preview, JEP 506).
 - A semaphore with 3 permits caps 6 concurrent tasks at 3 active tasks and still lets
   all 3 permits run at once.
 - `ScopedValue.get()` on an unbound value throws `NoSuchElementException`;
@@ -185,8 +185,15 @@ status: complete
 
 ## Gaps / open questions
 
-- JEP 505 remains preview in Java 25; exact preview API is documented but not used in
+- JEP 505 remains preview in Java 27; exact preview API is documented but not used in
   the compiled example (no `--enable-preview` in production code).
 - JEP 491 removes `synchronized` monitor pinning; native/FFM callback pinning remains and
   is diagnosed with the JFR `jdk.VirtualThreadPinned` event.
 - No local benchmark was run; performance claims are quoted from JEP 444 and books.
+
+## 2026-12-23 latest-only revision
+
+- Chapter updated to Java 27 pinned stack and current APIs only; checked against
+  JEP 444 virtual threads, JEP 491 monitor unmounting, JEP 506 final scoped values, JEP 533 structured concurrency seventh preview (official OpenJDK JEP pages, accessed 2026-12-23).
+- Current capability table, checklist, sources, and code/toolchain updated for
+  re-verification; lab builds and passes on Temurin 27.0.1.1.

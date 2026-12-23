@@ -1,6 +1,6 @@
-package bible.java25.vthreads;
+package bible.java27.vthreads;
 
-/** Request metadata shared through a scoped value (JEP 506, final in Java 25). */
+/** Request metadata shared through a scoped value (JEP 506, final in Java 27). */
 public final class RequestContext {
 
     public static final ScopedValue<String> REQUEST_ID = ScopedValue.newInstance();

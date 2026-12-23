@@ -2,12 +2,12 @@ plugins {
     java
 }
 
-group = "bible.java25"
+group = "bible.java27"
 version = "0.1.0"
 
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(25)
+        languageVersion = JavaLanguageVersion.of(27)
     }
 }
 
@@ -20,10 +20,10 @@ dependencies {
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
-// All APIs in this module are final in Java 25 (Sequenced Collections are final
+// All APIs in this module are final in Java 27 (Sequenced Collections are final
 // since 21, Gatherers since 24), so no preview flags are needed.
 tasks.withType<JavaCompile>().configureEach {
-    options.release.set(25)
+    options.release.set(27)
     options.compilerArgs.addAll(listOf("-Xlint:unchecked", "-Werror"))
 }
 

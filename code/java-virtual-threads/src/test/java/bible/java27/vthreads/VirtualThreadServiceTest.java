@@ -1,4 +1,4 @@
-package bible.java25.vthreads;
+package bible.java27.vthreads;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;

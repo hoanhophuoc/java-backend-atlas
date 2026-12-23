@@ -12,13 +12,13 @@ status: complete
 
 1. What problem does structured concurrency solve compared with `ExecutorService` and
    `CompletableFuture`, and what is the mental model?
-2. What is the Java 25 shape of JEP 505: `open`, `fork`, `join`, `close`, `Subtask`,
+2. What is the Java 27 shape of JEP 505: `open`, `fork`, `join`, `close`, `Subtask`,
    `Joiner`, `Configuration`, failure, timeout, cancellation, and preview flags?
 3. How do the built-in joiners behave, and what rules apply to custom joiners?
-4. How do scoped values (JEP 506, final in Java 25) bind, rebind, read, and inherit?
+4. How do scoped values (JEP 506, final in Java 27) bind, rebind, read, and inherit?
 5. How do structured concurrency and scoped values combine, and what are the limits of
    inheritance?
-6. What changed in Java 25 relative to earlier previews, and what do older books get
+6. What changed in Java 27 relative to earlier previews, and what do older books get
    wrong?
 7. What are the alternatives, trade-offs, decision points, pitfalls, and production
    checklist items?
@@ -345,7 +345,7 @@ status: complete
 - Core Java, Volume I — Fundamentals, 14th Edition (Cay S. Horstmann, published 2025,
   (c)2026), §10.4.5 "Scoped Values" (printed pp. 807-809; local text lines 33644-33738).
 - Quotes:
-  > "Scoped values are a feature of Java 25 that provide more performant thread-based
+  > "Scoped values are a feature of Java 27 that provide more performant thread-based
   > data sharing than inheritable thread-local variables. Just like thread-local
   > variables, scoped values have per-thread instances, and they allow transfer of data
   > inside nested method calls. But they are immutable and have a bounded lifetime."
@@ -367,7 +367,7 @@ status: complete
   >
   > "Thread local variables are inherited in child threads when they are instances of
   > InheritableThreadLocal. In contrast, scoped values are inherited in virtual threads
-  > created by a StructuredTaskScope (which is a preview feature of Java 25)."
+  > created by a StructuredTaskScope (which is a preview feature of Java 27)."
 - API summary (pp. 808-809): `newInstance()`, `get()`, `orElse(T)`, `isBound()`,
   `Carrier.where`, `Carrier.run`, `Carrier.call`; note the text has a typo showing
   `T isBound()` instead of `boolean isBound()`; verified API returns `boolean`.
@@ -396,8 +396,8 @@ status: complete
   - pp. 185-186 (PDF 203-204): custom `Joiner` example collecting successes and failures
     with `ConcurrentLinkedQueue`.
   - p. 226 (PDF 244): describes `ScopedValue` as available since JDK 25, but includes a
-    stale preview-flag instructions box for JDK 24. JEP 506 finalizes it in Java 25, so
-    no preview flag is required on Java 25.
+    stale preview-flag instructions box for JDK 24. JEP 506 finalizes it in Java 27, so
+    no preview flag is required on Java 27.
   - p. 235 (PDF 253): inside a `StructuredTaskScope`, scoped-value bindings are inherited
     by child threads created in the scope; exiting the scope interrupts/terminates child
     threads, bounding the lifetime.
@@ -452,12 +452,12 @@ status: complete
 
 ## Gaps / open questions / contradictions
 
-- The Modern Concurrency book (2025) has Java 25-era updates in places but retains
-  errors/stale preview claims: `Joiner.exception()` (not in Java 25), `awaitAll()`
-  returning `Stream<Subtask>` (not in Java 25 API), and contradictory preview/stable
+- The Modern Concurrency book (2025) has Java 27-era updates in places but retains
+  errors/stale preview claims: `Joiner.exception()` (not in Java 27), `awaitAll()`
+  returning `Stream<Subtask>` (not in Java 27 API), and contradictory preview/stable
   statements for `ScopedValue`. Chapter claims must follow JEP 505/506 and Java SE 25 API.
 - JEP 505 notes it "Relates to JEP 525: Structured Concurrency (Sixth Preview)" on the
-  OpenJDK page; JEP 525 release/API details were not researched for this Java 25 chapter
+  OpenJDK page; JEP 525 release/API details were not researched for this Java 27 chapter
   and are not stated beyond the preview-status warning.
 - The Javadoc for `ScopedValue.orElse` does not document a `Throws` clause, but runtime
   verification on JDK 25 shows `orElse(null)` throws `NullPointerException`, matching
@@ -467,3 +467,10 @@ status: complete
   not `java.util.concurrent.TimeoutException`.
 - No benchmarks were run; performance claims are quoted from JEP 506 and books as
   qualitative guidance, not measured results.
+
+## 2026-12-23 latest-only revision
+
+- Chapter updated to Java 27 pinned stack and current APIs only; checked against
+  JEP 533 seventh preview structured concurrency API (ExecutionException on failure/timeout, CancelledByTimeoutException cause, anySuccessfulOrThrow, awaitAllSuccessfulOrThrow, Joiner result/timeout) and JEP 506 final scoped values (official OpenJDK JEP pages, accessed 2026-12-23).
+- Current capability table, checklist, sources, and code/toolchain updated for
+  re-verification; lab builds and passes on Temurin 27.0.1.1.

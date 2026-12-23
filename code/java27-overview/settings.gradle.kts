@@ -1,1 +1,1 @@
-rootProject.name = "java25-overview"
+rootProject.name = "java27-overview"

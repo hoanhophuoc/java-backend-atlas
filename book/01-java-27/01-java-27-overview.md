@@ -1,487 +1,324 @@
 ---
-id: 01.java-25-overview
-title: "Java 25 LTS: What's New and What Changed"
-part: 01-java-25-lts
+id: 01.java-27-overview
+title: "Java 27: Current Features and Platform Capabilities"
+part: 01-java-27
 chapter: 1
+status: verified
 level: middle
 status: verified
-verified_at: "2026-12-22"
+verified_at: "2026-12-23"
 versions:
-  java: "25"
+  java: "27"
+  spring-framework: "7.1.1"
   spring-boot: "4.2.1"
+  gradle: "9.9.4"
+tags: [java, java-27, jdk-27, platform, latest-only]
 sources:
-  - id: openjdk-jdk25
+  - id: openjdk-java-27
     type: official
-    locator: "Features, Schedule"
-    url: "https://openjdk.org/projects/jdk/25/"
-  - id: openjdk-jep506
+    locator: "Java SE 27; JDK 27 GA 2026-09-15; JDK 26 GA 2026-03-17"
+    url: "https://openjdk.org/projects/jdk/27/"
+  - id: openjdk-java-26
     type: official
-    locator: "Summary, Description"
-    url: "https://openjdk.org/jeps/506"
-  - id: openjdk-jep510
+    locator: "JDK 26 GA 2026-03-17; JEP 516, JEP 517, JEP 522, JEP 500"
+    url: "https://openjdk.org/projects/jdk/26/"
+  - id: openjdk-jep523
     type: official
-    locator: "Summary, Description, Example"
-    url: "https://openjdk.org/jeps/510"
-  - id: openjdk-jep511
+    locator: "G1 as the default collector in all environments"
+    url: "https://openjdk.org/jeps/523"
+  - id: openjdk-jep527
     type: official
-    locator: "Summary, Description"
-    url: "https://openjdk.org/jeps/511"
-  - id: openjdk-jep512
+    locator: "Hybrid key exchange for TLS 1.3; X25519MLKEM768 default; jdk.tls.namedGroups; SSLParameters::setNamedGroups"
+    url: "https://openjdk.org/jeps/527"
+  - id: openjdk-jep534
     type: official
-    locator: "Summary, Description"
-    url: "https://openjdk.org/jeps/512"
-  - id: openjdk-jep513
+    locator: "Compact object headers default; 64-bit headers on 64-bit architectures; -XX:-UseCompactObjectHeaders"
+    url: "https://openjdk.org/jeps/534"
+  - id: openjdk-jep536
     type: official
-    locator: "Summary, Description"
-    url: "https://openjdk.org/jeps/513"
-  - id: openjdk-jep519
+    locator: "JFR in-process data redaction; -XX:FlightRecorderOptions redact-argument and redact-key"
+    url: "https://openjdk.org/jeps/536"
+  - id: openjdk-jep516
     type: official
-    locator: "Summary, Description"
-    url: "https://openjdk.org/jeps/519"
-  - id: jdk25-release-notes
+    locator: "AOT object caching for any GC; GC-agnostic streamable cache"
+    url: "https://openjdk.org/jeps/516"
+  - id: openjdk-jep517
     type: official
-    locator: "Removed Features and Options; Deprecated Features and Options"
-    url: "https://www.oracle.com/java/technologies/javase/25all-relnotes.html"
-  - id: jdk25-migration-removed-apis
+    locator: "HTTP/3 support in HttpClient; HttpClient.Version.HTTP_3"
+    url: "https://openjdk.org/jeps/517"
+  - id: openjdk-jep522
     type: official
-    locator: "Section 4 Removed APIs"
-    url: "https://docs.oracle.com/en/java/javase/25/migrate/removed-apis.html"
-  - id: spring-boot-system-requirements
+    locator: "G1 throughput improvements; larger heap support and fewer remembered-set updates"
+    url: "https://openjdk.org/jeps/522"
+  - id: openjdk-jep531
     type: official
-    locator: "Version requirements"
-    url: "https://docs.spring.io/spring-boot/system-requirements.html"
-  - id: spring-boot-4-2-announcement
+    locator: "Lazy constants (preview); JEP 532 primitive patterns (preview); JEP 533 structured concurrency (preview)"
+    url: "https://openjdk.org/jeps/531"
+  - id: openjdk-jep500
     type: official
-    locator: "Release post"
-    url: "https://spring.io/blog/2026/11/19/spring-boot-4-2-0-available-now"
-  - id: spring-boot-4-2-release-notes
-    type: official
-    locator: "New and Noteworthy; Deprecations"
-    url: "https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes"
-  - id: spring-boot-4-2-1-release-notes
-    type: official
-    locator: "Dependency Upgrades"
-    url: "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1"
+    locator: "Final-field reflection warnings; integrity by default"
+    url: "https://openjdk.org/jeps/500"
+  - id: research-packet-01-java-27-overview
+    type: internal
+    locator: "sources/excerpts/01-java-27-overview.md"
 prerequisites: []
-related: []
-tags:
-  - java25
-  - release-notes
-  - lts
+related:
+  - 01.language-features
+  - 01.virtual-threads
+  - 01.jvm-memory-and-gc
 ---
 
-# Java 25 LTS: What's New and What Changed
+# Java 27: Current Features and Platform Capabilities
 
-> **TL;DR** — Java 25 is the current LTS release from most vendors (GA 16 September
-> 2025) and the baseline for this Bible. It finalizes four language/library features you will use in backend
-> code — Scoped Values, KDF API, module imports, and compact source files — plus
-> flexible constructor bodies. Compact object headers become a product feature (opt-in)
-> and the 32-bit x86 port is removed. Structured concurrency, primitive patterns, stable
-> values, and PEM encoding remain preview or incubator APIs; do not ship them in
-> production yet. Spring Boot 4.2.1 manages Spring Framework 7.1.1, runs on Java 17–27,
-> and the 4.2 line requires Spring Framework 7.1.0 or later, so Java 25 is a supported
-> LTS baseline, not a hard minimum.
+> **TL;DR.** Java 27 is the current non-LTS release from 2026-09-15. Build on Java 27
+> with Spring Boot 4.2.1 and Spring Framework 7.1.1. Java 27 makes G1 the default
+> collector in all environments, turns compact object headers on by default, adds
+> hybrid post-quantum TLS 1.3 key exchange, HTTP/3 in the HTTP Client, any-GC AOT object
+> caching, and in-process JFR data redaction. Use Java 27 as the single pinned runtime
+> in this repository.
 
-## 1. Why it matters / mental model
+## 1. Overview and why it matters
 
-Every Java release ships in two kinds of change. **Language and library features** change
-what you can write. **Runtime and JVM features** change cost, startup, and profiling.
-Java 25 is an LTS release, so vendors support it for years and Spring Boot 4.2 explicitly
-supports it ([JDK 25 project page](https://openjdk.org/projects/jdk/25/);
-[Spring Boot system requirements](https://docs.spring.io/spring-boot/system-requirements.html);
-[Spring Boot 4.2.1 release](https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1)).
+Java 27 is a feature release of the Java SE platform. It follows the six-month release
+cadence: Java 26 shipped on 2026-03-17, and Java 27 shipped as GA on 2026-09-15
+([OpenJDK JDK 27](https://openjdk.org/projects/jdk/27/)). Java 27 is not an LTS
+release; Java 27 is the current LTS. This book targets **Java 27** because it is the
+latest GA release, and every example, lab, and dependency baseline is pinned to it.
 
-What matters for backend services on Java 25:
+Java 27 matters to backend engineers because the platform now gives production
+servers safer and smaller defaults without extra flags:
 
-| Area | Final feature | Backend use |
+- **Garbage collection:** G1 is the default collector in every environment, including
+  small heaps and single-CPU containers (JEP 523). G1 also gets throughput and
+  large-heap improvements (JEP 522).
+- **Heap layout:** compact object headers are the default on 64-bit JVMs, reducing
+  headers from 96 bits to 64 bits (JEP 534).
+- **Network security:** TLS 1.3 clients and servers using `javax.net.ssl` enable the
+  hybrid `X25519MLKEM768` key-exchange group by default (JEP 527).
+- **HTTP:** the `HttpClient` API supports HTTP/3 through `HttpClient.Version.HTTP_3`
+  (JEP 517).
+- **Startup and warmup:** the AOT cache works with any garbage collector, including
+  ZGC, through a GC-agnostic streamable cache (JEP 516).
+- **Diagnostics:** JFR redacts command-line arguments, environment variables, and
+  system properties before data leaves the process (JEP 536).
+
+## 2. Current Java 27 capabilities
+
+### 2.1 Language
+
+Java 27 language features used in this book:
+
+- **Records** give compact immutable data carriers with generated constructors,
+  accessors, `equals`, `hashCode`, and `toString`.
+- **Pattern matching** includes `instanceof` patterns, record patterns, and `switch`
+  pattern matching with `case null` and guarded `when` clauses.
+- **Sealed types** restrict which classes may extend a type, so exhaustive `switch`
+  over a sealed hierarchy is checked at compile time.
+- **Primitive patterns (JEP 532, fifth preview)** let `instanceof` and `switch`
+  match primitive values and nested primitive record components. They require
+  `--enable-preview` at compile time and run time. Do not use them in shared
+  production code ([JEP 532](https://openjdk.org/jeps/532)).
+- **Lazy constants (JEP 531, preview)** introduce `java.lang.LazyConstant` for
+  deferred, thread-safe initialization of immutable values. Preview only; require
+  `--enable-preview`.
+
+### 2.2 Virtual threads, scoped values, and structured concurrency
+
+- **Virtual threads (JEP 444)** give cheap, thread-per-task concurrency through
+  `Thread.ofVirtual()`, `Thread.startVirtualThread(...)`, and
+  `Executors.newVirtualThreadPerTaskExecutor()`. Blocking inside `synchronized` blocks
+  and `Object.wait()` unmounts the virtual thread from its carrier (JEP 491).
+- **Scoped values (JEP 506, final in Java 27)** provide immutable, inherited,
+  bounded-lifetime context through `ScopedValue.where(...).call(...)` and
+  `ScopedValue.where(...).run(...)`.
+- **Structured concurrency (JEP 533, seventh preview)** uses
+  `StructuredTaskScope.open(...)` with `Joiner` policies to fork, join, cancel, and
+  await related tasks as one unit. It requires `--enable-preview`.
+
+### 2.3 Garbage collectors and memory
+
+- **G1 is the default collector in all environments** (JEP 523). When no collector
+  is selected on the command line, HotSpot chooses G1 even in small containers.
+  Explicit collector options still override the default.
+- **G1 throughput (JEP 522)** — JDK 27 removes contention in the card table,
+  expands heap-size limits for G1 regions, and reduces remembered-set updates.
+- **Compact object headers are the default on 64-bit JVMs** (JEP 534). Object headers
+  shrink from 96 bits to 64 bits, saving heap and improving locality. Disable them
+  only if a diagnostic tool requires the larger layout:
+  `-XX:-UseCompactObjectHeaders`.
+- **ZGC and Shenandoah** remain selectable collectors. ZGC has a single
+  generational mode; Shenandoah defaults to generational mode.
+
+### 2.4 Runtime, security, and tooling
+
+- **Hybrid TLS 1.3 key exchange (JEP 527)** combines ML-KEM with ECDHE. Three groups
+  are available: `X25519MLKEM768`, `SecP256r1MLKEM768`, and `SecP384r1MLKEM1024`.
+  Only `X25519MLKEM768` is enabled by default. Configure the list with the system
+  property `jdk.tls.namedGroups` or `SSLParameters.setNamedGroups(...)`.
+- **HTTP/3 in `HttpClient` (JEP 517)** is opt-in per client or request:
+  `HttpClient.newBuilder().version(HttpClient.Version.HTTP_3).build()`; requests
+  fall back to HTTP/2 or HTTP/1.1 when the server does not support HTTP/3.
+- **AOT object caching (JEP 516)** stores cached objects in a GC-agnostic format that
+  streams into memory for any collector. Training with ZGC, non-compressed oops, or
+  a heap larger than 32 GB selects the streamable format.
+- **JFR in-process data redaction (JEP 536)** redacts sensitive command-line
+  arguments and the initial values of environment variables and system properties by
+  default. Customize with
+  `-XX:FlightRecorderOptions=redact-argument=...`, `redact-key=...` using glob
+  filters.
+- **Final-field reflection warnings (JEP 500)** make deep reflection on `final`
+  fields warn by default; prefer normal constructors and accessors.
+- **JFR method profiling (JEP 518, 520)**, **AOT method profiling (JEP 515)**, and
+  **CPU-time profiling on Linux (JEP 509, experimental)** are available for
+  production-safe profiling.
+
+### 2.5 Library and build baseline
+
+The backend stack is pinned as one compatible line:
+
+| Component | Version | Notes |
 |---|---|---|
-| Request context | `ScopedValue` (JEP 506) | Tenant, request id, trace context without passing parameters |
-| Constructor safety | Flexible constructor bodies (JEP 513) | Validate before `super(...)`; fail fast on bad input |
-| Crypto | `javax.crypto.KDF` (JEP 510) | Derive separate encryption/MAC keys from one master secret |
-| Imports | `import module M;` (JEP 511) | Replace many wildcard imports with one module import |
-| Small programs and scripts | Compact source files + instance `main` (JEP 512) | CLI checks, examples, migration scripts |
-| Memory | Compact object headers (JEP 519) | Lower heap use when enabled with the flag |
-| Profiling | JFR CPU-time profiling, method timing/tracing, cooperative sampling (JEP 509, 520, 518) | Diagnose latency on Linux |
+| Java | 27 | GA 2026-09-15; non-LTS; Java 27 is LTS |
+| Spring Boot | 4.2.1 | BOM managed |
+| Spring Framework | 7.1.1 | Core container, Web MVC, testing |
+| JUnit | 6.1.3 | Test platform |
+| Testcontainers | 2.0.5 | Integration testing |
+| Gradle | 9.9.4 | Wrapper version in all labs |
 
-Everything else in JDK 25 is either preview, incubator, experimental, or a removal. The
-mental model: **use final features now, understand preview features, and ignore removed
-platforms.**
+## 3. Modern usage
 
-## 2. How it works (deep dive)
+The verified lab in `code/java27-overview` builds with the Java 27 toolchain:
 
-### 2.1 Complete JDK 25 feature list
-
-The JDK 25 project page lists 18 JEPs
-([source](https://openjdk.org/projects/jdk/25/)):
-
-| JEP | Title | Status in JDK 25 | Ship in production? |
-|---|---|---|---|
-| 470 | PEM Encodings of Cryptographic Objects | Preview API | No |
-| 502 | Stable Values | Preview API | No |
-| 503 | Remove the 32-bit x86 Port | Removed | n/a |
-| 505 | Structured Concurrency | Fifth Preview API | No |
-| 506 | Scoped Values | **Final** | Yes |
-| 507 | Primitive Types in Patterns, isinstance, and switch | Third Preview | No |
-| 508 | Vector API | Tenth Incubator | No |
-| 509 | JFR CPU-Time Profiling | Experimental | Lab only |
-| 510 | Key Derivation Function API | **Final** | Yes |
-| 511 | Module Import Declarations | **Final** | Yes |
-| 512 | Compact Source Files and Instance Main Methods | **Final** | Yes |
-| 513 | Flexible Constructor Bodies | **Final** | Yes |
-| 514 | Ahead-of-Time Command-Line Ergonomics | Final | Yes (ops) |
-| 515 | Ahead-of-Time Method Profiling | Final | Yes (ops) |
-| 518 | JFR Cooperative Sampling | Final | Yes (ops) |
-| 519 | Compact Object Headers | **Product** (opt-in) | Yes, with flag |
-| 520 | JFR Method Timing & Tracing | Final | Yes (ops) |
-| 521 | Generational Shenandoah | Product | Yes (GC choice) |
-
-### 2.2 Scoped Values (JEP 506, final)
-
-A scoped value is a `ScopedValue<T>` container that shares immutable data with callees in
-the same thread and with child threads. Unlike `ThreadLocal`, it has no `set`. You bind
-it with `ScopedValue.where(name, value).run(...)` or `.call(...)`, and the binding exists
-only for the lifetime of that call. When `run` finishes, the binding is destroyed
-([JEP 506](https://openjdk.org/jeps/506)).
-
-Key mechanics from JEP 506:
-
-- **Bounded lifetime.** The value is visible only while the lambda executes, directly or
-  through called methods. Reading it after the scope throws because it is unbound.
-- **Nested rebinding.** An inner `where(X, "inner")` is visible only inside its nested
-  scope. The outer method still sees the outer value after the inner scope returns.
-- **Multiple bindings.** `where(X, v).where(Y, w).run(...)` binds both at one call site.
-- **Return values.** `call(...)` returns a value and may throw; `orElse(fallback)` reads
-  with a default and no longer accepts `null` in JDK 25.
-- **Cheap reads.** JEP 506 states that `get` is often as fast as reading a local
-  variable, regardless of stack distance.
-- **Thread-local replacement for frameworks.** JEP 506's web framework example keeps one
-  `ScopedValue<FrameworkContext>` and binds it around the request handler.
-
-Use scoped values for request-scoped, read-only context: tenant id, authenticated user,
-trace id, transaction metadata. Do not use them for mutable counters or caches; that is
-not their contract.
-
-### 2.3 Flexible Constructor Bodies (JEP 513, final)
-
-Before Java 25, a constructor body had to start with `super(...)` or `this(...)`. That
-forced validation after the superclass constructor ran, and made it possible for a
-superclass constructor to observe uninitialized subclass fields
-([JEP 513](https://openjdk.org/jeps/513)).
-
-Java 25 splits a constructor body into two phases:
-
-1. **Prologue** — code before the explicit invocation. It can validate arguments and
-   compute values. It cannot reference the instance under construction, except to
-   assign fields declared in the same class that have no initializer, with simple
-   assignment.
-2. **Epilogue** — code after the invocation.
-
-Rules verified from the JEP: `return` must be empty and is legal only in the epilogue;
-throwing an exception in the prologue is legal and typical for fail-fast validation;
-prologues run bottom-up and epilogues top-down; an explicit constructor invocation may
-not appear inside a `try` block.
-
-### 2.4 Key Derivation Function API (JEP 510, final)
-
-`javax.crypto.KDF` is a new final API for deriving keys from a secret and other data.
-JDK 25 ships an HKDF implementation with `HKDFParameterSpec`
-(`Extract`, `Expand`, `ExtractThenExpand`) ([JEP 510](https://openjdk.org/jeps/510)).
-
-Create one `KDF` per algorithm, then derive as many keys as needed:
-
-```java
-KDF hkdf = KDF.getInstance("HKDF-SHA256");
-AlgorithmParameterSpec params = HKDFParameterSpec.ofExtract()
-        .addIKM(initialKeyMaterial)
-        .addSalt(salt)
-        .thenExpand(info, 32);
-SecretKey key = hkdf.deriveKey("AES", params);
-```
-
-JEP 510 explicitly keeps PBKDF2 on `SecretKeyFactory`; the KDF API does not expose it.
-Use HKDF to derive separate keys for separate purposes (for example encryption key and
-MAC key) from one master secret with different `info` labels. That way one leaked
-derived key does not expose the other.
-
-### 2.5 Module Import Declarations (JEP 511, final)
-
-`import module M;` imports on demand all public top-level classes and interfaces in the
-packages exported by module `M` and by modules `M` reads transitively
-([JEP 511](https://openjdk.org/jeps/511)). It works in any source file, including code on
-the classpath that is not part of an explicit module. `import module java.base;` equals 54
-package wildcard imports. If two module imports expose the same simple name (for example
-`java.util.Date` and `java.sql.Date`), the compiler reports an ambiguous name; a single
-type import resolves it by shadowing.
-
-### 2.6 Compact Source Files and Instance `main` (JEP 512, final)
-
-JDK 25 finalizes compact source files, instance `main` methods, and the `java.lang.IO`
-class ([JEP 512](https://openjdk.org/jeps/512)):
-
-- A file with top-level fields and methods implicitly declares a final class in the unnamed
-  package.
-- `main` may be non-static, need not be `public`, and may take no `String[]` parameter.
-  The launcher prefers `main(String[])` if present, then `main()`.
-- `IO` is in `java.lang` and is based on `System.out`/`System.in`. Its static methods are
-  not auto-imported, so write `IO.println(...)`.
-- Every compact source file implicitly does `import module java.base;`.
-
-This is useful for scripts and examples, not for production service classes. Keep real
-services as explicit classes in packages.
-
-### 2.7 Runtime and JVM changes
-
-- **Compact object headers (JEP 519)** move from experimental to a product feature, but
-  the JEP explicitly does not make them the default layout. The flag is still required;
-  `-XX:+UnlockExperimentalVMOptions` is no longer needed. JEP 519 cites benchmark results
-  such as 22% less heap and 8% less CPU in SPECjbb2015, and 15% fewer GCs in another
-  setting.
-- **Generational Shenandoah (JEP 521)** becomes a product feature; it is not made the
-  default mode.
-- **AOT command-line ergonomics (JEP 514)** and **AOT method profiling (JEP 515)** reduce
-  startup and warmup cost. JEP 515 makes method profiles from a previous run available at
-  JVM start, so the JIT can generate native code sooner.
-- **JFR improvements:** CPU-time profiling on Linux (JEP 509, experimental), cooperative
-  stack sampling at safepoints (JEP 518), and method timing/tracing via bytecode
-  instrumentation (JEP 520).
-
-### 2.8 Preview, incubator, and experimental features
-
-Do not depend on these in production APIs:
-
-- **Structured concurrency (JEP 505, fifth preview)** — treat groups of tasks in different
-  threads as one unit of work.
-- **Primitive types in patterns (JEP 507, third preview)** — pattern matching over
-  `int`, `long`, and other primitives in `instanceof` and `switch`.
-- **Stable values (JEP 502, preview)** — immutable holders the JVM treats as constants,
-  with flexible initialization timing.
-- **PEM encodings (JEP 470, preview)** — encode/decode keys, certificates, and CRLs in
-  PEM format.
-- **Vector API (JEP 508, tenth incubator)** — runtime-compiled vector computations.
-
-## 3. Modern usage (Java 25 LTS / Spring Boot 4.2)
-
-Spring Boot 4.2 (current patch 4.2.1, managing Spring Framework 7.1.1) requires at least
-Java 17, supports up to and including Java 27, and requires Spring Framework 7.1.0 or
-later ([System Requirements](https://docs.spring.io/spring-boot/system-requirements.html);
-[Boot 4.2.1 release](https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1)).
-Recommended build setup: Gradle 9.x (supported range 8.14+ and 9.x), Maven 3.6.3+.
-
-### 3.1 A request scope with Scoped Values
-
-```java
-public final class RequestContext {
-    public static final ScopedValue<String> REQUEST_ID = ScopedValue.newInstance();
-
-    public static void handle(String requestId, Runnable handler) {
-        ScopedValue.where(REQUEST_ID, requestId).run(handler);
-    }
-
-    public static String currentRequestId() {
-        return REQUEST_ID.orElse("no-request");
+```kotlin
+// code/java27-overview/build.gradle.kts (excerpt)
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(27))
     }
 }
 ```
 
-Bind the value once at the boundary (HTTP filter, message listener, scheduled job). The
-service and repository read it with `REQUEST_ID.get()` or `orElse(...)`, and nothing
-can reset it behind your back.
-
-### 3.2 Validate before `super` with flexible constructor bodies
-
-```java
-public AccountIdWithPrefix(String prefix, String raw) {
-    if (prefix == null || prefix.isBlank()) {
-        throw new IllegalArgumentException("prefix must not be blank");
-    }
-    if (raw == null || !raw.startsWith(prefix + ":")) {
-        throw new IllegalArgumentException("raw must start with prefix");
-    }
-    super(raw.substring(prefix.length() + 1));
-    this.prefix = prefix;
-}
-```
-
-### 3.3 Derive separate keys with HKDF
-
-```java
-KDF hkdf = KDF.getInstance("HKDF-SHA256");
-SecretKey encryptionKey = hkdf.deriveKey("AES", HKDFParameterSpec.ofExtract()
-        .addIKM(masterSecret).addSalt(salt).thenExpand("encryption".getBytes(), 32));
-SecretKey macKey = hkdf.deriveKey("AES", HKDFParameterSpec.ofExtract()
-        .addIKM(masterSecret).addSalt(salt).thenExpand("mac".getBytes(), 32));
-```
-
-### 3.4 Compact scripts and module imports
-
-```java
-// examples/CompactHello.java — run with: java examples/CompactHello.java
-void main() {
-    IO.println("Java 25 compact source file: " + greeting());
-}
-
-String greeting() {
-    return "hello from Java 25";
-}
-```
-
-```java
-import module java.base;   // replaces many wildcard imports
-```
-
-## 4. What changed, deprecated, or removed
-
-| Feature / API | Status | Since | Replacement / notes |
-|---|---|---|---|
-| 32-bit x86 port | Removed | 25 (JEP 503) | Deprecated in 24 by JEP 501; use 64-bit platforms |
-| `ScopedValue` | Final | 25 (JEP 506) | Finalized API; `orElse` no longer accepts `null` |
-| `javax.crypto.KDF`, HKDF | Final | 25 (JEP 510) | Finalized without change from JDK 24 preview |
-| `import module M;` | Final | 25 (JEP 511) | New import form |
-| Compact source files, instance `main`, `java.lang.IO` | Final | 25 (JEP 512) | `IO` is in `java.lang`; static methods must be qualified |
-| Flexible constructor bodies | Final | 25 (JEP 513) | Statements before `super(...)`/`this(...)` |
-| Compact object headers | Product (opt-in) | 25 (JEP 519) | Requires the flag; not default; drop `-XX:+UnlockExperimentalVMOptions` |
-| Generational Shenandoah | Product | 25 (JEP 521) | GC option |
-| `SynthLookAndFeel.load(URL)` overload, no-arg `BasicSliderUI.<init>()` | Removed | 25 | Listed in JDK 25 Migration Guide removed APIs; the `load(InputStream, Class)` overload remains |
-| `java.locale.useOldISOCodes` | Deprecated | 25 | Setting `true` has no effect; warning at runtime |
-| JMX `DescriptorSupport` XML interchange | Deprecated for removal | 25 | JDK-8347433 |
-| Various permission classes | Deprecated for removal | 25 | JDK-8348967 |
-| `-XX:UseCompressedClassPointers` | Deprecated | 25 | JDK-8350753 |
-| `RestTemplate`, `TestRestTemplate` support (Spring Boot) | Deprecated | Spring Boot 4.2.0 | Use `RestClient` / `RestTestClient` |
-| Apache Pulsar support (Spring Boot) | Deprecated | Spring Boot 4.2.0 | Moved to Apache Pulsar Spring project |
-
-Sources: [JDK 25 release notes](https://www.oracle.com/java/technologies/javase/25all-relnotes.html),
-[JDK 25 migration guide — removed APIs](https://docs.oracle.com/en/java/javase/25/migrate/removed-apis.html),
-[Spring Boot 4.2 release notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes).
-
-Run this on your own codebase before upgrading:
+Run the lab with the pinned wrapper:
 
 ```bash
-jdeprscan --release 25 -l --for-removal your-lib.jar
+cd code/java27-overview
+./gradlew test
 ```
 
-The migration guide documents this command to list APIs marked for removal in JDK 25.
+The lab runs on Java 27 and tests current APIs, including `ScopedValue`, flexible
+constructor bodies, HKDF key derivation, and module imports. A platform test asserts the
+Java 27 feature release, `HttpClient.Version.HTTP_3`, and G1 as the default collector
+when no collector flag is passed. Compact object headers are a JVM default and are not
+observable through the standard management API, so the lab does not probe them
+directly.
+
+## 4. Latest capabilities in the pinned version (current APIs only)
+
+| Capability | Current API / JEP | Use it for |
+|---|---|---|
+| Default collector | G1 in all environments (JEP 523) | Predictable GC in containers and small heaps without flags |
+| Compact object headers | Default on 64-bit JVMs (JEP 534) | Smaller heap footprint; no flag needed |
+| G1 throughput | JEP 522 | Better G1 performance on large heaps and card-table-heavy workloads |
+| Post-quantum TLS 1.3 | `javax.net.ssl`; `X25519MLKEM768` default (JEP 527) | Hybrid key exchange against harvest-now-decrypt-later attacks |
+| HTTP/3 | `HttpClient.Version.HTTP_3` (JEP 517) | Opt-in HTTP/3 with fallback |
+| AOT object caching | GC-agnostic streamable cache (JEP 516) | Faster startup and warmup with any GC |
+| JFR redaction | `-XX:FlightRecorderOptions` `redact-argument`, `redact-key` (JEP 536) | Safe recording sharing |
+| Primitive patterns | `--enable-preview` (JEP 532, preview) | Experiments only |
+| Lazy constants | `--enable-preview` (JEP 531, preview) | Experiments only |
+| Structured concurrency | `StructuredTaskScope` with `--enable-preview` (JEP 533, preview) | Experiments only |
 
 ## 5. Alternatives and trade-offs
 
-| Need | Option A | Option B | Choose |
-|---|---|---|---|
-| Request context | `ScopedValue` (final, Java 25) | `ThreadLocal` | Scoped value for read-only request data; it has bounded lifetime and no hidden mutation. `ThreadLocal` remains when you need a mutable per-thread cache. |
-| Argument validation before super | Flexible constructor bodies (Java 25) | Static factory method that validates, then calls constructor | Flexible constructor bodies when a public constructor must stay; static factory when you can hide constructors. |
-| Key derivation | `javax.crypto.KDF` HKDF (Java 25) | `SecretKeyFactory` PBKDF2 | HKDF for deriving keys from a high-entropy secret; PBKDF2 stays on `SecretKeyFactory` for password hashing-style use, as JEP 510 states. |
-| Imports | `import module java.base;` | Individual/wildcard imports | Module import for scripts and small files; explicit imports in shared code reduce ambiguity. |
-| Small programs | Compact source file (Java 25) | Explicit class | Compact for one-file tools; explicit class for anything packaged or tested. |
+Java 27 is the latest GA release, and Java 27 is the current LTS. Choose **Java 27**
+for this book's stack and for teams that want the newest platform capabilities and
+can adopt a non-LTS release on the six-month cadence. Choose **Java 27** when an
+organization requires a long support window and cannot update every six months. Do
+not mix toolchains: all modules in a build should use the same feature release, and
+preview features must not leak into shared production artifacts.
 
-## 6. Decision guide
+## 6. When to use, and when not to
 
-- **New backend service on Java 25 + Spring Boot 4.2:** use `ScopedValue` for request
-  context, HKDF for key separation, flexible constructors for fail-fast validation. Keep
-  production code on final features only.
-- **Migrating from Java 21 LTS:** check `jdeprscan --release 25 -l --for-removal`, remove
-  32-bit x86 build targets, then adopt the four final features incrementally.
-- **Evaluating compact object headers:** test with `-XX:+UseCompactObjectHeaders` against
-  your own heap and latency metrics. JEP 519 numbers are from benchmarks, not your
-  service.
-- **Need structured concurrency today:** it is still preview in JDK 25 (JEP 505). Do not
-  put preview APIs in shared libraries; wait for finalization or isolate with feature
-  flags in experiments.
-- **Targeting Spring Boot 4.2:** Java 17 is the minimum and Java 27 is the maximum
-  supported version. Pin Java 25 LTS for production.
+Use Java 27 when you build or run the Spring Boot 4.2.1 backend in this book. Use the
+new defaults (G1, compact headers, hybrid TLS) without extra flags. Use
+`HttpClient.Version.HTTP_3` only when the target server and network support HTTP/3;
+otherwise keep the default HTTP/2 preference. Use JFR redaction defaults and add
+explicit `redact-argument`/`redact-key` filters for application-specific secrets. Do
+not use preview features in production libraries.
 
-## 7. Production checklist
+## 7. Common mistakes and pitfalls
 
-- [ ] Build and run on a 64-bit JDK 25 LTS distribution; the 32-bit x86 port is gone.
-- [ ] Add `jdeprscan --release 25 -l --for-removal` to CI or run it once on all jars.
-- [ ] Use only final Java 25 features in production code; no preview/incubator APIs.
-- [ ] Replace `ThreadLocal` request context with `ScopedValue` where the data is
-      read-only and scope-bounded.
-- [ ] Validate constructor arguments in the prologue before `super(...)`.
-- [ ] Derive purpose-specific keys with distinct HKDF `info` values.
-- [ ] Do not expect compact object headers by default; enable the flag explicitly and
-      measure.
-- [ ] On Spring Boot 4.2, replace `RestTemplate` and `TestRestTemplate` with `RestClient`
-      and `RestTestClient`.
-- [ ] Use Gradle 8.14+ or 9.x, or Maven 3.6.3+, as required by the Spring Boot 4.2 line.
-- [ ] Keep `versions.yaml` updated when the next patch or LTS ships.
+- **Assuming compact headers need a flag.** They are the default in Java 27; use
+  `-XX:-UseCompactObjectHeaders` only to diagnose an incompatible tool.
+- **Assuming Serial GC in small containers.** Java 27 selects G1 by default in all
+  environments (JEP 523); specify a collector explicitly when you want another one.
+- **Blocking TLS interoperability with hybrid groups.** If a peer does not support
+  `X25519MLKEM768`, adjust `jdk.tls.namedGroups` for that endpoint.
+- **Expecting HTTP/3 without opt-in.** Set `HttpClient.Version.HTTP_3` on the client
+  or request; default remains HTTP/2.
+- **Leaving preview features in production code.** JEP 532 and JEP 533 require
+  `--enable-preview` and can change between releases.
+- **Treating final fields as mutable through reflection.** Deep reflection on final
+  fields emits warnings under JEP 500; use constructors and accessors.
 
-## 8. Pitfalls
+## 8. Decision guide
 
-- **Reading a scoped value outside its scope.** It throws because the binding is
-  destroyed; use `orElse(...)` at boundaries.
-- **Expecting `ScopedValue` to be mutable.** It has no `set`; rebinding is lexical and
-  nested, not global.
-- **Referencing `this` in a constructor prologue.** Not allowed except simple
-  assignment to uninitialized fields declared in the same class; the instance is not
-  constructed yet.
-- **Putting a `super(...)`/`this(...)` call inside `try`.** JEP 513 forbids explicit
-  constructor invocations inside a `try` block.
-- **Assuming `IO` static methods are auto-imported in compact files.** JEP 512 removed
-  implicit static import; write `IO.println(...)`.
-- **Assuming compact object headers are on by default.** JEP 519 says they are not.
-- **Using preview features in libraries.** Bytecode compiled for preview features is tied
-  to the release and requires flags; keep it out of production artifacts.
-- **Confusing `KDF` with password hashing.** PBKDF2 stays on `SecretKeyFactory` per
-  JEP 510.
+| Need | Choice |
+|---|---|
+| Latest GA runtime for this book | Java 27 |
+| Long support window | Java 27 |
+| Container or small-heap GC | Default G1 (explicit flag only when required) |
+| Post-quantum TLS | Default `X25519MLKEM768`; configure named groups when needed |
+| Faster startup with ZGC | AOT object cache with GC-agnostic format (JEP 516) |
+| Safe JFR sharing | Default redaction plus `redact-argument` / `redact-key` filters |
 
-## 9. Verified example
+## 9. Production checklist
 
-Path: `code/java25-overview/`
-
-- `ScopedPipeline.java`, `RequestContext.java` — `ScopedValue.bind`, `call`, nested
-  rebinding, multiple bindings.
-- `AccountId.java`, `AccountIdWithPrefix.java` — validation in constructor prologue.
-- `HkdfKeys.java` — HKDF-SHA256 key derivation with `javax.crypto.KDF`.
-- `ModuleImportDemo.java` — `import module java.base;`.
-- `examples/CompactHello.java` — compact source file + instance `main` + `IO.println`.
-
-Build and test (run on 2026-12-17 with Temurin 25.0.5.1 and Gradle 9.9.4;
-re-checked 2026-12-22):
-
-```bash
-cd code/java25-overview
-./gradlew build      # BUILD SUCCESSFUL — compile + 6 JUnit 6.1.3 tests pass
-java examples/CompactHello.java
-# Java 25 compact source file: hello from Java 25
-```
+- [ ] Toolchain and runtime are Java 27; build and CI use the same feature release.
+- [ ] No preview features are enabled in production artifacts.
+- [ ] GC choice is explicit only where measurements justify it; otherwise G1 default.
+- [ ] Heap sizing is validated with compact object headers enabled.
+- [ ] TLS clients and servers interoperate with `X25519MLKEM768`; fallback group list
+      is tested for external peers.
+- [ ] HTTP/3 is enabled only where the server supports it.
+- [ ] JFR recordings never contain unredacted secrets; custom filters are tested.
+- [ ] Startup uses AOT cache training with a representative GC and heap.
 
 ## 10. Self-check
 
-1. Why does `ScopedValue` have no `set`, and what does that buy you compared with
-   `ThreadLocal`?
-2. When does a scoped value binding end, and what happens if you call `get()` after that?
-3. What two phases does a constructor body have in Java 25, and what is allowed in the
-   prologue?
-4. Which Java 25 JEP finalizes the HKDF API, and which API still handles PBKDF2?
-5. What is the difference between `import module java.base;` and `import java.util.*;`?
-6. When does the launcher choose an instance `main()` over `main(String[])`?
-7. Is compact object headers enabled by default in JDK 25?
-8. Which Java versions does Spring Boot 4.2 support?
-9. Name two APIs removed or deprecated for removal in JDK 25.
-10. Which JDK 25 features are preview, incubator, or experimental?
+1. When did Java 27 reach GA, and which Java release is the current LTS?
+2. Which garbage collector does HotSpot select by default in Java 27 when no flag is
+   given?
+3. What is the object-header size with compact object headers enabled, and how do you
+   disable them?
+4. Which hybrid TLS group is enabled by default, and which two groups are available
+   but off by default?
+5. How do you request HTTP/3 for a `HttpClient` request?
+6. What does JEP 516 change about AOT cache format and GC support?
+7. Which JFR data does JEP 536 redact by default, and which options customize it?
+8. Which Java 27 features are previews, and what flag do they require?
+9. Why does this repository prefer Java 27 over the current LTS?
 
 ## 11. Sources
 
-| # | Source | Tier | Locator | Verified |
+| # | Source | Type | Used for | Verified |
 |---|---|---|---|---|
-| 1 | [JDK 25 project page](https://openjdk.org/projects/jdk/25/) | official | Features, Schedule | 2026-12-17 |
-| 2 | [JEP 506 Scoped Values](https://openjdk.org/jeps/506) | official | Summary, Description | 2026-12-17 |
-| 3 | [JEP 510 Key Derivation Function API](https://openjdk.org/jeps/510) | official | Summary, Description, Example | 2026-12-17 |
-| 4 | [JEP 511 Module Import Declarations](https://openjdk.org/jeps/511) | official | Summary, Description | 2026-12-17 |
-| 5 | [JEP 512 Compact Source Files and Instance Main Methods](https://openjdk.org/jeps/512) | official | Summary, Description | 2026-12-17 |
-| 6 | [JEP 513 Flexible Constructor Bodies](https://openjdk.org/jeps/513) | official | Summary, Description | 2026-12-17 |
-| 7 | [JEP 519 Compact Object Headers](https://openjdk.org/jeps/519) | official | Summary, Description | 2026-12-17 |
-| 8 | [Consolidated JDK 25 Release Notes](https://www.oracle.com/java/technologies/javase/25all-relnotes.html) | official | Removed / Deprecated | 2026-12-17 |
-| 9 | [Oracle JDK 25 Migration Guide — Removed APIs](https://docs.oracle.com/en/java/javase/25/migrate/removed-apis.html) | official | Section 4 | 2026-12-17 |
-| 10 | [Spring Boot System Requirements](https://docs.spring.io/spring-boot/system-requirements.html) | official | Version requirements | 2026-12-22 |
-| 11 | [Spring Boot 4.2.0 announcement](https://spring.io/blog/2026/11/19/spring-boot-4-2-0-available-now) | official | Release post | 2026-12-17 |
-| 11a | [Spring Boot 4.2.1 release](https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1) | official | Dependency Upgrades | 2026-12-22 |
-| 12 | [Spring Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes) | official | New and Noteworthy; Deprecations | 2026-12-17 |
-| 13 | Research packet `sources/excerpts/01-java-25-overview.md` | internal | full excerpts (updated 2026-12-22) | 2026-12-22 |
+| 1 | [OpenJDK JDK 27](https://openjdk.org/projects/jdk/27/) | official | GA date; JEP list | 2026-12-23 |
+| 2 | [OpenJDK JDK 26](https://openjdk.org/projects/jdk/26/) | official | GA date; JEP 516, 517, 522, 500 | 2026-12-23 |
+| 3 | [JEP 523 G1 Default](https://openjdk.org/jeps/523) | official | G1 default in all environments | 2026-12-23 |
+| 4 | [JEP 527 Post-Quantum Hybrid TLS](https://openjdk.org/jeps/527) | official | X25519MLKEM768 default; named groups | 2026-12-23 |
+| 5 | [JEP 534 Compact Object Headers Default](https://openjdk.org/jeps/534) | official | 64-bit headers default; disable flag | 2026-12-23 |
+| 6 | [JEP 536 JFR In-Process Data Redaction](https://openjdk.org/jeps/536) | official | Redaction defaults and filters | 2026-12-23 |
+| 7 | [JEP 516 AOT Object Caching for Any GC](https://openjdk.org/jeps/516) | official | GC-agnostic streamable cache | 2026-12-23 |
+| 8 | [JEP 517 HTTP/3](https://openjdk.org/jeps/517) | official | `HttpClient.Version.HTTP_3` | 2026-12-23 |
+| 9 | [JEP 522 G1 Throughput](https://openjdk.org/jeps/522) | official | G1 card table, heap, remembered sets | 2026-12-23 |
+| 10 | [JEP 531 Lazy Constants](https://openjdk.org/jeps/531) | official | Preview lazy constants | 2026-12-23 |
+| 11 | [JEP 532 Primitive Patterns](https://openjdk.org/jeps/532) | official | Fifth preview primitive patterns | 2026-12-23 |
+| 12 | [JEP 533 Structured Concurrency](https://openjdk.org/jeps/533) | official | Seventh preview structured concurrency | 2026-12-23 |
+| 13 | [JEP 500 Final-Field Reflection Warnings](https://openjdk.org/jeps/500) | official | Integrity by default; final fields | 2026-12-23 |
+| 14 | [Spring Boot 4.2.1](https://docs.spring.io/spring-boot/4.2/reference/) | official | Version baseline | 2026-12-23 |
+| 15 | Research packet `sources/excerpts/01-java-27-overview.md` | internal | Source and lab notes | 2026-12-23 |
 
 ## 12. Changelog
 
-- 2026-12-17: created (outline).
-- 2026-12-17: research packet and draft authored; verified example built and tested.
-- 2026-12-17: independent verification passed (see
-  `meta/verifications/01-java-25-overview.md`); status set to verified.
-- 2026-12-22: refreshed Spring Boot pin to 4.2.1 (manages Spring Framework 7.1.1),
-  re-verified requirements, and rebuilt the Java example.
+- 2026-12-23: rewrote the chapter for Java 27 and latest-only coverage; added JDK 26
+  and JDK 27 capabilities, current API map, and refreshed sources for re-verification.

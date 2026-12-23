@@ -1,4 +1,4 @@
-package bible.java25;
+package bible.java27;
 
 import java.util.Objects;
 

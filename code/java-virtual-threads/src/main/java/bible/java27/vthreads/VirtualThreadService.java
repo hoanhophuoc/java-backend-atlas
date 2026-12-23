@@ -1,4 +1,4 @@
-package bible.java25.vthreads;
+package bible.java27.vthreads;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -8,7 +8,7 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.Future;
 import java.util.concurrent.Semaphore;
 
-/** Small examples of virtual threads and scoped values on Java 25. */
+/** Small examples of virtual threads and scoped values on Java 27. */
 public final class VirtualThreadService {
 
     private VirtualThreadService() {}

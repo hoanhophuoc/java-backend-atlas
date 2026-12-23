@@ -1,4 +1,4 @@
-package bible.java25.streams;
+package bible.java27.streams;
 
 import java.util.List;
 import java.util.Objects;
@@ -8,7 +8,7 @@ import java.util.stream.Gatherers;
 import java.util.stream.Stream;
 
 /**
- * Final Java 25 Gatherer patterns (JEP 485, final in Java 24).
+ * Final Java 27 Gatherer patterns (JEP 485, final in Java 24).
  */
 public final class GathererPatterns {
 

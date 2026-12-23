@@ -27,7 +27,7 @@ status: complete
    annotation-processor metadata?
 7. How should auto-configuration be tested (`ApplicationContextRunner`,
    `AutoConfigurations`, `FilteredClassLoader`, web runners, native-image caveat)?
-8. What deterministic Java 25 / Spring Boot 4.2.1 example proves discovery, property
+8. What deterministic Java 27 / Spring Boot 4.2.1 example proves discovery, property
    binding, conditional back-off, exclusions, and metadata generation?
 
 ## Version pin
@@ -35,7 +35,7 @@ status: complete
 - Spring Boot 4.2.1 (18 December 2026) manages Spring Framework 7.1.1
   (`spring-boot-dependencies-4.2.1.pom`, checked 2026-12-22; release notes
   `https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1`).
-- Java 25 LTS; Boot 4.2 supports Java 17 through 27 (system requirements, checked
+- Java 27 LTS; Boot 4.2 supports Java 17 through 27 (system requirements, checked
   2026-12-22).
 - Spring Boot 4.2 reference pages at `/4.2/` and API pages at `/4.2.1/api/java/`
   returned HTTP 200 on 2026-12-22. The `/4.2/` reference banner says the version is in
@@ -614,3 +614,10 @@ status: complete
   `@EnableAutoConfiguration(exclude=...)`, and generated
   `META-INF/spring-autoconfigure-metadata.properties` via
   `spring-boot-autoconfigure-processor`.
+
+## 2026-12-23 latest-only revision
+
+- Chapter updated to Java 27 / Spring Framework 7.1.1 / Spring Boot 4.2.1 with
+  current APIs only; section 4 rewritten as a current capability map. Spring Boot
+  4.2.1 reference/Javadoc/release notes checked 2026-12-23 with current citations.
+- Lab code stays on Boot 4.2.1 BOM; tests pass on Temurin 27.0.1.1.

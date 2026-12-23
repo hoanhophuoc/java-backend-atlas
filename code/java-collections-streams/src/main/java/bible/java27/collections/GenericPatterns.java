@@ -1,4 +1,4 @@
-package bible.java25.collections;
+package bible.java27.collections;
 
 import java.util.ArrayList;
 import java.util.List;

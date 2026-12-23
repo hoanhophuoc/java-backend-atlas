@@ -32,11 +32,11 @@ code module `code/java-ioc-container-and-beans/`.
 | 14 | Framework 7.0 introduces `BeanRegistrar`/`BeanRegistry`; 7.1 adds `containsBean` overloads; `BeanRegistrar` is imported and not a Spring component | Programmatic Bean Registration; BeanRegistrar/BeanRegistry Javadoc; Framework 7.1 release notes | yes | `BeanRegistrarTest` covers conditional registration and prototype supplier |
 | 15 | Framework 7.1 deprecates `PropertyAccessorUtils` in favor of `PropertyPath`; 7.1.1 supports Hibernate Validator 9.2 `BeanProvider` | Spring Framework 7.1 release notes | yes | Verified against release notes; HV 9.2 library not independently exercised |
 | 16 | Book citations (Pro Spring Boot 4, Learning Spring Boot 4, Spring Start Here) match cited pages and claims | Extracted local book texts, PDF page offsets | yes | Verifier flagged locator convention; packet and chapter now state PDF page numbers explicitly |
-| 17 | Frontmatter versions match `sources/registry/versions.yaml`: Java 25, Spring Framework 7.1.1, Spring Boot 4.2.1; source ids, prerequisite/related ids, and tags valid | Registry and `book/` tree | yes | 27 official source ids + 3 book ids exist; `verify_kb.py` passes |
+| 17 | Frontmatter versions match `sources/registry/versions.yaml`: Java 27, Spring Framework 7.1.1, Spring Boot 4.2.1; source ids, prerequisite/related ids, and tags valid | Registry and `book/` tree | yes | 27 official source ids + 3 book ids exist; `verify_kb.py` passes |
 
 ## Version-specific checks
 
-- [x] Pinned versions match `sources/registry/versions.yaml` (Java 25, Spring Framework 7.1.1, Spring Boot 4.2.1)
+- [x] Pinned versions match `sources/registry/versions.yaml` (Java 27, Spring Framework 7.1.1, Spring Boot 4.2.1)
 - [x] Deprecated/removed list matches official release notes (`javax.annotation`/`javax.inject` removed in 7.0, `PropertyAccessorUtils` deprecated in 7.1, bean overriding warning)
 - [x] New features match official docs (`BeanRegistrar`/`BeanRegistry`, `containsBean` in 7.1, `@Fallback` since 6.2, Boot 4.2 `spring.main.*` defaults)
 - [x] `spring-beans` resolves to 7.1.1 through the Boot 4.2.1 BOM (`dependencyInsight`)
@@ -62,3 +62,15 @@ pass — no blocking findings. All version-sensitive claims, API contracts, life
 semantics, Boot 4.2 defaults, and book citations were confirmed against tier-1 sources,
 the research packet, or the extracted books. The code module builds cleanly with 12
 passing tests. Chapter marked `verified` with `verified_at: 2026-12-22`.
+
+## Latest-only revision verification (2026-12-23)
+
+- **Direction:** latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework
+  7.1.1, current APIs only.
+- **Sources checked (2026-12-23):** Spring Framework 7.1.1 and Spring Boot 4.2.1
+  reference docs/Javadoc/release notes plus official JEP facts for Java 27. Independent
+  web verifier confirmed the pinned baseline; verifier fixes were applied (JEP 533
+  `Joiner` defaults; Boot Set/Map binding claim limited to indexed property
+  harmonization in chapter 05).
+- **Code:** `./gradlew test build` passes on Temurin 27.0.1.1; 12 tests.
+- **Result:** pass; chapter and packet updated in place for re-verification.

@@ -25,7 +25,7 @@ status: complete
 7. When should a team use sampling, instrumentation, a production JFR recording, or a
    JMH microbenchmark, and what are the trade-offs and common mistakes?
 8. What deterministic executable example can verify the JFR producer and consumer APIs
-   on Java 25 without timing-dependent assertions?
+   on Java 27 without timing-dependent assertions?
 
 ## Official sources (tier 1)
 
@@ -552,7 +552,7 @@ status: complete
   avoids risky stack-parsing heuristics and minimizes bias, but native-code threads
   use the existing approach and intrinsics can force the stack trace to show only the
   last Java frame.
-- **JFR default vs profile configuration.** The Java 25 `java`/`jcmd` references name
+- **JFR default vs profile configuration.** The Java 27 `java`/`jcmd` references name
   `default.jfc` (low overhead, continuous) and `profile.jfc` (more data, more overhead,
   short periods). JEP 509 states `profile.jfc` sets `jdk.CPUTimeSample` throttle to
   10ms while the event is not enabled by default. Local JDK 25 files confirm
@@ -574,7 +574,7 @@ status: complete
 
 ## Verified example observation (2026-12-22)
 
-- Module: `code/java-jvm-performance-profiling/` (Gradle wrapper 9.9.4, Java 25
+- Module: `code/java-jvm-performance-profiling/` (Gradle wrapper 9.9.4, Java 27
   toolchain, JUnit 6.1.3, `-Xlint:unchecked -Werror`, no preview flags).
 - Files: `WorkloadEvent` (custom `jdk.jfr.Event` subclass named `bible.Workload`) and
   `JfrWorkload` (`Recording`, `RecordingFile.readAllEvents`, `EventStream.openFile`
@@ -586,3 +586,10 @@ status: complete
 - Tests assert event registration/metadata, one recorded event's fields read via
   `RecordingFile`, and the same event delivered through `EventStream`; only a safety
   timeout guards the streaming test.
+
+## 2026-12-23 latest-only revision
+
+- Chapter updated to Java 27 pinned stack and current APIs only; checked against
+  JEP 536 JFR in-process redaction, JEP 518 cooperative sampling, JEP 509 CPU-time profiling, JEP 520 method timing/tracing, JEP 515 AOT method profiles, JEP 349 streaming (official OpenJDK JEP pages, accessed 2026-12-23).
+- Current capability table, checklist, sources, and code/toolchain updated for
+  re-verification; lab builds and passes on Temurin 27.0.1.1.

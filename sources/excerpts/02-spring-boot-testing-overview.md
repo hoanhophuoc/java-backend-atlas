@@ -32,7 +32,7 @@ status: complete
 
 ## Version pin
 
-- Spring Boot 4.2.1 (BOM) with Spring Framework 7.1.1, Java 25 toolchain, JUnit
+- Spring Boot 4.2.1 (BOM) with Spring Framework 7.1.1, Java 27 toolchain, JUnit
   Jupiter 6.1.3, Testcontainers 2.0.5, Jackson 3.1.9 (`tools.jackson.core:jackson-databind`),
   H2 2.5.252 (test-only), PostgreSQL JDBC 42.7.15, Gradle 9.9.4, matching
   `sources/registry/versions.yaml`.
@@ -911,7 +911,7 @@ status: complete
 
 ## Lab evidence and verification notes
 
-- Module: `code/java-spring-boot-test-slices/` (Gradle 9.9.4 wrapper, Java 25
+- Module: `code/java-spring-boot-test-slices/` (Gradle 9.9.4 wrapper, Java 27
   toolchain, Spring Boot 4.2.1 plugin and BOM).
 - Main code:
   - `bible.testing.BookApiApplication` — `@SpringBootApplication`.

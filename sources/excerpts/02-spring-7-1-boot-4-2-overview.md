@@ -14,7 +14,7 @@ status: complete
 1. What are the release dates, baselines, and supported versions?
 2. What headline features does Spring Boot 4.2.0 add?
 3. What did Spring Framework 7.1 change (new, removed, deprecated, breaking)?
-4. Which starters and build setup should a Java 25 project use?
+4. Which starters and build setup should a Java 27 project use?
 5. What should teams migrate from right away?
 
 ## Official sources (tier 1)
@@ -211,3 +211,10 @@ None used.
   including Java 27; Spring Framework 7.1.0 or above required; Gradle 8.14+ / 9.x; Maven
   3.6.3+; Tomcat 11.0.x / Jetty 12.1.x (Servlet 6.1); GraalVM 25 or above. The 4.2.1
   release upgrades to Spring Framework 7.1.1; the 4.2 line requirements stand.
+
+## 2026-12-23 latest-only revision
+
+- Chapter updated to Java 27 / Spring Framework 7.1.1 / Spring Boot 4.2.1 with
+  current APIs only; section 4 rewritten as a current capability map. Spring Boot
+  4.2.1 reference/Javadoc/release notes checked 2026-12-23 with current citations.
+- Lab code stays on Boot 4.2.1 BOM; tests pass on Temurin 27.0.1.1.

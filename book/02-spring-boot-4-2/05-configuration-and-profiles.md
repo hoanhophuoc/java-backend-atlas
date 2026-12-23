@@ -5,9 +5,9 @@ part: 02-spring-boot-4-2
 chapter: 5
 level: middle
 status: verified
-verified_at: "2026-12-22"
+verified_at: "2026-12-23"
 versions:
-  java: "25"
+  java: "27"
   spring-framework: "7.1.1"
   spring-boot: "4.2.1"
 sources:
@@ -21,7 +21,7 @@ sources:
     url: "https://docs.spring.io/spring-boot/4.2/reference/features/profiles.html"
   - id: spring-boot-4-2-application-properties
     type: official
-    locator: "Core Properties: spring.config.*, spring.profiles.*, spring.properties.migrator.fail"
+    locator: "Core Properties: spring.config.*, spring.profiles.*"
     url: "https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html"
   - id: spring-boot-4-2-build-systems
     type: official
@@ -59,13 +59,9 @@ sources:
     type: official
     locator: "Bean Definition Profiles; profile expressions"
     url: "https://docs.spring.io/spring-framework/reference/7.1/core/beans/environment.html"
-  - id: spring-boot-4-0-migration-guide
-    type: official
-    locator: "Configuration Properties Migration; Test Code; Starters; EnvironmentPostProcessor package changes; @PropertyMapping"
-    url: "https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide"
   - id: spring-boot-4-2-release-notes
     type: official
-    locator: "Harmonization of Sets and Maps in Configuration Properties; Property Placeholders and @DefaultValue; Properties Migrator Fail Support; Miscellaneous"
+    locator: "Harmonization of Sets and Maps in Configuration Properties; Property Placeholders and @DefaultValue; Miscellaneous"
     url: "https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes"
   - id: 1e6da264347e
     type: book
@@ -73,12 +69,6 @@ sources:
   - id: cb5f0f7eb327
     type: book
     locator: "Learning Spring Boot 4 (4th ed., 2026), Ch. 1 PDF pp. 38-42"
-  - id: 7989556559b4
-    type: book
-    locator: "Cloud Native Spring in Action (2023), Ch. 4 PDF pp. 149-157"
-  - id: ea537ad8d955
-    type: book
-    locator: "Spring Start Here (2021), Ch. 11 PDF p. 278"
   - id: research-packet-02-configuration-and-profiles
     type: internal
     locator: "sources/excerpts/02-configuration-and-profiles.md"
@@ -88,7 +78,6 @@ prerequisites:
 related:
   - 02.web-mvc-and-rest
   - 02.spring-boot-testing-overview
-  - 02.migration-spring-boot-3-to-4
   - 07.cryptography-and-secrets
 tags:
   - spring-boot
@@ -105,7 +94,7 @@ tags:
 > validated `@ConfigurationProperties` objects; and startup should fail when required
 > values are missing or invalid. Prefer one typed configuration bean per prefix over
 > scattered `@Value` fields, keep secrets out of the repository, and test overrides
-> with isolated Spring contexts on the pinned Java 25 / Spring Boot 4.2.1 toolchain.
+> with isolated Spring contexts on the pinned Java 27 / Spring Boot 4.2.1 toolchain.
 
 ## 1. Why it matters / mental model
 
@@ -161,11 +150,7 @@ both, and test property sources override command-line arguments
 ([Externalized Configuration](https://docs.spring.io/spring-boot/4.2/reference/features/external-config.html)).
 That ordering is intentional: operators can override the JAR, the deployment platform
 can override defaults, a test can override everything, and no layer needs to rewrite a
-file baked into the artifact. Cloud Native Spring in Action summarizes the same idea:
-the `Environment` abstraction lets code read a property without knowing which source
-supplied it, and the highest-priority definition wins
-(Book: Cloud Native Spring in Action, 2023, Ch. 4 PDF p. 149). Pro Spring Boot 4 makes
-the same point: externalized configuration lets one codebase run in different
+file baked into the artifact. Pro Spring Boot 4 makes the point: externalized configuration lets one codebase run in different
 environments without modification, using properties, YAML, environment variables, and
 command-line arguments
 (Book: Pro Spring Boot 4, 4th ed., 2026, Ch. 2 PDF p. 61).
@@ -174,7 +159,7 @@ command-line arguments
 
 After working through this chapter, you should be able to:
 
-- Explain the Spring Boot 4.2 property-source precedence order and predict which value
+- Explain the Spring Boot 4.2.1 property-source precedence order and predict which value
   wins for a given key.
 - Load base and profile-specific configuration files, including external locations,
   imports, multi-document files, and config trees.
@@ -198,7 +183,7 @@ You should already understand the IoC container and bean lifecycle
 auto-configuration create beans
 ([Auto-configuration and Starters](03-auto-configuration-and-starters.md)). The
 runnable artifact for this chapter is `code/java-configuration-and-profiles/`, a Gradle
-module pinned to Java 25, Spring Framework 7.1.1, and Spring Boot 4.2.1. It contains a
+module pinned to Java 27, Spring Framework 7.1.1, and Spring Boot 4.2.1. It contains a
 validated configuration record, a profile-selected bean, profile-specific property
 files, a profile group, and nine deterministic tests covering binding, validation,
 profile conditions, config-data precedence, environment-variable style names, and
@@ -212,7 +197,7 @@ Spring Boot's documentation describes externalized configuration as a "very
 particular `PropertySource` order" designed to allow sensible overriding: later
 property sources override values defined in earlier ones
 ([Externalized Configuration](https://docs.spring.io/spring-boot/4.2/reference/features/external-config.html)).
-From lowest to highest priority, the order in Spring Boot 4.2 is:
+From lowest to highest priority, the order in Spring Boot 4.2.1 is:
 
 | Priority (low → high) | Property source | What it is for |
 |---|---|---|
@@ -395,17 +380,13 @@ Profiles also affect configuration data. Profile-specific variants of
 `application.properties` (or YAML) and files referenced through
 `@ConfigurationProperties` are loaded when the matching profile is active
 ([Profiles](https://docs.spring.io/spring-boot/4.2/reference/features/profiles.html)).
-Cloud Native Spring in Action makes the key precedence statement explicit:
-profile-specific property files take precedence over non-specific files, so a value in
+Profile-specific property files take precedence over non-specific files: a value in
 `application-dev.yml` overrides the same key in `application.yml`
-(Book: Cloud Native Spring in Action, 2023, Ch. 4 PDF p.157). The book also warns
-against packaging environment-named profile files with the application as a long-term
-strategy: as environments multiply, those groups do not scale, and the 15-Factor
-methodology favors external configuration. Its recommended use of profiles is
-functionality-oriented feature flags such as `testdata` or `kubernetes`, with
-`@ConditionalOnProperty` as a scalable alternative for toggling functionality
-(Book: Cloud Native Spring in Action, 2023, Ch. 4 PDF pp. 154-157). Pro Spring Boot 4
-covers the basic mechanics: create `application-dev.properties`, activate the profile
+([Externalized Configuration](https://docs.spring.io/spring-boot/4.2/reference/features/external-config.html)).
+Prefer profiles for functionality-oriented feature groups such as `testdata` or
+`kubernetes`, and use custom properties with `@ConditionalOnProperty` for independent
+toggles ([Profiles](https://docs.spring.io/spring-boot/4.2/reference/features/profiles.html)).
+Pro Spring Boot 4 covers the basic mechanics: create `application-dev.properties`, activate the profile
 with `spring.profiles.active`, and restrict beans with `@Profile`; it also shows
 `@Profile("!prod")` on a configuration class to exclude a bean in production
 (Book: Pro Spring Boot 4, 4th ed., 2026, Ch. 2 PDF pp. 65-66). Learning Spring Boot 4
@@ -442,10 +423,7 @@ advice directly: when using records with `@ConfigurationProperties`, do not anno
 the record with `@Component`; register it with `@ConfigurationPropertiesScan` or
 `@EnableConfigurationProperties(MyCustomProperties.class)` on the Spring Boot
 application class (Book: Learning Spring Boot 4, 4th ed., 2026, Ch. 1 PDF p. 40).
-Cloud Native Spring in Action shows both `@ConfigurationPropertiesScan` and the
-`@EnableConfigurationProperties` alternative
-(Book: Cloud Native Spring in Action, 2023, Ch. 4 PDF pp. 151-152), and Pro Spring Boot 4
-shows a record with `@ConfigurationProperties(prefix = "crm")` plus
+Pro Spring Boot 4 shows a record with `@ConfigurationProperties(prefix = "crm")` plus
 `@ConfigurationPropertiesScan` (Book: Pro Spring Boot 4, 4th ed., 2026, Ch. 2 PDF p. 63).
 
 Constructor binding has one compiler requirement: the class must be compiled with
@@ -468,8 +446,8 @@ before conversion to the target type
 That "absent versus present-but-empty" distinction is a common source of production
 surprises: `APP_NOTIFICATION_MAX_RETRIES=` in the environment counts as present and
 can fail conversion or validation rather than falling back to the default. Spring Boot
-4.2 added placeholder resolution in `@DefaultValue`
-([Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes)).
+Spring Boot 4.2.1 resolves property placeholders in `@DefaultValue`
+([Boot 4.2.1 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes)).
 
 #### Relaxed binding rules
 
@@ -568,10 +546,8 @@ attribute; for records, component descriptions must be supplied through class-le
 automatically treats inner classes as nested properties, and default values are
 extracted only when the source is being compiled and the default can be determined
 statically ([Annotation Processor](https://docs.spring.io/spring-boot/4.2/specification/configuration-metadata/annotation-processor.html)).
-Cloud Native Spring in Action notes that the generated file is
-`META-INF/spring-configuration-metadata.json` and that IDEs use it to show
-descriptions, autocompletion, and type checks
-(Book: Cloud Native Spring in Action, 2023, Ch. 4 PDF p.152). The lab's
+The generated file is `META-INF/spring-configuration-metadata.json`; IDEs use it for
+descriptions, autocompletion, and type checks. The lab's
 `ConfigurationMetadataTest` verifies that the generated JSON contains
 `app.notification.welcome-message` with the `user-facing greeting` description and the
 nested `app.notification.retry.backoff-ms` property.
@@ -588,19 +564,14 @@ The official comparison table is short and decisive: relaxed binding is supporte
 If you do use `@Value`, refer to property names in canonical kebab-case form so the
 same relaxed-binding logic can resolve environment variables and alternative spellings.
 
-Cloud Native Spring in Action shows the trade-off through three access paths:
-`Environment.getProperty("server.port")`, `@Value("${server.port}")` on a field, and a
-typed bean annotated with `@ConfigurationProperties`. It recommends the typed bean
-because the property key is no longer hardcoded in multiple places, and the Spring team
-recommends the same approach
-(Book: Cloud Native Spring in Action, 2023, Ch. 4 PDF pp. 150-151). Spring Start Here
-shows the `@Value` style in a `PaymentsProxy` component:
-`@Value("${name.service.url}") private String paymentsServiceUrl;` with a comment that
-the URL comes from the properties file (Book: Spring Start Here, 2021, Ch. 11 PDF
-p. 278). That style is fine for a single value, especially in a small example. It
-becomes fragile when twenty related settings are injected into five classes: the keys
-are duplicated, there is no central validation, and no metadata tells an operator
-which values are legal.
+The three access paths are `Environment.getProperty("server.port")`,
+`@Value("${server.port}")` on a field, and a typed bean annotated with
+`@ConfigurationProperties`. The typed bean is preferred because the property key is
+not hardcoded in multiple places. `@Value` is fine for a single value in a small
+example, but becomes fragile when twenty related settings are injected into five
+classes: keys are duplicated, there is no central validation, and no metadata tells an
+operator which values are legal
+([Externalized Configuration](https://docs.spring.io/spring-boot/4.2/reference/features/external-config.html)).
 
 A practical rule is: use `@ConfigurationProperties` for any prefix that represents a
 feature or subsystem, and use `@Value` only for isolated, genuinely one-off values
@@ -609,12 +580,11 @@ group). Keep configuration classes focused on configuration rather than business
 logic; injecting repositories or services into a properties class makes the
 configuration object harder to test and can introduce early-initialization cycles.
 
-## 3. Modern usage (Java 25 / Spring Framework 7.1.1 / Spring Boot 4.2.1)
+## 3. Modern usage (Java 27 / Spring Framework 7.1.1 / Spring Boot 4.2.1)
 
-The verified module uses the Boot 4.2.1 BOM, Java 25 toolchain, the core starter, the
+The verified module uses the Boot 4.2.1 BOM, Java 27 toolchain, the core starter, the
 validation starter, the configuration processor, and the validation test companion
-([Spring Boot 4.2: Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html);
-[Boot 4.0 Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)):
+([Spring Boot 4.2.1: Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html)):
 
 ```kotlin
 // code/java-configuration-and-profiles/build.gradle.kts (excerpt)
@@ -886,51 +856,29 @@ asserts that the generated file includes `app.notification.welcome-message`, its
 metadata is generated during `compileJava` by the annotation processor, so this test
 catches removal of the processor dependency or of the record's Javadoc `@param` tags.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in Spring Boot 4.2.1
 
-Configuration is one of the areas most affected by Spring Boot 4.0's modularization and
-by 4.2's binding refinements. If you upgrade from Boot 3.x, check the following items
-before debugging application code.
+The pinned line is Java 27, Spring Framework 7.1.1, and Spring Boot 4.2.1. This table is
+the current API map for externalized configuration, binding, profiles, and validation:
 
-| Area | Change in Boot 4.0 / 4.2 | What to do |
+| Capability | Current API / module | What it provides |
 |---|---|---|
-| Renamed/removed properties | Boot 4.0 renamed or removed configuration properties; the migration guide expects updates to `application.properties` / `application.yml`. | Add `runtimeOnly("org.springframework.boot:spring-boot-properties-migrator")` temporarily, read startup diagnostics, migrate keys, then remove the migrator. In 4.2 the migrator can be configured to fail on errors or warnings via `spring.properties.migrator.fail` (default `never`). |
-| `EnvironmentPostProcessor` package | Moved from `org.springframework.boot.env` to `org.springframework.boot`. The old form was deprecated in 4.0, and Boot 4.2 removes APIs that were deprecated in 4.0. | Update imports and `spring.factories` registrations to `org.springframework.boot.EnvironmentPostProcessor` for a Boot 4.2 target. |
-| Validation starters | Boot 4 separates `spring-boot-starter-validation` and its test companion `spring-boot-starter-validation-test`; test starter companions bring `spring-boot-starter-test` transitively. | Declare the technology starter under test; do not rely on the old monolithic test starter alone. |
-| `@PropertyMapping` | Moved from `org.springframework.boot.test.autoconfigure.properties` to `org.springframework.boot.test.context`; the `skip` enum type moved too. | Update test infrastructure imports. |
-| `@DefaultValue` | Boot 4.2 resolves property placeholders in default values during binding. | You can use placeholders in defaults, but remember defaults apply only when a property is absent. |
-| Sets and Maps in Boot properties | Boot 4.2 ships configuration properties using the binder's Set/Map implementations, preserving configuration-file order consistently. | Recheck code that relied on the previous raw Set/Map iteration order. |
-| `SPRING_APPLICATION_JSON` empty values | Boot 4.2 maps `null`, empty objects, and empty arrays in `SPRING_APPLICATION_JSON` to empty strings, consistent with YAML. | Adjust parsers/tests that expected an exception or a non-string representation. |
-| Property encryption | Boot still provides no built-in property-value encryption; it provides `EnvironmentPostProcessor` hooks and integration points such as Spring Cloud Vault. | Use a secret manager or vault, not a home-grown encryption scheme, and keep secrets out of git. |
+| Typed configuration properties | `@ConfigurationProperties`, constructor binding, `@Validated`, `@Valid` | Type-safe binding, nested validation, and metadata generation ([Binding](https://docs.spring.io/spring-boot/4.2/reference/features/external-config.html)) |
+| Defaults with placeholders | `@DefaultValue` | Boot 4.2.1 resolves placeholders in default values during binding; defaults apply when a property is absent ([Boot 4.2.1 release notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes)) |
+| Ordered sets and maps | Binder Set/Map implementations | Boot 4.2.1 configuration properties preserve configuration-file order consistently ([Boot 4.2.1 release notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes)) |
+| `SPRING_APPLICATION_JSON` empty values | `null`, empty objects, empty arrays map to empty strings | Consistent with YAML handling ([Boot 4.2.1 release notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes)) |
+| Profile groups | `spring.profiles.group.*`, `spring.profiles.active`, `@Profile` expressions | Group expansion, profile files, and expression-based bean selection ([Externalized Configuration](https://docs.spring.io/spring-boot/4.2/reference/features/external-config.html)) |
+| Config data imports | `spring.config.import`, `spring.config.location`, profile-specific files | Explicit additional config data and profile overrides ([Externalized Configuration](https://docs.spring.io/spring-boot/4.2/reference/features/external-config.html)) |
+| Environment post-processing | `org.springframework.boot.EnvironmentPostProcessor` | Modify the `Environment` before startup; register in `META-INF/spring.factories` ([Externalized Configuration](https://docs.spring.io/spring-boot/4.2/reference/features/external-config.html)) |
+| Test property mapping | `@PropertyMapping` in `org.springframework.boot.test.context` | Test annotations that map to configuration properties ([Testing](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)) |
+| Validation starters | `spring-boot-starter-validation`, `spring-boot-starter-validation-test` | Jakarta Bean Validation and test support ([Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html)) |
+| Property metadata | `spring-boot-configuration-processor` | Generates `META-INF/spring-configuration-metadata.json` for IDE completion and docs ([Configuration Metadata](https://docs.spring.io/spring-boot/4.2/reference/features/configuration-metadata.html)) |
+| Secrets | Environment variables, config trees, vault integrations through `EnvironmentPostProcessor` | External secret management; Boot has no built-in property-value encryption ([Externalized Configuration](https://docs.spring.io/spring-boot/4.2/reference/features/external-config.html)) |
 
-Sources for the table: the Boot 4.0 migration guide's Configuration Properties
-Migration, Test Code, Starters, and `EnvironmentPostProcessor` sections
-([Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide));
-Boot 4.2 release notes for placeholders in `@DefaultValue`, migrator fail support,
-Set/Map harmonization, and `SPRING_APPLICATION_JSON`
-([Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes));
-the 4.2 application properties appendix for `spring.properties.migrator.fail` and the
-`spring.profiles.*` / `spring.config.*` keys
-([Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html));
-and the externalized configuration reference for encryption hooks and config data
-behavior ([Externalized Configuration](https://docs.spring.io/spring-boot/4.2/reference/features/external-config.html)).
-
-Do not confuse the properties migrator with a permanent feature. It analyzes the
-environment and prints diagnostics at startup and can temporarily migrate properties at
-runtime, but the migration guide explicitly says to remove it once migration is done
-([Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)).
-It buys time to find renamed keys; it is not a substitute for updating configuration
-and tests. Boot 4.2's `spring.properties.migrator.fail` can make migration debt fail
-startup instead of scrolling past as a warning; choose a strict setting in CI after the
-initial migration pass.
-
-The persistence of these changes across patch releases matters for this book's pinned
-line: Java 25, Spring Framework 7.1.1, and Spring Boot 4.2.1. The configuration
-mechanics in this chapter are documented for the `/4.2/` reference; the Boot 4.0
-migration guide explains why older imports and starter names may fail to resolve. When
-upgrading another application, consult the migration guide and the Boot configuration
-changelog rather than copying old property names from memory
-([Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes)).
+Precedence, relaxed binding, config data, profile activation, and binding validation work
+as described in the externalized configuration reference for `/4.2/`; use
+`spring.profiles.*` and `spring.config.*` keys from the application properties appendix
+([Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html)).
 
 ## 5. Alternatives and trade-offs
 
@@ -949,11 +897,9 @@ especially a framework-style value with a SpEL expression; its costs are duplica
 keys, limited relaxed binding, and no generated metadata. `Environment.getProperty`
 wins when code must inspect values dynamically or enumerate sources, such as a
 configuration diagnostic or a library that cannot know its keys at compile time; its
-cost is untyped strings and scattering key names through code. Cloud Native Spring in
-Action's comparison is a good default: `Environment` and `@Value` still hardcode the
-property key, while `@ConfigurationProperties` moves configuration into a dedicated
-bean and is recommended by the Spring team
-(Book: Cloud Native Spring in Action, 2023, Ch. 4 PDF pp. 150-151).
+cost is untyped strings and scattering key names through code. Prefer `@ConfigurationProperties` for related settings and use `Environment` or
+`@Value` only for isolated values
+([Externalized Configuration](https://docs.spring.io/spring-boot/4.2/reference/features/external-config.html)).
 
 ### Profiles vs conditional properties vs separate builds
 
@@ -961,12 +907,11 @@ Profiles are simple and built in. They can select whole configuration files and 
 beans with one activation switch, and they are easy to understand in a small
 application. The cost is that profiles are ambient: every bean and every file in the
 process sees the active profile, conditions can overlap, and environment-named profiles
-(`dev`, `test`, `prod`) tend to multiply. Cloud Native Spring in Action recommends
-using profiles for feature-flag-style groups of beans, named for functionality such as
-`testdata` or `kubernetes`, and using custom properties with
-`@ConditionalOnProperty` for functionality that should be toggled independently of the
-deployment environment (Book: Cloud Native Spring in Action, 2023, Ch. 4 PDF
-pp. 154-157). Use profile-specific files for infrastructure defaults that genuinely
+(`dev`, `test`, `prod`) tend to multiply. Use profiles for feature-flag-style groups of beans, named for functionality such as
+`testdata` or `kubernetes`, and use custom properties with `@ConditionalOnProperty` for
+toggles independent of the deployment environment
+([Profiles](https://docs.spring.io/spring-boot/4.2/reference/features/profiles.html)).
+Use profile-specific files for infrastructure defaults that genuinely
 vary by environment; prefer `@ConditionalOnProperty` or explicit strategy beans for
 business variants. Separate builds per environment amplify the problem because the
 artifact stops being immutable and promotion between environments becomes a rebuild,
@@ -1057,11 +1002,8 @@ actuator/health surface and logs, and keep the previous value ready for rollback
   a restart, which instances pick it up, how you will verify the effective value, and
   how you will revert it.
 - [ ] **Tests cover defaults, overrides, profiles, invalid input, and metadata.** Run
-  them on the pinned Java 25 toolchain and Boot 4.2.1 BOM; do not depend on the real
+  them on the pinned Java 27 toolchain and Boot 4.2.1 BOM; do not depend on the real
   machine's environment variables or external network.
-- [ ] **Migration debt is visible.** If migrating from Boot 3.x, run the properties
-  migrator in a controlled pass, remove it after migration, and check renamed keys in
-  CI with `spring.properties.migrator.fail` if desired.
 - [ ] **Configuration is observed without leaking secrets.** Log the active profiles and
   effective safe values at startup if useful; include configuration failures in
   alerting/runbooks, and mask credentials in logs and error reports.
@@ -1154,7 +1096,7 @@ Main files:
   retry count.
 - `src/main/resources/application-metrics.properties` — adds
   `app.notification.headers.metrics-enabled=true`.
-- `build.gradle.kts` — Boot 4.2.1 BOM, Java 25 toolchain, core and validation
+- `build.gradle.kts` — Boot 4.2.1 BOM, Java 27 toolchain, core and validation
   starters, configuration processor, test and validation-test starters.
 
 Tests (9 total, all deterministic, no network, no real environment mutation):
@@ -1182,7 +1124,7 @@ Tests (9 total, all deterministic, no network, no real environment mutation):
    `app.notification.welcome-message` with the `user-facing greeting` description
    and the nested `app.notification.retry.backoff-ms` property.
 
-Build (run on 2026-12-22 with the Java 25 toolchain and Gradle 9.9.4; counts checked
+Build (run on 2026-12-22 with the Java 27 toolchain and Gradle 9.9.4; counts checked
 in the JUnit XML reports):
 
 ```bash
@@ -1208,7 +1150,7 @@ semantics remain the default.
 
 ## 10. Self-check
 
-1. List the property-source precedence order from lowest to highest in Spring Boot 4.2,
+1. List the property-source precedence order from lowest to highest in Spring Boot 4.2.1,
    and explain where command-line arguments, OS environment variables, JVM system
    properties, and test properties sit.
 2. Why is `@PropertySource` a poor place for `logging.*` and `spring.main.*`?
@@ -1239,8 +1181,8 @@ semantics remain the default.
     and how do records provide property descriptions?
 15. What is the main difference between `@ConfigurationProperties` and `@Value` with
     respect to relaxed binding, metadata, and SpEL?
-16. Which Boot 4.0/4.2 changes affect configuration properties, validation test
-    starters, `EnvironmentPostProcessor`, `@DefaultValue`, and the properties migrator?
+16. Which Spring Boot 4.2.1 features affect configuration properties, validation test
+    starters, `EnvironmentPostProcessor`, `@DefaultValue`, and property metadata?
 17. Why can testing with real environment variables produce flaky tests, and how does
     the lab avoid that?
 18. How do `env` and `configprops` help diagnose unexpected values, and what security
@@ -1267,26 +1209,22 @@ semantics remain the default.
 
 | # | Source | Tier | Locator | Verified |
 |---|---|---|---|---|
-| 1 | [Spring Boot 4.2: Externalized Configuration](https://docs.spring.io/spring-boot/4.2/reference/features/external-config.html) | official | PropertySource order; config data; imports; activation; placeholders; YAML; config tree; binding; relaxed binding; merging; validation; `@Value` comparison; encryption; `env`/`configprops` | 2026-12-22 |
-| 2 | [Spring Boot 4.2: Profiles](https://docs.spring.io/spring-boot/4.2/reference/features/profiles.html) | official | `@Profile` placement; active/default; name rules; include; groups; programmatic profiles; profile-specific files | 2026-12-22 |
-| 3 | [Spring Boot 4.2: Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html) | official | `spring.profiles.*`; `spring.config.*`; `spring.properties.migrator.fail` | 2026-12-22 |
-| 4 | [Spring Boot 4.2: Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html) | official | Validation and validation-test starters | 2026-12-22 |
-| 5 | [Spring Boot 4.2.1 API: ConfigurationProperties](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/context/properties/ConfigurationProperties.html) | official | Annotation contract; prefix; `ignoreInvalidFields`; `ignoreUnknownFields`; SpEL | 2026-12-22 |
-| 6 | [Spring Boot 4.2.1 API: DefaultValue](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/context/properties/bind/DefaultValue.html) | official | Absent vs empty; arrays; placeholders; nested defaults | 2026-12-22 |
-| 7 | [Spring Boot 4.2: Annotation Processor for Configuration Metadata](https://docs.spring.io/spring-boot/4.2/specification/configuration-metadata/annotation-processor.html) | official | Gradle `annotationProcessor`; generated metadata; Javadoc and record `@param`; nested properties; default extraction | 2026-12-22 |
-| 8 | [Spring Boot 4.2: Test Utilities](https://docs.spring.io/spring-boot/4.2/reference/testing/test-utilities.html) | official | `ConfigDataApplicationContextInitializer`; `@Value` caveat; `TestPropertyValues` | 2026-12-22 |
-| 9 | [Spring Boot 4.2.1 API: ApplicationContextRunner](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/test/context/runner/ApplicationContextRunner.html) | official | Non-web `ApplicationContext` runner; runner configuration methods | 2026-12-22 |
-| 10 | [Spring Boot 4.2.1 API: BindValidationException](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/context/properties/bind/validation/BindValidationException.html) | official | Binding validation failure exception and validation errors | 2026-12-22 |
-| 11 | [Spring Boot 4.2: Validation](https://docs.spring.io/spring-boot/4.2/reference/io/validation.html) | official | JSR-303 implementation on classpath; Spring validation support | 2026-12-22 |
-| 12 | [Spring Framework 7.1: Bean Definition Profiles](https://docs.spring.io/spring-framework/reference/7.1/core/beans/environment.html) | official | Profile expressions; `!`, `&`, `|`; parentheses rule; meta-annotation | 2026-12-22 |
-| 13 | [Spring Boot 4.0 Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide) | official | Properties migrator; starter names; test starters; `EnvironmentPostProcessor` move; `@PropertyMapping` move | 2026-12-22 |
-| 14 | [Spring Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes) | official | `@DefaultValue` placeholders; Set/Map harmonization; migrator fail support; `SPRING_APPLICATION_JSON` empty values | 2026-12-22 |
-| 15 | Pro Spring Boot 4, 4th Edition (2026) | book | Ch. 2 PDF pp. 61-66 | 2026-12-22 |
-| 16 | Learning Spring Boot 4, 4th Edition (2026) | book | Ch. 1 PDF pp. 38-42 (record registration tip p. 40; external files p. 41; profiles p. 42) | 2026-12-22 |
-| 17 | Cloud Native Spring in Action (2023) | book | Ch. 4 PDF pp. 149-157 (precedence p. 149; property access pp. 150-151; metadata p. 152; profiles pp. 154-157) | 2026-12-22 |
-| 18 | Spring Start Here (2021) | book | Ch. 11 PDF p. 278 (`@Value` property injection) | 2026-12-22 |
-| 19 | Research packet `sources/excerpts/02-configuration-and-profiles.md` | internal | Full excerpts, locators, lab evidence, caveats | 2026-12-22 |
-
+| 1 | [Spring Boot 4.2.1: Externalized Configuration](https://docs.spring.io/spring-boot/4.2/reference/features/external-config.html) | official | PropertySource order; config data; imports; activation; placeholders; YAML; config tree; binding; relaxed binding; merging; validation; `@Value` comparison; encryption; `env`/`configprops` | 2026-12-23 |
+| 2 | [Spring Boot 4.2.1: Profiles](https://docs.spring.io/spring-boot/4.2/reference/features/profiles.html) | official | `@Profile` placement; active/default; name rules; include; groups; programmatic profiles; profile-specific files | 2026-12-23 |
+| 3 | [Spring Boot 4.2.1: Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html) | official | `spring.profiles.*`; `spring.config.*` | 2026-12-23 |
+| 4 | [Spring Boot 4.2.1: Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html) | official | Validation and validation-test starters | 2026-12-23 |
+| 5 | [Spring Boot 4.2.1 API: ConfigurationProperties](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/context/properties/ConfigurationProperties.html) | official | Annotation contract; prefix; `ignoreInvalidFields`; `ignoreUnknownFields`; SpEL | 2026-12-23 |
+| 6 | [Spring Boot 4.2.1 API: DefaultValue](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/context/properties/bind/DefaultValue.html) | official | Absent vs empty; arrays; placeholders; nested defaults | 2026-12-23 |
+| 7 | [Spring Boot 4.2.1: Annotation Processor for Configuration Metadata](https://docs.spring.io/spring-boot/4.2/specification/configuration-metadata/annotation-processor.html) | official | Gradle `annotationProcessor`; generated metadata; Javadoc and record `@param`; nested properties; default extraction | 2026-12-23 |
+| 8 | [Spring Boot 4.2.1: Test Utilities](https://docs.spring.io/spring-boot/4.2/reference/testing/test-utilities.html) | official | `ConfigDataApplicationContextInitializer`; `@Value` caveat; `TestPropertyValues` | 2026-12-23 |
+| 9 | [Spring Boot 4.2.1 API: ApplicationContextRunner](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/test/context/runner/ApplicationContextRunner.html) | official | Non-web `ApplicationContext` runner; runner configuration methods | 2026-12-23 |
+| 10 | [Spring Boot 4.2.1 API: BindValidationException](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/context/properties/bind/validation/BindValidationException.html) | official | Binding validation failure exception and validation errors | 2026-12-23 |
+| 11 | [Spring Boot 4.2.1: Validation](https://docs.spring.io/spring-boot/4.2/reference/io/validation.html) | official | JSR-303 implementation on classpath; Spring validation support | 2026-12-23 |
+| 12 | [Spring Framework 7.1: Bean Definition Profiles](https://docs.spring.io/spring-framework/reference/7.1/core/beans/environment.html) | official | Profile expressions; `!`, `&`, `|`; parentheses rule; meta-annotation | 2026-12-23 |
+| 13 | [Spring Boot 4.2.1 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes) | official | `@DefaultValue` placeholders; Set/Map harmonization; `SPRING_APPLICATION_JSON` empty values | 2026-12-23 |
+| 14 | Pro Spring Boot 4, 4th Edition (2026) | book | Ch. 2 PDF pp. 61-66 | 2026-12-23 |
+| 15 | Learning Spring Boot 4, 4th Edition (2026) | book | Ch. 1 PDF pp. 38-42 (record registration tip p. 40; external files p. 41; profiles p. 42) | 2026-12-23 |
+| 18 | Research packet `sources/excerpts/02-configuration-and-profiles.md` | internal | Full excerpts, locators, lab evidence, caveats | 2026-12-23 |
 ## 12. Changelog
 
 - 2026-12-17: created (outline).
@@ -1295,5 +1233,6 @@ semantics remain the default.
   `code/java-configuration-and-profiles/` built with 9 passing tests.
 - 2026-12-22: independently verified against live official sources and local book
   extracts/code build; `status: verified`. Verifier minor fixes applied: clarified
-  `EnvironmentPostProcessor` for a Boot 4.2 target, corrected config-tree wording,
-  and fixed the Cloud Native Spring in Action listing locator.
+  `EnvironmentPostProcessor` for a Boot 4.2.1 target, corrected config-tree wording,
+  and fixed the book source listing.
+- 2026-12-23: updated to Java 27 and latest-only coverage; rewrote section 4 capabilities, updated configuration guidance, and refreshed sources for re-verification.

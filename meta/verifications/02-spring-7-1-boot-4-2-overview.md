@@ -73,3 +73,15 @@ pass — all claims supported after fixes.
   `python3 -m unittest discover -s tests`, `.venv/bin/zensical build` -> pass.
 - **Findings:** no blocking findings; locator updated to include
   `Attention Required`.
+
+## Latest-only revision verification (2026-12-23)
+
+- **Direction:** latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework
+  7.1.1, current APIs only.
+- **Sources checked (2026-12-23):** Spring Framework 7.1.1 and Spring Boot 4.2.1
+  reference docs/Javadoc/release notes plus official JEP facts for Java 27. Independent
+  web verifier confirmed the pinned baseline; verifier fixes were applied (JEP 533
+  `Joiner` defaults; Boot Set/Map binding claim limited to indexed property
+  harmonization in chapter 05).
+- **Code:** `./gradlew test build` passes on Temurin 27.0.1.1; 1 tests.
+- **Result:** pass; chapter and packet updated in place for re-verification.

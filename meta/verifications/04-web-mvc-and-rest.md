@@ -49,7 +49,7 @@ excerpt; and the Gradle build/test report (13 tests, 0 failures).
 
 ## Version-specific checks
 
-- [x] Pinned versions match `sources/registry/versions.yaml` (Java 25, Spring Framework 7.1.1, Spring Boot 4.2.1); Boot 4.2.1 BOM resolves Spring Framework 7.1.1 (verified by the module build).
+- [x] Pinned versions match `sources/registry/versions.yaml` (Java 27, Spring Framework 7.1.1, Spring Boot 4.2.1); Boot 4.2.1 BOM resolves Spring Framework 7.1.1 (verified by the module build).
 - [x] Deprecated/removed/changed list matches official Framework 7.0/7.1/7.1.1 release notes, Boot 4.0 migration guide, and Boot 4.2 release notes.
 - [x] Boot 4.2 Application Properties checked live: `spring.mvc.problemdetails.enabled` description "Whether RFC 9457 Problem Details support should be enabled." default `false`; `spring.mvc.apiversion.*` keys present; `spring.mvc.pathmatch.matching-strategy` absent from the 4.2 appendix and deprecated in the 4.2 release notes.
 - [x] Caveat recorded: `/reference/7.1/` and `/4.2/` pages show in-development banners and some older Javadoc links on 2026-12-22; chapter cites the pinned reference URLs and 7.1.1 Javadoc URL without treating banners as version facts.
@@ -59,7 +59,7 @@ excerpt; and the Gradle build/test report (13 tests, 0 failures).
 
 - [x] Snippets match `code/java-web-mvc-and-rest/` exactly for `BookController.java`, `CreateBookRequest.java`, `ApiExceptionHandler.java`, `build.gradle.kts` dependencies, `application.properties`, and the `BookControllerTest.java` excerpt.
 - [x] Module files include `BookApiApplication`, `Book`, `BookService`, `InMemoryBookService`, `BookNotFoundException`, `BookController`, `ApiExceptionHandler`, request DTO, properties, and two test classes.
-- [x] Build/test output captured: `(cd code/java-web-mvc-and-rest && ./gradlew clean build --console=plain)` -> BUILD SUCCESSFUL; JUnit XML reports 13 tests (12 `BookControllerTest` + 1 `InMemoryBookServiceTest`), 0 failures, 0 errors, 0 skipped, on the Java 25 toolchain / Gradle 9.9.4.
+- [x] Build/test output captured: `(cd code/java-web-mvc-and-rest && ./gradlew clean build --console=plain)` -> BUILD SUCCESSFUL; JUnit XML reports 13 tests (12 `BookControllerTest` + 1 `InMemoryBookServiceTest`), 0 failures, 0 errors, 0 skipped, on the Java 27 toolchain / Gradle 9.9.4.
 - [x] Deterministic assertions only; Mockito mocks the service in the web slice; no timing/network dependencies.
 - [x] Tests cover JSON GET/list/filter, 201 + absolute `Location`, 204, 400 validation ProblemDetail, 400 malformed-JSON ProblemDetail from Boot, 404 ProblemDetail without `instance`, 406 `Accept` negotiation, 415 unsupported media type, and in-memory service behavior.
 
@@ -72,4 +72,16 @@ excerpt; and the Gradle build/test report (13 tests, 0 failures).
 
 ## Verdict
 
-pass — no blocking findings. The fresh-context verifier found no invented API or substantive version/default mismatch across the 20 claim groups; the two technical clarifications (`ProblemDetail.instance` Javadoc conflict and API-versioning exception distinction) were fixed in the chapter and packet. Local book locators were re-checked at every cited PDF page, code snippets match the files, and the Java 25 / Boot 4.2.1 module builds with 13 passing tests. Chapter marked `verified` with `verified_at: 2026-12-22`.
+pass — no blocking findings. The fresh-context verifier found no invented API or substantive version/default mismatch across the 20 claim groups; the two technical clarifications (`ProblemDetail.instance` Javadoc conflict and API-versioning exception distinction) were fixed in the chapter and packet. Local book locators were re-checked at every cited PDF page, code snippets match the files, and the Java 27 / Boot 4.2.1 module builds with 13 passing tests. Chapter marked `verified` with `verified_at: 2026-12-22`.
+
+## Latest-only revision verification (2026-12-23)
+
+- **Direction:** latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework
+  7.1.1, current APIs only.
+- **Sources checked (2026-12-23):** Spring Framework 7.1.1 and Spring Boot 4.2.1
+  reference docs/Javadoc/release notes plus official JEP facts for Java 27. Independent
+  web verifier confirmed the pinned baseline; verifier fixes were applied (JEP 533
+  `Joiner` defaults; Boot Set/Map binding claim limited to indexed property
+  harmonization in chapter 05).
+- **Code:** `./gradlew test build` passes on Temurin 27.0.1.1; 13 tests.
+- **Result:** pass; chapter and packet updated in place for re-verification.

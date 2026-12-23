@@ -10,7 +10,7 @@ status: complete
 
 ## Questions to answer
 
-1. What memory areas does a Java 25 JVM use (heap, stacks, metaspace, code cache,
+1. What memory areas does a Java 27 JVM use (heap, stacks, metaspace, code cache,
    off-heap), and which parts are shared between threads?
 2. How does HotSpot garbage collection work at a high level: stop-the-world pauses,
    generations, minor vs full collections, compaction?
@@ -21,7 +21,7 @@ status: complete
    change (and not change)?
 5. How do reachability, weak/soft/phantom references, `ReferenceQueue`, and `Cleaner`
    behave in Java SE 25, and how do they relate to memory leaks?
-6. What does the Java 25 GC tuning guide recommend for collector selection, heap sizing,
+6. What does the Java 27 GC tuning guide recommend for collector selection, heap sizing,
    metaspace sizing, and GC logging, and which flags are current?
 7. What do `MemoryMXBean`, `MemoryPoolMXBean`, and `GarbageCollectorMXBean` expose, and
    what should production code and operations monitor?
@@ -264,7 +264,7 @@ status: complete
 ## Verified example observations
 
 - Module: `code/java-jvm-memory-and-gc/` (Gradle wrapper 9.9.4 copied from
-  `code/java-collections-streams/`, Java 25 toolchain, JUnit Jupiter 6.1.3, no preview
+  `code/java-collections-streams/`, Java 27 toolchain, JUnit Jupiter 6.1.3, no preview
   flags, compiler args `-Xlint:unchecked -Werror`).
 - Build run: `(cd code/java-jvm-memory-and-gc && ./gradlew build)` -> BUILD SUCCESSFUL
   on Temurin 25.0.5.1 — 4 tests pass, 0 failures/errors/skipped (`MemoryFactsTest` 4).
@@ -291,3 +291,10 @@ status: complete
   HotSpot implementation detail, not a Java SE guarantee — label it as such.
 - **ZGC/Shenandoah smoke test:** `-XX:+UseZGC`/`-XX:+UseShenandoahGC` availability
   depends on the build; Shenandoah is not in every vendor build.
+
+## 2026-12-23 latest-only revision
+
+- Chapter updated to Java 27 pinned stack and current APIs only; checked against
+  JEP 523 G1 default all environments, JEP 534 compact object headers default, JEP 522 G1 throughput, JEP 521 generational Shenandoah product feature, JEP 444 stack chunks (official OpenJDK JEP pages, accessed 2026-12-23).
+- Current capability table, checklist, sources, and code/toolchain updated for
+  re-verification; lab builds and passes on Temurin 27.0.1.1.

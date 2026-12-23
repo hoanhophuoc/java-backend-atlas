@@ -1,13 +1,13 @@
 ---
 id: 01.language-features
 title: "Modern Java Language: Records, Sealed Types, Pattern Matching, Switch"
-part: 01-java-25-lts
+part: 01-java-27
 chapter: 2
 level: middle
 status: verified
-verified_at: "2026-12-17"
+verified_at: "2026-12-23"
 versions:
-  java: "25"
+  java: "27"
 sources:
   - id: openjdk-jep395
     type: official
@@ -33,18 +33,18 @@ sources:
     type: official
     locator: "Summary, Description"
     url: "https://openjdk.org/jeps/456"
-  - id: openjdk-jep507
+  - id: openjdk-jep532
     type: official
     locator: "Summary (preview)"
-    url: "https://openjdk.org/jeps/507"
+    url: "https://openjdk.org/jeps/532"
   - id: core-java-vol1-14e
     type: book
     locator: "§4.7 Records; §5.1.9 Pattern Matching for instanceof; §5.8 Sealed Classes; §5.9 Pattern Matching"
 prerequisites: []
 related:
-  - 01.java-25-overview
+  - 01.java-27-overview
 tags:
-  - java25
+  - java27
   - language
   - records
   - sealed-types
@@ -53,20 +53,19 @@ tags:
 
 # Modern Java Language: Records, Sealed Types, Pattern Matching, Switch
 
-> **TL;DR** — Java 25 lets you model data with records (JEP 395), restrict subtypes
+> **TL;DR** — Java 27 lets you model data with records (JEP 395), restrict subtypes
 > with sealed types (JEP 409), deconstruct records in patterns (JEP 440), and dispatch on
 > types with exhaustive pattern `switch` (JEP 441) including `null` and guards
 > (`when`). Unnamed variables and patterns (`_`, JEP 456) remove noise. The combination is
 > a type-safe alternative to `instanceof` chains and class hierarchies with getters.
-> Primitive patterns (JEP 507) are still a **preview** feature in Java 25 — keep them out
+> Primitive patterns (JEP 532) are a **preview** feature in Java 27 — keep them out
 > of production code.
 
 ## 1. Why it matters / mental model
 
 Backend code constantly moves small, immutable data between layers: request DTOs, domain
-values, events, and command results. Older Java forced a choice between verbose
-JavaBean classes or logic built from long `instanceof`/cast chains. Modern Java (final
-by Java 25) gives three connected tools:
+values, events, and command results. Java 27 gives three connected tools: records,
+sealed hierarchies, and pattern matching.
 
 1. **Records** — state-centric classes where the API is derived from the data
    (JEP 395).
@@ -131,7 +130,7 @@ enables exhaustiveness checking in pattern switches.
 where the test succeeded. This removes the cast after `instanceof` and makes the code
 shorter and safer ([JEP 394](https://openjdk.org/jeps/394)).
 
-### 2.4 Record patterns (JEP 440, final since Java 21)
+### 2.4 Record patterns (JEP 440, final)
 
 A record pattern matches a value against a record type and a pattern list that
 deconstructs its components. Given `record Point(int x, int y)`, a value matches
@@ -143,7 +142,7 @@ deconstructs two levels in one pattern. `var` can be used to infer a component t
 
 Important null rule: **the null value does not match any record pattern** (JEP 440).
 
-### 2.5 Pattern matching for `switch` (JEP 441, final since Java 21)
+### 2.5 Pattern matching for `switch` (JEP 441, final)
 
 JEP 441 lets `case` labels be patterns, allows guards, and relaxes null handling
 ([JEP 441](https://openjdk.org/jeps/441)):
@@ -178,13 +177,13 @@ not shadow anything. Underscore alone stopped being a valid identifier in Java 9
 Example: `case FulfillmentStatus.Pending _ -> ...` ignores the payload, and
 `case Order(var id, _, _, _) -> ...` keeps only the order id from a four-component record.
 
-### 2.7 Primitive patterns (JEP 507, preview in Java 25)
+### 2.7 Primitive patterns (JEP 532, fifth preview in Java 27)
 
-JEP 507 allows primitive types in all pattern contexts and extends `instanceof` and
-`switch` to all primitive types — a **preview** language feature in JDK 25
-([JEP 507](https://openjdk.org/jeps/507)). Do not use it in shared or production code.
+JEP 532 allows primitive types in all pattern contexts and extends `instanceof` and
+`switch` to all primitive types — a **preview** language feature in JDK 27
+([JEP 532](https://openjdk.org/jeps/532)). Do not use it in shared or production code.
 
-## 3. Modern usage (Java 25 LTS / Spring Boot 4.2)
+## 3. Modern usage (Java 27 / Spring Boot 4.2.1)
 
 ### 3.1 Model a sealed result type with records
 
@@ -279,22 +278,20 @@ return switch (value) {
 };
 ```
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-| Feature | Status in Java 25 | Since | Notes |
-|---|---|---|---|
-| Records (`record`, compact constructor) | Final | 16 (JEP 395) | Implicitly `final`, extend `java.lang.Record` |
-| Pattern matching for `instanceof` | Final | 16 (JEP 394) | Flow scoping of pattern variable |
-| Sealed classes/interfaces | Final | 17 (JEP 409) | `permits`, or inferred from same source file |
-| Record patterns (nested deconstruction) | Final | 21 (JEP 440) | `null` matches no record pattern |
-| Pattern matching for `switch` (`when`, `case null`) | Final | 21 (JEP 441) | Exhaustiveness and dominance enforced |
-| Unnamed variables and patterns (`_`) | Final | 22 (JEP 456) | Unnamed pattern is `_` alone |
-| Primitive types in patterns, `instanceof`, `switch` | **Preview** | 25 (JEP 507) | Do not use in production code |
-| Flexible constructor bodies | Final | 25 (JEP 513) | See `01.java-25-overview` |
+| Capability | Current API / JEP | Notes |
+|---|---|---|
+| Records and record patterns | `record`, record patterns (JEP 395, JEP 440) | Final; compact constructors validate invariants |
+| Pattern matching for `switch` | `switch` patterns, `case null`, `when` guards (JEP 441) | Final; check exhaustiveness over sealed types |
+| Sealed hierarchies | `sealed`, `permits`, `non-sealed` (JEP 409) | Final; compiler checks exhaustive switches |
+| Primitive patterns | Primitive `instanceof`, primitive type patterns, nested primitive patterns (JEP 532) | Fifth preview in Java 27; requires `--enable-preview` at compile and run time |
+| Unnamed patterns and variables | `_` (JEP 456) | Final; use `_` for unused pattern bindings and variables |
+| Text blocks and `var` | `"""..."""`, local variable type inference | Final; standard on Java 27 |
 
-There is no deprecation of old syntax in this area: existing code with `instanceof`
-casts, enum switches, and plain classes continues to compile. The change is additive.
-Primitive patterns remain preview in Java 25.
+No preview feature belongs in shared production code. JEP 532 requires
+`--enable-preview` on both `javac` and `java` in Java 27; see
+[JEP 532](https://openjdk.org/jeps/532).
 
 ## 5. Alternatives and trade-offs
 
@@ -318,7 +315,7 @@ Primitive patterns remain preview in Java 25.
 - **Simple type check and cast:** `instanceof` pattern; use `switch` when there are three
   or more branches or when nested records need deconstruction.
 - **Ignore a value on purpose:** `_` in loops, `catch`, lambdas, and record patterns.
-- **Need patterns on `int`/`long` today:** wait; JEP 507 is preview in Java 25. Use
+- **Need patterns on `int`/`long` today:** wait; JEP 532 is preview in Java 27. Use
   explicit range checks in normal `if`/`switch` instead.
 - **Need mutable aggregate or JPA entity:** use a normal class, not a record.
 
@@ -329,7 +326,7 @@ Primitive patterns remain preview in Java 25.
 - [ ] Closed domain variants use `sealed interface` with `final`/record subtypes.
 - [ ] Pattern switches cover `null` explicitly when null is possible.
 - [ ] Guards (`when`) always have an unguarded catch-all case.
-- [ ] No preview features (JEP 507) in production code or shared libraries.
+- [ ] No preview features (JEP 532) in production code or shared libraries.
 - [ ] Enable `-Xlint` warnings in CI; dominance/coverage errors fail the build.
 - [ ] Avoid records with 5+ components; split the model.
 
@@ -339,8 +336,7 @@ Primitive patterns remain preview in Java 25.
   the compact constructor.
 - **Expecting `null` to match a record pattern.** It does not (JEP 440); handle null
   before matching.
-- **Forgetting `case null`.** Pattern `switch` keeps historical null-hostile behavior
-  unless you add `case null` or `case null, default`.
+- **Forgetting `case null`.** Pattern `switch` rejects null selectors unless you add `case null` or `case null, default`.
 - **Relying on guards for exhaustiveness.** Guards are runtime checks; an ordinary guarded
   case does not cover a type. Add an unguarded `default`/catch-all.
 - **Reordering cases breaks dominance.** A catch-all before a specific pattern is a
@@ -349,7 +345,7 @@ Primitive patterns remain preview in Java 25.
   only when you actually need a name.
 - **Using records as JPA entities.** Records are final and have no proxy-friendly
   no-arg constructor; use entity classes for persistence and map to records for the API.
-- **Shipping primitive patterns.** JEP 507 is preview in Java 25 and requires preview
+- **Shipping primitive patterns.** JEP 532 is a preview in Java 27 and requires preview
   flags; bytecode can break across releases.
 
 ## 9. Verified example
@@ -363,7 +359,7 @@ Path: `code/java-language-features/`
   patterns, guards, `instanceof` pattern, mixed switch with `default`.
 - `LanguageFeaturesTest.java` — 5 JUnit 6.1.3 tests.
 
-Build (run on 2026-12-17 with Temurin 25.0.5.1 and Gradle 9.9.4):
+Build (run on 2026-12-23 with Temurin 27.0.1.1 and Gradle 9.9.4):
 
 ```bash
 cd code/java-language-features
@@ -380,26 +376,26 @@ cd code/java-language-features
 6. How do you handle a null selector in a pattern `switch`?
 7. What does a guard look like, and why does a guarded case not make a switch exhaustive?
 8. What is the difference between `_` as an unnamed variable and `_` as an unnamed pattern?
-9. Which Java 25 language feature is still preview, and what does that mean for production?
+9. Which Java 27 language feature is still preview, and what does that mean for production?
 10. Why should a JPA entity not be a record?
 
 ## 11. Sources
 
 | # | Source | Tier | Locator | Verified |
 |---|---|---|---|---|
-| 1 | [JEP 395 Records](https://openjdk.org/jeps/395) | official | Summary, Description | 2026-12-17 |
-| 2 | [JEP 409 Sealed Classes](https://openjdk.org/jeps/409) | official | Summary, Description | 2026-12-17 |
-| 3 | [JEP 394 Pattern Matching for instanceof](https://openjdk.org/jeps/394) | official | Summary | 2026-12-17 |
-| 4 | [JEP 440 Record Patterns](https://openjdk.org/jeps/440) | official | Summary, Description | 2026-12-17 |
-| 5 | [JEP 441 Pattern Matching for switch](https://openjdk.org/jeps/441) | official | Summary, Description | 2026-12-17 |
-| 6 | [JEP 456 Unnamed Variables and Patterns](https://openjdk.org/jeps/456) | official | Summary, Description | 2026-12-17 |
-| 7 | [JEP 507 Primitive Types in Patterns (Preview)](https://openjdk.org/jeps/507) | official | Summary | 2026-12-17 |
-| 8 | Core Java, Volume I, 14th Edition (Horstmann, published 2025, (c)2026) | book | §4.7, §5.1.9, §5.8, §5.9 | 2026-12-17 |
-| 9 | Research packet `sources/excerpts/02-language-features.md` | internal | full excerpts | 2026-12-17 |
-
+| 1 | [JEP 395 Records](https://openjdk.org/jeps/395) | official | Summary, Description | 2026-12-23 |
+| 2 | [JEP 409 Sealed Classes](https://openjdk.org/jeps/409) | official | Summary, Description | 2026-12-23 |
+| 3 | [JEP 394 Pattern Matching for instanceof](https://openjdk.org/jeps/394) | official | Summary | 2026-12-23 |
+| 4 | [JEP 440 Record Patterns](https://openjdk.org/jeps/440) | official | Summary, Description | 2026-12-23 |
+| 5 | [JEP 441 Pattern Matching for switch](https://openjdk.org/jeps/441) | official | Summary, Description | 2026-12-23 |
+| 6 | [JEP 456 Unnamed Variables and Patterns](https://openjdk.org/jeps/456) | official | Summary, Description | 2026-12-23 |
+| 7 | [JEP 532 Primitive Types in Patterns (Fifth Preview)](https://openjdk.org/jeps/532) | official | Summary, Description | 2026-12-23 |
+| 8 | Core Java, Volume I, 14th Edition (Horstmann, published 2025, (c)2026) | book | §4.7, §5.1.9, §5.8, §5.9 | 2026-12-23 |
+| 9 | Research packet `sources/excerpts/02-language-features.md` | internal | full excerpts | 2026-12-23 |
 ## 12. Changelog
 
 - 2026-12-17: created (outline).
 - 2026-12-17: research packet and draft authored; verified example built and tested.
 - 2026-12-17: independent fact-check passed after qualifying guarded exhaustiveness,
   unnamed-pattern scope, record-constructor delegation wording, and book year.
+- 2026-12-23: updated to Java 27 latest-only coverage; updated primitive patterns to JEP 532 and rewrote section 4.

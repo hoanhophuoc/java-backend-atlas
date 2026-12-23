@@ -1,10 +1,10 @@
-package bible.java25;
+package bible.java27;
 
 import java.lang.ScopedValue;
 
 /**
  * Per-request data shared with callees without passing parameters.
- * Uses final Scoped Values from JEP 506 (Java 25).
+ * Uses final Scoped Values from JEP 506 (Java 27).
  */
 public final class RequestContext {
 

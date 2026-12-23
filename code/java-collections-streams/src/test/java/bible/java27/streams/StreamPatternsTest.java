@@ -1,4 +1,4 @@
-package bible.java25.streams;
+package bible.java27.streams;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;

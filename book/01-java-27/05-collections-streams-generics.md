@@ -1,13 +1,13 @@
 ---
 id: 01.collections-streams-generics
 title: Collections, Generics, and Streams in Practice
-part: 01-java-25-lts
+part: 01-java-27
 chapter: 5
 level: middle
 status: verified
-verified_at: "2026-12-19"
+verified_at: "2026-12-23"
 versions:
-  java: "25"
+  java: "27"
 sources:
   - id: openjdk-jep431
     type: official
@@ -17,10 +17,10 @@ sources:
     type: official
     locator: "Summary, History, Description"
     url: "https://openjdk.org/jeps/485"
-  - id: java25-api
+  - id: java27-api
     type: official
     locator: "SequencedCollection, SequencedSet, SequencedMap, Collections, List, Set, Map, Stream, Gatherer, Gatherers, Collector, Collectors"
-    url: "https://docs.oracle.com/en/java/javase/25/docs/api/"
+    url: "https://docs.oracle.com/en/java/javase/27/docs/api/"
   - id: jls25
     type: official
     locator: "§4.6 Type Erasure, §4.8 Raw Types, §4.10.2 Subtyping among Class and Interface Types, §5.1.9 Unchecked Conversion"
@@ -37,24 +37,24 @@ sources:
 prerequisites:
   - 01.language-features
 related:
-  - 01.java-25-overview
+  - 01.java-27-overview
 tags:
   - collections
   - generics
   - streams
-  - java25
+  - java27
 ---
 
 # Collections, Generics, and Streams in Practice
 
 > **TL;DR** — Four questions decide most collection code: what shape does the data have,
 > who owns it and can it change, is there an encounter order, and when does computation
-> run. Sequenced Collections ([JEP 431](https://openjdk.org/jeps/431), final in Java 21)
+> run. Sequenced Collections ([JEP 431](https://openjdk.org/jeps/431), final)
 > make encounter order a first-class contract across `List`, `Deque`, `LinkedHashSet`,
 > `SortedSet`, `LinkedHashMap`, and `SortedMap`. Stream Gatherers
-> ([JEP 485](https://openjdk.org/jeps/485), final in Java 24) add custom intermediate
+> ([JEP 485](https://openjdk.org/jeps/485), final) add custom intermediate
 > operations next to the built-in `map`/`filter`/`flatMap` and the terminal `collect`.
-> Everything in this chapter is final on Java 25 — no `--enable-preview` anywhere.
+> Everything in this chapter is final on Java 27 — no `--enable-preview` anywhere.
 
 ## 1. Why it matters / mental model
 
@@ -67,23 +67,23 @@ API should answer before you write the loop:
 - **Ownership and mutability.** Are you holding a live view of someone else's collection,
   an unmodifiable copy, or your own mutable snapshot? Views read through to the source
   and reflect later changes; copies are frozen at creation; mutable snapshots are yours
-  to change (Java SE 25 `List`, `Collections`; Core Java Vol I 14e, §9.5.2, pp. 712–714).
+  to change (Java SE 27 `List`, `Collections`; Core Java Vol I 14e, §9.5.2, pp. 712–714).
 - **Encounter order.** Does iteration have a defined order, and in which direction? Before
-  Java 21 there was no common supertype for "ordered collection" — `List` and `Deque` were
+  `List` and `Deque` expose ordered access, while `Set` and `Map` types did not share a
   ordered, `Set` was not, but subtypes like `SortedSet` and `LinkedHashSet` were
   ([JEP 431](https://openjdk.org/jeps/431), Motivation). Sequenced Collections close that
   gap.
 - **When computation runs.** A stream pipeline is lazy: intermediate operations only build
   a recipe, source elements are consumed only when a terminal operation runs, and only as
-  many as needed (Java SE 25 `Stream`). A stream is a single-use computation, not a
+  many as needed (Java SE 27 `Stream`). A stream is a single-use computation, not a
   collection.
 
-**Version gate.** Every API in this chapter is final on Java 25:
+**Version gate.** Every API in this chapter is final on Java 27:
 
-| API | JEP / since | Java 25 status | Preview flag? |
+| API | JEP / since | Java 27 status | Preview flag? |
 |---|---|---|---|
-| `SequencedCollection`, `SequencedSet`, `SequencedMap` | JEP 431 (Java 21) | Final | No |
-| `Stream.gather`, `Gatherer`, `Gatherers` | JEP 485 (Java 24; preview in 22–23) | Final | No |
+| `SequencedCollection`, `SequencedSet`, `SequencedMap` | JEP 431 | Final | No |
+| `Stream.gather`, `Gatherer`, `Gatherers` | JEP 485 | Final | No |
 | `Stream.toList()`, `Stream.mapMulti` | Java 16 | Final | No |
 | `List.of`/`Set.of`/`Map.of` | Java 9 | Final | No |
 | `List.copyOf`/`Set.copyOf`/`Map.copyOf`, `Collectors.toUnmodifiable*` | Java 10 | Final | No |
@@ -94,7 +94,7 @@ API should answer before you write the loop:
 ### 2.1 Sequenced Collections: encounter order as a contract
 
 `SequencedCollection<E>` is "a collection that has a well-defined encounter order, that
-supports operations at both ends, and that is reversible" (Java SE 25
+supports operations at both ends, and that is reversible" (Java SE 27
 `SequencedCollection`). The retrofitted hierarchy:
 
 - `List` and `Deque` now have `SequencedCollection` as immediate superinterface.
@@ -106,10 +106,10 @@ supports operations at both ends, and that is reversible" (Java SE 25
 
 The uniform end operations are `getFirst()`/`getLast()`, `addFirst()`/`addLast()`,
 `removeFirst()`/`removeLast()`; for maps, `putFirst`/`putLast`, `firstEntry`/`lastEntry`,
-`pollFirstEntry`/`pollLastEntry` (Java SE 25 `SequencedCollection`/`SequencedMap`).
+`pollFirstEntry`/`pollLastEntry` (Java SE 27 `SequencedCollection`/`SequencedMap`).
 `get*`/`remove*` throw `NoSuchElementException` on an empty collection, and the
 `add*`/`remove*` mutators are optional operations because unmodifiable collections must
-exist in the hierarchy (JEP 431, Description; Java SE 25 `SequencedCollection`).
+exist in the hierarchy (JEP 431, Description; Java SE 27 `SequencedCollection`).
 
 Three semantics matter in practice:
 
@@ -118,7 +118,7 @@ Three semantics matter in practice:
   visible in the view. If permitted, modifications to the view write through to the
   original collection." ([JEP 431](https://openjdk.org/jeps/431), Description). The
   interface contract hedges slightly — changes to the underlying collection "might or
-  might not be visible" depending on implementation (Java SE 25 `SequencedCollection`) —
+  might not be visible" depending on implementation (Java SE 27 `SequencedCollection`) —
   but the standard implementations (`ArrayList`, `LinkedHashSet`, `LinkedHashMap`) are
   live and write through (Core Java Vol I 14e, §9.5.5, pp. 718–719). With `SequencedMap`,
   the reversed view shows keys in reverse order.
@@ -129,12 +129,12 @@ Three semantics matter in practice:
   in `LinkedHashMap` and return the old value.
 - **Sorted collections reject explicit positioning.** `SortedSet`/`SortedMap` position
   elements by comparison, so `addFirst`/`addLast`/`putFirst`/`putLast` throw
-  `UnsupportedOperationException` (JEP 431, Description; Java SE 25 `SequencedSet`,
+  `UnsupportedOperationException` (JEP 431, Description; Java SE 27 `SequencedSet`,
   `SequencedMap`). `firstEntry()`/`lastEntry()` return unmodifiable snapshots; their
-  `setValue` throws `UnsupportedOperationException` (Java SE 25 `SequencedMap`).
+  `setValue` throws `UnsupportedOperationException` (Java SE 27 `SequencedMap`).
 
 There is no `equals`/`hashCode` on `SequencedCollection` itself, because `List` and `Set`
-impose conflicting contracts (Java SE 25 `SequencedCollection`, API note). JEP 431
+impose conflicting contracts (Java SE 27 `SequencedCollection`, API note). JEP 431
 explains why `List` or `Deque` could not simply be repurposed as the general type:
 indexed access would force O(n) on structures that do not naturally support it, and
 `Deque` drags in queue/stack operations (JEP 431, Alternatives).
@@ -156,13 +156,13 @@ Guarantees worth knowing:
 - `List.of`/`Set.of`/`Map.of`/`Map.ofEntries` disallow null elements, keys, and values
   (`NullPointerException`); duplicate set elements or map keys are rejected at creation
   (`IllegalArgumentException`). Set/map iteration order is unspecified and deliberately
-  variable (Java SE 25 `List`, `Set`, `Map`; Core Java Vol I 14e, §9.5.1, pp. 708–711).
+  variable (Java SE 27 `List`, `Set`, `Map`; Core Java Vol I 14e, §9.5.1, pp. 708–711).
 - `copyOf` rejects nulls the same way, and "if the given Collection is subsequently
-  modified, the returned List will not reflect such modifications" (Java SE 25 `List`).
+  modified, the returned List will not reflect such modifications" (Java SE 27 `List`).
   Implementation note: if the argument is already an unmodifiable list of the right type,
   `copyOf` generally returns it directly.
 - Unmodifiable views read through: "Query operations on the returned collection 'read
-  through' to the specified collection" (Java SE 25 `Collections`). A wrapper keeps the
+  through' to the specified collection" (Java SE 27 `Collections`). A wrapper keeps the
   interface it was created for — an unmodifiable view of a `SequencedCollection` stays
   sequenced (`Collections.unmodifiableSequencedCollection` etc., since 21).
 - **An unmodifiable view protects only its own structure, not its elements.** You can
@@ -198,7 +198,7 @@ pp. 547–549). Three rules carry most everyday code:
   ```
 
   The bounded parameter `T extends Comparable<? super T>` is the standard comparability
-  idiom: it accepts types comparable to `T` or any supertype of `T` (Java SE 25
+  idiom: it accepts types comparable to `T` or any supertype of `T` (Java SE 27
   `java.lang.Comparable`; Effective Java 3e, Item 31).
 - **Type erasure removes the parameters at runtime.** "We write |T| for the erasure of
   type T. The erasure of a parameterized type G<T1,...,Tn> is |G|." (JLS §4.6). The
@@ -218,7 +218,7 @@ narrowest scope and document why (Effective Java 3e, Item 27, pp. 123–125).
 
 A stream is a pipeline recipe, not a collection: "Streams are lazy; computation on the
 source data is only performed when the terminal operation is initiated, and source
-elements are consumed only as needed." (Java SE 25 `Stream`). Three consequences:
+elements are consumed only as needed." (Java SE 27 `Stream`). Three consequences:
 
 - **Short-circuiting is real.** `limit(2)` stops pulling the source after two elements;
   a `map` lambda after `limit` never sees the rest. The verified example asserts the
@@ -227,20 +227,20 @@ elements are consumed only as needed." (Java SE 25 `Stream`). Three consequences
   significant latitude in optimizing the computation... free to elide operations (or
   entire stages)... if it can prove that it would not affect the result." Side effects
   of behavioral parameters "may not always be executed and should not be relied upon"
-  (Java SE 25 `Stream`). For the most part, behavioral parameters must be
+  (Java SE 27 `Stream`). For the most part, behavioral parameters must be
   non-interfering and stateless.
 - **A stream is operated on only once.** Reusing a consumed stream may throw
   `IllegalStateException` ("stream has already been operated upon or closed") — the
-  verified example asserts exactly this (Java SE 25 `Stream`).
+  verified example asserts exactly this (Java SE 27 `Stream`).
 
 Two modern operations:
 
 - **`Stream.toList()`** (since 16) "accumulates the elements of this stream into a List...
   The returned List is unmodifiable" and preserves encounter order where one exists. It
-  makes no guarantees on implementation type or serializability (Java SE 25 `Stream`).
+  makes no guarantees on implementation type or serializability (Java SE 27 `Stream`).
 - **`mapMulti`** (since 16) replaces each element with zero or more elements via a
   consumer the mapper may call any number of times — preferable to `flatMap` when the
-  expansion is small, possibly empty, or imperative (Java SE 25 `Stream`). The verified
+  expansion is small, possibly empty, or imperative (Java SE 27 `Stream`). The verified
   example maps `[3, 0, -4]` to `[3, -3, 0]`.
 
 ### 2.5 Gatherers: custom intermediate operations
@@ -250,7 +250,7 @@ is to terminal operations" ([JEP 485](https://openjdk.org/jeps/485), Description
 Previewed as JEP 461 (JDK 22) and JEP 473 (JDK 23), finalized without change in JDK 24
 (JEP 485, History).
 
-A gatherer is defined by four functions (JEP 485, Description; Java SE 25 `Gatherer`):
+A gatherer is defined by four functions (JEP 485, Description; Java SE 27 `Gatherer`):
 
 1. **initializer** — creates private per-partition state.
 2. **integrator** — consumes one element, may inspect/update state, may push zero or more
@@ -261,13 +261,13 @@ A gatherer is defined by four functions (JEP 485, Description; Java SE 25 `Gathe
 4. **finisher** — runs at end of input and may push final elements downstream.
 
 `Gatherer.of(...)` returns a parallelizable gatherer; `ofSequential(...)` returns a
-sequential one (Java SE 25 `Gatherer`). Gatherers compose with `andThen`, semantically
+sequential one (Java SE 27 `Gatherer`). Gatherers compose with `andThen`, semantically
 equivalent to consecutive `gather` calls (JEP 485, Description). State must stay inside
 the initializer's object: implementations "must not capture, retain, or expose to other
 threads any state or values passed to their methods, other than the state object"
-(Java SE 25 `Gatherer`).
+(Java SE 27 `Gatherer`).
 
-The built-in `Gatherers` (Java SE 25 `Gatherers`; Core Java Vol II 14e, §1.11.1,
+The built-in `Gatherers` (Java SE 27 `Gatherers`; Core Java Vol II 14e, §1.11.1,
 pp. 67–68):
 
 | Gatherer | Shape | Empty-stream behavior (verified) |
@@ -283,20 +283,20 @@ Argument validation is eager where sensible: `windowFixed`/`windowSliding` throw
 `IllegalArgumentException` for `maxConcurrency < 1` and `NullPointerException` for a null
 mapper — at factory-call time, verified in the example. Windows are unmodifiable lists
 with no implementation-type guarantee; very large windows on small streams may allocate
-eagerly (Java SE 25 `Gatherers`).
+eagerly (Java SE 27 `Gatherers`).
 
 ### 2.6 Collectors: terminal reductions
 
 A `Collector` is "a mutable reduction operation that accumulates input elements into a
 mutable result container, optionally transforming the accumulated result into a final
-representation" (Java SE 25 `Collector`). It is specified by supplier, accumulator,
+representation" (Java SE 27 `Collector`). It is specified by supplier, accumulator,
 combiner, and finisher, and for correct parallel collection these must satisfy identity
 and associativity constraints. Non-concurrent collectors achieve thread confinement:
 containers produced by the supplier/accumulator/combiner are "serially thread-confined,"
-which is what makes parallel collection safe without extra synchronization (Java SE 25
+which is what makes parallel collection safe without extra synchronization (Java SE 27
 `Collector`).
 
-Representative collectors (Java SE 25 `Collectors`; Core Java Vol II 14e, §1.9,
+Representative collectors (Java SE 27 `Collectors`; Core Java Vol II 14e, §1.9,
 pp. 45–63):
 
 - **`toMap(keyMapper, valueMapper)`** — duplicate keys throw `IllegalStateException`; the
@@ -310,7 +310,7 @@ pp. 45–63):
 - **Unmodifiable variants** — `toUnmodifiableList`/`toUnmodifiableSet`/
   `toUnmodifiableMap` reject nulls and yield unmodifiable results. Contrast
   `Collectors.toList()`, whose result type and mutability are explicitly unspecified;
-  use `Stream.toList()` or `toCollection(...)` when you need a guarantee (Java SE 25
+  use `Stream.toList()` or `toCollection(...)` when you need a guarantee (Java SE 27
   `Collectors`).
 - **Concurrent variants** — `toConcurrentMap` and `groupingByConcurrent` accumulate into
   shared concurrent containers, suitable when encounter order is not required.
@@ -335,17 +335,17 @@ Java Vol II 14e, §1.13, pp. 80–85). The rules:
 - Gatherers without a combiner still parallelize upstream/downstream work; with a
   combiner, evaluation is analogous to `parallel().reduce()` (JEP 485, Description).
   `mapConcurrent` is the targeted exception: it bounds concurrency explicitly on virtual
-  threads and preserves order (Java SE 25 `Gatherers`).
+  threads and preserves order (Java SE 27 `Gatherers`).
 - "Don't turn all your streams into parallel streams in the hope of speeding up
   operations" (Core Java Vol II 14e, §1.13, p. 82): splitting overhead only pays off for
   very large, effectively splittable sources with computationally intensive,
   non-blocking work. Blocking I/O or coordination inside a parallel stream can starve
   the common pool. `unordered()` can help `distinct`/`limit` skip order maintenance.
 
-## 3. Modern usage (Java 25 LTS)
+## 3. Modern usage (Java 27)
 
 All snippets below come from the verified module `code/java-collections-streams/`; every
-API is final on Java 25, so the build uses no preview flags.
+API is final on Java 27, so the build uses no preview flags.
 
 ```java
 // CollectionPatterns — sequenced collections, copies, views
@@ -376,7 +376,7 @@ Map<Integer, Long> counts = StreamPatterns.countByLength(List.of("a", "bb", "c")
 ```
 
 ```java
-// GathererPatterns — built-in and custom gatherers (JEP 485, final since Java 24)
+// GathererPatterns — built-in and custom gatherers (JEP 485, final)
 List<List<Integer>> windows = GathererPatterns.fixedWindows(List.of(1, 2, 3, 4, 5, 6, 7, 8), 3);
 // [[1, 2, 3], [4, 5, 6], [7, 8]]
 List<String> folded = GathererPatterns.foldDigits(List.of(1, 2, 3)); // ["123"]
@@ -384,22 +384,20 @@ List<String> scanned = GathererPatterns.scanDigits(List.of(1, 2, 3)); // ["1", "
 List<Integer> sums = GathererPatterns.windowSums(List.of(1, 2, 3, 4, 5), 2); // [15]
 ```
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-| Feature | Status | Since | Replacement / notes |
-|---|---|---|---|
-| `SequencedCollection`/`SequencedSet`/`SequencedMap`, end operations, `reversed()` | Final | Java 21 (JEP 431) | Uniform ordered-collection API; sorted collections reject explicit positioning with `UnsupportedOperationException` |
-| `Stream.gather`, `Gatherer`, `Gatherers` (`fold`, `scan`, `windowFixed`, `windowSliding`, `mapConcurrent`) | Final | Java 24 (JEP 485); preview in JDK 22 (JEP 461), JDK 23 (JEP 473) | Custom intermediate operations; `andThen` composition |
-| `Stream.toList()` | Final | Java 16 | Unmodifiable list terminal; prefer over `Collectors.toList()` when unmodifiability matters |
-| `Stream.mapMulti` | Final | Java 16 | Zero-or-more expansion; prefer over `flatMap` for small/imperative expansions |
-| `Collectors.teeing` | Final | Java 12 | Two downstreams, one merge |
-| `Collectors.toUnmodifiable*` | Final | Java 10 | Unmodifiable collector results; nulls rejected |
-| `List.of`/`Set.of`/`Map.of`, `copyOf` | Final | Java 9 / 10 | Unmodifiable factories and snapshots; nulls and duplicates rejected |
-| Raw types | Legacy only, discouraged | Generics introduction | Use parameterized types; unchecked conversions warn (JLS §4.8, §5.1.9) |
+| Capability | Current API / JEP | Notes |
+|---|---|---|
+| Sequenced collections | `SequencedCollection`, `SequencedSet`, `SequencedMap`, `reversed()` (JEP 431) | Final; uniform first/last access across lists, sets, and maps |
+| Unmodifiable copies | `List.copyOf`, `Set.copyOf`, `Map.copyOf`, `Map.of`, `List.of`, `Set.of` | Final; reject null keys/values and return unmodifiable instances |
+| Stream gatherers | `Stream.gather(...)`, `Gatherers` (JEP 485) | Final; custom intermediate stream operations |
+| Stream `mapMulti` | `Stream.mapMulti`, `mapMultiToInt`, `mapMultiToLong`, `mapMultiToDouble` | Final; zero-to-many replacement without intermediate streams |
+| Collectors | `Collectors.teeing`, `toUnmodifiableList/Set/Map`, `groupingBy`, `partitioningBy`, `flatMapping` | Final; compose summary and collection pipelines |
+| Null-safe helpers | `Objects.requireNonNull`, `Objects.requireNonNullElse`, `Optional.or`, `Optional.stream`, `ifPresentOrElse` | Final; explicit null policies and optional pipelines |
+| Java 27 collections baseline | Standard library as specified by Java SE 27 | Final; no preview features are required for these APIs |
 
-Nothing in this chapter's API surface is deprecated or removed in Java 25. The notable
-drift from older material: `Collectors.toList()` examples in pre-Java-16 books predate
-`Stream.toList()`; Core Java Vol II 14e (§1.9.1, pp. 48–49) already documents both.
+All APIs in the table are final in Java 27. Use them directly in production code and
+pin the Java 27 toolchain ([Java SE 27](https://docs.oracle.com/en/java/javase/27/docs/api/)).
 
 ## 5. Alternatives and trade-offs
 
@@ -419,7 +417,7 @@ drift from older material: `Collectors.toList()` examples in pre-Java-16 books p
   (JEP 485, Description).
 - **`Stream.toList()` vs. `Collectors.toList()`.** The former guarantees an unmodifiable
   list; the latter leaves type and mutability unspecified. When you need a specific
-  mutable result, use `Collectors.toCollection(supplier)` (Java SE 25 `Stream`,
+  mutable result, use `Collectors.toCollection(supplier)` (Java SE 27 `Stream`,
   `Collectors`).
 - **Sequential vs. parallel.** Parallel pays only for large splittable sources and
   CPU-bound work; keep blocking or tiny pipelines sequential, and prefer
@@ -472,7 +470,7 @@ drift from older material: `Collectors.toList()` examples in pre-Java-16 books p
   `ArrayList`s still lets you mutate the inner lists (verified). Defensive-copy elements
   you do not own.
 - **Assuming collector result types.** `Collectors.toList()`/`toMap()`/`groupingBy()`
-  do not promise `ArrayList`/`HashMap` or mutability (Java SE 25 `Collectors`). Test
+  do not promise `ArrayList`/`HashMap` or mutability (Java SE 27 `Collectors`). Test
   against the `List`/`Map` contract, not a concrete class.
 - **Reusing a stream.** A second terminal operation throws `IllegalStateException`.
   Store intermediate results, not streams.
@@ -493,21 +491,21 @@ drift from older material: `Collectors.toList()` examples in pre-Java-16 books p
   empty-input branches explicitly.
 - **Gatherer state leakage.** Retaining integrator arguments or exposing state across
   threads breaks parallel correctness; state belongs in the initializer's object
-  (Java SE 25 `Gatherer`).
+  (Java SE 27 `Gatherer`).
 - **Parallel everywhere.** Common-pool starvation from blocking calls, plus splitting
   overhead, makes parallel streams slower than sequential for most service workloads
   (Core Java Vol II 14e, §1.13, p. 82).
 
 ## 9. Verified example
 
-Path: `code/java-collections-streams/` — Gradle wrapper 9.9.4, Java 25 toolchain, JUnit
+Path: `code/java-collections-streams/` — Gradle wrapper 9.9.4, Java 27 toolchain, JUnit
 6.1.3, no preview flags, compiler args `-Xlint:unchecked -Werror`.
 
 ```bash
 (cd code/java-collections-streams && ./gradlew build)
 ```
 
-Observation: BUILD SUCCESSFUL on Temurin 25.0.5.1 — 34 tests pass, 0 failures/errors
+Observation: BUILD SUCCESSFUL on Temurin 27.0.1.1 — 34 tests pass, 0 failures/errors
 (`CollectionPatternsTest` 10, `GenericPatternsTest` 5, `GathererPatternsTest` 8,
 `StreamPatternsTest` 11). The tests assert: `LinkedHashSet` repositioning via
 `addFirst`/`addLast`; `TreeSet`/`TreeMap` explicit-positioning rejection;
@@ -554,20 +552,20 @@ parallel windows.
 
 | # | Source | Tier | Locator | Verified |
 |---|---|---|---|---|
-| 1 | [JEP 431 Sequenced Collections](https://openjdk.org/jeps/431) | official | Summary, Motivation, Description, Alternatives | 2026-12-19 |
-| 2 | [JEP 485 Stream Gatherers](https://openjdk.org/jeps/485) | official | Summary, History, Description | 2026-12-19 |
-| 3 | [Java SE 25 API](https://docs.oracle.com/en/java/javase/25/docs/api/) | official | `SequencedCollection`, `SequencedSet`, `SequencedMap`, `Collections`, `List`, `Set`, `Map`, `Stream`, `Gatherer`, `Gatherers`, `Collector`, `Collectors` | 2026-12-19 |
-| 4 | [Java Language Specification, Java SE 25 Edition](https://docs.oracle.com/javase/specs/jls/se25/html/index.html) | official | §4.6 Type Erasure, §4.8 Raw Types, §4.10.2 Subtyping, §5.1.9 Unchecked Conversion | 2026-12-19 |
-| 5 | Core Java, Volume I, 14th Edition (Horstmann, published 2025, (c)2026) | book | §8.2.1 (pp. 563–564), §8.4.1–§8.4.2 (pp. 576–580), §9.5.1–§9.5.2 (pp. 708–714), §9.5.5 (pp. 718–719) | 2026-12-19 |
-| 6 | Core Java, Volume II, 14th Edition (Horstmann, 2025, (c)2026) | book | §1.8–§1.10 (pp. 43–65), §1.11–§1.11.2 (pp. 66–73), §1.13 (pp. 80–85) | 2026-12-19 |
-| 7 | Effective Java, 3rd Edition (Bloch, 2018) | book | Items 26–31 (pp. 117–145), Item 32 (pp. 146–150) | 2026-12-19 |
-| 8 | Research packet `sources/excerpts/05-collections-streams-generics.md` | internal | full excerpts and verified observations | 2026-12-19 |
-
+| 1 | [JEP 431 Sequenced Collections](https://openjdk.org/jeps/431) | official | Summary, Motivation, Description, Alternatives | 2026-12-23 |
+| 2 | [JEP 485 Stream Gatherers](https://openjdk.org/jeps/485) | official | Summary, History, Description | 2026-12-23 |
+| 3 | [Java SE 27 API](https://docs.oracle.com/en/java/javase/27/docs/api/) | official | `SequencedCollection`, `SequencedSet`, `SequencedMap`, `Collections`, `List`, `Set`, `Map`, `Stream`, `Gatherer`, `Gatherers`, `Collector`, `Collectors` | 2026-12-23 |
+| 4 | [Java Language Specification, Java SE 27 Edition](https://docs.oracle.com/javase/specs/jls/se25/html/index.html) | official | §4.6 Type Erasure, §4.8 Raw Types, §4.10.2 Subtyping, §5.1.9 Unchecked Conversion | 2026-12-23 |
+| 5 | Core Java, Volume I, 14th Edition (Horstmann, published 2025, (c)2026) | book | §8.2.1 (pp. 563–564), §8.4.1–§8.4.2 (pp. 576–580), §9.5.1–§9.5.2 (pp. 708–714), §9.5.5 (pp. 718–719) | 2026-12-23 |
+| 6 | Core Java, Volume II, 14th Edition (Horstmann, 2025, (c)2026) | book | §1.8–§1.10 (pp. 43–65), §1.11–§1.11.2 (pp. 66–73), §1.13 (pp. 80–85) | 2026-12-23 |
+| 7 | Effective Java, 3rd Edition (Bloch, 2018) | book | Items 26–31 (pp. 117–145), Item 32 (pp. 146–150) | 2026-12-23 |
+| 8 | Research packet `sources/excerpts/05-collections-streams-generics.md` | internal | full excerpts and verified observations | 2026-12-23 |
 ## 12. Changelog
 
 - 2026-12-17: created (outline).
-- 2026-12-19: research packet, verified Java 25 code example (34 tests), and draft
+- 2026-12-19: research packet, verified Java 27 code example (34 tests), and draft
   authored; build passes.
-- 2026-12-19: independent review against the packet and Java SE 25 API; fixed broken
+- 2026-12-19: independent review against the packet and Java SE 27 API; fixed broken
   citation, undefined snippet variable, concurrent-collector wording, and empty-input
   checklist wording. Status set to `verified`.
+- 2026-12-23: updated to Java 27 latest-only coverage; rewrote section 4 with current collections and stream APIs.

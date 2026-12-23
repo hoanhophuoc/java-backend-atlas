@@ -1,6 +1,6 @@
-package bible.java25.lang;
+package bible.java27.lang;
 
-/** Pattern matching, record patterns, guards and null handling on Java 25. */
+/** Pattern matching, record patterns, guards and null handling on Java 27. */
 public final class OrderRules {
 
     private OrderRules() {

@@ -1,4 +1,4 @@
-package bible.java25;
+package bible.java27;
 
 import static org.junit.jupiter.api.Assertions.assertArrayEquals;
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -10,7 +10,12 @@ import java.util.List;
 import javax.crypto.SecretKey;
 import org.junit.jupiter.api.Test;
 
-class Java25FeaturesTest {
+class Java27FeaturesTest {
+
+    @Test
+    void runtimeIsJava27() {
+        assertEquals(27, Runtime.version().feature());
+    }
 
     @Test
     void scopedValueIsBoundInsideRunAndUnboundAfter() {

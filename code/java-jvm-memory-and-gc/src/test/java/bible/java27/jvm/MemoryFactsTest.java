@@ -1,10 +1,10 @@
-package bible.java25.jvm;
+package bible.java27.jvm;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-import bible.java25.jvm.MemoryFacts.HeapSnapshot;
+import bible.java27.jvm.MemoryFacts.HeapSnapshot;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 
@@ -37,6 +37,14 @@ class MemoryFactsTest {
     }
 
     @Test
+    void defaultCollectorIsG1InAllEnvironments() {
+        List<String> names = MemoryFacts.garbageCollectorNames();
+
+        assertTrue(names.stream().anyMatch(name -> name.startsWith("G1")),
+                "Java 27 selects G1 by default when no collector flag is given: " + names);
+    }
+
+    @Test
     void memoryPoolsIncludeHeapAndNonHeap() {
         List<String> allPools = MemoryFacts.memoryPoolNames();
         List<String> heapPools = MemoryFacts.heapPoolNames();
@@ -49,8 +57,8 @@ class MemoryFactsTest {
     }
 
     @Test
-    void runtimeVersionReportsFeature25() {
-        assertEquals(25, Runtime.version().feature(),
-                "the module targets the pinned Java 25 toolchain");
+    void runtimeVersionReportsFeature27() {
+        assertEquals(27, Runtime.version().feature(),
+                "the module targets the pinned Java 27 toolchain");
     }
 }

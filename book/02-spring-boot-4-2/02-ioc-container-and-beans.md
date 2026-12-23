@@ -5,9 +5,9 @@ part: 02-spring-boot-4-2
 chapter: 2
 level: junior
 status: verified
-verified_at: "2026-12-22"
+verified_at: "2026-12-23"
 versions:
-  java: "25"
+  java: "27"
   spring-framework: "7.1.1"
   spring-boot: "4.2.1"
 sources:
@@ -83,13 +83,9 @@ sources:
     type: official
     locator: "Container Extension Points"
     url: "https://docs.spring.io/spring-framework/reference/core/beans/factory-extension.html"
-  - id: spring-framework-7-0-release-notes
-    type: official
-    locator: "Removed support for javax.annotation and javax.inject; Programmatic Bean Registration"
-    url: "https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes"
   - id: spring-framework-7-1-release-notes
     type: official
-    locator: "Deprecations; Bean presence checks; Hibernate Validator 9.2 support"
+    locator: "Bean presence checks; Hibernate Validator 9.2 support"
     url: "https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes"
   - id: spring-framework-7-1-1-bean-registrar-javadoc
     type: official
@@ -129,7 +125,7 @@ sources:
     type: book
     locator: "Ch. 2 PDF pp. 57-69; Ch. 3 PDF pp. 90-92; Ch. 5 PDF pp. 124-126"
 prerequisites:
-  - 01.java-25-overview
+  - 01.java-27-overview
   - 02.spring-7-1-boot-4-2-overview
 related:
   - 02.auto-configuration-and-starters
@@ -150,10 +146,10 @@ tags:
 > injection for required collaborators, use `@Qualifier`, `@Primary`, or `@Fallback` only
 > when multiple candidates exist, and remember that Spring singletons are per container
 > and per bean definition while prototypes are not destroyed by the container. This
-> chapter targets Java 25, Spring Framework 7.1.1, and Spring Boot 4.2.1; Framework 7.0
-> removed `javax.annotation`/`javax.inject` support in favor of `jakarta.*` and added
-> `BeanRegistrar` for programmatic registration, while Boot 4.2 forbids bean overriding
-> and circular references by default.
+> chapter targets Java 27, Spring Framework 7.1.1, and Spring Boot 4.2.1. Use
+> `jakarta.annotation`/`jakarta.inject`, `BeanRegistrar` for programmatic registration,
+> and explicit names for `@Bean` methods; Boot 4.2.1 forbids bean overriding and circular
+> references by default.
 
 ## 1. Why it matters / mental model
 
@@ -222,25 +218,22 @@ Naming defaults:
 
 The decapitalization rules are those of `java.beans.Introspector.decapitalize`
 ([Naming Beans](https://docs.spring.io/spring-framework/reference/core/beans/definition.html)).
-As of Spring Framework 7.0, you can configure a custom
+Spring Framework 7.1.1 supports a custom
 `ConfigurationBeanNameGenerator` (for example, `FullyQualifiedConfigurationBeanNameGenerator`)
 when bootstrapping the context or configuring component scanning to change the default
 name generated for `@Bean` methods; explicit `name` attributes still win for individual
 methods ([Customizing Bean Naming](https://docs.spring.io/spring-framework/reference/core/beans/java/bean-annotation.html)).
 
 Bean overriding occurs when a definition is registered with an identifier that is already
-allocated. The reference documentation warns: "Bean overriding will be deprecated in a
-future release," and notes that disabling it requires setting
-`allowBeanDefinitionOverriding` to `false` before refresh, in which case an exception is
-thrown if overriding is attempted
-([Overriding Beans](https://docs.spring.io/spring-framework/reference/core/beans/definition.html)).
-In Boot 4.2, bean overriding is disabled by default
+allocated. Setting `allowBeanDefinitionOverriding` to `false` before refresh makes the
+container throw an exception if overriding is attempted; Spring Boot 4.2.1 disables bean
+overriding by default
 ([Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html)).
 One subtle exception when overriding is allowed: a `@Bean` method silently overrides a
 scanned bean class with the same component name as long as the return type matches
 ([Overriding Beans](https://docs.spring.io/spring-framework/reference/core/beans/definition.html)).
 
-Since Spring Framework 7.0, **programmatic bean registration** has first-class support
+Spring Framework 7.1.1 gives **programmatic bean registration** first-class support
 through `BeanRegistrar`. A registrar implements
 `register(BeanRegistry registry, Environment env)` and is typically imported with
 `@Import` on a `@Configuration` class; it uses `BeanRegistry` to register beans and
@@ -319,7 +312,7 @@ JSR-330 annotations from `jakarta.inject` can replace Spring's equivalents:
 `@jakarta.inject.Inject` works where `@Autowired` is used, `@jakarta.inject.Named` can
 replace stereotype annotations, and `jakarta.inject.Provider` offers on-demand access
 ([JSR-330 annotations](https://docs.spring.io/spring-framework/reference/core/beans/standard-annotations.html)).
-Do not confuse these with the removed `javax.*` packages discussed in section 4.
+Use `jakarta.*` annotations consistently; they match the Jakarta EE 11 baseline.
 
 ### 2.3 Component scanning, `@Configuration`, and `@Bean`
 
@@ -384,8 +377,7 @@ The "Spring singleton" is per container and per bean definition, not the GoF sin
 pattern and not one global JVM instance: because the scope is per bean definition, two
 bean definitions of the same class each get their own instance, while a prototype
 definition supplies a fresh object on each request
-([Bean Scopes](https://docs.spring.io/spring-framework/reference/core/beans/factory-scopes.html);
-Book: Spring Start Here, 2021, Ch. 5 PDF pp. 124-126). The container instantiates, configures,
+([Bean Scopes](https://docs.spring.io/spring-framework/reference/core/beans/factory-scopes.html)). The container instantiates, configures,
 and assembles a prototype object, hands it to the client, and keeps no further record of
 it. Initialization callbacks run for prototypes, but destruction callbacks are not invoked
 by the container; client code must release resources
@@ -409,7 +401,7 @@ unresolvable cycle is detected when the container tries to create the beans and 
 in a `BeanCurrentlyInCreationException`; setter injection can resolve some cycles, but the
 documentation recommends avoiding circular dependencies rather than relying on them
 ([Dependency Injection](https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-collaborators.html)).
-Boot 4.2's `spring.main.allow-circular-references` defaults to `false`, so circular
+Boot 4.2.1's `spring.main.allow-circular-references` defaults to `false`, so circular
 references fail fast unless you explicitly opt in
 ([Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html)).
 
@@ -447,7 +439,7 @@ refresh time. `ApplicationContext` cascades start/stop signals to `Lifecycle`
 implementations through a `LifecycleProcessor` when the context receives those signals
 ([Startup and Shutdown Callbacks](https://docs.spring.io/spring-framework/reference/core/beans/factory-nature.html)).
 
-## 3. Modern usage (Java 25 / Spring Framework 7.1.1 / Spring Boot 4.2.1)
+## 3. Modern usage (Java 27 / Spring Framework 7.1.1 / Spring Boot 4.2.1)
 
 ### 3.1 Constructor injection with an explicit qualifier and configuration bean
 
@@ -585,41 +577,27 @@ static class ManagedResource implements InitializingBean, DisposableBean {
 Configured with `@Bean(initMethod = "customInit", destroyMethod = "customDestroy")`, this
 bean demonstrates the documented callback order
 ([Lifecycle Callbacks](https://docs.spring.io/spring-framework/reference/core/beans/factory-nature.html)).
-Use `jakarta.annotation.PostConstruct`/`PreDestroy`, not `javax.annotation.*`; Framework
-7.0 no longer supports the `javax` annotations
-([Framework 7.0 release notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes)).
+Use `jakarta.annotation.PostConstruct`/`PreDestroy` on the Java 27 and Spring Boot 4.2.1
+stack; add the Jakarta API artifact when compiling outside a Boot starter
+([Using `@PostConstruct` and `@PreDestroy`](https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/postconstruct-and-predestroy-annotations.html)).
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in Spring Framework 7.1.1 / Spring Boot 4.2.1
 
-The pinned versions are Java 25, Spring Framework 7.1.1 (managed by Boot 4.2.1), and
-Spring Boot 4.2.1. The following items are specific to this line and to runtime defaults
-that affect bean wiring:
+The pinned versions are Java 27, Spring Framework 7.1.1 (managed by Boot 4.2.1), and
+Spring Boot 4.2.1. This table is the current API map for bean registration, injection,
+and lifecycle behavior:
 
-| Feature / behavior | Status | Since | Replacement / notes |
-|---|---|---|---|
-| `javax.annotation` and `javax.inject` annotation support | **Removed** | Framework 7.0 | Use `jakarta.annotation` (`@PostConstruct`, `@PreDestroy`, `@Resource`) and `jakarta.inject` (`@Inject`, `@Named`); old `javax` annotations are no longer supported ([Release notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes)) |
-| `BeanRegistrar` / `BeanRegistry` programmatic registration | **New** | Framework 7.0 | Implement `BeanRegistrar`, import via `@Import`, register through `BeanRegistry`; `BeanRegistry.Spec` supports `prototype()`, `lazyInit()`, `supplier(...)`, `description(...)`, etc. ([Reference](https://docs.spring.io/spring-framework/reference/core/beans/java/programmatic-bean-registration.html); [Javadoc](https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/beans/factory/BeanRegistrar.html)) |
-| `ConfigurationBeanNameGenerator` for `@Bean` names | **New** | Framework 7.0 | Custom generator can replace the default method-name convention; `name` attribute still overrides individual methods ([Using `@Bean`](https://docs.spring.io/spring-framework/reference/core/beans/java/bean-annotation.html)) |
-| `BeanRegistry.containsBean(...)` overloads | **New** | Framework 7.1 | Enables conditional registration checks in reusable `BeanRegistrar` implementations ([Framework 7.1 release notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)) |
-| `PropertyAccessorUtils` | **Deprecated** | Framework 7.1 | Replaced by `PropertyPath` and its dedicated parser for bean property paths ([Framework 7.1 release notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)) |
-| Hibernate Validator 9.2 `BeanProvider` integration | **Supported** | Framework 7.1.1 | Framework 7.1.1 adapts Hibernate Validator 9.2's `BeanProvider` mechanism to the containing `ApplicationContext` ([Framework 7.1 release notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)) |
-| Bean overriding | **Warning: will be deprecated** | Documented in 7.x | Framework docs warn overriding will be deprecated; prefer unique names and explicit composition ([Bean definition](https://docs.spring.io/spring-framework/reference/core/beans/definition.html)) |
-| `@Primary` / `@Qualifier` | **Available** | Existing | Still the standard selection tools; `@Fallback` (since 6.2) marks last-resort candidates ([`@Fallback` Javadoc](https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/context/annotation/Fallback.html)) |
-
-Current Spring Boot 4.2 defaults that shape bean creation:
-
-| Property | Boot 4.2 default | Effect |
+| Capability | Current API / module | What it provides |
 |---|---|---|
-| `spring.main.allow-bean-definition-overriding` | `false` | Registering a duplicate bean name fails startup instead of silently replacing a definition ([Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html)) |
-| `spring.main.allow-circular-references` | `false` | Circular bean references are rejected; set to `true` only as a temporary migration escape hatch ([Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html)) |
-| `spring.main.lazy-initialization` | `false` | Singleton beans are eagerly initialized by default; `true` defers creation and can hide configuration errors until first use ([Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html)) |
-
-Book-era caveat: Spring Start Here (2021) is a Spring Framework 5-era book whose examples
-import `javax.annotation` and add `javax.annotation-api` (Book: Spring Start Here, 2021,
-Ch. 2 PDF pp. 68-69). Framework 7.0 no longer supports `javax.annotation`/`javax.inject`; use
-`jakarta.annotation` and add the Jakarta API artifact if your build does not already
-provide it ([Framework 7.0 release notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes);
-[Using `@PostConstruct` and `@PreDestroy`](https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/postconstruct-and-predestroy-annotations.html)).
+| Jakarta annotations | `jakarta.annotation` (`@PostConstruct`, `@PreDestroy`, `@Resource`), `jakarta.inject` (`@Inject`, `@Named`) | Standard lifecycle and injection annotations on Jakarta EE 11 ([Reference](https://docs.spring.io/spring-framework/reference/core/beans/standard-annotations.html)) |
+| Programmatic registration | `BeanRegistrar` / `BeanRegistry` | Import via `@Import`, register beans through `BeanRegistry`; `BeanRegistry.Spec` supports `prototype()`, `lazyInit()`, `supplier(...)`, `description(...)` ([Reference](https://docs.spring.io/spring-framework/reference/core/beans/java/programmatic-bean-registration.html); [Javadoc](https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/beans/factory/BeanRegistrar.html)) |
+| Registration checks | `BeanRegistry.containsBean(...)` overloads | Reusable conditional registration in `BeanRegistrar` implementations ([Framework 7.1 release notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)) |
+| Custom `@Bean` names | `ConfigurationBeanNameGenerator` | Replace the default method-name convention while keeping explicit `name` attributes ([Using `@Bean`](https://docs.spring.io/spring-framework/reference/core/beans/java/bean-annotation.html)) |
+| Candidate selection | `@Primary`, `@Qualifier`, `@Fallback` | Primary choice, qualifier selection, and last-resort fallback ([`@Fallback` Javadoc](https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/context/annotation/Fallback.html)) |
+| Validation integration | Hibernate Validator 9.2 `BeanProvider` | Framework 7.1.1 adapts `BeanProvider` to the containing `ApplicationContext` ([Framework 7.1 release notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes)) |
+| Duplicate definitions | `spring.main.allow-bean-definition-overriding=false` | Duplicate bean names fail startup instead of replacing definitions ([Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html)) |
+| Circular references | `spring.main.allow-circular-references=false` | Circular bean references fail by default ([Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html)) |
+| Lazy initialization | `spring.main.lazy-initialization=false` | Singleton beans are eager by default; enable lazy initialization only deliberately ([Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html)) |
 
 ## 5. Alternatives and trade-offs
 
@@ -638,7 +616,7 @@ provide it ([Framework 7.0 release notes](https://github.com/spring-projects/spr
   Mixing both is normal; keep the scan root as narrow as practical.
 - **Annotations vs XML/Groovy metadata.** Annotation-based configuration is the default
   style in Boot, but XML and other metadata formats remain supported options for external
-  configuration and legacy systems ([Container Overview](https://docs.spring.io/spring-framework/reference/core/beans/basics.html)).
+  configuration and existing systems ([Container Overview](https://docs.spring.io/spring-framework/reference/core/beans/basics.html)).
   Annotation injection runs before external property injection, so external values can
   override annotation-driven properties in mixed approaches
   ([Annotation-based Container Configuration](https://docs.spring.io/spring-framework/reference/core/beans/annotation-config.html)).
@@ -686,9 +664,9 @@ provide it ([Framework 7.0 release notes](https://github.com/spring-projects/spr
       `@Qualifier` at injection points; parameter-name-based resolution is not assumed
       unless `-parameters` is enabled.
 - [ ] No constructor dependency cycles; `spring.main.allow-circular-references` remains
-      `false` in production unless a documented migration needs a temporary exception.
+      `false` in production unless a documented operational reason requires an exception.
 - [ ] Bean names and definitions are unique; do not rely on bean overriding, which Boot
-      disables by default and Framework docs plan to deprecate.
+      disables by default.
 - [ ] Stateful beans use prototype scope or web scopes appropriately; singletons are
       stateless or thread-safe.
 - [ ] Prototype resources are released by caller code or a custom cleanup mechanism;
@@ -701,8 +679,7 @@ provide it ([Framework 7.0 release notes](https://github.com/spring-projects/spr
       dependencies fail at startup; switch to lazy only with a deliberate trade-off.
 - [ ] Custom `@Configuration` classes with proxied `@Bean` methods are not `final` and do
       not declare `private`/`final` `@Bean` methods.
-- [ ] Framework 7 migration removes every `javax.annotation` and `javax.inject` import
-      and dependency in favor of `jakarta.*`.
+- [ ] Lifecycle and injection imports use `jakarta.annotation` and `jakarta.inject`.
 
 ## 8. Pitfalls
 
@@ -720,17 +697,17 @@ provide it ([Framework 7.0 release notes](https://github.com/spring-projects/spr
 4. **Circular constructor dependencies.** The container throws
    `BeanCurrentlyInCreationException`; enabling circular references does not fix the
    design, it only reorders construction. Split responsibilities or inject a provider
-   instead (Book: Spring Start Here, 2021, Ch. 3 PDF pp. 90-92;
-   [Dependency Injection](https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-collaborators.html)).
+   instead
+   ([Dependency Injection](https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-collaborators.html)).
 5. **Relying on parameter-name resolution.** Matching injection-point names to bean names
    requires the `-parameters` compiler flag; without it, rename or add `@Qualifier`
    ([Qualifiers](https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/autowired-qualifiers.html)).
-6. **Using `javax.annotation` on Framework 7.** `javax.annotation` and `javax.inject`
-   annotations are no longer supported; use `jakarta.annotation`/`jakarta.inject`
-   ([Framework 7.0 release notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes)).
-7. **Assuming `@Bean` overrides are always allowed.** Boot 4.2 disables bean definition
-   overriding by default, and Framework docs warn overriding will be deprecated; give
-   each bean a unique name or use a `@Primary`/qualifier design
+6. **Using `javax.*` annotations on Jakarta EE 11.** Use `jakarta.annotation`
+   (`@PostConstruct`, `@PreDestroy`, `@Resource`) and `jakarta.inject` (`@Inject`,
+   `@Named`)
+   ([JSR-330 annotations](https://docs.spring.io/spring-framework/reference/core/beans/standard-annotations.html)).
+7. **Assuming `@Bean` overrides are always allowed.** Boot 4.2.1 disables bean definition
+   overriding by default; give each bean a unique name or use a `@Primary`/qualifier design
    ([Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html)).
 8. **Using web scopes outside a web context.** `request`, `session`, `application`, and
    `websocket` scopes are valid only in a web-aware `ApplicationContext`; a regular
@@ -799,11 +776,11 @@ cd code/java-ioc-container-and-beans
 8. What is the scope of a Spring singleton, and why does injecting a prototype into a
    singleton produce only one prototype instance? How do you obtain fresh instances?
 9. List the initialization callback order and the destruction callback order.
-10. What changed in Framework 7.0 for `javax.annotation`/`javax.inject`, and what is
+10. Which annotations are current for lifecycle and injection, and what is
     `BeanRegistrar`?
 11. What are the default values of `spring.main.allow-bean-definition-overriding`,
     `spring.main.allow-circular-references`, and `spring.main.lazy-initialization` in
-    Boot 4.2?
+    Boot 4.2.1?
 12. Why must a `@Bean` method in a regular `@Configuration` class not be `private` or
     `final`?
 
@@ -811,41 +788,38 @@ cd code/java-ioc-container-and-beans
 
 | # | Source | Tier | Locator | Verified |
 |---|---|---|---|---|
-| 1 | [Spring Framework: Introduction to the IoC Container and Beans](https://docs.spring.io/spring-framework/reference/core/beans/introduction.html) | official | Introduction | 2026-12-22 |
-| 2 | [Spring Framework: Container Overview](https://docs.spring.io/spring-framework/reference/core/beans/basics.html) | official | Container Overview; Configuration Metadata | 2026-12-22 |
-| 3 | [Spring Framework: Bean Overview](https://docs.spring.io/spring-framework/reference/core/beans/definition.html) | official | Bean Overview; Overriding Beans; Naming Beans | 2026-12-22 |
-| 4 | [Spring Framework: Dependency Injection](https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-collaborators.html) | official | Dependency Injection; Circular dependencies | 2026-12-22 |
-| 5 | [Spring Framework: Annotation-based Container Configuration](https://docs.spring.io/spring-framework/reference/core/beans/annotation-config.html) | official | Annotation support; injection order | 2026-12-22 |
-| 6 | [Spring Framework: Using `@Autowired`](https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/autowired.html) | official | Using @Autowired; Constructor resolution | 2026-12-22 |
-| 7 | [Spring Framework: `@Primary` or `@Fallback`](https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/autowired-primary.html) | official | Fine-tuning autowiring | 2026-12-22 |
-| 8 | [Spring Framework: Qualifiers](https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/autowired-qualifiers.html) | official | Fine-tuning with Qualifiers | 2026-12-22 |
-| 9 | [Spring Framework: `@PostConstruct` and `@PreDestroy`](https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/postconstruct-and-predestroy-annotations.html) | official | Using @PostConstruct and @PreDestroy | 2026-12-22 |
-| 10 | [Spring Framework: Customizing the Nature of a Bean](https://docs.spring.io/spring-framework/reference/core/beans/factory-nature.html) | official | Lifecycle Callbacks; Combining Lifecycle Mechanisms; Startup and Shutdown Callbacks | 2026-12-22 |
-| 11 | [Spring Framework: Bean Scopes](https://docs.spring.io/spring-framework/reference/core/beans/factory-scopes.html) | official | Bean Scopes; Singleton; Prototype; Singleton with Prototype Dependencies | 2026-12-22 |
-| 12 | [Spring Framework: Basic Concepts: `@Bean` and `@Configuration`](https://docs.spring.io/spring-framework/reference/core/beans/java/basic-concepts.html) | official | @Bean; @Configuration; lite mode | 2026-12-22 |
-| 13 | [Spring Framework: Using `@Configuration`](https://docs.spring.io/spring-framework/reference/core/beans/java/configuration-annotation.html) | official | Inter-bean dependencies; proxyBeanMethods | 2026-12-22 |
-| 14 | [Spring Framework: Using the `@Bean` Annotation](https://docs.spring.io/spring-framework/reference/core/beans/java/bean-annotation.html) | official | Bean naming; lifecycle callbacks; destroy inference; scope | 2026-12-22 |
-| 15 | [Spring Framework: Classpath Scanning and Managed Components](https://docs.spring.io/spring-framework/reference/core/beans/classpath-scanning.html) | official | Stereotypes; scanning | 2026-12-22 |
-| 16 | [Spring Framework: JSR-330 Standard Annotations](https://docs.spring.io/spring-framework/reference/core/beans/standard-annotations.html) | official | @Inject; @Named; Provider | 2026-12-22 |
-| 17 | [Spring Framework: Programmatic Bean Registration](https://docs.spring.io/spring-framework/reference/core/beans/java/programmatic-bean-registration.html) | official | BeanRegistrar; BeanRegistry | 2026-12-22 |
-| 18 | [Spring Framework: Container Extension Points](https://docs.spring.io/spring-framework/reference/core/beans/factory-extension.html) | official | BeanPostProcessor; BeanFactoryPostProcessor | 2026-12-22 |
-| 19 | [Spring Framework 7.0 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes) | official | Removed javax.annotation/javax.inject; Programmatic Bean Registration | 2026-12-22 |
-| 20 | [Spring Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes) | official | Deprecations; Bean presence checks; Hibernate Validator 9.2 support | 2026-12-22 |
-| 21 | [BeanRegistrar Javadoc (7.1.1)](https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/beans/factory/BeanRegistrar.html) | official | BeanRegistrar contract | 2026-12-22 |
-| 22 | [BeanRegistry Javadoc (7.1.1)](https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/beans/factory/BeanRegistry.html) | official | BeanRegistry; Spec; containsBean | 2026-12-22 |
-| 23 | [Fallback Javadoc (7.1.1)](https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/context/annotation/Fallback.html) | official | Fallback semantics | 2026-12-22 |
-| 24 | [Spring Boot 4.2: Spring Beans and Dependency Injection](https://docs.spring.io/spring-boot/4.2/reference/using/spring-beans-and-dependency-injection.html) | official | Constructor injection; component scanning | 2026-12-22 |
-| 25 | [Spring Boot 4.2: Using `@SpringBootApplication`](https://docs.spring.io/spring-boot/4.2/reference/using/using-the-springbootapplication-annotation.html) | official | Annotation features | 2026-12-22 |
-| 26 | [Spring Boot 4.2: Structuring Your Code](https://docs.spring.io/spring-boot/4.2/reference/using/structuring-your-code.html) | official | Root package; default package | 2026-12-22 |
-| 27 | [Spring Boot 4.2: Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html) | official | spring.main defaults | 2026-12-22 |
-| 28 | Pro Spring Boot 4, 4th Edition (2026) | book | Ch. 1 PDF pp. 34-36 | 2026-12-22 |
-| 29 | Learning Spring Boot 4, 4th Edition (2026) | book | Ch. 1 PDF pp. 31-32; Ch. 2 PDF pp. 62-64 | 2026-12-22 |
-| 30 | Spring Start Here (2021) | book | Ch. 2 PDF pp. 57-69; Ch. 3 PDF pp. 90-92; Ch. 5 PDF pp. 124-126 | 2026-12-22 |
-| 31 | Research packet `sources/excerpts/02-ioc-container-and-beans.md` | internal | full excerpts and locators | 2026-12-22 |
-
-## 12. Changelog
+| 1 | [Spring Framework: Introduction to the IoC Container and Beans](https://docs.spring.io/spring-framework/reference/core/beans/introduction.html) | official | Introduction | 2026-12-23 |
+| 2 | [Spring Framework: Container Overview](https://docs.spring.io/spring-framework/reference/core/beans/basics.html) | official | Container Overview; Configuration Metadata | 2026-12-23 |
+| 3 | [Spring Framework: Bean Overview](https://docs.spring.io/spring-framework/reference/core/beans/definition.html) | official | Bean Overview; Overriding Beans; Naming Beans | 2026-12-23 |
+| 4 | [Spring Framework: Dependency Injection](https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-collaborators.html) | official | Dependency Injection; Circular dependencies | 2026-12-23 |
+| 5 | [Spring Framework: Annotation-based Container Configuration](https://docs.spring.io/spring-framework/reference/core/beans/annotation-config.html) | official | Annotation support; injection order | 2026-12-23 |
+| 6 | [Spring Framework: Using `@Autowired`](https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/autowired.html) | official | Using @Autowired; Constructor resolution | 2026-12-23 |
+| 7 | [Spring Framework: `@Primary` or `@Fallback`](https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/autowired-primary.html) | official | Fine-tuning autowiring | 2026-12-23 |
+| 8 | [Spring Framework: Qualifiers](https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/autowired-qualifiers.html) | official | Fine-tuning with Qualifiers | 2026-12-23 |
+| 9 | [Spring Framework: `@PostConstruct` and `@PreDestroy`](https://docs.spring.io/spring-framework/reference/core/beans/annotation-config/postconstruct-and-predestroy-annotations.html) | official | Using @PostConstruct and @PreDestroy | 2026-12-23 |
+| 10 | [Spring Framework: Customizing the Nature of a Bean](https://docs.spring.io/spring-framework/reference/core/beans/factory-nature.html) | official | Lifecycle Callbacks; Combining Lifecycle Mechanisms; Startup and Shutdown Callbacks | 2026-12-23 |
+| 11 | [Spring Framework: Bean Scopes](https://docs.spring.io/spring-framework/reference/core/beans/factory-scopes.html) | official | Bean Scopes; Singleton; Prototype; Singleton with Prototype Dependencies | 2026-12-23 |
+| 12 | [Spring Framework: Basic Concepts: `@Bean` and `@Configuration`](https://docs.spring.io/spring-framework/reference/core/beans/java/basic-concepts.html) | official | @Bean; @Configuration; lite mode | 2026-12-23 |
+| 13 | [Spring Framework: Using `@Configuration`](https://docs.spring.io/spring-framework/reference/core/beans/java/configuration-annotation.html) | official | Inter-bean dependencies; proxyBeanMethods | 2026-12-23 |
+| 14 | [Spring Framework: Using the `@Bean` Annotation](https://docs.spring.io/spring-framework/reference/core/beans/java/bean-annotation.html) | official | Bean naming; lifecycle callbacks; destroy inference; scope | 2026-12-23 |
+| 15 | [Spring Framework: Classpath Scanning and Managed Components](https://docs.spring.io/spring-framework/reference/core/beans/classpath-scanning.html) | official | Stereotypes; scanning | 2026-12-23 |
+| 16 | [Spring Framework: JSR-330 Standard Annotations](https://docs.spring.io/spring-framework/reference/core/beans/standard-annotations.html) | official | @Inject; @Named; Provider | 2026-12-23 |
+| 17 | [Spring Framework: Programmatic Bean Registration](https://docs.spring.io/spring-framework/reference/core/beans/java/programmatic-bean-registration.html) | official | BeanRegistrar; BeanRegistry | 2026-12-23 |
+| 18 | [Spring Framework: Container Extension Points](https://docs.spring.io/spring-framework/reference/core/beans/factory-extension.html) | official | BeanPostProcessor; BeanFactoryPostProcessor | 2026-12-23 |
+| 19 | [Spring Framework 7.1 Release Notes](https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.1-Release-Notes) | official | Bean presence checks; Hibernate Validator 9.2 support | 2026-12-23 |
+| 20 | [BeanRegistrar Javadoc (7.1.1)](https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/beans/factory/BeanRegistrar.html) | official | BeanRegistrar contract | 2026-12-23 |
+| 21 | [BeanRegistry Javadoc (7.1.1)](https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/beans/factory/BeanRegistry.html) | official | BeanRegistry; Spec; containsBean | 2026-12-23 |
+| 22 | [Fallback Javadoc (7.1.1)](https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/context/annotation/Fallback.html) | official | Fallback semantics | 2026-12-23 |
+| 23 | [Spring Boot 4.2.1: Spring Beans and Dependency Injection](https://docs.spring.io/spring-boot/4.2/reference/using/spring-beans-and-dependency-injection.html) | official | Constructor injection; component scanning | 2026-12-23 |
+| 24 | [Spring Boot 4.2.1: Using `@SpringBootApplication`](https://docs.spring.io/spring-boot/4.2/reference/using/using-the-springbootapplication-annotation.html) | official | Annotation features | 2026-12-23 |
+| 25 | [Spring Boot 4.2.1: Structuring Your Code](https://docs.spring.io/spring-boot/4.2/reference/using/structuring-your-code.html) | official | Root package; default package | 2026-12-23 |
+| 26 | [Spring Boot 4.2.1: Application Properties](https://docs.spring.io/spring-boot/4.2/appendix/application-properties/index.html) | official | spring.main defaults | 2026-12-23 |
+| 27 | Pro Spring Boot 4, 4th Edition (2026) | book | Ch. 1 PDF pp. 34-36 | 2026-12-23 |
+| 28 | Learning Spring Boot 4, 4th Edition (2026) | book | Ch. 1 PDF pp. 31-32; Ch. 2 PDF pp. 62-64 | 2026-12-23 |
+| 29 | Research packet `sources/excerpts/02-ioc-container-and-beans.md` | internal | full excerpts and locators | 2026-12-23 |## 12. Changelog
 
 - 2026-12-17: created (outline).
 - 2026-12-22: research packet authored; draft written; runnable Gradle module
   `code/java-ioc-container-and-beans/` built with 12 passing tests; fresh-context
   independent verification passed (5 minor findings fixed); status set to `verified`.
+- 2026-12-23: updated to Java 27 and latest-only coverage; updated section 4 capabilities and sources for re-verification.

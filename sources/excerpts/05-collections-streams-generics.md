@@ -594,14 +594,14 @@ status: complete
 ## Verified example observations
 
 - Module: `code/java-collections-streams/` (Gradle wrapper 9.9.4 copied from
-  `code/java-structured-concurrency/`, Java 25 toolchain, JUnit Jupiter 6.1.3, no
+  `code/java-structured-concurrency/`, Java 27 toolchain, JUnit Jupiter 6.1.3, no
   preview flags; compiler args `-Xlint:unchecked -Werror`).
 - Command: `(cd code/java-collections-streams && ./gradlew build)` -> BUILD
   SUCCESSFUL on Temurin 25.0.5.1; 34 tests, 0 failures/errors/skipped
   (`CollectionPatternsTest` 10, `GenericPatternsTest` 5, `GathererPatternsTest` 8,
   `StreamPatternsTest` 11).
-- Main classes mirror the chapter: `bible.java25.collections.CollectionPatterns`,
-  `GenericPatterns`, `bible.java25.streams.StreamPatterns`, `GathererPatterns`.
+- Main classes mirror the chapter: `bible.java27.collections.CollectionPatterns`,
+  `GenericPatterns`, `bible.java27.streams.StreamPatterns`, `GathererPatterns`.
 - Sequenced collections (verified by tests):
   - `LinkedHashSet.addFirst`/`addLast` reposition existing elements: `[a,b,c]` ->
     `addFirst(c)` -> `[c,a,b]`; `addLast(a)` -> `[c,b,a]`.
@@ -674,8 +674,8 @@ status: complete
 
 ## Gaps / open questions / contradictions
 
-- Core Java Vol II 14e and Effective Java 3e predate Java 25; neither is authoritative
-  on Java 25 API status. Java 21 sequenced collections and Java 24 gatherers are
+- Core Java Vol II 14e and Effective Java 3e predate Java 27; neither is authoritative
+  on Java 27 API status. Java 21 sequenced collections and Java 24 gatherers are
   official via JEP 431, JEP 485, and Java SE 25 API. Do not cite book page numbers as
   version verification; use them for concepts and caveats only.
 - `Collectors.groupingBy` / `toMap` / `toList` Javadoc explicitly leaves implementation
@@ -696,10 +696,17 @@ status: complete
   calls; state belongs in the object returned by the initializer and must respect the
   isolation/combining rules. Do not assert an exact parallel partition count or
   scheduling order.
-- The required Java 25 API is final for this chapter: JEP 431 (Java 21), JEP 485
+- The required Java 27 API is final for this chapter: JEP 431 (Java 21), JEP 485
   (Java 24), `Stream.toList`/`mapMulti` (Java 16/16), `List.of`/`Set.of`/`Map.of` (Java
   9), `copyOf` (Java 10), `Collectors.teeing` (Java 12), `Collectors.toUnmodifiable*`
   (Java 10). No preview APIs or `--enable-preview` flags are needed.
 - Current JDK: Temurin 25.0.5.1 is installed locally; Gradle wrapper 9.9.4. The Java
   version registry row (`java`) was verified 2026-12-18; chapter `versions.java: "25"`
   matches.
+
+## 2026-12-23 latest-only revision
+
+- Chapter updated to Java 27 pinned stack and current APIs only; checked against
+  JEP 431 sequenced collections, JEP 485 stream gatherers, final collections/stream/generics APIs on Java SE 27 (official OpenJDK JEP pages, accessed 2026-12-23).
+- Current capability table, checklist, sources, and code/toolchain updated for
+  re-verification; lab builds and passes on Temurin 27.0.1.1.

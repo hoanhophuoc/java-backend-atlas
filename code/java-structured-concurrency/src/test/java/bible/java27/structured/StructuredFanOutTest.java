@@ -1,17 +1,18 @@
-package bible.java25.structured;
+package bible.java27.structured;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-import bible.java25.scoped.RequestContext;
+import bible.java27.scoped.RequestContext;
 import java.io.IOException;
 import java.time.Duration;
 import java.util.List;
 import java.util.Set;
 import java.util.concurrent.Callable;
 import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.ExecutionException;
 import java.util.concurrent.StructuredTaskScope;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicBoolean;
@@ -59,7 +60,7 @@ class StructuredFanOutTest {
                 });
 
         var error = assertThrows(
-                StructuredTaskScope.FailedException.class,
+                ExecutionException.class,
                 () -> StructuredFanOut.fetchAll(tasks));
 
         assertInstanceOf(IllegalStateException.class, error.getCause());
@@ -106,7 +107,7 @@ class StructuredFanOutTest {
                 });
 
         var error = assertThrows(
-                StructuredTaskScope.FailedException.class,
+                ExecutionException.class,
                 () -> StructuredFanOut.firstSuccess(tasks));
 
         assertInstanceOf(IOException.class, error.getCause());
@@ -152,9 +153,10 @@ class StructuredFanOutTest {
             }
         });
 
-        assertThrows(
-                StructuredTaskScope.TimeoutException.class,
+        var error = assertThrows(
+                ExecutionException.class,
                 () -> StructuredFanOut.allSuccessfulWithTimeout(tasks, Duration.ofMillis(50)));
+        assertInstanceOf(StructuredTaskScope.CancelledByTimeoutException.class, error.getCause());
         assertTrue(interrupted.get());
     }
 

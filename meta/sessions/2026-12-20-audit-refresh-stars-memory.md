@@ -40,7 +40,7 @@
   `book/01-java-25-lts/01-java-25-overview.md` (Vale 0 errors, markdownlint 0 issues)
   and `book/00-orientation/README.md` (lychee 5/5 links OK, Vale clean).
   Graphify CLI installed via `uv tool install graphifyy` (also `graphify-mcp`); code
-  trial on a 7-file copy of `code/java25-overview/src` produced 51 nodes / 66 edges
+  trial on a 7-file copy of `code/java27-overview/src` produced 51 nodes / 66 edges
   in `graph.json` with no LLM; Markdown/PDF semantic extraction needs a configured
   model backend (Gemini/OpenAI/Claude/DeepSeek/Ollama) or the `/graphify` skill flow.
   Trial artifacts stayed in /tmp and were deleted; repo untouched.

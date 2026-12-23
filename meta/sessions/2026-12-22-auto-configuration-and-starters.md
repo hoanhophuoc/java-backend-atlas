@@ -4,7 +4,7 @@
 
 - Authored and independently verified
   `book/02-spring-boot-4-2/03-auto-configuration-and-starters.md`
-  (`02.auto-configuration-and-starters`, middle, Java 25 / Spring Framework 7.1.1 /
+  (`02.auto-configuration-and-starters`, middle, Java 27 / Spring Framework 7.1.1 /
   Spring Boot 4.2.1):
   - Research packet `sources/excerpts/03-auto-configuration-and-starters.md` built
     from the Boot 4.2 reference, Boot 4.2.1 Javadoc URLs, the Boot 4.0 migration

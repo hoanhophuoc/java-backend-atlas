@@ -2,12 +2,12 @@ plugins {
     java
 }
 
-group = "bible.java25"
+group = "bible.java27"
 version = "0.1.0"
 
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(25)
+        languageVersion = JavaLanguageVersion.of(27)
     }
 }
 
@@ -20,11 +20,11 @@ dependencies {
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
-// JEP 505 (StructuredTaskScope) is a preview API in Java 25, so preview must be
+// JEP 533 (StructuredTaskScope) is a preview API in Java 27, so preview must be
 // enabled for both compilation and the test JVM. The scoped-value code uses the
 // final JEP 506 API and needs no preview flag of its own.
 tasks.withType<JavaCompile>().configureEach {
-    options.release.set(25)
+    options.release.set(27)
     options.compilerArgs.add("--enable-preview")
 }
 

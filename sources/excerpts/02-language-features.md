@@ -10,11 +10,11 @@ status: complete
 
 ## Questions to answer
 
-1. Which language features are final in Java 25, and which JEP finalized each?
+1. Which language features are final in Java 27, and which JEP finalized each?
 2. How do records, sealed hierarchies, record patterns, and pattern `switch` fit together?
 3. What are the exact rules for exhaustiveness, guards (`when`), `null`, dominance, and
    unnamed patterns?
-4. What is still preview in Java 25 (primitive patterns)?
+4. What is still preview in Java 27 (primitive patterns)?
 5. How should backend code use these features without over-engineering?
 
 ## Official sources (tier 1)
@@ -165,7 +165,7 @@ None used.
 
 ## Open questions / contradictions
 
-- Primitive patterns in ` instanceof`/`switch` are still preview in Java 25 (JEP 507) and
+- Primitive patterns in ` instanceof`/`switch` are still preview in Java 27 (JEP 507) and
   must not be shown as production-ready.
 - Record classes are implicitly final (JEP 409), so a sealed hierarchy can include record
   subtypes directly.
@@ -175,3 +175,10 @@ None used.
   needed (verified in code example with a final unguarded case).
 - The bare unnamed pattern `_` elides a nested record component; it is not a standalone
   top-level pattern (JEP 456).
+
+## 2026-12-23 latest-only revision
+
+- Chapter updated to Java 27 pinned stack and current APIs only; revisited against:
+  JEP 532 fifth preview primitive patterns; JEP 420/440/441/409/456 final language features (official OpenJDK JEP pages, accessed 2026-12-23).
+- Outline, current capability table, checklist, sources, and code/toolchain were
+  updated for re-verification; lab builds and passes on Temurin 27.0.1.1.

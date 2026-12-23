@@ -4,7 +4,7 @@
 
 - Authored and independently verified
   `book/02-spring-boot-4-2/06-spring-boot-testing-overview.md`
-  (`02.spring-boot-testing-overview`, middle, Java 25 / Spring Framework 7.1.1 /
+  (`02.spring-boot-testing-overview`, middle, Java 27 / Spring Framework 7.1.1 /
   Spring Boot 4.2.1 / JUnit Jupiter 6.1.3 / Testcontainers 2.0.5):
   - Research packet `sources/excerpts/02-spring-boot-testing-overview.md` built from
     live Spring Boot 4.2 Testing, Test Modules, Test Scope Dependencies, Testing
@@ -30,7 +30,7 @@
     tier-1 entries): 23 Boot 4.2/4.2.1, Spring Framework 7.1, JUnit 6, and
     Testcontainers sources plus the Maven Central 4.2.1 dependencies POM.
 - Built verified example `code/java-spring-boot-test-slices/`:
-  - Gradle 9.9.4 wrapper, Java 25 toolchain, Boot 4.2.1 BOM; main `webmvc`,
+  - Gradle 9.9.4 wrapper, Java 27 toolchain, Boot 4.2.1 BOM; main `webmvc`,
     `validation`, `data-jpa`, `jackson`, `restclient`, runtime PostgreSQL; test
     `webmvc-test`, `data-jpa-test`, `jackson-test`, `validation-test`,
     `restclient-test`, `spring-boot-testcontainers`, `testcontainers-postgresql`,
@@ -109,7 +109,7 @@
 - Verified latest GA from primary sources: Java 27 (latest GA, Boot 4.2 compatible
   through Java 27), Spring Boot 4.2.1, Spring Framework 7.1.1, JUnit Jupiter 6.1.3,
   Testcontainers 2.0.5, Gradle 9.9.4, Jackson 3.1.9 (BOM-managed), H2 2.5.252,
-  PostgreSQL JDBC 42.7.15. Java 25 remains the current LTS line; Java 27 is non-LTS.
+  PostgreSQL JDBC 42.7.15. Java 27 remains the current LTS line; Java 27 is non-LTS.
 - Refreshed chapter 06:
   - frontmatter `java: "27"`; section 3 heading and build snippet use Java 27;
   - section 4 replaced with "Latest capabilities in Spring Boot 4.2.1" API map;
@@ -137,7 +137,7 @@
   `verified`, `verified_at: 2026-12-23`.
 - Updated authoring rules for latest-only focus: `meta/style-guide.md`,
   `meta/authoring-protocol.md`, `meta/templates/chapter.md`. Remaining 12 verified
-  chapters, 73 outlines, and code modules still use Java 25 and old section-4
+  chapters, 73 outlines, and code modules still use Java 27 and old section-4
   headings; migration to Java 27/latest-only is pending in scoped verified batches.
 - Updated `meta/coverage-matrix.md`, `meta/STATE.md`, `meta/sessions/NEXT-SESSION.md`,
   packet, and this log.

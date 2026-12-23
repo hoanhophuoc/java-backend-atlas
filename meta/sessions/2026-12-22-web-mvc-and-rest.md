@@ -3,7 +3,7 @@
 ## Done
 
 - Authored and independently verified `book/02-spring-boot-4-2/04-web-mvc-and-rest.md`
-  (`02.web-mvc-and-rest`, middle, Java 25 / Spring Framework 7.1.1 / Spring Boot
+  (`02.web-mvc-and-rest`, middle, Java 27 / Spring Framework 7.1.1 / Spring Boot
   4.2.1):
   - Research packet `sources/excerpts/04-web-mvc-and-rest.md` built from live Spring
     Framework 7.1 MVC reference pages, Framework 7.0/7.1/7.1.1 release notes, Boot
@@ -30,7 +30,7 @@
     and corrected the existing `spring-framework-error-responses` URL to
     `https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html`.
 - Built verified example `code/java-web-mvc-and-rest/`:
-  - Gradle 9.9.4 wrapper (Kotlin DSL), Java 25 toolchain, Boot 4.2.1 BOM,
+  - Gradle 9.9.4 wrapper (Kotlin DSL), Java 27 toolchain, Boot 4.2.1 BOM,
     `spring-boot-starter-webmvc`, `spring-boot-starter-validation`,
     `spring-boot-starter-webmvc-test`; Boot 4.2.1 resolves Framework 7.1.1.
   - `BookController` (`@RestController`, `@RequestMapping("/api/books")`, list with
@@ -45,7 +45,7 @@
     and `InMemoryBookServiceTest` (1 test); JUnit XML reports 13 tests, 0 failures,
     0 errors, 0 skipped.
   - `(cd code/java-web-mvc-and-rest && ./gradlew clean build --console=plain)` ->
-    BUILD SUCCESSFUL on the Java 25 toolchain / Gradle 9.9.4.
+    BUILD SUCCESSFUL on the Java 27 toolchain / Gradle 9.9.4.
 - Independent fresh-context `researcher-web` subagent verified 20 enumerated claim
   groups against live official Spring sources: PASS, no invented API or substantive
   mismatch. Minor findings fixed:

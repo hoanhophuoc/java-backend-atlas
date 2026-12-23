@@ -1,4 +1,4 @@
-package bible.java25.collections;
+package bible.java27.collections;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -12,7 +12,7 @@ import java.util.SequencedSet;
 import java.util.Set;
 
 /**
- * Final Java 25 collections patterns: sequenced collections (JEP 431),
+ * Final Java 27 collections patterns: sequenced collections (JEP 431),
  * unmodifiable factories, copies, and live views.
  */
 public final class CollectionPatterns {

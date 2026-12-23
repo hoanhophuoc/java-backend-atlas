@@ -1,4 +1,4 @@
-package bible.java25.jfr;
+package bible.java27.jfr;
 
 import jdk.jfr.Category;
 import jdk.jfr.Description;

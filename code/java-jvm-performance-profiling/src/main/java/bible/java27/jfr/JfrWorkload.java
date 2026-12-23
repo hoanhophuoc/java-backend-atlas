@@ -1,4 +1,4 @@
-package bible.java25.jfr;
+package bible.java27.jfr;
 
 import java.io.IOException;
 import java.nio.file.Path;

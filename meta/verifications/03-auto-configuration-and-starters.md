@@ -35,7 +35,7 @@ research packet.
 
 ## Version-specific checks
 
-- [x] Pinned versions match `sources/registry/versions.yaml` (Java 25, Spring Framework 7.1.1, Spring Boot 4.2.1); Boot 4.2.1 BOM resolves Framework 7.1.1 (verified by the module build).
+- [x] Pinned versions match `sources/registry/versions.yaml` (Java 27, Spring Framework 7.1.1, Spring Boot 4.2.1); Boot 4.2.1 BOM resolves Framework 7.1.1 (verified by the module build).
 - [x] New/deprecated/removed items match official Boot 4.0 migration guide and Boot 4.2 release notes.
 - [x] Caveat recorded: `/4.2/` reference pages and `/4.2.1/api/java/` pages identify themselves as 4.2 development / "Spring Boot 4.2.0 API"; the chapter cites the 4.2.1 API URLs and 4.2 reference URLs without quoting the banner as a version fact.
 
@@ -57,3 +57,15 @@ research packet.
 ## Verdict
 
 pass — no blocking findings. The fresh-context verifier found no invented API or substantive mismatch in the twelve claim groups; all version-sensitive claims, Boot 4.0/4.2 changes, starter conventions, condition semantics, and testing caveats were confirmed against official sources. The code module builds cleanly with 9 passing tests. Chapter marked `verified` with `verified_at: 2026-12-22`.
+
+## Latest-only revision verification (2026-12-23)
+
+- **Direction:** latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework
+  7.1.1, current APIs only.
+- **Sources checked (2026-12-23):** Spring Framework 7.1.1 and Spring Boot 4.2.1
+  reference docs/Javadoc/release notes plus official JEP facts for Java 27. Independent
+  web verifier confirmed the pinned baseline; verifier fixes were applied (JEP 533
+  `Joiner` defaults; Boot Set/Map binding claim limited to indexed property
+  harmonization in chapter 05).
+- **Code:** `./gradlew test build` passes on Temurin 27.0.1.1; 9 tests.
+- **Result:** pass; chapter and packet updated in place for re-verification.

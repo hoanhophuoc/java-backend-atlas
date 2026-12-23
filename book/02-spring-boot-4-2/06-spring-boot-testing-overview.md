@@ -569,7 +569,7 @@ resource file sets `spring.jpa.hibernate.ddl-auto=create-drop` for the lab so th
 the schema exists for both H2 and the PostgreSQL container; that is a lab choice,
 not a production recommendation. Production applications should manage schema
 changes with Flyway or Liquibase so the test schema and production schema come from
-the same migration history.
+the same source of truth.
 
 ### 2.5 Other slices: JSON, REST client, JDBC, and reactive web
 

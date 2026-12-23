@@ -2,12 +2,12 @@ plugins {
     java
 }
 
-group = "bible.java25"
+group = "bible.java27"
 version = "0.1.0"
 
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(25)
+        languageVersion = JavaLanguageVersion.of(27)
     }
 }
 

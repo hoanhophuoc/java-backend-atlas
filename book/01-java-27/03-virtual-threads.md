@@ -1,13 +1,13 @@
 ---
 id: 01.virtual-threads
-title: Virtual Threads in Java 25 LTS
-part: 01-java-25-lts
+title: Virtual Threads in Java 27
+part: 01-java-27
 chapter: 3
 level: middle
 status: verified
-verified_at: "2026-12-17"
+verified_at: "2026-12-23"
 versions:
-  java: "25"
+  java: "27"
 sources:
   - id: openjdk-jep444
     type: official
@@ -17,18 +17,18 @@ sources:
     type: official
     locator: "Summary, Description"
     url: "https://openjdk.org/jeps/491"
-  - id: openjdk-jep505
+  - id: openjdk-jep533
     type: official
     locator: "Summary, Description (preview)"
-    url: "https://openjdk.org/jeps/505"
+    url: "https://openjdk.org/jeps/533"
   - id: openjdk-jep506
     type: official
     locator: "Summary, Description, Inheriting scoped values"
     url: "https://openjdk.org/jeps/506"
-  - id: java25-api
+  - id: java27-api
     type: official
     locator: "Thread, Executors, ScopedValue"
-    url: "https://docs.oracle.com/en/java/javase/25/docs/api/"
+    url: "https://docs.oracle.com/en/java/javase/27/docs/api/"
   - id: core-java-vol1-14e
     type: book
     locator: "§10.3, §10.4.5 (pp. 779-780, 788, 794, 807-808)"
@@ -38,22 +38,22 @@ sources:
 prerequisites:
   - 01.language-features
 related:
-  - 01.java-25-overview
+  - 01.java-27-overview
   - 01.structured-concurrency-scoped-values
 tags:
   - concurrency
   - virtual-threads
-  - java25
+  - java27
   - scoped-values
 ---
 
-# Virtual Threads in Java 25 LTS
+# Virtual Threads in Java 27
 
 > **TL;DR** — A virtual thread is a JDK-managed `java.lang.Thread` that runs on an OS
 > thread only while it is executing, so thousands of blocking tasks can share a few
-> carrier threads (JEP 444, final since Java 21). Java 24's JEP 491 removed `synchronized`
-> monitor pinning; Java 25 finalized scoped values (JEP 506) while structured concurrency
-> (JEP 505) remains **preview**. Use virtual threads for I/O-bound request-per-task work,
+> carrier threads (JEP 444). Monitor blocking in `synchronized` or `Object.wait()`
+> unmounts the virtual thread (JEP 491). Scoped values are final in Java 27 (JEP 506)
+> while structured concurrency (JEP 533) is a **preview**. Use virtual threads for I/O-bound request-per-task work,
 > limit scarce resources with semaphores instead of pools, and do not expect CPU-bound
 > code to get faster.
 
@@ -97,7 +97,7 @@ again (JEP 444). The `Thread` API stays the same, with these differences:
 
 ### 2.2 Creating and running virtual threads
 
-Java 25 offers final, production-ready APIs ([JEP 444](https://openjdk.org/jeps/444);
+Java 27 offers final, production-ready APIs ([JEP 444](https://openjdk.org/jeps/444);
 Core Java Vol I 14e, §10.3, p. 780):
 
 ```java
@@ -116,8 +116,8 @@ try (ExecutorService executor = Executors.newVirtualThreadPerTaskExecutor()) {
 
 `Executors.newVirtualThreadPerTaskExecutor()` does not pool threads: it starts a new
 virtual thread for every task, with an unbounded number of threads (Core Java Vol I 14e,
-p. 794; Java SE 25 `Executors`). `ExecutorService` is `AutoCloseable`; `close()` initiates
-orderly shutdown, rejects new tasks, and waits for submitted tasks to finish (Java SE 25
+p. 794; Java SE 27 `Executors`). `ExecutorService` is `AutoCloseable`; `close()` initiates
+orderly shutdown, rejects new tasks, and waits for submitted tasks to finish (Java SE 27
 `ExecutorService`; JEP 444 example comment). Because virtual threads are daemon threads,
 code that starts them without waiting may exit before they finish — always join,
 `Future.get()`, or close the executor.
@@ -131,29 +131,18 @@ connection pool. Core Java's advice matches: move the blocking to the point of p
 rather than using a small platform-thread pool (Core Java Vol I 14e, §10.3/§10.4,
 pp. 794–796; [JEP 444](https://openjdk.org/jeps/444)).
 
-### 2.4 Pinning: what changed in Java 24 and what remains in Java 25
+### 2.4 Pinning: monitor unmounting versus native pinning
 
-When a virtual thread is **pinned**, it blocks while still holding its carrier, so the
-scheduler cannot use that carrier for another virtual thread. In the original Java 21
-design (JEP 444), a virtual thread was pinned inside a `synchronized` block or method,
-or while executing a native method or foreign function.
+A virtual thread is *pinned* when it blocks while mounted on a carrier thread. Pin it
+and the carrier cannot run another virtual thread, so enough pinned threads can stall
+the scheduler. The JVM now unmounts virtual threads that block in `synchronized`
+blocks or `Object.wait()` (JEP 491), so monitor-based code does not pin.
 
-[JEP 491](https://openjdk.org/jeps/491) (delivered in Java 24) changes the JVM so that
-virtual threads that block while acquiring a monitor, inside a `synchronized` method or
-statement, or in `Object.wait()` **unmount and release their carrier**. Mounting and
-unmounting do the bookkeeping, so blocking in `synchronized` no longer pins a virtual
-thread. The system property `jdk.tracePinnedThreads` was removed; setting it has no
-effect (JEP 491).
-
-Pinning can still occur when a virtual thread calls native code (through a native method
-or the Foreign Function & Memory API) and that native code calls back into Java code
-that blocks or blocks on a monitor, and in a few other rare cases such as class
-loading/initialization (JEP 491). The JFR event `jdk.VirtualThreadPinned` is retained for
-these situations and enhanced to report the reason and the carrier thread (JEP 491). The
-event is enabled by default with a 20ms threshold (JEP 444). For new code, you can choose
-`synchronized` or `java.util.concurrent.locks` based on which solves the problem better
-(JEP 491); `ReentrantLock` remains useful for timed, interruptible, or
-multiple-condition locking.
+Pinning remains possible in native frames, foreign-function calls, and some class
+initialization paths. Record `jdk.VirtualThreadPinned` JFR events to find them; set
+the event threshold if you want to ignore short holds. Keep `synchronized` for normal
+mutual exclusion, and remove native/FFM blocking calls from hot virtual-thread paths
+when the event shows pinning ([JEP 491](https://openjdk.org/jeps/491)).
 
 ### 2.5 Thread-local variables and scoped values
 
@@ -163,29 +152,29 @@ consideration, and do not use them to pool costly resources across tasks sharing
 thread. Every thread-local value is mutable, can live until the thread exits, and can be
 inherited with copies into child threads (JEP 444; [JEP 506](https://openjdk.org/jeps/506)).
 
-Scoped values (JEP 506, **final in Java 25**) are immutable, read-only values with a
+Scoped values (JEP 506, **final in Java 27**) are immutable, read-only values with a
 bounded lifetime tied to `where(...).run(...)` or `where(...).call(...)`. The caller
 binds a value; callees read it with `get()`; after `run`/`call` finishes the binding is
 destroyed ([JEP 506](https://openjdk.org/jeps/506)). `call` returns a value and throws,
-`orElse(T)` supplies a fallback and no longer accepts `null` (changed in Java 25; a
+`orElse(T)` supplies a fallback and rejects `null` (Java 27; a
 binding itself may still be `null` with `where`), and `isBound()` tests whether a binding
-exists. `get()` throws `NoSuchElementException` when unbound (Java SE 25 `ScopedValue`).
+exists. `get()` throws `NoSuchElementException` when unbound (Java SE 27 `ScopedValue`).
 A nested `where` rebinds the value for its dynamic scope and restores the outer value
 afterwards (JEP 506; Core Java Vol I 14e, §10.4.5, pp. 807–808).
 
-### 2.6 Structured concurrency and inheritance (preview in Java 25)
+### 2.6 Structured concurrency and inheritance (JEP 533 preview in Java 27)
 
-[JEP 505](https://openjdk.org/jeps/505) is the **fifth preview** of structured
-concurrency in Java 25; it is not final. It is opened with static factory methods:
+[JEP 533](https://openjdk.org/jeps/533) is the **seventh preview** of structured
+concurrency in Java 27; it is not final. It is opened with static factory methods:
 `StructuredTaskScope.open()` (wait for all subtasks to succeed or any to fail) or
 `open(Joiner)` / `open(Joiner, configuration)` for other joining policies. `fork(...)`
 returns a `Subtask`, `join()` waits, and `close()` cancels unfinished subtasks and
-waits for them. Using it requires `--enable-preview` on both compile and run (JEP 505).
+waits for them. Using it requires `--enable-preview` on both compile and run (JEP 533, seventh preview in Java 27).
 
-The documented supported cross-thread inheritance in Java 25 is through this preview
+The documented supported cross-thread inheritance in Java 27 is through this preview
 API: child threads created with `StructuredTaskScope` inherit the parent's bindings (JEP
 505; JEP 506). A virtual thread started directly with `Thread.ofVirtual().start(...)`
-inside a binding does **not** inherit it, as the verified example shows; legacy pools
+inside a binding does **not** inherit it, as the verified example shows; thread pools
 such as `ForkJoinPool` also do not support scoped-value inheritance (JEP 506). Because
 `StructuredTaskScope` guarantees child threads finish before the scope closes,
 inheritance cannot outlive the binding.
@@ -202,9 +191,9 @@ threads, so JEP 444 adds a new thread dump for virtual threads:
 in a scoped value for logs ([JEP 444](https://openjdk.org/jeps/444);
 [JEP 506](https://openjdk.org/jeps/506)).
 
-## 3. Modern usage (Java 25 LTS)
+## 3. Modern usage (Java 27)
 
-The verified example in `code/java-virtual-threads/` uses only final Java 25 APIs:
+The verified example in `code/java-virtual-threads/` uses only final Java 27 APIs:
 
 - `VirtualThreadService.runAll(...)` starts one virtual thread per task through
   `Executors.newVirtualThreadPerTaskExecutor()` and collects results in submission order.
@@ -238,20 +227,21 @@ public static <T> T withRequestId(String requestId, Callable<T> task) throws Exc
 ```
 
 `StructuredTaskScope` is not used in the compiled example because it is preview in
-Java 25; production builds must not require `--enable-preview`.
+Java 27; production builds must not require `--enable-preview`.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-| Feature | Status in Java 25 | Since | Notes |
-|---|---|---|---|
-| Virtual threads (JEP 444) | Final | Java 21 | `Thread.ofVirtual()`, `startVirtualThread`, `newVirtualThreadPerTaskExecutor()` |
-| `synchronized` pinning removed (JEP 491) | Final | Java 24 | Blocking on monitors / `Object.wait()` unmounts virtual threads |
-| `jdk.tracePinnedThreads` | Removed | Java 24 | Setting it has no effect; use JFR `jdk.VirtualThreadPinned` for remaining native pinning |
-| Scoped values (JEP 506) | Final | Java 25 | `orElse` no longer accepts `null` |
-| Structured concurrency (JEP 505) | Preview (5th) | Java 25 | Opened via `StructuredTaskScope.open(...)`; requires `--enable-preview` |
+| Capability | Current API / JEP | Notes |
+|---|---|---|
+| Virtual threads | `Thread.ofVirtual()`, `Thread.startVirtualThread`, `Executors.newVirtualThreadPerTaskExecutor()` (JEP 444) | Final; one virtual thread per task for I/O-bound work |
+| Monitor unmounting | `synchronized`, `Object.wait()` (JEP 491) | Final; monitor blocking unmounts virtual threads |
+| Scoped values | `ScopedValue.where(...).call/run`, `get`, `orElse`, `isBound` (JEP 506) | Final in Java 27; `orElse` rejects `null` |
+| Structured concurrency | `StructuredTaskScope.open(...)`, `Joiner`, `Subtask` (JEP 533) | Seventh preview in Java 27; requires `--enable-preview` |
+| Pin diagnostics | `jdk.VirtualThreadPinned` JFR event | Final; records native/FFM pinning above threshold |
+| Backpressure | `Semaphore`, bounded queues, resource-specific limits | Standard Java API; limit scarce resources instead of pooling virtual threads |
 
 Sources: [JEP 444](https://openjdk.org/jeps/444), [JEP 491](https://openjdk.org/jeps/491),
-[JEP 505](https://openjdk.org/jeps/505), [JEP 506](https://openjdk.org/jeps/506).
+[JEP 506](https://openjdk.org/jeps/506), [JEP 533](https://openjdk.org/jeps/533).
 
 ## 5. Alternatives and trade-offs
 
@@ -278,10 +268,10 @@ Sources: [JEP 444](https://openjdk.org/jeps/444), [JEP 491](https://openjdk.org/
    `ThreadLocal`; it is immutable, bounded, and cheap to inherit under structured
    concurrency (JEP 506).
 5. Need coordinated concurrent subtasks with cancellation on failure? `StructuredTaskScope`
-   is the intended API, but it is **preview** in Java 25 — use it only where preview
+   is the intended API, but it is **preview** in Java 27 — use it only where preview
    features are acceptable, otherwise use `ExecutorService` plus explicit cancellation
-   (JEP 505).
-6. Blocking inside `synchronized`? Fine on Java 24+; watch for native callbacks that
+   (JEP 533, seventh preview in Java 27).
+6. Blocking inside `synchronized`? Fine on Java 27; watch for native callbacks that
    still pin, and check JFR `jdk.VirtualThreadPinned` (JEP 491).
 
 ## 7. Production checklist
@@ -296,7 +286,7 @@ Sources: [JEP 444](https://openjdk.org/jeps/444), [JEP 491](https://openjdk.org/
 - [ ] Logs carry a request id from a scoped value; threads are named for diagnostics.
 - [ ] JFR/thread-dump tooling is known: `jcmd Thread.dump_to_file -format=json`, JFR
       `jdk.VirtualThreadPinned`.
-- [ ] No preview APIs (`StructuredTaskScope` in Java 25) in production builds unless the
+- [ ] No preview APIs (`StructuredTaskScope` in Java 27) in production builds unless the
       deployment explicitly enables preview and accepts the compatibility risk.
 - [ ] Sensitive request data is not put in `ThreadLocal` on virtual threads or leaked to
       child threads via `InheritableThreadLocal`.
@@ -313,29 +303,29 @@ Sources: [JEP 444](https://openjdk.org/jeps/444), [JEP 491](https://openjdk.org/
   is called; millions of virtual threads make careless `ThreadLocal` use expensive (JEP
   444; JEP 506).
 - **Assuming scoped values follow every child thread.** The supported inheritance path in
-  Java 25 is `StructuredTaskScope`; a directly started virtual thread sees the value as
+  Java 27 is `StructuredTaskScope`; a directly started virtual thread sees the value as
   unbound (JEP 506; verified example).
 - **Holding limited resources while queued.** A semaphore permit must be acquired after
   the task starts and released in `finally`, otherwise tasks queue while holding
   resources.
-- **Assuming `synchronized` always pins.** It no longer pins on Java 24+; native/FFM
+- **Assuming `synchronized` always pins.** It does not pin on Java 27; native/FFM
   callbacks and a few rare cases can still pin (JEP 491).
 - **Unbounded fan-out.** Virtual threads remove the thread cost of high concurrency but
   not database, network, or memory limits; apply backpressure (JEP 444).
-- **Preview leaking into production.** `StructuredTaskScope.open(...)` (JEP 505) requires
+- **Preview leaking into production.** `StructuredTaskScope.open(...)` (JEP 533) requires
   `--enable-preview`; artifacts compiled with it must run with `--enable-preview` on the
-  same Java release (JEP 505).
+  same Java release (JEP 533, seventh preview in Java 27).
 
 ## 9. Verified example
 
-Path: `code/java-virtual-threads/` (Gradle 9.9.4 wrapper, Java toolchain 25, JUnit
+Path: `code/java-virtual-threads/` (Gradle 9.9.4 wrapper, Java toolchain 27, JUnit
 6.1.3).
 
-- `src/main/java/bible/java25/vthreads/RequestContext.java` — `ScopedValue<String>`
+- `src/main/java/bible/java27/vthreads/RequestContext.java` — `ScopedValue<String>`
   definition and safe accessor.
-- `src/main/java/bible/java25/vthreads/VirtualThreadService.java` — virtual-thread
+- `src/main/java/bible/java27/vthreads/VirtualThreadService.java` — virtual-thread
   fan-out, semaphore-limited concurrency, scoped-value binding, named virtual thread.
-- `src/test/java/bible/java25/vthreads/VirtualThreadServiceTest.java` — 6 tests:
+- `src/test/java/bible/java27/vthreads/VirtualThreadServiceTest.java` — 6 tests:
   1. `runsManyBlockingTasksOnVirtualThreads`
   2. `startedVirtualThreadIsNamedVirtualAndDaemon`
   3. `scopedValueIsBoundOnlyInsideTheCall`
@@ -343,7 +333,7 @@ Path: `code/java-virtual-threads/` (Gradle 9.9.4 wrapper, Java toolchain 25, JUn
   5. `plainVirtualThreadDoesNotInheritScopedValue`
   6. `semaphoreLimitsConcurrencyWithoutPoolingVirtualThreads`
 
-Build (run on 2026-12-17 with Temurin 25.0.5.1 and Gradle 9.9.4):
+Build (run on 2026-12-23 with Temurin 27.0.1.1 and Gradle 9.9.4):
 
 ```bash
 cd code/java-virtual-threads
@@ -351,7 +341,7 @@ cd code/java-virtual-threads
 ```
 
 Observation: the test for direct virtual-thread creation inside a binding confirms
-`isBound()` is `false` in the child thread; inheritance for production code in Java 25
+`isBound()` is `false` in the child thread; inheritance for production code in Java 27
 must not be assumed outside preview `StructuredTaskScope`.
 
 ## 10. Self-check
@@ -360,11 +350,11 @@ must not be assumed outside preview `StructuredTaskScope`.
 2. What does `Thread.isVirtual()` return, and can virtual threads be non-daemon?
 3. Why should you not pool virtual threads to limit concurrency, and what should you use?
 4. What did JEP 491 change about `synchronized`, and what pinning case remains?
-5. Which Java 25 APIs for scoped values are final? How do `get()` and `orElse()` differ
+5. Which Java 27 APIs for scoped values are final? How do `get()` and `orElse()` differ
    when a value is unbound?
-6. What is the status of `StructuredTaskScope` in Java 25, and what must you pass to use
+6. What is the status of `StructuredTaskScope` in Java 27, and what must you pass to use
    it?
-7. Which child threads inherit scoped-value bindings in Java 25?
+7. Which child threads inherit scoped-value bindings in Java 27?
 8. How do you dump and diagnose virtual threads in production?
 9. When are virtual threads a bad fit?
 
@@ -372,15 +362,14 @@ must not be assumed outside preview `StructuredTaskScope`.
 
 | # | Source | Tier | Locator | Verified |
 |---|---|---|---|---|
-| 1 | [JEP 444 Virtual Threads](https://openjdk.org/jeps/444) | official | Summary, Description, Thread-local variables, Observing virtual threads | 2026-12-17 |
-| 2 | [JEP 491 Synchronize Virtual Threads without Pinning](https://openjdk.org/jeps/491) | official | Summary, Description | 2026-12-17 |
-| 3 | [JEP 505 Structured Concurrency (Fifth Preview)](https://openjdk.org/jeps/505) | official | Summary, Description (preview) | 2026-12-17 |
-| 4 | [JEP 506 Scoped Values](https://openjdk.org/jeps/506) | official | Summary, Description, Inheriting scoped values | 2026-12-17 |
-| 5 | [Java SE 25 API](https://docs.oracle.com/en/java/javase/25/docs/api/) | official | `Thread`, `Executors`, `ScopedValue` | 2026-12-17 |
-| 6 | Core Java, Volume I, 14th Edition (Horstmann, published 2025, (c)2026) | book | §10.3, §10.4.5 (pp. 779–780, 788, 794, 807–808) | 2026-12-17 |
-| 7 | Modern Concurrency in Java (Rahman, 2025) | book | Ch. 2 p. 31, Ch. 4 p. 125, Ch. 5 p. 217 | 2026-12-17 |
-| 8 | Research packet `sources/excerpts/03-virtual-threads.md` | internal | full excerpts | 2026-12-17 |
-
+| 1 | [JEP 444 Virtual Threads](https://openjdk.org/jeps/444) | official | Summary, Description, Thread-local variables, Observing virtual threads | 2026-12-23 |
+| 2 | [JEP 491 Synchronize Virtual Threads without Pinning](https://openjdk.org/jeps/491) | official | Summary, Description | 2026-12-23 |
+| 3 | [JEP 533 Structured Concurrency (Seventh Preview)](https://openjdk.org/jeps/533) | official | Summary, Description (preview) | 2026-12-23 |
+| 4 | [JEP 506 Scoped Values](https://openjdk.org/jeps/506) | official | Summary, Description, Inheriting scoped values | 2026-12-23 |
+| 5 | [Java SE 27 API](https://docs.oracle.com/en/java/javase/27/docs/api/) | official | `Thread`, `Executors`, `ScopedValue` | 2026-12-23 |
+| 6 | Core Java, Volume I, 14th Edition (Horstmann, published 2025, (c)2026) | book | §10.3, §10.4.5 (pp. 779–780, 788, 794, 807–808) | 2026-12-23 |
+| 7 | Modern Concurrency in Java (Rahman, 2025) | book | Ch. 2 p. 31, Ch. 4 p. 125, Ch. 5 p. 217 | 2026-12-23 |
+| 8 | Research packet `sources/excerpts/03-virtual-threads.md` | internal | full excerpts | 2026-12-23 |
 ## 12. Changelog
 
 - 2026-12-17: created (outline).
@@ -388,3 +377,4 @@ must not be assumed outside preview `StructuredTaskScope`.
   6 tests pass.
 - 2026-12-17: independent fact-check recorded in
   `meta/verifications/03-virtual-threads.md`; chapter marked verified.
+- 2026-12-23: updated to Java 27 latest-only coverage; updated structured concurrency to JEP 533 seventh preview and rewrote pinning guidance and section 4.

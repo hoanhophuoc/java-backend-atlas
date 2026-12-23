@@ -1,8 +1,8 @@
-package bible.java25.scoped;
+package bible.java27.scoped;
 
 /**
  * Request-scoped context backed by the finalized ScopedValue API (JEP 506).
- * This class uses no preview APIs and compiles with plain {@code javac --release 25}.
+ * This class uses no preview APIs and compiles with plain {@code javac --release 27}.
  */
 public final class RequestContext {
 

@@ -23,7 +23,7 @@
     `BeanRegistrar`/`BeanRegistry`/`Fallback` javadocs, and Boot 4.2 reference/property
     pages. Chapter cites 27 official ids (including existing 7.1 release notes) + 3 books.
 - Built verified example `code/java-ioc-container-and-beans/`:
-  - Gradle 9.9.4 wrapper, Kotlin DSL, Java 25 toolchain, Boot 4.2.1 BOM +
+  - Gradle 9.9.4 wrapper, Kotlin DSL, Java 27 toolchain, Boot 4.2.1 BOM +
     `spring-boot-starter` and test starter; resolves Spring Framework 7.1.1.
   - `IocDemoApplication` + `app/` classes: `MessageFormatter`, `FormalMessageFormatter`,
     `GreetingService`, `GreetingConfiguration`.

@@ -1,4 +1,4 @@
-package bible.java25;
+package bible.java27;
 
 /**
  * Flexible constructor body (JEP 513): validate the prefix before super(...)

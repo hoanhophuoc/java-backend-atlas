@@ -24,7 +24,7 @@ result: pass
 | 11 | Built-in gatherers: `windowFixed`/`windowSliding` reject size < 1 at factory call and emit no window on empty stream (sliding emits one window when stream is shorter than size); `fold` emits exactly one element; `scan` emits per input element; `mapConcurrent` uses virtual threads, preserves order, rejects `maxConcurrency < 1` and null mapper | Java SE 25 `Gatherers` | yes | Re-checked on live Javadoc; empty-input behavior covered by tests |
 | 12 | Collectors: `toMap` duplicate keys throw `IllegalStateException` without a merge function; `groupingBy`/`teeing`/`toUnmodifiable*`/concurrent variants; result type/mutability unspecified for `Collectors.toList`/`toMap`/`groupingBy` | Java SE 25 `Collector`/`Collectors`; Core Java Vol II 14e §1.9 | yes | |
 | 13 | Parallel streams: common pool by default, stateless/non-interfering behavior required, encounter order preserved by ordered terminals, blocking work can starve the pool | Core Java Vol II 14e §1.13, pp. 80–85; Java SE 25 `Stream` | yes | |
-| 14 | All APIs in the chapter are final on Java 25; no preview flags used | JEP 431/485, build file | yes | Module compiles with `--release 25` and no preview flags |
+| 14 | All APIs in the chapter are final on Java 27; no preview flags used | JEP 431/485, build file | yes | Module compiles with `--release 25` and no preview flags |
 
 ## Version-specific checks
 
@@ -47,3 +47,13 @@ result: pass
 ## Verdict
 
 pass — the chapter's claims match the research packet and the live Java SE 25 API/Javadoc; all 34 tests pass with no preview flags. Chapter marked `verified` with `verified_at: 2026-12-19`.
+
+## Latest-only revision verification (2026-12-23)
+
+- **Direction:** latest-only Java 27 coverage, pinned stack Java 27 / Spring Boot 4.2.1.
+- **Sources checked (2026-12-23):** JEP 431 sequenced collections, JEP 485 stream gatherers, final collections/stream/generics APIs on Java SE 27. Independent web verifier
+  confirmed the Java 27/JEP facts and the Spring Boot 4.2.1 baseline; verifier wording
+  fixes were applied (JEP 533 `onComplete` is a default hook; custom joiners must
+  implement `result()` and `timeout()`).
+- **Code:** module build and tests pass on Temurin 27.0.1.1 with Gradle 9.9.4.
+- **Result:** pass; chapter updated in place for re-verification.

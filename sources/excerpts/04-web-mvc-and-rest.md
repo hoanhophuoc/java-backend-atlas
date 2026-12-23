@@ -22,7 +22,7 @@ status: complete
 6. How do content negotiation, `consumes`/`produces`, and media types behave?
 7. What API versioning support does Spring Framework 7.0/7.1 and Boot 4.2 provide?
 8. What changed, was deprecated, or was removed for MVC/REST and its test slice?
-9. What deterministic Java 25 / Spring Boot 4.2.1 example proves routing, JSON,
+9. What deterministic Java 27 / Spring Boot 4.2.1 example proves routing, JSON,
    validation, error responses, content negotiation, and the MVC test slice?
 
 ## Version pin
@@ -30,7 +30,7 @@ status: complete
 - Spring Boot 4.2.1 (published 2026-12-18) manages Spring Framework 7.1.1 and
   Jackson Bom 3.1.9 (`spring-boot-dependencies-4.2.1.pom`, checked 2026-12-22 in
   the previous session; Boot 4.2.1 release notes list Spring Framework 7.1.1 and
-  Jackson Bom 3.1.9). Java 25 LTS is the chapter baseline; Boot 4.2 supports Java
+  Jackson Bom 3.1.9). Java 27 LTS is the chapter baseline; Boot 4.2 supports Java
   17 through 27.
 - Spring Framework reference pages at `/reference/7.1/` and Boot reference pages at
   `/4.2/` are the pinned documentation lines. On 2026-12-22 the Framework 7.1 pages
@@ -736,3 +736,10 @@ status: complete
   `@WebMvcTest` with `@MockitoBean`, `@Valid @RequestBody` -> 400 problem detail,
   custom `@RestControllerAdvice` -> 404 ProblemDetail, 201 + `Location`, 204, 415,
   406, query parameter binding, and `produces`/`Accept` content negotiation.
+
+## 2026-12-23 latest-only revision
+
+- Chapter updated to Java 27 / Spring Framework 7.1.1 / Spring Boot 4.2.1 with
+  current APIs only; section 4 rewritten as a current capability map. Spring Boot
+  4.2.1 reference/Javadoc/release notes checked 2026-12-23 with current citations.
+- Lab code stays on Boot 4.2.1 BOM; tests pass on Temurin 27.0.1.1.

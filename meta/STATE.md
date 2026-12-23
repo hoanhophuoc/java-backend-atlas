@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-23
 **Branch:** `phase-0-foundation`
-**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (13 verified chapters; refreshed to Spring Boot 4.2.1 / Spring Framework 7.1.1 on 2026-12-22; JVM performance and profiling verified 2026-12-22; IoC container, auto-configuration, web MVC/REST, and configuration/profiles chapters verified 2026-12-22; Spring Boot testing slices verified 2026-12-23 and refreshed for Java 27 latest-only coverage on 2026-12-23).
+**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (13 verified chapters; latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework 7.1.1 completed on 2026-12-23 across all 13 verified chapters, 72 outlines, and 13 labs; the excluded Boot 3-to-4 migration outline is untouched).
 
 ## Verified snapshot (2026-12-23)
 
@@ -10,7 +10,7 @@ See `sources/registry/versions.yaml` for the full matrix and source URLs (most r
 verified 2026-12-17; Spring rows, Java, and the version-pinned verified chapters
 re-verified 2026-12-22; Maven verified 2026-12-18).
 
-- Java 25 LTS (Java 27 non-LTS; JDK 27.0.1.1 GA verified 2026-12-20)
+- Java 27 pinned target (non-LTS; current LTS Java 25; JDK 27.0.1.1 GA verified 2026-12-20)
 - Spring Boot 4.2.1; Spring Framework 7.1.1; Spring Data JPA 4.2.1
 - Spring Security 7.2.1; Spring Kafka 4.2.1; Spring AI 2.1.1
   (all re-verified from Maven Central metadata; the 2026-12-22 refresh updated the two
@@ -130,8 +130,8 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
 - **Agent memory (2026-12-20):** Basic Memory 0.18.5 project `central` at
   `~/.agents/memory`; MCP added to OpenCode, Codex, Freebuff; shared global AGENTS
   section added. Backups `*.bak-2026-12-20`.
-- **Book outline:** 16 volumes, 86 chapters; **12 verified**
-  (`01.java-25-overview`, `01.language-features`, `01.virtual-threads`,
+- **Book outline:** 16 volumes, 86 chapters; **13 verified**
+  (`01.java-27-overview`, `01.language-features`, `01.virtual-threads`,
   `01.structured-concurrency-scoped-values`, `01.collections-streams-generics`,
   `01.jvm-memory-and-gc`, `01.jvm-performance-profiling`,
   `02.spring-7-1-boot-4-2-overview`, `02.ioc-container-and-beans`,
@@ -139,76 +139,82 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   `02.configuration-and-profiles`, `02.spring-boot-testing-overview`), 73 outline.
   On 2026-12-22 all 75 files that were then outlines received chapter-specific detailed outlines,
   and `meta/style-guide.md` + `meta/authoring-protocol.md` were raised to a deeper
-  chapter standard (core technical 6,000–10,000 prose words; conceptual/craft/career
-  4,000–8,000; mandatory internals, labs/anchor files, failures, trade-offs, checks,
-  and annotated sources). Observed gates: 75 outlines / 0 template bodies,
-  verify_kb 86 pages / 0 errors, 171 sources valid, 70 tests OK, zensical build OK
-  (after chapter 06 latest-only revision). Coverage matrix and volume READMEs updated.
+  chapter standard. On 2026-12-23 the 72 outlines outside the excluded migration topic
+  were migrated to latest-only Java 27 / Boot 4.2.1 (section 4 rewritten, versions and
+  nav updated; two off-standard outlines renamed). Observed gates: 13 verified / 73
+  outline, verify_kb 86 pages / 0 errors, 171 sources valid, 70 unit tests OK, all 13
+  labs pass on Java 27, zensical build OK, `git diff --check` OK. Coverage matrix and
+  volume READMEs updated. See `meta/sessions/2026-12-23-latest-only-migration.md`.
 - **Verified chapters and code:**
-  - `book/01-java-25-lts/01-java-25-overview.md` + packet `sources/excerpts/01-java-25-overview.md`
-    + verification `meta/verifications/01-java-25-overview.md`; code
-    `code/java25-overview/` (Gradle 9.9.4, Java 25, JUnit 6.1.3; 6 tests; compact
-    source example runs). Refreshed to Boot 4.2.1 on 2026-12-22 (packet has 13 official
-    source ids, 18 JEPs; added release/BOM/system-requirements evidence).
-  - `book/01-java-25-lts/02-language-features.md` + packet
+  - `book/01-java-27/01-java-27-overview.md` + packet `sources/excerpts/01-java-27-overview.md`
+    + verification `meta/verifications/01-java-27-overview.md`; code
+    `code/java27-overview/` (Gradle 9.9.4, Java 27, JUnit 6.1.3; 10 tests including
+    `Java27PlatformTest` for feature 27, HTTP/3 enum, and default G1; compact source
+    example runs). Rewritten 2026-12-23 for Java 27 current capabilities (JDK 26/27 JEPs
+    500, 516, 517, 522, 523, 527, 531, 532, 533, 534, 536); packet rewritten.
+  - `book/01-java-27/02-language-features.md` + packet
     `sources/excerpts/02-language-features.md` + verification
     `meta/verifications/02-language-features.md`; code `code/java-language-features/`
     (records, sealed types, record patterns, guards, `case null`, unnamed patterns;
-    5 tests).
-  - `book/01-java-25-lts/03-virtual-threads.md` + packet
+    5 tests; latest-only migration 2026-12-23 with JEP 532).
+  - `book/01-java-27/03-virtual-threads.md` + packet
     `sources/excerpts/03-virtual-threads.md` + verification
     `meta/verifications/03-virtual-threads.md`; code `code/java-virtual-threads/`
     (virtual-thread fan-out, semaphore limiter, scoped values, named virtual thread;
-    6 tests).
-  - `book/01-java-25-lts/04-structured-concurrency-scoped-values.md` + packet
+    6 tests; latest-only migration 2026-12-23 with JEP 533/506/491).
+  - `book/01-java-27/04-structured-concurrency-scoped-values.md` + packet
     `sources/excerpts/04-structured-concurrency-scoped-values.md` + verification
     `meta/verifications/04-structured-concurrency-scoped-values.md`; code
     `code/java-structured-concurrency/` (final-API scoped request context plus preview
-    `StructuredTaskScope` fan-out, racing, custom joiner, timeout; 11 tests).
-  - `book/01-java-25-lts/05-collections-streams-generics.md` + packet
+    `StructuredTaskScope` fan-out, racing, custom joiner, timeout; 11 tests; updated
+    2026-12-23 to JEP 533 current API).
+  - `book/01-java-27/05-collections-streams-generics.md` + packet
     `sources/excerpts/05-collections-streams-generics.md` + verification
     `meta/verifications/05-collections-streams-generics.md`; code
     `code/java-collections-streams/` (sequenced collections, factories/copies/views,
     PECS generics, lazy streams, `mapMulti`, collectors, gatherers; final APIs only;
-    34 tests).
-  - `book/01-java-25-lts/06-jvm-memory-and-gc.md` + packet
+    34 tests; latest-only migration 2026-12-23).
+  - `book/01-java-27/06-jvm-memory-and-gc.md` + packet
     `sources/excerpts/06-jvm-memory-and-gc.md` + verification
     `meta/verifications/06-jvm-memory-and-gc.md`; code
     `code/java-jvm-memory-and-gc/` (JVM memory and GC facts via
-    `java.lang.management` MXBeans; deterministic tests only; 4 tests).
-  - `book/01-java-25-lts/07-jvm-performance-profiling.md` + packet
+    `java.lang.management` MXBeans plus default-G1 test; deterministic tests only;
+    5 tests; updated 2026-12-23 for JEP 523/534/522).
+  - `book/01-java-27/07-jvm-performance-profiling.md` + packet
     `sources/excerpts/07-jvm-performance-profiling.md` + verification
     `meta/verifications/07-jvm-performance-profiling.md`; code
     `code/java-jvm-performance-profiling/` (custom JFR event, programmatic `Recording`,
     `RecordingFile.readAllEvents`, `EventStream.openFile`; deterministic tests only;
     3 tests). Covers JIT warmup/tiered compilation, sampling/safepoint bias, JFR
-    architecture/APIs/streaming, JDK 25 JEP 518/509/520/515 changes, JDK 25 tooling,
-    and JMH trade-offs.
+    architecture/APIs/streaming, JDK 27 JEP 536 in-process redaction plus JEP
+    518/509/520/515 capabilities, JDK 27 tooling, and JMH trade-offs; 3 tests;
+    updated 2026-12-23.
   - `book/02-spring-boot-4-2/01-spring-7-1-boot-4-2-overview.md` + packet
     `sources/excerpts/02-spring-7-1-boot-4-2-overview.md` + verification
     `meta/verifications/02-spring-7-1-boot-4-2-overview.md`; code
     `code/spring-boot-4-2-overview/` (Boot 4.2.1 BOM, `spring-boot-starter-webmvc`,
-    MockMvc test; resolves Framework 7.1.1; refreshed 2026-12-22).
+    MockMvc test; resolves Framework 7.1.1; 1 test; latest-only rewrite 2026-12-23).
   - `book/02-spring-boot-4-2/02-ioc-container-and-beans.md` + packet
     `sources/excerpts/02-ioc-container-and-beans.md` + verification
     `meta/verifications/02-ioc-container-and-beans.md`; code
     `code/java-ioc-container-and-beans/` (Boot 4.2.1 + `spring-boot-starter`; 12 tests
     covering constructor/qualifier DI, `@Primary`/`@Fallback`, bean naming/overriding,
-    `BeanRegistrar`, scopes, and lifecycle callback order; verified 2026-12-22).
+    `BeanRegistrar`, scopes, and lifecycle callback order; verified 2026-12-22; latest-only
+    migration 2026-12-23).
   - `book/02-spring-boot-4-2/03-auto-configuration-and-starters.md` + packet
     `sources/excerpts/03-auto-configuration-and-starters.md` + verification
     `meta/verifications/03-auto-configuration-and-starters.md`; code
     `code/java-auto-configuration-and-starters/` (Boot 4.2.1 + `spring-boot-starter`
     + `spring-boot-autoconfigure-processor`; 9 tests covering imports-file discovery,
     user-bean back-off, boolean property, missing class, exclusions, and generated
-    metadata; verified 2026-12-22).
+    metadata; verified 2026-12-22; latest-only migration 2026-12-23).
   - `book/02-spring-boot-4-2/04-web-mvc-and-rest.md` + packet
     `sources/excerpts/04-web-mvc-and-rest.md` + verification
     `meta/verifications/04-web-mvc-and-rest.md`; code `code/java-web-mvc-and-rest/`
     (Boot 4.2.1 + `spring-boot-starter-webmvc` + `spring-boot-starter-validation` +
     `spring-boot-starter-webmvc-test`; 13 tests covering MVC routing, JSON conversion,
     validation, ProblemDetail/advice, 201 Location, 204, 406/415, and API behavior;
-    verified 2026-12-22).
+    verified 2026-12-22; latest-only migration 2026-12-23).
   - `book/02-spring-boot-4-2/05-configuration-and-profiles.md` + packet
     `sources/excerpts/02-configuration-and-profiles.md` + verification
     `meta/verifications/05-configuration-and-profiles.md`; code
@@ -216,7 +222,8 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
     `spring-boot-starter-validation` + configuration processor; 9 tests covering
     record/nested/default/relaxed binding, env-var map keys and test override,
     validation failure root cause, `@Profile` selection/exclusion, config-data
-    profile group and CLI precedence, and generated metadata; verified 2026-12-22).
+    profile group and CLI precedence, and generated metadata; verified 2026-12-22;
+    latest-only migration 2026-12-23).
   - `book/02-spring-boot-4-2/06-spring-boot-testing-overview.md` + packet
     `sources/excerpts/02-spring-boot-testing-overview.md` + verification
     `meta/verifications/06-spring-boot-testing-overview.md`; code
@@ -271,15 +278,13 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   `meta/sessions/2026-12-22-bookmark-triage.md`,
   `meta/sessions/2026-12-21-track-b-book-ratings.md`, and
   `meta/sessions/2026-12-22-track-d-stars-review.md`.
-1. **Latest-only migration (owner direction 2026-12-23):** chapter 06 and the
-   authoring rules now target Java 27 and current APIs only (no legacy, deprecated,
-   removed, or historical weakness commentary). The remaining 12 verified chapters,
-   73 outlines, and code modules still target Java 25 LTS and old section-4 headings;
-   migrate them in scoped batches with re-verification. Skip
-   `02-spring-boot-4-2/07-migration-spring-boot-3-to-4.md` unless the owner explicitly
-   asks for a migration chapter; choose the next latest-only chapter after confirming
-   scope. See `meta/sessions/NEXT-SESSION.md`.
-2. **74 detailed-outline chapters** remain to be researched, drafted, independently
+1. **Latest-only migration (owner direction 2026-12-23):** complete for all 13 verified
+   chapters, 72 outlines, and 13 labs (Java 27, Spring Boot 4.2.1, Framework 7.1.1,
+   current APIs only). The excluded `02-spring-boot-4-2/07-migration-spring-boot-3-to-4.md`
+   outline stays untouched unless the owner explicitly requests it; the overall outline
+   count remains 73 because that file is still an outline. See
+   `meta/sessions/2026-12-23-latest-only-migration.md`.
+2. **73 detailed-outline chapters** remain to be researched, drafted, independently
    verified, and given runnable Gradle examples. Their detailed outlines are ready
    (see `meta/sessions/2026-12-22-outline-deepening.md`); draft to the deeper
    standard in `meta/style-guide.md` and `meta/authoring-protocol.md`.
@@ -303,7 +308,7 @@ python3 scripts/verify_kb.py
 python3 scripts/verify_sources.py
 python3 -m unittest discover -s tests -v
 .venv/bin/zensical build
-(cd code/java25-overview && ./gradlew build)
+(cd code/java27-overview && ./gradlew build)
 (cd code/spring-boot-4-2-overview && ./gradlew build)
 (cd code/java-language-features && ./gradlew build)
 (cd code/java-virtual-threads && ./gradlew build)
@@ -315,10 +320,10 @@ python3 -m unittest discover -s tests -v
 (cd code/java-auto-configuration-and-starters && ./gradlew build)
 (cd code/java-web-mvc-and-rest && ./gradlew build)
 (cd code/java-configuration-and-profiles && ./gradlew build)
-vale book/01-java-25-lts/01-java-25-overview.md          # smoke
-./node_modules/.bin/markdownlint-cli2 'book/01-java-25-lts/*.md'  # smoke
+vale book/01-java-27/01-java-27-overview.md          # smoke
+./node_modules/.bin/markdownlint-cli2 'book/01-java-27/*.md'  # smoke
 lychee --config lychee.toml book/00-orientation/README.md # smoke
-npx qmd update && npx qmd search "Java 25 LTS" --json -n 3
+npx qmd update && npx qmd search "Java 27" --json -n 3
 npx qmd search "virtual threads" -c booktexts -n 3
 ```
 

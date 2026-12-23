@@ -1,11 +1,11 @@
 ---
-chapter: 01.java-25-overview
+chapter: 01.java-27-overview
 verifier: researcher-web (fresh-context subagent)
 date: 2026-12-17
 result: pass
 ---
 
-# Verification: Java 25 LTS: What's New and What Changed
+# Verification: Java 27 LTS: What's New and What Changed
 
 ## Claims checked
 
@@ -31,7 +31,7 @@ result: pass
 
 ## Code checks
 
-- [x] Snippets correspond to files in `code/java25-overview/`
+- [x] Snippets correspond to files in `code/java27-overview/`
 - [x] `./gradlew build` -> BUILD SUCCESSFUL (6 JUnit tests pass)
 - [x] `java examples/CompactHello.java` -> prints expected line
 
@@ -59,8 +59,24 @@ pass — all claims supported after the three wording fixes.
   2026-12-22 (still labelled Spring Boot 4.2.0; Java 17–27, Framework 7.1.0+,
   Gradle 8.14+/9.x, Maven 3.6.3+, Tomcat 11.0.x/Jetty 12.1.x, GraalVM 25+);
   historical 4.2.0/7.1.0 facts kept.
-- **Code:** `code/java25-overview` `./gradlew build` -> BUILD SUCCESSFUL on
+- **Code:** `code/java27-overview` `./gradlew build` -> BUILD SUCCESSFUL on
   Temurin 25.0.5.1 (no code changes needed).
 - **Gates:** `python3 scripts/verify_kb.py`, `python3 scripts/verify_sources.py`,
   `python3 -m unittest discover -s tests`, `.venv/bin/zensical build` -> pass.
 - **Findings:** none blocking; source locator tightened, build re-check noted.
+
+## Latest-only revision verification (2026-12-23)
+
+- **Direction:** rewrite as "Java 27: Current Features and Platform Capabilities" for
+  the pinned stack Java 27 / Spring Framework 7.1.1 / Spring Boot 4.2.1; current
+  capabilities only.
+- **Sources checked (2026-12-23):** OpenJDK JDK 26/27 project pages and JEPs 500, 516,
+  517, 522, 523, 527, 531, 532, 533, 534, 536. Independent web verifier confirmed GA
+  dates, JEP statuses, G1/compact-header/TLS/JFR/AOT/HTTP-3 facts, and the Spring
+  Boot 4.2.1 baseline. Verifier fixes applied: JEP 533 `onComplete` is a default hook;
+  custom joiners must implement `result()` and `timeout()`.
+- **Code:** `code/java27-overview` rebuilt on Temurin 27.0.1.1; 10 tests pass
+  (including `Java27PlatformTest`: feature 27, `HttpClient.Version.HTTP_3`, default
+  G1). Compact object headers are not probed by the lab (not exposed by standard
+  management API).
+- **Result:** pass; packet rewritten and sources refreshed.

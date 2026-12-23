@@ -47,7 +47,7 @@ re-located on the live pages.
 - [x] Pinned version `java=25` matches `sources/registry/versions.yaml` (verified 2026-12-20).
 - [x] JEP releases/status verified live: 328→11, 349→14, 483→24, 509/515/518/520→25.
 - [x] Frontmatter source ids valid (13 official + 3 book ids); prerequisites/related ids
-      exist (`01.java-25-overview`, `01.virtual-threads`, `01.jvm-memory-and-gc`).
+      exist (`01.java-27-overview`, `01.virtual-threads`, `01.jvm-memory-and-gc`).
 - [x] Deprecated/removed and book-era stale claims are marked as stale where applicable.
 
 ## Code checks
@@ -83,3 +83,13 @@ detail, default/throttle value, overhead wording, and book citation was located 
 live primary source or extracted book text, and the verified code example builds and
 passes on the pinned JDK 25 toolchain. Chapter marked `verified` with `verified_at:
 2026-12-22`.
+
+## Latest-only revision verification (2026-12-23)
+
+- **Direction:** latest-only Java 27 coverage, pinned stack Java 27 / Spring Boot 4.2.1.
+- **Sources checked (2026-12-23):** JEP 536 JFR in-process redaction, JEP 518 cooperative sampling, JEP 509 CPU-time profiling, JEP 520 method timing/tracing, JEP 515 AOT method profiles, JEP 349 streaming. Independent web verifier
+  confirmed the Java 27/JEP facts and the Spring Boot 4.2.1 baseline; verifier wording
+  fixes were applied (JEP 533 `onComplete` is a default hook; custom joiners must
+  implement `result()` and `timeout()`).
+- **Code:** module build and tests pass on Temurin 27.0.1.1 with Gradle 9.9.4.
+- **Result:** pass; chapter updated in place for re-verification.

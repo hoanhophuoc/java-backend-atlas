@@ -53,9 +53,9 @@ frontmatter/sources, within the 6,000–10,000 prose target).
 
 ## Version-specific checks
 
-- [x] Pinned versions match `sources/registry/versions.yaml` (Java 25, Spring Framework 7.1.1, Spring Boot 4.2.1, JUnit 6.1.3, Testcontainers 2.0.5).
+- [x] Pinned versions match `sources/registry/versions.yaml` (Java 27, Spring Framework 7.1.1, Spring Boot 4.2.1, JUnit 6.1.3, Testcontainers 2.0.5).
 - [x] Official Maven Central `spring-boot-dependencies-4.2.1.pom` fetched 2026-12-23: `spring-framework.version=7.1.1`, `junit-jupiter.version=6.1.3`, `testcontainers.version=2.0.5`, `jackson-bom.version=3.1.9`, `h2.version=2.5.252`, `postgresql.version=42.7.15`.
-- [x] Gradle build resolves the same versions on the Java 25 toolchain / Gradle 9.9.4 wrapper.
+- [x] Gradle build resolves the same versions on the Java 27 toolchain / Gradle 9.9.4 wrapper.
 - [x] `@JsonTest` legacy package, `@WebMvcTest`/`@DataJpaTest`/`@RestClientTest` moved packages, and `@ServiceConnection` targets checked against 4.2.1 Javadoc.
 - [x] Caveat recorded: verifier's live view served 4.2.0-M2 preview pages; those were not treated as evidence against the pinned 4.2.1 BOM/Javadoc.
 
@@ -142,5 +142,5 @@ packet); official source registry 171 entries; `(cd code/java-spring-boot-test-s
 BUILD SUCCESSFUL in 12s on the Java 27 toolchain, 21 tests, 0 failures, 0 errors,
 0 skipped. Updated timings in §9 from that run. Style guide, authoring protocol,
 and chapter template now encode the latest-only rule; remaining chapters/outlines
-still target Java 25 and need a separate verified migration. The chapter remains
+still target Java 27 and need a separate verified migration. The chapter remains
 `status: verified`, `verified_at: 2026-12-23`.

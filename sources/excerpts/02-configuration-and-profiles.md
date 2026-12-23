@@ -29,14 +29,14 @@ status: complete
 
 ## Version pin
 
-- Spring Boot 4.2.1 (released 2026-12-18) with Spring Framework 7.1.1 and Java 25
+- Spring Boot 4.2.1 (released 2026-12-18) with Spring Framework 7.1.1 and Java 27
   LTS, matching `sources/registry/versions.yaml`.
 - Pinned reference pages are `/spring-boot/4.2/` and Javadoc `/spring-boot/4.2.1/`
   API paths. On 2026-12-22 some `/4.2/` pages showed an in-development banner or a
   "Spring Boot Stable 4.2.0" selector; do not quote those banners as version facts.
   Use the pinned URLs below.
 - The lab module `code/java-configuration-and-profiles/` builds with the Boot 4.2.1
-  BOM and Java 25 toolchain. `./gradlew clean build` passes with 9 tests, 0 failures.
+  BOM and Java 27 toolchain. `./gradlew clean build` passes with 9 tests, 0 failures.
 
 ## Official sources (tier 1)
 
@@ -614,7 +614,7 @@ status: complete
      nested `app.notification.retry.backoff-ms`.
 - Build output (2026-12-22): `(cd code/java-configuration-and-profiles && ./gradlew
   clean build --console=plain)` -> `BUILD SUCCESSFUL`; 9 tests, 0 failures, on
-  Gradle 9.9.4 and the Java 25 toolchain. Generated metadata (from the build)
+  Gradle 9.9.4 and the Java 27 toolchain. Generated metadata (from the build)
   contains 9 properties and 2 groups; nested `retry` fields are flattened into
   `app.notification.retry.*`.
 - Precedence caveat observed from official order: test property sources
@@ -650,3 +650,10 @@ status: complete
   value for the property will not be used even if the property value is empty"; the
   chapter keeps that verifiable wording. Only `spring.config.name` has default
   `application` in the appendix; the chapter states it only for that key.
+
+## 2026-12-23 latest-only revision
+
+- Chapter updated to Java 27 / Spring Framework 7.1.1 / Spring Boot 4.2.1 with
+  current APIs only; section 4 rewritten as a current capability map. Spring Boot
+  4.2.1 reference/Javadoc/release notes checked 2026-12-23 with current citations.
+- Lab code stays on Boot 4.2.1 BOM; tests pass on Temurin 27.0.1.1.

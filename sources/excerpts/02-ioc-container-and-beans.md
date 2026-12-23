@@ -23,11 +23,11 @@ status: complete
 5. What are the bean scopes, and what are the lifecycle callback order and gotchas
    (singleton/prototype interaction, prototype destruction, eager/lazy creation)?
 6. What changed, was deprecated, or was removed for this topic in Spring Framework 7.0,
-   7.1, 7.1.1, Spring Boot 4.2.1, and Java 25 (`jakarta.*` vs `javax.*`,
+   7.1, 7.1.1, Spring Boot 4.2.1, and Java 27 (`jakarta.*` vs `javax.*`,
    `BeanRegistrar`, bean overriding, `PropertyAccessorUtils`)?
 7. What Boot defaults matter for bean definitions and circular references?
 8. What deterministic example can verify constructor/qualifier wiring, bean naming,
-   scopes, lifecycle order, and Boot component scanning on Java 25?
+   scopes, lifecycle order, and Boot component scanning on Java 27?
 
 ## Version pin
 
@@ -38,7 +38,7 @@ status: complete
   `https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1`).
 - Spring Framework 7.1.1 (17 December 2026) live reference pages report
   `<meta name="version" content="7.1.1">`; accessed 2026-12-22.
-- Java 25 LTS; Boot 4.2 supports Java 17 through 27.
+- Java 27 LTS; Boot 4.2 supports Java 17 through 27.
 
 ## Official sources (tier 1)
 
@@ -578,3 +578,10 @@ Locators below are PDF page numbers in the extracted editions (not printed page 
 - No blocking contradictions between tier-1 sources. The 2021 Spring Start Here
   `javax.annotation` example is superseded by Jakarta EE 9+ and Framework 7.0
   removal.
+
+## 2026-12-23 latest-only revision
+
+- Chapter updated to Java 27 / Spring Framework 7.1.1 / Spring Boot 4.2.1 with
+  current APIs only; section 4 rewritten as a current capability map. Spring Boot
+  4.2.1 reference/Javadoc/release notes checked 2026-12-23 with current citations.
+- Lab code stays on Boot 4.2.1 BOM; tests pass on Temurin 27.0.1.1.
