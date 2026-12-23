@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-23
 **Branch:** `phase-0-foundation`
-**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (13 verified chapters; refreshed to Spring Boot 4.2.1 / Spring Framework 7.1.1 on 2026-12-22; JVM performance and profiling verified 2026-12-22; IoC container, auto-configuration, web MVC/REST, and configuration/profiles chapters verified 2026-12-22; Spring Boot testing slices verified 2026-12-23).
+**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (13 verified chapters; refreshed to Spring Boot 4.2.1 / Spring Framework 7.1.1 on 2026-12-22; JVM performance and profiling verified 2026-12-22; IoC container, auto-configuration, web MVC/REST, and configuration/profiles chapters verified 2026-12-22; Spring Boot testing slices verified 2026-12-23 and refreshed for Java 27 latest-only coverage on 2026-12-23).
 
 ## Verified snapshot (2026-12-23)
 
@@ -108,14 +108,16 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   report: `audits/bookmarks/YOUTUBE_TRANSCRIPTS.md`.
 - **Registries:** `sources/registry/versions.yaml` (22 rows, all verified; Spring rows
   and Java re-verified 2026-12-20; Maven 3.10.3 verified 2026-12-18),
-  `sources/registry/official-sources.yaml` (169 tier-1 sources; added Boot 4.2.1 and
+  `sources/registry/official-sources.yaml` (171 tier-1 sources; added Boot 4.2.1 and
   Framework 7.1.1 release notes 2026-12-22, JFR/JMH/JDK 25 JFR tool sources for
   chapter 07 on 2026-12-22, 26 official Spring Framework/Boot source entries for
   chapter 02 on 2026-12-22, 10 official auto-configuration reference/Javadoc/
   migration sources for chapter 03 on 2026-12-22, and 15 official MVC/REST,
   ProblemDetail, API versioning, and Jackson 3 reference/Javadoc/migration sources
   for chapter 04 on 2026-12-22, plus a corrected error-responses URL; 8 official configuration, profile, metadata, test-utility, and Javadoc sources   for chapter 05 on 2026-12-22, plus 24 official testing, Testcontainers, JUnit 6, and
-  4.2.1 BOM sources for chapter 06 on 2026-12-23).
+  4.2.1 BOM sources for chapter 06 on 2026-12-23, plus 2 revision sources:
+  RestTestClient.BodySpec 7.1.1 Javadoc and Testcontainers 2.0.5 PostgreSQLContainer
+  source).
 - **GitHub stars audit (2026-12-20 snapshot, read-only):** 2,381 starred repos classified
   into 21 categories (`audits/stars/categories/`, `audits/stars/star-categories.json`);
   `audits/stars/STARS_AUDIT.md`, `meta/star-guidelines.md`, local star dump
@@ -140,8 +142,8 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   chapter standard (core technical 6,000–10,000 prose words; conceptual/craft/career
   4,000–8,000; mandatory internals, labs/anchor files, failures, trade-offs, checks,
   and annotated sources). Observed gates: 75 outlines / 0 template bodies,
-  verify_kb 86 pages / 0 errors, 169 sources valid, 70 tests OK, zensical build OK
-  (after chapter 06 verification). Coverage matrix and volume READMEs updated.
+  verify_kb 86 pages / 0 errors, 171 sources valid, 70 tests OK, zensical build OK
+  (after chapter 06 latest-only revision). Coverage matrix and volume READMEs updated.
 - **Verified chapters and code:**
   - `book/01-java-25-lts/01-java-25-overview.md` + packet `sources/excerpts/01-java-25-overview.md`
     + verification `meta/verifications/01-java-25-overview.md`; code
@@ -218,11 +220,12 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   - `book/02-spring-boot-4-2/06-spring-boot-testing-overview.md` + packet
     `sources/excerpts/02-spring-boot-testing-overview.md` + verification
     `meta/verifications/06-spring-boot-testing-overview.md`; code
-    `code/java-spring-boot-test-slices/` (Boot 4.2.1 + webmvc/validation/data-jpa/
-    jackson/restclient + focused `-test` starters + Testcontainers 2.0.5; 21 tests
-    covering `@WebMvcTest`, `@DataJpaTest`, `@JsonTest`, `@RestClientTest`,
-    full-context H2 MockMvc/RestTestClient, and Spring-managed `@ServiceConnection`
-    PostgreSQL; verified 2026-12-23).
+    `code/java-spring-boot-test-slices/` (Java 27 toolchain, Boot 4.2.1 +
+    webmvc/validation/data-jpa/jackson/restclient + focused `-test` starters +
+    Testcontainers 2.0.5; 21 tests covering `@WebMvcTest`, `@DataJpaTest`,
+    `@JsonTest`, `@RestClientTest`, full-context H2 MockMvc/RestTestClient, and
+    Spring-managed `@ServiceConnection` PostgreSQL; refreshed for Java 27 and
+    latest-only APIs; verified 2026-12-23).
 - **Tooling:** `scripts/` — audit_books, audit_bookmarks, check_links, diagnose_links,
   apply_archive, verify_sources, verify_kb, kb_search, build_book_index; 70 unit tests
   in `tests/`.
@@ -268,9 +271,14 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   `meta/sessions/2026-12-22-bookmark-triage.md`,
   `meta/sessions/2026-12-21-track-b-book-ratings.md`, and
   `meta/sessions/2026-12-22-track-d-stars-review.md`.
-1. **Phase 1 next chapter:** `02-spring-boot-4-2/07-migration-spring-boot-3-to-4.md`
-   (`02.migration-spring-boot-3-to-4`) — then the remaining volume 02 Spring chapters
-   and subsequent volumes. See `meta/sessions/NEXT-SESSION.md`.
+1. **Latest-only migration (owner direction 2026-12-23):** chapter 06 and the
+   authoring rules now target Java 27 and current APIs only (no legacy, deprecated,
+   removed, or historical weakness commentary). The remaining 12 verified chapters,
+   73 outlines, and code modules still target Java 25 LTS and old section-4 headings;
+   migrate them in scoped batches with re-verification. Skip
+   `02-spring-boot-4-2/07-migration-spring-boot-3-to-4.md` unless the owner explicitly
+   asks for a migration chapter; choose the next latest-only chapter after confirming
+   scope. See `meta/sessions/NEXT-SESSION.md`.
 2. **74 detailed-outline chapters** remain to be researched, drafted, independently
    verified, and given runnable Gradle examples. Their detailed outlines are ready
    (see `meta/sessions/2026-12-22-outline-deepening.md`); draft to the deeper

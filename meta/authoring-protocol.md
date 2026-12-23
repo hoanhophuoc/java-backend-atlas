@@ -24,8 +24,9 @@ Use `meta/templates/research-packet.md`. Collect **before writing prose**:
   use) or precise paraphrase with locator. Aim for at least two book locators where
   the volume has suitable books.
 - Cover more than the happy path: internals/lifecycle, defaults and edge cases,
-  failure modes/debugging, deprecations/release notes, production operations, and
-  performance/security implications.
+  current failure modes/debugging, latest API capabilities, production operations, and
+  performance/security implications. Do not collect legacy, deprecated, removed, or
+  historical weakness material for the chapter.
 - Bookmarks/blogs/videos: only as supplementary; note tier.
 
 Every fact planned for the chapter must trace to an excerpt or be marked open question.
@@ -48,7 +49,8 @@ section instead of memory. If a required source cannot be found, the chapter sta
 - Set `status: research` when the packet is complete, `draft` when the prose covers
   the full detailed outline.
 - Cite inline for every version-sensitive or non-obvious claim.
-- "What changed / deprecated / removed" section must reflect the pinned versions.
+- Section 4 "Latest capabilities in the pinned version" describes current APIs and
+  modules only; omit legacy, deprecated, removed, and weakness commentary.
 - Code snippets must correspond to compile/test-verified files in `code/`.
 - Write in English per `meta/style-guide.md`.
 
@@ -66,8 +68,8 @@ section instead of memory. If a required source cannot be found, the chapter sta
 
 - Use a fresh-context `reviewer` or `general` subagent with the packet + draft.
 - Verifier checks: every claim supported, citation correct (quote matches source),
-  version facts correct, deprecated/removed claims correct, code compiles/tests,
-  no invented APIs.
+  version facts and latest API claims correct, no legacy/deprecated/removed content,
+  code compiles/tests, no invented APIs.
 - Verifier also checks depth: every detailed-outline bullet is covered, no empty
   headings or generic filler, technical chapters include runnable labs plus failure
   modes/debugging, and non-code chapters include concrete artifacts. Flag a

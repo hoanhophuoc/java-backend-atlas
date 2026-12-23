@@ -1124,6 +1124,13 @@ sources:
     tier: 1
     verified_at: "2026-12-23"
     status: verified
+  - id: spring-framework-7-1-1-resttestclient-bodyspec-javadoc
+    name: "Spring Framework 7.1.1 API: RestTestClient.BodySpec"
+    url: "https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/test/web/servlet/client/RestTestClient.BodySpec.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
   - id: junit-6-upgrading-guide
     name: "JUnit 6: Upgrading to JUnit 6.0"
     url: "https://github.com/junit-team/junit-framework/wiki/Upgrading-to-JUnit-6.0"
@@ -1155,6 +1162,13 @@ sources:
   - id: testcontainers-java-postgres-module-docs
     name: "Testcontainers for Java: Postgres Module"
     url: "https://java.testcontainers.org/modules/databases/postgres/"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: testcontainers-2-0-5-postgresql-container-source
+    name: "Testcontainers 2.0.5 PostgreSQLContainer source"
+    url: "https://github.com/testcontainers/testcontainers-java/blob/2.0.5/modules/postgresql/src/main/java/org/testcontainers/postgresql/PostgreSQLContainer.java"
     topic: testing
     tier: 1
     verified_at: "2026-12-23"

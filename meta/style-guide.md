@@ -7,14 +7,17 @@
 - Audience tiers: `junior`, `middle`, `senior`, `staff` (frontmatter `level` describes
   the deepest tier a chapter reaches; it still starts from first principles).
 - Explain **what**, **why**, **how it works**, **when to use**, **when not to**,
-  **alternatives**, and **what changed** in the pinned version.
+  **alternatives**, and the **current capabilities** of the pinned version.
+- **Latest-only rule:** write for the newest pinned GA toolchain and APIs. Do not
+  include legacy, deprecated, removed, or historical weakness commentary. Keep
+  current failure modes, debugging steps, and trade-offs.
 
 ## Chapter structure (mandatory sections, adapt depth not order)
 
 1. Why it matters / mental model
 2. How it works (deep)
-3. Modern usage and best practices (Java 25 / Spring Boot 4.2)
-4. What changed, deprecated, or removed
+3. Modern usage and best practices (newest pinned Java / Spring Boot 4.2)
+4. Latest capabilities in the pinned version (current APIs only)
 5. Alternatives and trade-offs
 6. Decision guide (when to use which)
 7. Production checklist
@@ -43,8 +46,10 @@
 
 ## Terminology
 
-- "Java 25 LTS", "Spring Boot 4.2", "Spring Framework 7.1".
-- Use current official names; note renames/deprecations explicitly.
+- Use the newest pinned versions: currently Java 27, Spring Boot 4.2.1, and
+  Spring Framework 7.1.1.
+- Use current official names; omit renames, deprecations, removals, and weakness
+  commentary.
 - Do not use "latest" as a substitute for a pinned version; state the version.
 
 ## Length and depth

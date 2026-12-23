@@ -1026,3 +1026,23 @@ status: complete
   removed-module lists to the migration/upgrade guides; scoped managed versions to
   the 4.2.1 BOM. Full record:
   `meta/verifications/06-spring-boot-testing-overview.md`.
+- Latest-only revision (2026-12-23): Spring Boot 4.2 system requirements state that
+  Boot 4.2 requires Java 17 and is compatible with versions up to and including
+  Java 27; the 4.2 Build Systems page lists focused test starters such as
+  `spring-boot-starter-webmvc-test`, `spring-boot-starter-data-jpa-test`, and
+  `spring-boot-starter-jackson-test`; Maven Central 4.2.1 BOM properties remain as
+  verified above. Chapter 06 was refreshed to Java 27 and now cites only current
+  official docs/Javadoc, two 2026 books (`Pro Spring Boot 4`, `Learning Spring Boot 4`),
+  and this packet (25 official sources + 2 books + 1 internal). Earlier migration,
+  upgrade, 2.0.0 release-note, and 2023-book excerpts remain above as historical
+  research provenance only and are no longer cited by the chapter.
+- Revision verification (2026-12-23): fresh-context `researcher-web` verifier checked
+  16 revision claim groups; outcome PASS WITH FIX (1 blocking, 6 minor). Blocking fix:
+  Testcontainers 2.0.5 `PostgreSQLContainer` uses a log-message wait for `database
+  system is ready to accept connections` (two matches, 60s timeout) and overrides
+  `waitUntilContainerStarted()` to run that wait strategy; verified from the 2.0.5
+  source and added as chapter source. Also fixed reuse experimental/CI status,
+  self-typed `PostgreSQLContainer` wording, JSON mapper wording, bean-override
+  wording, and added RestTestClient.BodySpec 7.1.1 Javadoc. Chapter now has 30
+  sources (27 official, 2 books, 1 internal) and ~9,056 prose words; Java 27 Gradle
+  run passed 21 tests. Full record: `meta/verifications/06-spring-boot-testing-overview.md`.

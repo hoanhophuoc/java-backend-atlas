@@ -91,3 +91,56 @@ frontmatter/sources, within the 6,000–10,000 prose target).
 ## Verdict
 
 pass — all blocking and actionable findings resolved. The fresh-context verifier confirmed the core technical claims, API names, package moves, defaults, and lifecycle behavior; the chapter, packet, and sources were updated for the `RestTestClient` body-spec distinction, non-exhaustive slice scan list, source attribution, packet quote typo, and verified 4.2.1 BOM versions. The module builds with 21 passing tests (0 skipped), snippets match files, and cited book quotes match local extracts. Chapter marked `verified` with `verified_at: 2026-12-23`.
+
+## Revision verification: Java 27 and latest-only refresh (2026-12-23)
+
+After the first verification, the owner requested latest-version-only coverage: target
+Java 27 (Boot 4.2's upper supported bound), keep current APIs, and omit legacy,
+deprecated, removed, and historical weakness commentary. The chapter was rewritten
+accordingly (section 4 became "Latest capabilities in Spring Boot 4.2.1"; historical
+Boot 4.0 migration, JUnit upgrade, Testcontainers 2.0.0, and 2023-book references
+were removed from chapter citations; Java 27 toolchain in the lab).
+
+A fresh-context `researcher-web` verifier independently checked 16 revision claim
+groups against live official Spring Boot 4.2/4.2.1, Spring Framework 7.1,
+JUnit 6.1.3, Testcontainers 2.x, and Maven Central 4.2.1 BOM sources. Result:
+**PASS WITH FIX** (1 blocking, 6 minor). All fixes were applied:
+
+1. [blocking, fixed] PostgreSQL 2.0.5 readiness wait: replaced the inaccurate
+   "database-aware wait" statement with the actual 2.0.5 behavior — a log-message
+   wait for `database system is ready to accept connections` (two matches, 60-second
+   timeout) and an override of `waitUntilContainerStarted()` that runs that wait
+   strategy — verified from the 2.0.5 `PostgreSQLContainer` source. Added the
+   source as chapter source 23.
+2. [minor, fixed] Reusable Containers status: stated that reuse is documented as
+   experimental, opt-in, keeps containers running after tests, and is not suited
+   for CI; CI guidance uses fresh containers.
+3. [minor, fixed] `PostgreSQLContainer` wording: noted it extends
+   `JdbcDatabaseContainer<PostgreSQLContainer>` with no wildcard, so declare it
+   simply as `PostgreSQLContainer`.
+4. [minor, fixed] `@JsonTest` mapper wording: removed "first"/precedence phrasing;
+   says it auto-configures the available supported JSON mapper (Jackson 3
+   `JsonMapper` with `@JacksonComponent`/`JacksonModule`, Gson, or Jsonb).
+5. [minor, fixed] Bean-override wording now matches the cited Spring Framework 7.1
+   reference (test class or non-static field); removed the constructor-parameter
+   mention whose evidence was in a different Javadoc.
+6. [minor, fixed] Added Spring Framework 7.1.1 `RestTestClient.BodySpec` Javadoc as
+   source 16 for the typed assertion type names and `BodyContentSpec` JSONPath
+   distinction.
+7. [minor, resolved] Version-rendering nits: the 4.2 reference pages show stable
+   4.2.0 wording/selector while the lab uses the 4.2.1 BOM; chapter cites the BOM POM
+   for concrete 4.2.1 managed versions. Verifier could not read local files for the
+   latest-only citation audit; the author checked that the chapter now cites only
+   current official docs/Javadoc, two 2026 books (`Pro Spring Boot 4`, `Learning
+   Spring Boot 4`), and the research packet (no migration/upgrade/2.0.0/2023-book
+   citations remain).
+
+Local revision checks: chapter prose about 9,056 words (12,088 total words, within
+the 6,000–10,000 prose target); 30 chapter sources (27 official, 2 books, 1 internal
+packet); official source registry 171 entries; `(cd code/java-spring-boot-test-slices
+&& ./gradlew clean test --rerun-tasks --no-build-cache --console=plain)` ->
+BUILD SUCCESSFUL in 12s on the Java 27 toolchain, 21 tests, 0 failures, 0 errors,
+0 skipped. Updated timings in §9 from that run. Style guide, authoring protocol,
+and chapter template now encode the latest-only rule; remaining chapters/outlines
+still target Java 25 and need a separate verified migration. The chapter remains
+`status: verified`, `verified_at: 2026-12-23`.

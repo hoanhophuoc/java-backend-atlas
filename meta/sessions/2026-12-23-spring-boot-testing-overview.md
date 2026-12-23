@@ -100,3 +100,44 @@
   `meta/sessions/2026-12-23-spring-boot-testing-overview.md`,
   `meta/sessions/NEXT-SESSION.md`
 - `book/index.md`, `book/02-spring-boot-4-2/README.md`, `README.md`
+
+## Revision — Java 27 and latest-only refresh (2026-12-23)
+
+- Owner asked to use the newest language/framework/library/tools (Java 27) and to
+  omit legacy, deprecated, removed, and weakness commentary; focus on current tool
+  knowledge.
+- Verified latest GA from primary sources: Java 27 (latest GA, Boot 4.2 compatible
+  through Java 27), Spring Boot 4.2.1, Spring Framework 7.1.1, JUnit Jupiter 6.1.3,
+  Testcontainers 2.0.5, Gradle 9.9.4, Jackson 3.1.9 (BOM-managed), H2 2.5.252,
+  PostgreSQL JDBC 42.7.15. Java 25 remains the current LTS line; Java 27 is non-LTS.
+- Refreshed chapter 06:
+  - frontmatter `java: "27"`; section 3 heading and build snippet use Java 27;
+  - section 4 replaced with "Latest capabilities in Spring Boot 4.2.1" API map;
+  - removed Boot 4.0 migration/upgrade/2.0.0/2023-book citations and historical
+    comparisons; chapter now cites 30 sources (27 official, 2 books from 2026,
+    1 internal packet); prose ~9,056 words (12,088 total);
+  - removed weakness/limit framing: H2 vs PostgreSQL reframed as current decision
+    guidance, lab limitations replaced with production extensions, removed old
+    snippet warnings and deprecated API notes;
+  - lab `code/java-spring-boot-test-slices/build.gradle.kts` toolchain 25 -> 27;
+    `./gradlew clean test --rerun-tasks --no-build-cache --console=plain` ->
+    BUILD SUCCESSFUL in 12s, 21 tests, 0 failures/errors/skipped; updated §9
+    timings to that run.
+- Added 2 official verification sources to registry (169 -> 171): Spring Framework
+  7.1.1 `RestTestClient.BodySpec` Javadoc and Testcontainers 2.0.5
+  `PostgreSQLContainer` source.
+- Fresh-context `researcher-web` verifier checked 16 revision claim groups; outcome
+  PASS WITH FIX (1 blocking, 6 minor). Fixes applied: PostgreSQL 2.0.5 readiness
+  wait corrected to log-message wait (two matches, 60s) with source; reuse status
+  stated as experimental/not for CI/containers stay running; `PostgreSQLContainer`
+  self-typed parent wording; JSON mapper wording (no "first"); bean-override
+  wording matched to cited reference; added RestTestClient Javadoc citation;
+  timings refreshed. Record appended to
+  `meta/verifications/06-spring-boot-testing-overview.md`; chapter stays
+  `verified`, `verified_at: 2026-12-23`.
+- Updated authoring rules for latest-only focus: `meta/style-guide.md`,
+  `meta/authoring-protocol.md`, `meta/templates/chapter.md`. Remaining 12 verified
+  chapters, 73 outlines, and code modules still use Java 25 and old section-4
+  headings; migration to Java 27/latest-only is pending in scoped verified batches.
+- Updated `meta/coverage-matrix.md`, `meta/STATE.md`, `meta/sessions/NEXT-SESSION.md`,
+  packet, and this log.

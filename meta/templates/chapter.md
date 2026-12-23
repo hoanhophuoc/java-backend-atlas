@@ -10,7 +10,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: "25"
+  java: "27"
 sources: []
 prerequisites: []
 related: []
@@ -25,16 +25,16 @@ tags: []
 
 ## 2. How it works (deep dive)
 
-## 3. Modern usage (Java 25 LTS / Spring Boot 4.2)
+## 3. Modern usage (Java 27 / Spring Boot 4.2.1)
 
 ```java
 // must correspond to code/ verified example
 ```
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-| Feature | Status | Since | Replacement / notes |
-|---|---|---|---|
+| Capability | Current API / module | What it provides |
+|---|---|---|
 
 ## 5. Alternatives and trade-offs
 

@@ -42,7 +42,7 @@ _Books: Pro Spring Boot 4 (2026), Learning Spring Boot 4 (2026), Spring Start He
 | 3 | Auto-Configuration and Starters | `02.auto-configuration-and-starters` | middle | `java=25`, `spring-framework=7.1.1`, `spring-boot=4.2.1` | `sources/excerpts/03-auto-configuration-and-starters.md` (16 official source ids + 3 books) | verified |
 | 4 | Spring MVC and REST Controllers | `02.web-mvc-and-rest` | middle | `java=25`, `spring-framework=7.1.1`, `spring-boot=4.2.1` | `sources/excerpts/04-web-mvc-and-rest.md` (23 official source ids + 4 books) | verified |
 | 5 | Configuration Properties, Profiles, and Validation | `02.configuration-and-profiles` | middle | `java=25`, `spring-framework=7.1.1`, `spring-boot=4.2.1` | `sources/excerpts/02-configuration-and-profiles.md` (14 official source ids + 4 books) | verified |
-| 6 | Spring Boot Testing Slices | `02.spring-boot-testing-overview` | middle | `java=25`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `junit=6.1.3`, `testcontainers=2.0.5` | `sources/excerpts/02-spring-boot-testing-overview.md` (27 official source ids + 4 books) | verified |
+| 6 | Spring Boot Testing Slices | `02.spring-boot-testing-overview` | middle | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `junit=6.1.3`, `testcontainers=2.0.5` | `sources/excerpts/02-spring-boot-testing-overview.md` (27 official source ids + 2 books) | verified |
 | 7 | Migrating from Spring Boot 3 to 4 | `02.migration-spring-boot-3-to-4` | senior | `java=25`, `spring-framework=7.1.1`, `spring-boot=4.2.1` | — | outline |
 
 ## Persistence

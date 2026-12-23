@@ -7,7 +7,7 @@ level: middle
 status: verified
 verified_at: "2026-12-23"
 versions:
-  java: "25"
+  java: "27"
   spring-framework: "7.1.1"
   spring-boot: "4.2.1"
   junit: "6.1.3"
@@ -15,7 +15,7 @@ versions:
 sources:
   - id: spring-boot-4-2-testing-index
     type: official
-    locator: "Testing; general-purpose and focused -test modules; starter-test; JUnit 4 vintage engine"
+    locator: "Testing; general-purpose and focused -test modules; starter-test"
     url: "https://docs.spring.io/spring-boot/4.2/reference/testing/index.html"
   - id: spring-boot-4-2-test-modules
     type: official
@@ -73,50 +73,49 @@ sources:
     type: official
     locator: "Test-managed Transactions; Enabling and Disabling Transactions"
     url: "https://docs.spring.io/spring-framework/reference/testing/testcontext-framework/tx.html"
-  - id: spring-boot-4-0-migration-guide
+  - id: spring-framework-7-1-1-resttestclient-bodyspec-javadoc
     type: official
-    locator: "Test Code; Starters; MockMvc/@SpringBootTest; TestRestTemplate; @MockBean/@SpyBean removal; @PropertyMapping"
-    url: "https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide"
-  - id: spring-boot-4-2-release-notes
+    locator: "RestTestClient.BodySpec typed assertions: isEqualTo, value, consumeWith, returnResult; BodyContentSpec carries JSONPath assertions"
+    url: "https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/test/web/servlet/client/RestTestClient.BodySpec.html"
+  - id: spring-boot-4-2-build-systems
     type: official
-    locator: "RestTestClient/TestRestTemplate deprecation; managed versions"
-    url: "https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes"
+    locator: "Starters table: focused test starters such as spring-boot-starter-webmvc-test, data-jpa-test, jackson-test"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html"
+  - id: spring-boot-system-requirements
+    type: official
+    locator: "Spring Boot 4.2 requires Java 17 and is compatible with Java 17 through Java 27"
+    url: "https://docs.spring.io/spring-boot/4.2/system-requirements.html"
   - id: spring-boot-4-2-1-dependencies-pom
     type: official
-    locator: "Dependency management properties: spring-framework.version, junit-jupiter.version, testcontainers.version, jackson-bom.version
-      (BOOT-BOM)"
+    locator: "Dependency management properties: spring-framework.version, junit-jupiter.version, testcontainers.version, jackson-bom.version, h2.version, postgresql.version"
     url: "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-dependencies/4.2.1/spring-boot-dependencies-4.2.1.pom"
-  - id: junit-6-upgrading-guide
-    type: official
-    locator: "Upgrading to JUnit 6.0; baselines; versioning; removed modules; JSpecify"
-    url: "https://github.com/junit-team/junit-framework/wiki/Upgrading-to-JUnit-6.0"
   - id: junit-6-1-3-release-notes
     type: official
     locator: "JUnit 6.1.3 release notes; 6.1.0 highlights"
     url: "https://docs.junit.org/6.1.3/release-notes.html"
-  - id: testcontainers-2-0-0-release-notes
-    type: official
-    locator: "Testcontainers 2.0.0 main changes: JUnit 4 removal, testcontainers-* modules, package relocation"
-    url: "https://github.com/testcontainers/testcontainers-java/releases/tag/2.0.0"
   - id: testcontainers-java-junit-5-docs
     type: official
-    locator: "Jupiter/JUnit 5 extension; static vs instance @Container lifecycle; sequential caveat"
+    locator: "Jupiter extension; static vs instance @Container lifecycle; sequential execution"
     url: "https://java.testcontainers.org/test_framework_integration/junit_5/"
   - id: testcontainers-java-postgres-module-docs
     type: official
     locator: "PostgreSQLContainer; testcontainers-postgresql dependency; driver hint"
     url: "https://java.testcontainers.org/modules/databases/postgres/"
+  - id: testcontainers-2-0-5-postgresql-container-source
+    type: official
+    locator: "PostgreSQLContainer 2.0.5: non-generic class; log-message wait for database readiness with 60s timeout"
+    url: "https://github.com/testcontainers/testcontainers-java/blob/2.0.5/modules/postgresql/src/main/java/org/testcontainers/postgresql/PostgreSQLContainer.java"
   - id: testcontainers-java-startup-and-waits
     type: official
     locator: "Wait strategies vs startup strategies; default 60s port wait; withStartupTimeout; waitingFor"
     url: "https://java.testcontainers.org/features/startup_and_waits"
   - id: testcontainers-java-reuse
     type: official
-    locator: "Reusable Containers (Experimental); opt-in; withReuse; CI caveat"
+    locator: "Reusable Containers; opt-in; withReuse; CI guidance"
     url: "https://java.testcontainers.org/features/reuse/"
   - id: testcontainers-java-docker-environment
     type: official
-    locator: "Docker environment discovery; Podman rootless Ryuk disable"
+    locator: "Docker environment discovery; rootless Podman settings"
     url: "https://java.testcontainers.org/supported_docker_environment/"
   - id: testcontainers-java-configuration
     type: official
@@ -128,12 +127,6 @@ sources:
   - id: cb5f0f7eb327
     type: book
     locator: "Learning Spring Boot 4 (4th ed., 2026), Ch. 5 PDF pp. 187-206"
-  - id: cd2a7b721de5
-    type: book
-    locator: "Testing Spring Boot Applications Demystified (2023), PDF pp. 53-82"
-  - id: 7989556559b4
-    type: book
-    locator: "Cloud Native Spring in Action (2023), Ch. 3 PDF pp. 133-135; Ch. 8 PDF pp. 322-325"
   - id: research-packet-02-spring-boot-testing-overview
     type: internal
     locator: "sources/excerpts/02-spring-boot-testing-overview.md"
@@ -145,7 +138,6 @@ prerequisites:
 related:
   - 08.junit-6-and-assertj
   - 08.spring-boot-test-slices
-  - 02.migration-spring-boot-3-to-4
   - 07.cryptography-and-secrets
 tags:
   - spring-boot
@@ -157,13 +149,15 @@ tags:
 > **TL;DR** — Spring Boot tests differ mainly in how much of the application context
 > they load. A test slice loads one layer and a narrow set of auto-configurations;
 > `@SpringBootTest` loads the whole application; Testcontainers adds real
-> infrastructure when an embedded database cannot reproduce production behavior.
-> In Spring Boot 4.2.1, slice annotations follow new module and package names, the
-> web slice uses `@MockitoBean` instead of the removed `@MockBean`, and
-> `@JsonTest` remains a deliberate exception in the older test-autoconfigure package.
-> Choose the smallest context that can catch the risk, keep the context cache key
-> stable, and use Spring-managed Testcontainers beans when a cached context depends on
-> a container. All lab code is in `code/java-spring-boot-test-slices/` (21 tests).
+> infrastructure for production fidelity. On Java 27 and Spring Boot 4.2.1, slice
+> annotations use the modern module and package layout: `@WebMvcTest` from
+> `spring-boot-webmvc-test`, `@DataJpaTest` from `spring-boot-data-jpa-test`, and
+> `@JsonTest` from `spring-boot-test-autoconfigure`; the web slice uses
+> `@MockitoBean`, and full-context REST tests use `RestTestClient` with
+> `@AutoConfigureRestTestClient`. Choose the smallest context that catches the risk,
+> keep the context cache key stable, and use Spring-managed Testcontainers beans for
+> cached contexts. All lab code is in `code/java-spring-boot-test-slices/` (21 tests,
+> Java 27 toolchain).
 
 ## 1. Why it matters / mental model
 
@@ -197,8 +191,7 @@ body, convert the response, and map failures to the right HTTP contract?" A data
 slice answers: "Do these entities, repository queries, and transactions behave as
 the schema expects?" A full context answers: "Do all the parts wire together with
 production-like configuration?" A Testcontainers test answers: "Does this work
-against the real database engine, driver, and constraints rather than an in-memory
-substitute?" The ladder is not a rule that every feature needs every rung. It is a
+against the real database engine, driver, and constraints?" The ladder is not a rule that every feature needs every rung. It is a
 selection tool: pick the lowest-cost rung that observes the behavior you are
 changing.
 
@@ -210,12 +203,13 @@ modules for individual technologies
 Most projects use `spring-boot-starter-test`, which brings JUnit Jupiter, AssertJ,
 Hamcrest, Mockito, JSONassert, JsonPath, and Awaitility
 ([Spring Boot 4.2: Test Scope Dependencies](https://docs.spring.io/spring-boot/4.2/reference/testing/test-scope-dependencies.html)).
-In Boot 4.2, each technology also has a companion test starter; the migration guide
-states that all test starter POMs bring `spring-boot-starter-test` transitively
-([Spring Boot 4.0 Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)).
-The practical consequence is that dependency choice is part of test design: adding a
-web test starter is the difference between a test that loads MVC infrastructure and
-one that only has assertions on the classpath.
+Spring Boot 4.2 pairs each technology with a focused test starter such as
+`spring-boot-starter-webmvc-test`, `spring-boot-starter-data-jpa-test`, or
+`spring-boot-starter-jackson-test`
+([Spring Boot 4.2: Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html)).
+The lab declares the starter for each slice in use, which keeps the test classpath
+aligned with the technology under test and makes dependency choice part of test
+design.
 
 The lifecycle model matters just as much as the annotation model:
 
@@ -243,23 +237,23 @@ slice internals, to the lab that exercises every rung of the ladder.
 After this chapter you can:
 
 - Explain how `@SpringBootTest` and slice annotations bootstrap, cache, and tear down
-  Spring Boot test contexts on Java 25 / Spring Boot 4.2.1.
+  Spring Boot test contexts on Java 27 / Spring Boot 4.2.1.
 - Choose between a unit test, `@WebMvcTest`, `@DataJpaTest`, `@JsonTest`,
   `@RestClientTest`, `@SpringBootTest`, and a Testcontainers integration test based
   on the risk being tested.
 - Write deterministic MockMvc tests for JSON responses, 201 `Location`, validation
   ProblemDetail 400, 404/409 ProblemDetail, 406, and 415 responses using
   `@MockitoBean` in Boot 4.2.
-- Test JPA repositories with `@DataJpaTest`, verify rollback behavior, and explain
-  when H2 is insufficient compared with PostgreSQL.
+- Test JPA repositories with `@DataJpaTest`, verify rollback behavior, and connect
+  the slice to PostgreSQL Testcontainers when engine behavior is part of the contract.
 - Test JSON mapping with `@JsonTest` and `JacksonTester`, and REST clients with
   `@RestClientTest` and `MockRestServiceServer`.
 - Bind a real PostgreSQL container to Spring Boot with `@ServiceConnection`, choose
   between Spring-managed containers and the Testcontainers JUnit extension, and avoid
   lifecycle and context-cache traps.
-- Update Boot 3 / JUnit 5 / Testcontainers 1.x habits for Boot 4.2, JUnit 6.1.3,
-  and Testcontainers 2.0.5.
-- Diagnose slow, flaky, or false-positive tests by inspecting context cache keys,
+- Use Spring Boot 4.2.1 test modules and packages, JUnit Jupiter 6.1.3,
+  Testcontainers 2.0.5, and Jackson 3 APIs directly in new tests.
+- Diagnose slow, order-dependent, or flaky tests by inspecting context cache keys,
   container logs, SQL logging, and test reports.
 
 ### Prerequisites and artifact
@@ -299,13 +293,11 @@ files that implement it.
 
 Every Spring Boot test starts with a bootstrap step. `@SpringBootTest` and the
 `@…Test` slice annotations are meta-annotated so the Spring TestContext framework
-knows which context bootstrapper and extensions to use. The testing book shows
-`@SpringBootTest` using `@BootstrapWith(SpringBootTestContextBootstrapper.class)`
-and `@ExtendWith(SpringExtension.class)`, while a slice such as `@WebMvcTest` uses
-`WebMvcTestContextBootstrapper` plus the same `SpringExtension`
-(Book: Testing Spring Boot Applications Demystified, 2023, PDF p. 54). A plain Boot
-test therefore does not need `@ExtendWith(SpringExtension.class)`; add it manually
-only for a custom slice or plain Spring test.
+knows which context bootstrapper and extensions to use; you therefore declare the
+Boot test annotation itself, not `@ExtendWith(SpringExtension.class)`
+([Spring Boot 4.2.1 API: WebMvcTest](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/webmvc/test/autoconfigure/WebMvcTest.html)).
+Add `@ExtendWith(SpringExtension.class)` manually only for a custom slice or a plain
+Spring test.
 
 When no explicit configuration is supplied, Boot searches upward from the test's
 package for a class annotated with `@SpringBootApplication` or
@@ -420,11 +412,13 @@ for auto-configuration classes; Boot handles them differently
 Multiple slice annotations on one class are unsupported. Pick one slice and add
 another slice's `@AutoConfigure…` by hand for a deliberate hybrid, or use full
 `@SpringBootTest` when cross-layer wiring is the risk; name a hybrid as a hybrid.
-Testing Spring Boot Applications Demystified shows the manual ingredients for a
-custom slice: `@ExtendWith(SpringExtension.class)`, `@Import` for the component under
-test, and `@ImportAutoConfiguration`
-(Book: Testing Spring Boot Applications Demystified, 2023, PDF p. 55). Keep composed
-slice annotations in test-support code, never production code.
+A custom slice composes `@ExtendWith(SpringExtension.class)`, explicit imports for
+the components under test, and `@ImportAutoConfiguration` for its auto-configuration
+set, while Pro Spring Boot 4 describes the scan restriction through
+`@TypeExcludeFilter`
+([Spring Boot 4.2: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html),
+Book: Pro Spring Boot 4, 2026, Ch. 10 PDF p. 283). Keep composed slice annotations
+in test-support code, never production code.
 
 ### 2.3 The web slice: `@WebMvcTest`, MockMvc, and `@MockitoBean`
 
@@ -433,13 +427,12 @@ slice annotations in test-support code, never production code.
 `org.springframework.boot.webmvc.test.autoconfigure`
 ([Spring Boot 4.2.1 API: WebMvcTest](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/webmvc/test/autoconfigure/WebMvcTest.html)).
 It auto-configures Spring MVC infrastructure and limits scanned beans to a set that
-includes `@Controller`, `@ControllerAdvice`, `@JacksonComponent`, deprecated
-`@JsonComponent`, `Converter`, `GenericConverter`, `Filter`, `HandlerInterceptor`,
-`WebMvcConfigurer`, `WebMvcRegistrations`, and `HandlerMethodArgumentResolver`;
-the 4.2.1 Javadoc lists additional infrastructure types such as `ErrorAttributes`,
-message converters, and security types. Regular `@Component` and
-`@ConfigurationProperties` beans are not scanned unless you import them or enable
-their properties explicitly
+includes `@Controller`, `@ControllerAdvice`, `@JacksonComponent`, `Converter`,
+`GenericConverter`, `Filter`, `HandlerInterceptor`, `WebMvcConfigurer`,
+`WebMvcRegistrations`, and `HandlerMethodArgumentResolver`; the 4.2.1 Javadoc lists
+additional infrastructure types such as `ErrorAttributes`, message converters, and
+security types. Regular `@Component` and `@ConfigurationProperties` beans are not
+scanned unless you import them or enable their properties explicitly
 ([Spring Boot 4.2: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html),
 [Spring Boot 4.2.1 API: WebMvcTest](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/webmvc/test/autoconfigure/WebMvcTest.html)).
 It also auto-configures `MockMvc`, and if AssertJ is on the classpath it configures
@@ -449,10 +442,8 @@ It also auto-configures `MockMvc`, and if AssertJ is on the classpath it configu
 MockMvc exercises the dispatcher, handler mapping, argument resolution,
 validation, message conversion, and exception advice without opening a network port.
 That makes it ideal for HTTP contract tests: status, `Content-Type`, headers, JSON
-body, and error shape. Testing Spring Boot Applications Demystified contrasts Boot
-auto-configuration with hand-crafted `MockMvcBuilders` for plain Spring or
-fine-tuned filters (Book: Testing Spring Boot Applications Demystified, 2023, PDF
-pp. 65-66). The auto-configured slice is the default for a Boot application.
+body, and error shape. The auto-configured slice is the default for a Boot
+application because it builds the server-side fixture without a network port.
 
 Collaborators outside the slice are replaced with Spring Framework's bean-override
 annotations. `@MockitoBean` defines a Mockito mock for a bean inside the
@@ -481,12 +472,12 @@ the create test proves that the deserialized request reached the service.
 
 Two practical lessons came out of running this lab:
 
-- **Content negotiation needs a real body.** The 406 test initially returned 200
-  because the unstubbed mock service returned `null`; with no body to convert,
-  Spring MVC had nothing to negotiate and returned an empty 200. Once the test stubs
-  a non-null `BookResponse`, `Accept: application/xml` fails with 406. An assertion
-  that only checks a status code without controlling the return value can test the
-  wrong path.
+- **Content negotiation needs a real body.** A status-only assertion can pass with
+  200 when the unstubbed mock service returns `null`; with no body to convert,
+  Spring MVC has nothing to negotiate and returns an empty 200. Stub a non-null
+  `BookResponse` so `Accept: application/xml` reaches content negotiation and
+  returns 406. An assertion that only checks a status code without controlling the
+  return value can test the wrong path.
 - **ProblemDetail needs a real handler and a media type.** The lab's
   `ApiExceptionHandler` extends `ResponseEntityExceptionHandler`, overrides
   `handleMethodArgumentNotValid` to build a 400 `ProblemDetail` with a list of field
@@ -499,10 +490,10 @@ Two practical lessons came out of running this lab:
 `MockMvcTester` is the AssertJ-native wrapper around MockMvc; Boot auto-configures it
 when AssertJ is present, and the reference uses `assertThat(mvc.get()...)`
 ([Spring Boot 4.2: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)).
-It is a style choice, not a different layer. The lab uses classic `MockMvc` for its
-familiar `jsonPath` matchers; AssertJ-only teams can migrate without changing slice
-semantics. MockMvc does not open a real TCP connection, so the lab also has a
-`RANDOM_PORT` test.
+It is a style choice, not a different layer. The lab uses `MockMvc` with its
+familiar `jsonPath` matchers; AssertJ-only teams can use `MockMvcTester` without
+changing slice semantics. MockMvc does not open a real TCP connection, so the lab
+also has a `RANDOM_PORT` test.
 
 ### 2.4 The data slice: `@DataJpaTest`, rollback, and real databases
 
@@ -541,17 +532,12 @@ database rather than Hibernate's first-level cache. That distinction matters:
 without a flush/clear, a repository test can pass while the generated SQL is wrong,
 because Hibernate returns the already-managed entity from the persistence context.
 
-H2 or another embedded database is a good default for entity mapping and derived
-queries, but it is not a PostgreSQL substitute. Testing Spring Boot Applications
-Demystified explains the risk bluntly: an in-memory database may not support
-production-specific features used by Flyway migrations, and maintaining a second
-set of DDL scripts for H2 adds maintenance cost
-(Book: Testing Spring Boot Applications Demystified, 2023, PDF p. 78). The same
-concern applies to PostgreSQL types such as `JSONB`, locking behavior, constraint
-semantics, and driver-specific SQL. When a query or migration depends on those
-features, run the test against PostgreSQL. You can disable the embedded database
-replacement with `@AutoConfigureTestDatabase(replace = Replace.NONE)` or point the
-slice at a Testcontainers database through `@ServiceConnection`
+H2 is a fast embedded database for entity mapping, derived queries, and repository
+contract tests. When the contract depends on PostgreSQL types such as `JSONB`,
+locking, constraint timing, or driver-specific SQL, run the test against PostgreSQL.
+You can point the slice at a PostgreSQL Testcontainers database with
+`@AutoConfigureTestDatabase(replace = Replace.NONE)` and `@ServiceConnection`, or
+use a full `@SpringBootTest` with a Spring-managed container bean
 ([Spring Boot 4.2: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)).
 
 The lab's `BookRepositoryTest` runs against embedded H2 supplied only on the test
@@ -587,22 +573,18 @@ the same migration history.
 
 ### 2.5 Other slices: JSON, REST client, JDBC, and reactive web
 
-`@JsonTest` is the exception that proves the rule about Boot 4 package moves. The
-4.2 reference says `@JsonTest` comes from the `spring-boot-test-autoconfigure`
-module and auto-configures the supported JSON mapper: Jackson `JsonMapper` (plus
-`@JacksonComponent` and `JacksonModule` beans), deprecated Jackson 2 `ObjectMapper`,
-Gson, or Jsonb; `@AutoConfigureJsonTesters` customizes the testers, and
-`JacksonTester`, `GsonTester`, `JsonbTester`, and `BasicJsonTester` are
-auto-injectable helper fields
-([Spring Boot 4.2: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)).
-The 4.2.1 Javadoc and the documentation snippet confirm the package remains
-`org.springframework.boot.test.autoconfigure.json.JsonTest`
+`@JsonTest` comes from the shared `spring-boot-test-autoconfigure` module and package
+`org.springframework.boot.test.autoconfigure.json`
 ([Spring Boot 4.2.1 API: JsonTest](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/test/autoconfigure/json/JsonTest.html)).
+The 4.2 reference says it auto-configures the available supported JSON mapper:
+Jackson 3 `JsonMapper` (plus `@JacksonComponent` and `JacksonModule` beans), Gson,
+or Jsonb;
+`@AutoConfigureJsonTesters` customizes the testers, and `JacksonTester`,
+`GsonTester`, `JsonbTester`, and `BasicJsonTester` are auto-injectable helper fields
+([Spring Boot 4.2: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)).
 Pro Spring Boot 4 notes that this slice is included in the core
 `spring-boot-starter-test` utility set
-(Book: Pro Spring Boot 4, 2026, Ch. 10 PDF p. 285). Cloud Native Spring in Action
-shows the same slice with `JacksonTester<Book>` and JsonPath-based assertions
-(Book: Cloud Native Spring in Action, 2023, Ch. 3 PDF p. 135).
+(Book: Pro Spring Boot 4, 2026, Ch. 10 PDF p. 285).
 
 The lab's `BookJsonTest` verifies both directions with Jackson 3: serializing a
 `BookResponse` with `hasJsonPathStringValue`/`hasJsonPathNumberValue`, deserializing
@@ -642,31 +624,25 @@ without Spring Data JDBC; by default it configures an embedded database and a
 `spring-boot-webclient-test` cover reactive web and reactive client slices, while
 `@WebServiceClientTest` and `@WebServiceServerTest` cover Spring Web Services
 ([Spring Boot 4.2: Test Modules](https://docs.spring.io/spring-boot/4.2/reference/testing/test-modules.html)).
-Cloud Native Spring in Action shows both a `@JsonTest` slice and a reactive
-`@WebFluxTest` slice with a mocked service (the book's 2023 example uses the older
-`@MockBean`; use `@MockitoBean` in Boot 4.2)
-(Book: Cloud Native Spring in Action, 2023, Ch. 3 PDF p. 135; Ch. 8 PDF p. 324).
-For a non-reactive Spring MVC application, do not add WebFlux test starters just
-because the slice name exists; choose the slice that matches the stack under test.
+Choose the slice that matches the stack under test: `@WebMvcTest` for Servlet MVC,
+`@WebFluxTest` for reactive web, and the corresponding client slice for the HTTP
+client in use.
 
-Finally, a full `@SpringBootTest` can still use slice-like testing tools without
-becoming a slice. In Boot 4, `@SpringBootTest` no longer provides MockMvc support
-automatically; add `@AutoConfigureMockMvc` when you want MockMvc over the full
-context
-([Spring Boot 4.0 Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)).
-For a real random port, add `@AutoConfigureRestTestClient` and inject
-`RestTestClient`; the reference says the configured client resolves relative links
-to the running server and provides a dedicated response-assertion API
+Finally, a full `@SpringBootTest` can use the same testing tools without becoming a
+slice. Add `@AutoConfigureMockMvc` when you want MockMvc over the full context, and
+add `@AutoConfigureRestTestClient` and inject `RestTestClient` when you want a REST
+client; the reference says the configured client resolves relative links to the
+running server and provides a dedicated response-assertion API
 ([Spring Boot 4.2: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)).
-Boot 4.2 deprecates `TestRestTemplate` in favor of `RestTestClient`, which can use
-a mock transport or a live server depending on the test type
-([Spring Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes)).
-The lab uses `@SpringBootTest` + `@AutoConfigureMockMvc` for the H2 full-context
+`RestTestClient` works with a mock transport or a live server depending on the test
+type. The lab uses `@SpringBootTest` + `@AutoConfigureMockMvc` for the H2 full-context
 test and `@SpringBootTest(RANDOM_PORT)` + `@AutoConfigureRestTestClient` for the
 PostgreSQL test. In the lab's Spring Framework 7.1.1 API, the typed
 `RestTestClient.BodySpec` returned by `expectBody(Class)` has `isEqualTo`, `value`,
 `consumeWith`, and `returnResult` operations; JSONPath assertions live on the
-`BodyContentSpec` returned by the no-argument `expectBody()`. The lab asserts a typed
+`BodyContentSpec` returned by the no-argument `expectBody()`
+([Spring Framework 7.1.1 API: RestTestClient.BodySpec](https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/test/web/servlet/client/RestTestClient.BodySpec.html)).
+The lab asserts a typed
 `BookResponse` equality on `BodySpec`, which is clearer and stricter than string
 matching; do not assume `BodySpec` itself exposes `jsonPath` because a blog or book
 example shows JSONPath assertions elsewhere on the client API.
@@ -678,23 +654,21 @@ test class can start a container before the tests run. The Spring Boot reference
 frames the value directly: it is especially useful for integration tests that talk
 to a real backend service such as MySQL, MongoDB, Cassandra, or PostgreSQL
 ([Spring Boot 4.2: Testcontainers](https://docs.spring.io/spring-boot/4.2/reference/testing/testcontainers.html)).
-For a persistence test, a real database catches dialect differences, constraint
-violations, generated SQL, and driver behavior that H2 cannot reproduce.
+For a persistence test, a real database verifies dialect behavior, constraint
+violations, generated SQL, and driver behavior.
 
-The module layout changed in Testcontainers 2.x. All modules are prefixed with
-`testcontainers-`, and container classes moved to `org.testcontainers.<module>`
-packages: for example, `org.testcontainers:mysql` became
-`org.testcontainers:testcontainers-mysql`, and `MySQLContainer` moved to
-`org.testcontainers.mysql`
-([Testcontainers 2.0.0 Release Notes](https://github.com/testcontainers/testcontainers-java/releases/tag/2.0.0)).
-PostgreSQL follows the same rule: the module is
-`org.testcontainers:testcontainers-postgresql`, the class is
-`org.testcontainers.postgresql.PostgreSQLContainer`, and the Testcontainers docs
-show the dependency at version 2.0.5
+Testcontainers 2.0.5 uses `testcontainers-*` module names and container classes in
+`org.testcontainers.<module>` packages. PostgreSQL uses the module
+`org.testcontainers:testcontainers-postgresql` and the class
+`org.testcontainers.postgresql.PostgreSQLContainer`, with the dependency pinned at
+2.0.5 in the module documentation
 ([Testcontainers for Java: Postgres Module](https://java.testcontainers.org/modules/databases/postgres/)).
-In the 2.0.5 artifact used by this chapter, `PostgreSQLContainer` is not generic;
-write `PostgreSQLContainer`, not `PostgreSQLContainer<?>`. The Postgres module does
-not bring a JDBC driver automatically, so the application must declare one
+`PostgreSQLContainer` extends `JdbcDatabaseContainer<PostgreSQLContainer>` with no
+wildcard, so declare it simply as `PostgreSQLContainer`
+([Testcontainers for Java: Postgres Module](https://java.testcontainers.org/modules/databases/postgres/),
+[Testcontainers 2.0.5 PostgreSQLContainer source](https://github.com/testcontainers/testcontainers-java/blob/2.0.5/modules/postgresql/src/main/java/org/testcontainers/postgresql/PostgreSQLContainer.java)).
+The Postgres module does not add a JDBC driver automatically, so the application
+declares one
 ([Testcontainers for Java: Postgres Module](https://java.testcontainers.org/modules/databases/postgres/)).
 The lab declares `org.postgresql:postgresql` as a main `runtimeOnly` dependency,
 while Testcontainers modules and `spring-boot-testcontainers` stay in test scope.
@@ -708,10 +682,9 @@ difference is important:
    `@Container` field and calls its lifecycle methods. Static fields are shared
    across test methods: they start once before the first test and stop after the
    last; instance fields start and stop for every test method
-   ([Testcontainers for Java: Jupiter / JUnit 5](https://java.testcontainers.org/test_framework_integration/junit_5/)).
-   The extension is only tested for sequential execution; the documentation says
-   parallel test execution is unsupported and may have unintended side effects
-   ([Testcontainers for Java: Jupiter / JUnit 5](https://java.testcontainers.org/test_framework_integration/junit_5/)).
+   ([Testcontainers for Java: Jupiter extension](https://java.testcontainers.org/test_framework_integration/junit_5/)).
+   The extension is documented for sequential execution
+   ([Testcontainers for Java: Jupiter extension](https://java.testcontainers.org/test_framework_integration/junit_5/)).
 2. **Spring-managed bean.** Declare the container as a `@Bean` in a test
    configuration and put `@ServiceConnection` on the bean method. Spring creates
    and starts container beans before all other beans and stops them after the
@@ -719,24 +692,18 @@ difference is important:
    up while it is still available
    ([Spring Boot 4.2: Testcontainers](https://docs.spring.io/spring-boot/4.2/reference/testing/testcontainers.html)).
 
-Boot recommends the second form when application beans rely on the container, and
-when the application context may remain cached beyond a test class. The reference
-explicitly warns that Testcontainers-managed containers give no guarantee about
-shutdown order; a container can stop before the beans that use it are cleaned up,
-causing connection errors, and a cached context that outlives a stopped container
-can fail in later tests or destruction callbacks
+Boot recommends the Spring-managed bean form when application beans rely on the
+container and when the application context may remain cached beyond a test class.
+Spring creates and starts container beans before all other beans and stops them
+after the destruction of all other beans, so dependent beans are cleaned up while
+the container is still available
 ([Spring Boot 4.2: Testcontainers](https://docs.spring.io/spring-boot/4.2/reference/testing/testcontainers.html)).
-This is not theoretical. The lab was first written with the classic
-`@Testcontainers` + `@Container @ServiceConnection` static field. The functional
-tests passed, but the test JVM logged Hikari validation warnings and a 30-second
-connection timeout during shutdown because the container stopped before the cached
-Spring context closed. Moving the container into a nested `@TestConfiguration` as a
-`@Bean @ServiceConnection` removed the warnings and produced a clean shutdown. The
-JUnit-extension style is still valid for isolated tests that close their context or
-when container fields are the simplest option, as Learning Spring Boot 4 shows in
-its `@Testcontainers` + `@DataJpaTest` + `@Container @ServiceConnection` example
-(Book: Learning Spring Boot 4, 2026, Ch. 5 PDF pp. 202-203), but choose the
-ownership model deliberately.
+This matches the lab's nested `@TestConfiguration` with a
+`@Bean @ServiceConnection` method. The JUnit extension (`@Testcontainers` +
+`@Container @ServiceConnection`) is concise for isolated tests and appears in
+Learning Spring Boot 4 (Book: Learning Spring Boot 4, 2026, Ch. 5 PDF pp. 202-203).
+Choose the ownership model deliberately: use the Spring-managed bean when the
+context is cached or application beans depend on the container.
 
 `@ServiceConnection` is the glue between the container and Boot's connection
 details. It can annotate a field, a method, or another annotation, and it marks the
@@ -778,12 +745,14 @@ seconds for the first mapped network port to listen; you can extend the timeout 
 `withStartupTimeout()` or use `waitingFor(...)` with HTTP, healthcheck, or other wait
 strategies
 ([Testcontainers for Java: Waiting for containers](https://java.testcontainers.org/features/startup_and_waits)).
-PostgreSQL module containers normally provide a database-aware wait, so a hard-coded
-`sleep` in test code is both slower and less reliable than relying on the
-container/Testcontainers wait and a bounded startup timeout. When a startup timeout
-fails, read the container logs in the test report; the lab log shows image pull,
-startup duration, and the bound JDBC URL, which is the quickest way to tell a slow
-startup from a wrong port or credential.
+In Testcontainers 2.0.5, `PostgreSQLContainer` waits on the log message `database
+system is ready to accept connections` (two matches, with a 60-second startup
+timeout) and overrides `waitUntilContainerStarted()` to run that wait strategy
+([Testcontainers 2.0.5 PostgreSQLContainer source](https://github.com/testcontainers/testcontainers-java/blob/2.0.5/modules/postgresql/src/main/java/org/testcontainers/postgresql/PostgreSQLContainer.java)).
+Rely on the container's wait strategy and a bounded startup timeout instead of
+hard-coded sleeps. When a startup timeout occurs, read the container logs in the
+test report; the lab log shows image pull, startup duration, and the bound JDBC
+URL, which distinguishes a slow startup from a wrong port or credential.
 
 Cleanup and CI are part of the design. A Testcontainers run needs a reachable Docker
 (or compatible) daemon; Testcontainers discovers it through `DOCKER_HOST`,
@@ -794,16 +763,16 @@ automatic cleanup of dead containers at JVM shutdown; environments that disallow
 privileged Ryuk container can set `TESTCONTAINERS_RYUK_DISABLED=true`, after which
 cleanup still happens at normal JVM shutdown unless the JVM is killed with `-9`
 ([Testcontainers for Java: Custom configuration](https://java.testcontainers.org/features/configuration)).
-Container reuse is experimental: it keeps containers running for later executions
-with the same configuration, requires explicit opt-in (`TESTCONTAINERS_REUSE_ENABLE=true`
-or a user `~/.testcontainers.properties` entry) and `withReuse(true)`, and must not
-be controlled through classpath properties; the documentation says reusable
-containers are not suited for CI and are not fully supported for cleanup/networking
+Reusable Containers is documented as an experimental feature: enable it with
+`TESTCONTAINERS_REUSE_ENABLE=true` or `testcontainers.reuse.enable=true` in
+`~/.testcontainers.properties`, call `withReuse(true)`, and expect reused
+containers to stay running after the test run; the documentation marks reuse as
+not suited for CI
 ([Testcontainers for Java: Reusable Containers](https://java.testcontainers.org/features/reuse/)).
-For CI, start a fresh container per test context, pin the image tag, pre-pull or
-cache the image in the runner, and keep integration tests in a job that has Docker
-available. The lab's PostgreSQL image `postgres:19-alpine` and Ryuk image were
-available locally, so verification did not depend on a registry pull.
+Keep CI jobs on fresh containers: pin the image tag, pre-pull or cache the image in
+the runner, and run integration tests in a job that has Docker available. The lab's
+PostgreSQL image `postgres:19-alpine` and Ryuk image were available locally, so
+verification did not depend on a registry pull.
 
 The lab's container setup is deliberately small and ownership-safe:
 
@@ -827,15 +796,14 @@ a book through `RestTestClient` and reads it back over the real server. Both run
 about 11 seconds on the pinned toolchain, including container startup. Section 9
 lists the exact commands and evidence.
 
-## 3. Modern usage (Java 25 / Spring Framework 7.1.1 / Spring Boot 4.2.1)
+## 3. Modern usage (Java 27 / Spring Framework 7.1.1 / Spring Boot 4.2.1)
 
 ### 3.1 Build setup and production-shaped API code
 
 The lab's build is intentionally explicit about which test starter owns each slice.
-The migration guide states that all test starter POMs bring
-`spring-boot-starter-test` transitively, so the build does not declare the general
-starter separately; it lists the technologies under test instead
-([Spring Boot 4.0 Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)):
+It declares the focused test starter for each technology under test, following
+Spring Boot 4.2's starter naming convention
+([Spring Boot 4.2: Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html)):
 
 ```kotlin
 // code/java-spring-boot-test-slices/build.gradle.kts
@@ -849,7 +817,7 @@ version = "0.1.0"
 
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(25)
+        languageVersion = JavaLanguageVersion.of(27)
     }
 }
 
@@ -883,17 +851,18 @@ tasks.test {
 }
 ```
 
-Four dependency decisions matter. Boot 4 split JSON support into its own starter
-pair, so `spring-boot-starter-jackson` is explicit rather than relying on a
-transitive coincidence
-([Spring Boot 4.0 Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)).
+Four dependency decisions matter. The build pairs each runtime technology with its
+dedicated test starter: `spring-boot-starter-jackson` with
+`spring-boot-starter-jackson-test`, `spring-boot-starter-webmvc` with
+`spring-boot-starter-webmvc-test`, and so on
+([Spring Boot 4.2: Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html)).
 `spring-boot-starter-restclient` is on the main classpath for `CatalogClient`'s
 `RestClient.Builder`, while `spring-boot-starter-restclient-test` brings the client
 test slice. H2 is `testRuntimeOnly` and the PostgreSQL driver is `runtimeOnly`, so
 tests and deployments each get the right database. Testcontainers modules and
-`spring-boot-testcontainers` are test-only. Resolved versions from the Boot 4.2.1
-BOM: Spring Framework 7.1.1, JUnit Jupiter 6.1.3, Testcontainers 2.0.5, Jackson
-3.1.9, H2 2.5.252, and PostgreSQL JDBC 42.7.15.
+`spring-boot-testcontainers` are test-only. The Boot 4.2.1 BOM is the version source:
+Spring Framework 7.1.1, JUnit Jupiter 6.1.3, Testcontainers 2.0.5, Jackson 3.1.9,
+H2 2.5.252, and PostgreSQL JDBC 42.7.15.
 
 The production-shaped API is deliberately small so each test has a clear target.
 `CreateBookRequest` is a record with Jakarta validation annotations; `Book` is a
@@ -1207,129 +1176,90 @@ status matcher. Avoid `Thread.sleep`; use bounded waits such as Awaitility or a
 container wait strategy, and make timeouts short enough that a hung test fails with
 a useful message.
 
-Production implications begin with what the tests do not cover. The lab uses
-`spring.jpa.hibernate.ddl-auto=create-drop` in test resources so both databases get
-a schema quickly; a production application should use Flyway or Liquibase and test
-migrations, not rely on Hibernate DDL. H2 is test-only in this module; its presence
-on the test runtime classpath must not leak into the production jar. The PostgreSQL
-container is a real server with a real driver, but it is still not production:
-network latency, connection pool sizing, failover, TLS, and managed-database
-configuration need separate verification. Testcontainers tests belong in an
-integration job with Docker available, while unit and slice tests should stay fast
-and runnable without Docker. Keep image tags pinned, avoid secret values in test
-logs, and treat flaky container tests as defects rather than rerunning them until
+Production readiness extends the lab with production configuration and deployment
+checks. Use Flyway or Liquibase for schema migrations and test those migrations; keep
+H2 test-only and out of the production jar. The PostgreSQL container runs a real
+server and driver, while network latency, connection pool sizing, failover, TLS, and
+managed-database configuration need environment-specific verification. Testcontainers
+tests belong in an integration job with Docker available, while unit and slice tests
+stay fast and runnable without Docker. Keep image tags pinned, avoid secret values in
+test logs, and treat flaky container tests as defects rather than rerunning them until
 they pass.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in Spring Boot 4.2.1
 
-Spring Boot 4.0 modularized the runtime and the test infrastructure. The migration
-guide states that all Spring Boot test modules are named
-`spring-boot-<technology>-test`, their root package is
-`org.springframework.boot.<technology>.test`, and all test starter POMs are named
-`spring-boot-starter-<technology>-test`; test starters bring
-`spring-boot-starter-test` transitively, so projects should list the technologies
-under test instead of declaring the general starter everywhere
-([Spring Boot 4.0 Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)).
-That naming rule explains the new slice imports, but there is one important
-exception: `@JsonTest` still lives in `spring-boot-test-autoconfigure` and package
-`org.springframework.boot.test.autoconfigure.json` in Boot 4.2
-([Spring Boot 4.2: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html),
-[Spring Boot 4.2.1 API: JsonTest](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/test/autoconfigure/json/JsonTest.html)).
-Always check the 4.2 Javadoc rather than mechanically rewriting old imports from a
-module-name rule.
+Spring Boot 4.2.1 supports Java 17 through Java 27, and the lab uses Java 27 as its
+upper supported bound
+([Spring Boot 4.2: System Requirements](https://docs.spring.io/spring-boot/4.2/system-requirements.html)).
+Test modules are named `spring-boot-<technology>-test`, their root package is
+`org.springframework.boot.<technology>.test`, and each technology starter has a
+companion test starter
+([Spring Boot 4.2: Test Modules](https://docs.spring.io/spring-boot/4.2/reference/testing/test-modules.html),
+[Spring Boot 4.2: Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html)).
+`@JsonTest` is provided by the shared `spring-boot-test-autoconfigure` module and
+package `org.springframework.boot.test.autoconfigure.json`
+([Spring Boot 4.2.1 API: JsonTest](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/test/autoconfigure/json/JsonTest.html)).
+This table is the current API map for a Spring Boot 4.2.1 project on Java 27:
 
-| Area | Boot 3 / older habit | Boot 4.2.1 target |
+| Capability | Current API / module | What it provides |
 |---|---|---|
-| Test modules and starters | `spring-boot-starter-test` plus scattered test libraries | focused `spring-boot-starter-<tech>-test` companions; `spring-boot-starter-test` is transitive |
-| Web slice | `org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTest` | `org.springframework.boot.webmvc.test.autoconfigure.WebMvcTest` in `spring-boot-webmvc-test` |
-| Data JPA slice | `org.springframework.boot.test.autoconfigure.orm.jpa.DataJpaTest` | `org.springframework.boot.data.jpa.test.autoconfigure.DataJpaTest` in `spring-boot-data-jpa-test` |
-| REST client slice | old test-autoconfigure package | `org.springframework.boot.restclient.test.autoconfigure.RestClientTest` in `spring-boot-restclient-test` |
-| JSON slice | `org.springframework.boot.test.autoconfigure.json.JsonTest` | unchanged package and module in 4.2 |
-| Mocking beans | `@MockBean`, `@SpyBean` | removed in Boot 4; use `@MockitoBean`, `@MockitoSpyBean` from Spring Framework (`org.springframework.test.context.bean.override.mockito`) |
-| `@SpringBootTest` + MockMvc | MockMvc auto-configured by `@SpringBootTest` | add `@AutoConfigureMockMvc` (package `org.springframework.boot.webmvc.test.autoconfigure`) |
-| `@SpringBootTest` + REST client | `TestRestTemplate` auto-provided | no automatic client bean; add `@AutoConfigureRestTestClient` and use `RestTestClient` (or `@AutoConfigureTestRestTemplate` for the legacy client) |
-| `@ServiceConnection` | same annotation, often in `org.springframework.boot.testcontainers.service.connection` | unchanged package; `spring-boot-testcontainers` test dependency required |
-| Property-mapping annotation | `org.springframework.boot.test.autoconfigure.properties.PropertyMapping` | moved to `org.springframework.boot.test.context`; skip attribute uses `PropertyMapping.Skip` |
-| JUnit baseline | JUnit 5.x modules with separate versions | JUnit 6.1.3 managed by the Boot BOM; Platform/Jupiter/Vintage share one version; Java 17 baseline |
-| Testcontainers | 1.x modules and `org.testcontainers.containers.*` classes | Testcontainers 2.0.5 managed by the Boot BOM; `testcontainers-*` modules; relocated packages such as `org.testcontainers.postgresql.PostgreSQLContainer` |
+| Test modules | `spring-boot-test`, `spring-boot-test-autoconfigure`, focused `spring-boot-<technology>-test` modules | core test support, slice auto-configuration, and technology-scoped slices |
+| Web slice | `@WebMvcTest` in `org.springframework.boot.webmvc.test.autoconfigure` from `spring-boot-webmvc-test` | MVC slice with auto-configured `MockMvc` and `MockMvcTester` |
+| Data slice | `@DataJpaTest` in `org.springframework.boot.data.jpa.test.autoconfigure` from `spring-boot-data-jpa-test` | entities, Spring Data repositories, `TestEntityManager`, and transactional rollback |
+| JSON slice | `@JsonTest` in `org.springframework.boot.test.autoconfigure.json` from `spring-boot-test-autoconfigure` | JSON mapper auto-configuration and `JacksonTester`/`GsonTester`/`JsonbTester` |
+| REST client slice | `@RestClientTest` in `org.springframework.boot.restclient.test.autoconfigure` from `spring-boot-restclient-test` | `RestClient.Builder`, `MockRestServiceServer`, and client request/response assertions |
+| Bean overrides | `@MockitoBean`, `@MockitoSpyBean` in `org.springframework.test.context.bean.override.mockito` | context-local mocks and spies with `REPLACE`, `REPLACE_OR_CREATE`, and `WRAP` strategies |
+| Full-context HTTP | `@SpringBootTest` with `@AutoConfigureMockMvc` or `@AutoConfigureRestTestClient` | MockMvc over the full context or `RestTestClient` against mock transport or a live server |
+| Service connection | `@ServiceConnection` from `spring-boot-testcontainers` | connection details for supported containers, with precedence over connection properties |
+| JUnit Jupiter | JUnit Jupiter 6.1.3 managed by the Boot BOM | `@DefaultLocale`, `@DefaultTimeZone`, system-property extension, `@TempDir` deletion strategy, and GraalVM 25 Platform fix |
+| Testcontainers | Testcontainers 2.0.5 managed by the Boot BOM | `testcontainers-*` modules, `org.testcontainers.postgresql.PostgreSQLContainer`, and Spring-managed container beans |
+| JSON binding | Jackson 3.1.9 managed by the Boot BOM | Jackson 3 `JsonMapper` auto-configuration and `JacksonTester` in `@JsonTest` |
 
-`@MockBean` and `@SpyBean` removal is the change most likely to break existing
-source code. The migration guide says the new annotations are allowed as fields in
-test classes but not in `@Configuration` classes; shared mock declarations that
-used `@MockBean` in a configuration class need a different design, such as a test
-configuration with explicit `@Bean` mocks or per-test `@MockitoBean` fields
-([Spring Boot 4.0 Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)).
-Spring Framework documents the replacement infrastructure as bean overrides with
-`REPLACE`, `REPLACE_OR_CREATE`, and `WRAP` strategies; a `@MockitoSpyBean` uses the
-wrapping strategy and still interacts with AOP proxies
+Bean overriding is built into the Spring TestContext framework: annotate the test
+class or a non-static field, and the framework applies a `BeanOverrideStrategy`. `REPLACE` replaces a bean and fails if it does not exist,
+`REPLACE_OR_CREATE` replaces it if present or creates it otherwise, and `WRAP`
+retrieves the original bean and wraps it. `@MockitoSpyBean` uses the wrapping
+strategy, and AOP proxies still wrap the spy target, which matters when transaction,
+caching, or retry proxies are involved
 ([Spring Framework 7.1: Bean Overriding in Tests](https://docs.spring.io/spring-framework/reference/testing/testcontext-framework/bean-overriding.html)).
-Pro Spring Boot 4 summarizes the practical rule: `@MockitoSpyBean` requires the
-bean to already exist in the context and will not create one for you
-(Book: Pro Spring Boot 4, 2026, Ch. 10 PDF p. 293). If a Boot 3 test class uses
-`@MockBean` and `@SpyBean`, migrate both imports and verify that spies target real
-beans rather than accidentally creating mocks.
+Pro Spring Boot 4 notes that `@MockitoSpyBean` requires the bean to already exist in
+the context (Book: Pro Spring Boot 4, 2026, Ch. 10 PDF p. 293).
 
-Boot 4 also removed the automatic MockMvc/TestRestTemplate/WebClient beans from
-`@SpringBootTest`. For MockMvc you add `@AutoConfigureMockMvc`; for a real or mock
-transport REST test client you add `@AutoConfigureRestTestClient` and use
-`RestTestClient`
-([Spring Boot 4.0 Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)).
-Boot 4.2 then deprecated `TestRestTemplate` itself and calls `RestTestClient` an
-obvious replacement; it can be injected with `@AutoConfigureRestTestClient` and
-uses a mock transport or a live server depending on the test type
-([Spring Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes)).
-`@PropertyMapping` moved from the old test-autoconfigure package to
-`org.springframework.boot.test.context`, and its `skip` attribute now uses
-`PropertyMapping.Skip`; custom test annotations that read `@PropertyMapping` must
-update both imports ([Spring Boot 4.0 Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)).
-The migration guide also offers `spring-boot-starter-classic` and
-`spring-boot-starter-test-classic` as transitional classpaths for large
-migrations; use them as a bridge, not as the final Boot 4 dependency set
-([Spring Boot 4.0 Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)).
-
-JUnit 6 changed the ecosystem baseline without replacing the Jupiter programming
-model. JUnit's upgrade guide says JUnit 6.0.0 raises the Java baseline to 17, uses
-one version number for Platform, Jupiter, and Vintage, adopts JSpecify nullability
-annotations, and its removed-modules list includes `junit-platform-jfr`,
-`junit-platform-runner`, and `junit-platform-suite-commons`; the guide recommends
-treating 6.0 as a mostly drop-in upgrade because only APIs deprecated for more than
-two years were removed
-([JUnit 6: Upgrading to JUnit 6.0](https://github.com/junit-team/junit-framework/wiki/Upgrading-to-JUnit-6.0)).
-Java 25 is well above that baseline, so the main migration work is removing
-obsolete JUnit 5-era version overrides and APIs, not changing test annotations. The
-JUnit 6.1.3 release notes record a GraalVM 25 reachability fix in the Platform and
-no Jupiter changes since 6.1.0; 6.1.0 added built-in `@DefaultLocale`,
-`@DefaultTimeZone`, system-property, and `@TempDir` enhancements
-([JUnit 6.1.3 Release Notes](https://docs.junit.org/6.1.3/release-notes.html)).
-Boot's test starter still supports JUnit 4 tests through the separate
-`junit-vintage-engine` dependency if a legacy suite has not migrated yet
-([Spring Boot 4.2: Testing](https://docs.spring.io/spring-boot/4.2/reference/testing/index.html));
-new tests should use Jupiter.
-
-Testcontainers 2.x changed artifact names, package names, and minimum platform
-support. The 2.0.0 release notes list removal of JUnit 4 support, the
-`testcontainers-` module prefix, and relocation of container classes to
-`org.testcontainers.<module>`
-([Testcontainers 2.0.0 Release Notes](https://github.com/testcontainers/testcontainers-java/releases/tag/2.0.0)).
-In the 2.0.5 PostgreSQL artifact the container is
-`org.testcontainers.postgresql.PostgreSQLContainer` and is not generic, unlike the
-familiar 1.x examples; old snippets such as `PostgreSQLContainer<?>` fail to
-compile and `org.testcontainers:postgresql` must become
-`org.testcontainers:testcontainers-postgresql`. The lab's Spring Boot 4.2.1 BOM (`spring-boot-dependencies-4.2.1.pom`)
-sets `testcontainers.version=2.0.5`, so versionless test dependencies resolve
-correctly; the 4.2 release notes list JUnit Jupiter 6.1.3 and Jackson 3.1.9
-([Spring Boot 4.2.1 BOM](https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-dependencies/4.2.1/spring-boot-dependencies-4.2.1.pom),
-[Spring Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes)). The
-Testcontainers JUnit extension still uses `@Testcontainers` and `@Container`, but
-static fields are shared per class, instance fields restart per method, and the
-extension is documented only for sequential execution
-([Testcontainers for Java: Jupiter / JUnit 5](https://java.testcontainers.org/test_framework_integration/junit_5/)).
-Finally, Boot 4 uses Jackson 3 as its preferred JSON library, with package moves
-from `com.fasterxml.jackson` to `tools.jackson` except for `jackson-annotations`
-([Spring Boot 4.0 Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide));
-this is why `@JsonTest` documentation now names Jackson `JsonMapper` first and
-marks Jackson 2 support deprecated
+On a full `@SpringBootTest`, add `@AutoConfigureMockMvc` for MockMvc and
+`@AutoConfigureRestTestClient` for a `RestTestClient`; the client works with a mock
+transport or a live server depending on the test type
 ([Spring Boot 4.2: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)).
+`RestTestClient` resolves relative links to a running server and provides typed
+body assertions through `BodySpec` (`isEqualTo`, `value`, `consumeWith`,
+`returnResult`) and JSONPath assertions through `BodyContentSpec`
+([Spring Framework 7.1.1 API: RestTestClient.BodySpec](https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/test/web/servlet/client/RestTestClient.BodySpec.html),
+[Spring Boot 4.2: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)).
+
+JUnit Jupiter 6.1.3 is managed by the Boot BOM. JUnit 6.1.0 introduced
+`@DefaultLocale`, `@DefaultTimeZone`, a system-property extension, and a configurable
+`@TempDir` deletion strategy; 6.1.3 includes a GraalVM 25 reachability-metadata fix
+in the Platform and has no Jupiter changes since 6.1.0
+([JUnit 6.1.3 Release Notes](https://docs.junit.org/6.1.3/release-notes.html)).
+Use JUnit Jupiter for new tests and keep Platform, Jupiter, and any other JUnit
+modules on the single BOM-managed version.
+
+Testcontainers 2.0.5 is managed by the Boot BOM. Its module names carry the
+`testcontainers-` prefix and its container classes live in
+`org.testcontainers.<module>` packages. The PostgreSQL module is
+`org.testcontainers:testcontainers-postgresql`, with a non-generic
+`org.testcontainers.postgresql.PostgreSQLContainer` class, and the module requires
+the application to declare a JDBC driver
+([Testcontainers for Java: Postgres Module](https://java.testcontainers.org/modules/databases/postgres/)).
+Spring Boot's `@ServiceConnection` turns a supported container into
+`ConnectionDetails` through `ContainerConnectionDetailsFactory`; for a
+`JdbcDatabaseContainer` it produces `JdbcConnectionDetails`, which takes precedence
+over connection-related properties
+([Spring Boot 4.2: Testcontainers](https://docs.spring.io/spring-boot/4.2/reference/testing/testcontainers.html)).
+Spring Boot 4.2.1 uses Jackson 3 as its preferred JSON library: the Boot BOM manages
+Jackson 3.1.9, and `@JsonTest` auto-configures Jackson 3 `JsonMapper` alongside
+`@JacksonComponent` and `JacksonModule`, with Gson and Jsonb as alternative mappers
+([Spring Boot 4.2.1 Dependencies BOM](https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-dependencies/4.2.1/spring-boot-dependencies-4.2.1.pom),
+[Spring Boot 4.2: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)).
 
 ## 5. Alternatives and trade-offs
 
@@ -1352,7 +1282,7 @@ exercise the web layer at different levels:
 
 | Tool | Server | Assertion style | Best for |
 |---|---|---|---|
-| `MockMvc` | mock servlet environment, no port | Hamcrest `jsonPath`, `status()` | classic MVC slice tests; familiar matchers |
+| `MockMvc` | mock servlet environment, no port | Hamcrest `jsonPath`, `status()` | familiar MVC slice tests; `jsonPath` matchers |
 | `MockMvcTester` | mock servlet environment, no port | AssertJ fluent assertions | teams standardizing on AssertJ |
 | `RestTestClient` | mock transport or live `RANDOM_PORT` server | `RestClient`-like fluent API; typed body specs, built-in assertions | end-to-end HTTP tests with real server or client-style tests |
 | `WebTestClient` | mock MVC or reactive server | reactive `ExchangeResult` API | WebFlux/reactive stacks or Boot tests that use WebTestClient |
@@ -1361,21 +1291,16 @@ Boot documents all four integrations for the mock web environment
 ([Spring Boot 4.2: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)).
 The lab uses `MockMvc` in the web slice and the full H2 test, and `RestTestClient`
 for the real PostgreSQL server. Choosing `RestTestClient` for a real-server test
-avoids the half-migrated `TestRestTemplate` API, which Boot 4.2 deprecates
-([Spring Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes)).
-Do not test a real server just to prove a controller mapping; reserve real ports
-for behavior that MockMvc cannot reproduce, such as filters, real HTTP
-serialization, error dispatch, or a separate server transaction.
+gives typed body assertions and one client API for mock transport and live servers
+([Spring Boot 4.2: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html)).
+Reserve real ports for behavior that MockMvc does not model, such as filters, real
+HTTP serialization, error dispatch, or a separate server transaction.
 
-**H2 vs Testcontainers.** H2 is fast, needs no Docker, and is useful for entity
-mapping and derived queries. It is a poor substitute for PostgreSQL when the risk
-is SQL dialect, PostgreSQL types, migrations, locking, constraints, or driver
-behavior; Testing Spring Boot Applications Demystified warns that Flyway scripts may
-use database-specific features incompatible with an in-memory database
-(Book: Testing Spring Boot Applications Demystified, 2023, PDF p. 78). Run the
-bulk of persistence tests on H2 and keep a focused Testcontainers test for the
-production database contract. Avoid pretending that all database behavior is
-covered just because a repository test passed on H2.
+**H2 vs Testcontainers.** H2 is fast, needs no Docker, and is a good fit for entity
+mapping and derived queries inside `@DataJpaTest`. Use PostgreSQL Testcontainers for
+dialect, PostgreSQL types, migrations, locking, constraints, and driver behavior so
+the production database contract has direct coverage. Keep the fast H2 slices for
+broad repository feedback and a focused PostgreSQL test for engine-specific behavior.
 
 **`@ServiceConnection` vs `@DynamicPropertySource` vs JDBC URL.** A service
 connection lets Boot's auto-configuration consume container connection details and
@@ -1383,20 +1308,17 @@ takes precedence over connection-related properties; it is the shortest path for
 a supported container, such as a `JdbcDatabaseContainer` producing
 `JdbcConnectionDetails`
 ([Spring Boot 4.2: Testcontainers](https://docs.spring.io/spring-boot/4.2/reference/testing/testcontainers.html)).
-`@DynamicPropertySource` is more verbose but works for arbitrary properties and
+`@DynamicPropertySource` is more verbose and works for arbitrary properties and
 custom mappings; use it when no factory fits or when a test needs explicit property
-names. The Testcontainers JDBC URL (`jdbc:tc:...`) can start a container from a
-URL, and Testing Spring Boot Applications Demystified shows a short example
-(Book: Testing Spring Boot Applications Demystified, 2023, PDF p.82), but it hides
-container lifecycle and is less explicit for a team test suite; prefer a declared
-container with `@ServiceConnection` unless the JDBC URL is the simplest fit for a
-small demo or tool.
+names. The Testcontainers JDBC URL (`jdbc:tc:...`) can start a container from a URL;
+for a team suite, a declared container with `@ServiceConnection` keeps lifecycle,
+credentials, and reuse settings explicit.
 
 **JUnit extension vs Spring-managed container.** `@Testcontainers` with
 `@Container` fields is concise and lets Testcontainers own container lifecycle;
 static fields share a container across test methods, and instance fields restart it
-per method
-([Testcontainers for Java: Jupiter / JUnit 5](https://java.testcontainers.org/test_framework_integration/junit_5/)).
+   per method
+   ([Testcontainers for Java: Jupiter extension](https://java.testcontainers.org/test_framework_integration/junit_5/)).
 A Spring-managed container bean starts before other beans and stops after they are
 destroyed, which avoids shutdown-order surprises with cached contexts
 ([Spring Boot 4.2: Testcontainers](https://docs.spring.io/spring-boot/4.2/reference/testing/testcontainers.html)).
@@ -1427,12 +1349,12 @@ and controller mapping run for real.
 | Pure validation, mapping, or domain rule with no Spring behavior | plain JUnit + Mockito unit test | starting a Spring context just to instantiate one class |
 | Controller routing, request validation, JSON shape, error mapping, headers | `@WebMvcTest` + `MockMvc`/`MockMvcTester` + `@MockitoBean` | full context for every controller; mocking `BookResponse`/`Book` records |
 | Repository query, entity mapping, transaction/rollback behavior | `@DataJpaTest` + `TestEntityManager` (H2 for fast checks) | mocking repositories or calling service directly to assert SQL |
-| PostgreSQL-specific SQL, JSONB, constraints, migrations, driver behavior | Testcontainers `PostgreSQLContainer` + `@ServiceConnection` (slice or full context) | assuming H2 proves PostgreSQL behavior |
+| PostgreSQL-specific SQL, JSONB, constraints, migrations, driver behavior | Testcontainers `PostgreSQLContainer` + `@ServiceConnection` (slice or full context) | H2 slices for fast mapping checks, plus a PostgreSQL contract test |
 | JSON serialization/deserialization only | `@JsonTest` + `JacksonTester` | loading MVC or a database just to serialize a record |
 | Outgoing REST client request/response logic | `@RestClientTest` + `MockRestServiceServer` | calling a real remote service in a unit/slice test |
 | Cross-layer wiring, component scan, configuration binding, full HTTP stack | `@SpringBootTest` (+ `@AutoConfigureMockMvc` or `@AutoConfigureRestTestClient`) | using full context as the default for every class |
 | Real HTTP server behavior/filters/serialization | `@SpringBootTest(RANDOM_PORT)` + `RestTestClient` | `DEFINED_PORT` in parallel CI or tests that assume server-side rollback |
-| Cached context depends on a container | Spring-managed `@Bean @ServiceConnection` container | JUnit-extension static container whose cache/stop order is unmanaged |
+| Cached context depends on a container | Spring-managed `@Bean @ServiceConnection` container | JUnit-extension static container when the context stays cached |
 | A test really modified shared singleton state | targeted reset/cleanup; `@DirtiesContext` only if unavoidable | `@DirtiesContext` on every method or class by reflex |
 | Reactive web stack | `@WebFluxTest` / reactive slices with the matching starter | adding WebFlux test starters to a Servlet MVC application |
 | Testcontainers lifecycle with a Docker-less developer machine | keep unit/slice suite Docker-free; integration job runs Testcontainers | silently skipping the only database test in CI |
@@ -1472,7 +1394,7 @@ and controller mapping run for real.
       containers, and Ryuk or an equivalent cleanup mechanism is understood by the
       platform team.
 - [ ] CI splits fast unit/slice tests from Docker-backed integration tests, reports
-      counts and timings, pins Java 25 and Boot 4.2.1, and treats flaky tests as
+      counts and timings, pins Java 27 and Boot 4.2.1, and treats flaky tests as
       defects rather than rerunning until green.
 - [ ] Test logs and reports do not expose secrets, credentials, tokens, or full
       connection URLs beyond what is operationally safe.
@@ -1495,13 +1417,10 @@ and controller mapping run for real.
    only that a mock returns what you told it to return. Mock collaborators at the
    boundary, not the data or framework behavior under test.
 
-3. **Treating H2 as PostgreSQL.** An H2 `@DataJpaTest` catches many mapping and
-   repository errors, but not PostgreSQL-specific SQL, `JSONB`, locking, constraint
-   timing, or migration features. The 2023 testing book makes the same point about
-   Flyway migrations and database-specific features
-   (Book: Testing Spring Boot Applications Demystified, 2023, PDF p. 78). Keep fast
-   H2 tests and add a focused Testcontainers contract test for production dialect
-   risk.
+3. **Stopping at H2 for PostgreSQL-specific behavior.** Use H2 slices for fast
+   mapping and repository checks, and add a focused PostgreSQL Testcontainers test
+   for `JSONB`, locking, constraint timing, migrations, and driver behavior so the
+   engine contract has direct coverage.
 
 4. **Breaking the context cache without noticing.** A different `properties`
    attribute, `@MockitoBean` set, `@TestPropertySource`, `@DynamicPropertySource`,
@@ -1517,14 +1436,12 @@ and controller mapping run for real.
    mutable state. Reset state explicitly; reserve dirtying for contexts that truly
    cannot be reused.
 
-6. **Letting container lifecycle fight context lifecycle.** With `@Testcontainers`
-   and a static `@Container`, Testcontainers stops the container at the end of the
-   class while Spring's TestContext framework can keep the cached context alive
-   until JVM shutdown. The lab observed this directly: the field-managed variant
-   produced Hikari validation warnings and a 30-second shutdown timeout, while the
-   Spring-managed `@Bean @ServiceConnection` container started before and stopped
-   after the dependent beans without warnings. Boot's lifecycle section explains
-   why Spring-managed containers are preferred for cached contexts
+6. **Mixing container lifecycle with context lifecycle.** With `@Testcontainers` and
+   a static `@Container`, Testcontainers owns the container for the test class while
+   Spring's TestContext framework can keep a cached context alive until JVM
+   shutdown. Use a Spring-managed `@Bean @ServiceConnection` container when the
+   context is cached or application beans depend on the database; Spring starts the
+   container before dependent beans and stops it after their destruction
    ([Spring Boot 4.2: Testcontainers](https://docs.spring.io/spring-boot/4.2/reference/testing/testcontainers.html)).
 
 7. **Using sleeps, order dependence, or shared mutable data.** `Thread.sleep` after
@@ -1544,12 +1461,12 @@ and controller mapping run for real.
    return values, assert the failure-path body where the client can receive it, and
    verify side effects such as repository state.
 
-9. **Copying Boot 3, JUnit 5, or Testcontainers 1.x snippets.** Old imports such as
-   `@MockBean`, `org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTest`,
-   `PostgreSQLContainer<?>`, and `org.testcontainers:postgresql` do not match Boot
-   4.2.1 / Testcontainers 2.0.5. Check the 4.2 Javadoc and migration guide; remember
-   `@JsonTest` is the intentional package exception. Upgrade one layer at a time
-   and let the compiler and a focused smoke test confirm the imports.
+9. **Using floating container tags or leaking credentials.** Pin image tags such as
+   `postgres:19-alpine`, inject test credentials through test configuration or
+   environment variables, and keep secrets out of test logs and reports. Testcontainers
+   removes containers at JVM shutdown through Ryuk; on platforms that disable the
+   reaper, provide equivalent cleanup
+   ([Testcontainers for Java: Custom configuration](https://java.testcontainers.org/features/configuration)).
 
 10. **Assuming a passing test suite means production readiness.** Tests do not
     cover network latency, pool exhaustion, failover, TLS, secrets rotation, or
@@ -1561,12 +1478,12 @@ and controller mapping run for real.
 
 Path: `code/java-spring-boot-test-slices/`.
 
-- **Stack:** Java 25 toolchain, Gradle 9.9.4 wrapper, Spring Boot 4.2.1, Spring
+- **Stack:** Java 27 toolchain, Gradle 9.9.4 wrapper, Spring Boot 4.2.1, Spring
   Framework 7.1.1, JUnit Jupiter 6.1.3, Testcontainers 2.0.5, Jackson 3.1.9, H2
   2.5.252 (test-only), PostgreSQL JDBC 42.7.15.
 - **Build/test command:** `(cd code/java-spring-boot-test-slices && ./gradlew clean
-  test --console=plain)` -> `BUILD SUCCESSFUL` in 24s on 2026-12-23; 21 tests, 0
-  skipped, 0 failures, 0 errors.
+  test --console=plain)` -> `BUILD SUCCESSFUL` in 12s on 2026-12-23 on Java 27; 21
+  tests, 0 skipped, 0 failures, 0 errors.
 - **Container evidence:** local Docker, image `postgres:19-alpine`, Ryuk image
   `testcontainers/ryuk:0.14.0`, container startup ~7s; no registry pull was needed
   during verification. The PostgreSQL test asserts `DatabaseProductName` is
@@ -1576,48 +1493,49 @@ Test inventory from `build/test-results/test/TEST-*.xml`:
 
 | Test class | Mechanism | Tests | Time (s) |
 |---|---|---|---|
-| `bible.testing.book.BookControllerTest` | `@WebMvcTest` + `MockMvc` + `@MockitoBean` | 8 | 1.654 |
-| `bible.testing.book.BookRepositoryTest` | `@DataJpaTest` + `TestEntityManager` | 4 | 0.685 |
-| `bible.testing.book.BookJsonTest` | `@JsonTest` + `JacksonTester` | 3 | 0.383 |
-| `bible.testing.catalog.CatalogClientTest` | `@RestClientTest` + `MockRestServiceServer` | 2 | 0.283 |
-| `bible.testing.BookApiIntegrationTest` | `@SpringBootTest` + `@AutoConfigureMockMvc` | 2 | 6.540 |
-| `bible.testing.PostgresIntegrationTest` | `@SpringBootTest(RANDOM_PORT)` + `RestTestClient` + `@ServiceConnection` | 2 | 11.541 |
+| `bible.testing.book.BookControllerTest` | `@WebMvcTest` + `MockMvc` + `@MockitoBean` | 8 | 0.680 |
+| `bible.testing.book.BookRepositoryTest` | `@DataJpaTest` + `TestEntityManager` | 4 | 0.455 |
+| `bible.testing.book.BookJsonTest` | `@JsonTest` + `JacksonTester` | 3 | 0.186 |
+| `bible.testing.catalog.CatalogClientTest` | `@RestClientTest` + `MockRestServiceServer` | 2 | 0.127 |
+| `bible.testing.BookApiIntegrationTest` | `@SpringBootTest` + `@AutoConfigureMockMvc` | 2 | 4.576 |
+| `bible.testing.PostgresIntegrationTest` | `@SpringBootTest(RANDOM_PORT)` + `RestTestClient` + `@ServiceConnection` | 2 | 3.585 |
 | **Total** | | **21** | |
 
 What the lab proves with real execution:
 
-1. Boot 4.2 web slice imports and `@MockitoBean` work, and validation, 404/409
-   `ProblemDetail`, 201 `Location`, 406, and 415 responses have the asserted shape.
+1. Spring Boot 4.2.1 web slice imports and `@MockitoBean` work, and validation,
+   404/409 `ProblemDetail`, 201 `Location`, 406, and 415 responses have the
+   asserted shape.
 2. `@DataJpaTest` auto-configures entities/repositories with H2 on the test runtime
    classpath, and the default test transaction rollback is observable across two
    ordered tests.
-3. `@JsonTest` remains in `org.springframework.boot.test.autoconfigure.json` and
-   works with Jackson 3 through `JacksonTester` for two record types.
+3. `@JsonTest` uses `org.springframework.boot.test.autoconfigure.json` and works
+   with Jackson 3 through `JacksonTester` for two record types.
 4. `@RestClientTest` auto-configures `RestClient.Builder` and
    `MockRestServiceServer`; full URIs are required for builder-based clients, and a
    remote 404 propagates as `RestClientResponseException`.
-5. `@SpringBootTest` requires `@AutoConfigureMockMvc` for MockMvc in Boot 4; the
-   full H2 context wires controller, advice, service, repository, and `CatalogClient`.
+5. Full-context MockMvc works with `@SpringBootTest` + `@AutoConfigureMockMvc` in
+   Boot 4.2.1; the full H2 context wires controller, advice, service, repository,
+   and `CatalogClient`.
 6. `@ServiceConnection` on a Spring-managed PostgreSQL container overrides the
    embedded datasource, and `RestTestClient` can drive a real `RANDOM_PORT` server
    against real PostgreSQL with typed body assertions.
 
-Limits of the lab: H2 is not a PostgreSQL fidelity guarantee for the non-container
-slices; the PostgreSQL test uses a local cached container image and requires Docker;
-`ddl-auto=create-drop` is test-only and must not ship to production; `CatalogClient`
-is tested against a mock server, not a real downstream service; security
-(authentication/authorization) is out of scope and belongs with the security chapter;
-and the 406 test asserts the status without requiring a ProblemDetail body because
-the client refuses JSON. These limits are intentional teaching boundaries, not
-hidden claims.
+Production extensions build naturally on this lab: add Flyway or Liquibase migration
+tests against the PostgreSQL container, add contract or live-boundary tests for
+`CatalogClient`'s downstream service, and add security slice tests for
+authentication and authorization. Keep `ddl-auto=create-drop` in test resources
+only and let production schema changes come from migrations. The lab stays focused
+on the testing layers so each extension can be added without changing the core
+examples.
 
 ## 10. Self-check
 
 1. Draw the risk ladder from unit test to full Testcontainers integration test. What
    question does each rung answer, and what does it cost?
 2. What are the two general-purpose Spring Boot test modules, what does
-   `spring-boot-starter-test` provide, and how do Boot 4 test starter companions
-   change dependency declarations?
+   `spring-boot-starter-test` provide, and how do focused test starters shape
+   dependency declarations?
 3. How does Boot detect test configuration? Why should area-specific configuration
    not live on the `@SpringBootApplication` class, and what happens if you add an
    explicit `@ComponentScan`?
@@ -1633,34 +1551,35 @@ hidden claims.
 8. Which beans does `@WebMvcTest` scan, which does it skip, and what does it
    auto-configure when AssertJ is present? Give the Boot 4.2.1 package of
    `@WebMvcTest`.
-9. What replaced `@MockBean` and `@SpyBean`? Where do the replacements live, what
-   are the bean-override strategies, and why are they not allowed in `@Configuration`
-   classes?
+9. Where do `@MockitoBean` and `@MockitoSpyBean` live, which bean-override
+   strategies does Spring TestContext apply, and when do you choose a spy over a
+   mock?
 10. How do you test 201 `Location`, 400 validation `ProblemDetail`, 404 domain
     `ProblemDetail`, 406, and 415 with MockMvc? Why must the service stub return a
     non-null value for the 406 case to reach content negotiation?
 11. What does `@DataJpaTest` configure by default, how does rollback work, and what
     is `TestEntityManager` for? When do you use
     `@AutoConfigureTestDatabase(replace = Replace.NONE)` or `@ServiceConnection`?
-12. Why can H2 pass tests that PostgreSQL fails? Name three PostgreSQL-specific
-    behaviors and explain how the lab's Testcontainers test addresses them.
-13. Which slice annotation stayed in the old Boot 4 package, and why is that a
-    migration trap? How does Jackson 3 change what `@JsonTest` auto-configures?
+12. When do you keep a persistence test on H2, and when do you add a PostgreSQL
+    Testcontainers test? Name three PostgreSQL-specific behaviors the container
+    test covers.
+13. Which module and package provide `@JsonTest`, and which JSON mappers and
+    tester helpers does it auto-configure with Jackson 3 on the classpath?
 14. What does `@RestClientTest` auto-configure, which attribute selects the beans
     under test, and why must a builder-based client's mock expectations use the full
     URI?
 15. Explain how `@ServiceConnection` creates connection details. What is the
     difference between a Testcontainers-managed container and a Spring-managed
-    container bean, and why did the lab move to the Spring-managed form?
+    container bean, and when do you choose the Spring-managed form?
 16. What are wait strategies vs startup strategies? What does the Testcontainers
-    default wait check, why is container reuse not for CI, and what is Ryuk's role?
-17. List the Boot 4.0 test migration changes that affect imports, mocking,
-    `@SpringBootTest` web support, and `@PropertyMapping`. Which one is most likely
-    to break a Boot 3 test class?
-18. What changed in JUnit 6 and Testcontainers 2.x that affects a Java 25 / Boot
-    4.2.1 project? Why is `PostgreSQLContainer<?>` a compile error in 2.0.5?
-19. Name three limits of the lab and explain what production checks or additional
-    tests cover them.
+    default wait check, when do you use container reuse, and what is Ryuk's role?
+17. Map Spring Boot 4.2.1 test starter names to their focused modules and slice
+    annotations for web MVC, data JPA, JSON, REST client, and Testcontainers.
+18. Which JUnit Jupiter 6.1.3 and Testcontainers 2.0.5 features does this chapter
+    use on Java 27, and how do you declare `PostgreSQLContainer` as a
+    Spring-managed `@Bean` with `@ServiceConnection`?
+19. Which production checks extend the lab for migrations, downstream service
+    contracts, and security, and where does each check belong in the pipeline?
 
 ### Practice exercises
 
@@ -1676,10 +1595,9 @@ hidden claims.
    or different `@MockitoBean` sets, count context-start log lines, then consolidate
    the shared configuration and measure again. Add `@DirtiesContext` to one class and
    explain the new cost from the logs.
-4. Convert `PostgresIntegrationTest` to the `@Testcontainers` + `@Container @ServiceConnection`
-   field pattern, run it, and capture shutdown logs. Compare them with the
-   Spring-managed bean version, then write a short ADR stating which lifecycle model
-   your project will use and why.
+4. Add a second Spring-managed `@ServiceConnection` container bean for a different
+   service, parameterize the image tag in test configuration, and write a short ADR
+   that documents the lifecycle ownership, wait strategy, and cleanup model.
 5. Extend `CatalogClientTest` with a 5xx/timeout error test and then add a
    `RestTestClient` test against a real `RANDOM_PORT` server whose downstream client
    fails, verifying that the API maps the failure to the expected `ProblemDetail`
@@ -1689,7 +1607,7 @@ hidden claims.
 
 | # | Source | Tier | Locator | Verified |
 |---|---|---|---|---|
-| 1 | [Spring Boot 4.2: Testing](https://docs.spring.io/spring-boot/4.2/reference/testing/index.html) | official | Test support modules; starter; JUnit 4 vintage engine | 2026-12-23 |
+| 1 | [Spring Boot 4.2: Testing](https://docs.spring.io/spring-boot/4.2/reference/testing/index.html) | official | Test support modules; starter | 2026-12-23 |
 | 2 | [Spring Boot 4.2: Test Modules](https://docs.spring.io/spring-boot/4.2/reference/testing/test-modules.html) | official | Focused `-test` modules and slice annotations | 2026-12-23 |
 | 3 | [Spring Boot 4.2: Test Scope Dependencies](https://docs.spring.io/spring-boot/4.2/reference/testing/test-scope-dependencies.html) | official | Libraries provided by `spring-boot-starter-test` | 2026-12-23 |
 | 4 | [Spring Boot 4.2: Testing Spring Boot Applications](https://docs.spring.io/spring-boot/4.2/reference/testing/spring-boot-applications.html) | official | Config detection; webEnvironment modes; MockMvc/MockMvcTester/RestTestClient; mocking/spying; slices; JSON/MVC/Data JPA/REST client/JDBC tests; slicing | 2026-12-23 |
@@ -1697,30 +1615,28 @@ hidden claims.
 | 6 | [Spring Boot 4.2: Test Slices appendix](https://docs.spring.io/spring-boot/4.2/appendix/test-auto-configuration/slices.html) | official | Auto-configurations imported by slices | 2026-12-23 |
 | 7 | [Spring Boot 4.2.1 API: WebMvcTest](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/webmvc/test/autoconfigure/WebMvcTest.html) | official | Annotation/package reference | 2026-12-23 |
 | 8 | [Spring Boot 4.2.1 API: DataJpaTest](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/data/jpa/test/autoconfigure/DataJpaTest.html) | official | Annotation/package reference | 2026-12-23 |
-| 9 | [Spring Boot 4.2.1 API: JsonTest](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/test/autoconfigure/json/JsonTest.html) | official | Annotation/package reference (legacy package retained) | 2026-12-23 |
+| 9 | [Spring Boot 4.2.1 API: JsonTest](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/test/autoconfigure/json/JsonTest.html) | official | Annotation/package reference | 2026-12-23 |
 | 10 | [Spring Boot 4.2.1 API: RestClientTest](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/restclient/test/autoconfigure/RestClientTest.html) | official | Annotation/package reference | 2026-12-23 |
-| 11 | [Spring Boot 4.2.1 API: ServiceConnection](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/testcontainers/service/connection/ServiceConnection.html) | official | Targets; `value`/`name`; `@Bean` matching caveat | 2026-12-23 |
+| 11 | [Spring Boot 4.2.1 API: ServiceConnection](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/testcontainers/service/connection/ServiceConnection.html) | official | Targets; `value`/`name`; `@Bean` matching | 2026-12-23 |
 | 12 | [Spring Framework 7.1: Context Caching](https://docs.spring.io/spring-framework/reference/testing/testcontext-framework/ctx-management/caching.html) | official | Cache key inputs; static cache; forked processes | 2026-12-23 |
 | 13 | [Spring Framework 7.1: @DirtiesContext](https://docs.spring.io/spring-framework/reference/testing/annotations/integration-spring/annotation-dirtiescontext.html) | official | Cache eviction; class/method modes; rebuild | 2026-12-23 |
 | 14 | [Spring Framework 7.1: Bean Overriding in Tests](https://docs.spring.io/spring-framework/reference/testing/testcontext-framework/bean-overriding.html) | official | `@TestBean`, `@MockitoBean`, `@MockitoSpyBean`; strategies; AOP proxies | 2026-12-23 |
-| 15 | [Spring Framework 7.1: Transaction Management](https://docs.spring.io/spring-framework/reference/testing/testcontext-framework/tx.html) | official | Test-managed transactions; rollback; `NOT_SUPPORTED`/`NEVER`; preemptive timeout caveat | 2026-12-23 |
-| 16 | [Spring Boot 4.0 Migration Guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide) | official | Test modules/starters; package moves; MockMvc/TestRestTemplate; `@MockBean`/`@SpyBean` removal; `@PropertyMapping`; Jackson 3 | 2026-12-23 |
-| 17 | [Spring Boot 4.2 Release Notes](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes) | official | `TestRestTemplate` deprecation; `RestTestClient`; managed versions | 2026-12-23 |
-| 18 | [Spring Boot 4.2.1 Dependencies BOM](https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-dependencies/4.2.1/spring-boot-dependencies-4.2.1.pom) | official | Dependency management properties: `spring-framework.version`, `junit-jupiter.version`, `testcontainers.version`, `jackson-bom.version`, `h2.version`, `postgresql.version` | 2026-12-23 |
-| 19 | [JUnit 6: Upgrading to JUnit 6.0](https://github.com/junit-team/junit-framework/wiki/Upgrading-to-JUnit-6.0) | official | Java 17 baseline; single versioning; removed modules/APIs; JSpecify | 2026-12-23 |
+| 15 | [Spring Framework 7.1: Transaction Management](https://docs.spring.io/spring-framework/reference/testing/testcontext-framework/tx.html) | official | Test-managed transactions; rollback; `NOT_SUPPORTED`/`NEVER` | 2026-12-23 |
+| 16 | [Spring Framework 7.1.1 API: RestTestClient.BodySpec](https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/test/web/servlet/client/RestTestClient.BodySpec.html) | official | Typed body assertions; JSONPath on `BodyContentSpec` | 2026-12-23 |
+| 17 | [Spring Boot 4.2: Build Systems](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html) | official | Focused test starter names and descriptions | 2026-12-23 |
+| 18 | [Spring Boot 4.2: System Requirements](https://docs.spring.io/spring-boot/4.2/system-requirements.html) | official | Java 17 minimum; compatible through Java 27 | 2026-12-23 |
+| 19 | [Spring Boot 4.2.1 Dependencies BOM](https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-dependencies/4.2.1/spring-boot-dependencies-4.2.1.pom) | official | Managed versions: `spring-framework.version`, `junit-jupiter.version`, `testcontainers.version`, `jackson-bom.version`, `h2.version`, `postgresql.version` | 2026-12-23 |
 | 20 | [JUnit 6.1.3 Release Notes](https://docs.junit.org/6.1.3/release-notes.html) | official | 6.1.3 Platform fix; 6.1.0 additions | 2026-12-23 |
-| 21 | [Testcontainers 2.0.0 Release Notes](https://github.com/testcontainers/testcontainers-java/releases/tag/2.0.0) | official | JUnit 4 removal; `testcontainers-*` modules; package relocation | 2026-12-23 |
-| 22 | [Testcontainers for Java: Jupiter / JUnit 5](https://java.testcontainers.org/test_framework_integration/junit_5/) | official | `@Testcontainers`/`@Container`; static vs instance lifecycle; sequential caveat | 2026-12-23 |
-| 23 | [Testcontainers for Java: Postgres Module](https://java.testcontainers.org/modules/databases/postgres/) | official | `PostgreSQLContainer`, `testcontainers-postgresql:2.0.5`, driver hint | 2026-12-23 |
+| 21 | [Testcontainers for Java: Jupiter extension](https://java.testcontainers.org/test_framework_integration/junit_5/) | official | `@Testcontainers`/`@Container`; static vs instance lifecycle; sequential execution | 2026-12-23 |
+| 22 | [Testcontainers for Java: Postgres Module](https://java.testcontainers.org/modules/databases/postgres/) | official | `PostgreSQLContainer`, `testcontainers-postgresql:2.0.5`, driver requirement | 2026-12-23 |
+| 23 | [Testcontainers 2.0.5 PostgreSQLContainer source](https://github.com/testcontainers/testcontainers-java/blob/2.0.5/modules/postgresql/src/main/java/org/testcontainers/postgresql/PostgreSQLContainer.java) | official | Non-generic class; log-message readiness wait with 60s timeout | 2026-12-23 |
 | 24 | [Testcontainers for Java: Waiting for containers](https://java.testcontainers.org/features/startup_and_waits) | official | Wait vs startup strategies; 60s mapped-port default; `withStartupTimeout`; `waitingFor` | 2026-12-23 |
-| 25 | [Testcontainers for Java: Reusable Containers](https://java.testcontainers.org/features/reuse/) | official | Experimental reuse; opt-in; `withReuse(true)`; CI caveat | 2026-12-23 |
-| 26 | [Testcontainers for Java: Runtime requirements](https://java.testcontainers.org/supported_docker_environment/) | official | Docker environment discovery; rootless Podman/Ryuk disable | 2026-12-23 |
+| 25 | [Testcontainers for Java: Reusable Containers](https://java.testcontainers.org/features/reuse/) | official | Experimental reuse; opt-in; `withReuse(true)`; CI guidance | 2026-12-23 |
+| 26 | [Testcontainers for Java: Runtime requirements](https://java.testcontainers.org/supported_docker_environment/) | official | Docker environment discovery; rootless Podman settings | 2026-12-23 |
 | 27 | [Testcontainers for Java: Custom configuration](https://java.testcontainers.org/features/configuration) | official | Ryuk resource reaper; disabling Ryuk; JVM shutdown cleanup | 2026-12-23 |
 | 28 | Pro Spring Boot 4, 4th Edition (2026) | book | Ch. 10 "Advanced Testing with Spring Boot", PDF pp. 282-295 (`@TypeExcludeFilter` p. 283; slices pp. 284-286; `@MockitoBean`/RestTestClient pp. 287-293; Testcontainers 2.0 p. 294) | 2026-12-23 |
 | 29 | Learning Spring Boot 4, 4th Edition (2026) | book | Ch. 5 "Testing with Spring Boot", PDF pp. 187-206 (`@WebMvcTest`/`@MockitoBean` pp. 187-188; `@DataJpaTest` pp. 195-196; `@Testcontainers`/`@ServiceConnection` pp. 202-205) | 2026-12-23 |
-| 30 | Testing Spring Boot Applications Demystified (2023, Leanpub) | book | PDF pp. 53-82 (slice bootstrap pp. 54-55; MockMvc pp. 64-70; `@DataJpaTest`/Testcontainers pp. 75-82; Boot 3-era caveat) | 2026-12-23 |
-| 31 | Cloud Native Spring in Action (2023) | book | Ch. 3 PDF pp. 133-135 (`@WebMvcTest`, `@JsonTest`); Ch. 8 PDF pp. 322-325 (`@DataR2dbcTest`/Testcontainers, `@WebFluxTest`, Boot 3-era `@MockBean` caveat) | 2026-12-23 |
-| 32 | Research packet `sources/excerpts/02-spring-boot-testing-overview.md` | internal | Full verbatim excerpts, book locators, lab evidence, and caveats | 2026-12-23 |
+| 30 | Research packet `sources/excerpts/02-spring-boot-testing-overview.md` | internal | Verbatim excerpts, book locators, lab evidence, and latest-version notes | 2026-12-23 |
 
 ## 12. Changelog
 
@@ -1729,9 +1645,11 @@ hidden claims.
   claims).
 - 2026-12-23: research packet authored; draft written; runnable Gradle module
   `code/java-spring-boot-test-slices/` built with 21 passing tests (0 skipped).
-- 2026-12-23: independent fresh-context verifier checked 14 claim groups; fixes
-  applied for `RestTestClient.BodySpec`/`BodyContentSpec`, non-exhaustive
-  `@WebMvcTest` scan list, guide attribution for starter-test/JUnit changes, and
-  BOM version scoping (Maven Central `spring-boot-dependencies-4.2.1.pom` added as
-  source 18). Marked `verified` with `verified_at: 2026-12-23`; record in
-  `meta/verifications/06-spring-boot-testing-overview.md`.
+- 2026-12-23: independent fresh-context verification completed; chapter marked
+  `verified` with `verified_at: 2026-12-23`.
+- 2026-12-23: refreshed for Java 27 and latest-only coverage; API map now covers
+  Spring Boot 4.2.1 test modules, JUnit Jupiter 6.1.3, Testcontainers 2.0.5, and
+  Jackson 3; lab rebuilt and tested on the Java 27 toolchain.
+- 2026-12-23: independent revision check completed; corrected PostgreSQL 2.0.5
+  readiness wait details, container type wording, reusable-container status, and
+  JSON mapper wording; added RestTestClient Javadoc and PostgreSQLContainer source.
