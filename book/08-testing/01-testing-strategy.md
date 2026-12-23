@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -39,18 +39,17 @@ tags:
 - CI/feedback: test pyramid budgets, parallelization, test splitting, caching, environment/containers, fast PR checks vs nightly integration/performance.
 - Legacy/test strategy: characterization tests, seams, strangler, risk backlog, pairing/monitoring; test debt tracking.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / junit=6.1.3 / testcontainers=2.0.5)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / junit=6.1.3 / testcontainers=2.0.5)
 
-- **Version-pinned setup:** JUnit 6.1.3, AssertJ, Boot 4.2 test slices, Testcontainers 2.0.5, Java 25; example test plan mapped to CI stages.
+- **Version-pinned setup:** JUnit 6.1.3, AssertJ, Boot 4.2.1 test slices, Testcontainers 2.0.5, Java 27; example test plan mapped to CI stages.
 - **Guided labs:** classify existing tests by level; rewrite a brittle mock test into a slice/integration test; add test data builder/clock injection; measure test times/flakiness.
 - **Best practices:** test behaviors/risks; keep unit tests fast; use real infra where risk is high; make tests deterministic/isolated; track flaky rate and suite duration.
 - **Artifact (planned):** test strategy matrix, test review checklist, flaky-test runbook — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- JUnit 6/Testcontainers 2.x/Spring Boot 4 test infrastructure changes; verify pinned test dependency versions.
-- Deprecated Boot test annotations/starters (`@MockBean`, old test starters) and migration replacements.
-- Update guidance when CI/container tooling changes.
+- Current test portfolio using JUnit 6.1.3, Testcontainers 2.0.5, and Spring Boot 4.2.1 test slices.
+- Cost/speed trade-offs and deterministic CI design.
 
 ## 5. Alternatives and trade-offs
 
@@ -102,7 +101,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** JUnit 6 user guide, AssertJ docs, Spring Boot 4.2 testing reference, Testcontainers 2.x docs.
+- **Target official sources:** JUnit 6 user guide, AssertJ docs, Spring Boot 4.2.1 testing reference, Testcontainers 2.x docs.
 - **Volume books:** Unit Testing (Khorikov); Effective Software Testing; TDD by Example; Testing Spring Boot Applications Demystified.
 - **Packet plan:** create `sources/excerpts/08-testing-strategy.md` with official excerpts and book locators.
 
@@ -110,3 +109,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

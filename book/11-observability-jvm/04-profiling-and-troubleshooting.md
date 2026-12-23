@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
 sources: []
 prerequisites: []
 related: []
@@ -35,22 +35,21 @@ tags:
 - CPU/latency diagnosis: CPU profile vs off-CPU/IO wait, lock contention/deadlocks, thread pool starvation, GC/alloc hot spots, syscall/DB/network waits; flame graphs.
 - Memory diagnosis: leak patterns (growing heap/old gen/metaspace/threads/direct buffers), heap dump analysis/dominators/retained size, class histogram, OOM types; safe dump capture/disk limits.
 - Database/query issues: slow query logs, pool saturation, N+1/lock waits, connection leaks; evidence vs guessing.
-- Threads/concurrency: deadlocks (`Thread.print`), virtual thread pinning/blocking (JDK 25), common fork-join/starvation; thread dumps correlation.
+- Threads/concurrency: deadlocks (`Thread.print`), virtual thread pinning/blocking (JDK 27), common fork-join/starvation; thread dumps correlation.
 - Production safety: minimal overhead, time-boxed recording, avoiding stop-the-world-heavy dumps in critical load, ephemeral debug containers, runbook/access controls; redact secrets in dumps.
 - Incident/postmortem: timeline/impact/metrics, mitigation vs fix, blameless RCA, action items; observability gaps discovered.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** JDK 25 diagnostic tools/JFR, Boot 4.2 Actuator/Micrometer/Tracing, async-profiler (version verified), container-friendly `jcmd`/ephemeral diagnostics; lab app with reproducible incident.
+- **Version-pinned setup:** JDK 27 diagnostic tools/JFR, Boot 4.2.1 Actuator/Micrometer/Tracing, async-profiler (version verified), container-friendly `jcmd`/ephemeral diagnostics; lab app with reproducible incident.
 - **Guided labs:** reproduce 500/high-latency incident; use metrics/traces/logs to localize; capture JFR/thread dump/heap dump; identify CPU/memory/lock/DB cause; write timeline/postmortem.
 - **Best practices:** verify symptom/scope first; use low-overhead recordings; correlate timestamps/contexts; mitigate customer impact before deep RCA; add regression signal/alert; document runbooks.
 - **Code module (planned):** `code/java-profiling-troubleshooting/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- JDK 25 diagnostic tool/JFR changes; deprecated tools/flags; container support/attach restrictions.
-- Spring Boot 4.2 Actuator endpoint/security changes affecting diagnostics; virtual-thread diagnostics changes.
-- Profiler versions and fallback recommendations; verify current tools.
+- Java 27 JFR features: in-process data redaction (JEP 536), method timing/tracing, CPU-time profiling, and cooperative sampling.
+- JFR streaming, async-profiler, heap/thread dumps, and Spring Boot 4.2.1 Actuator diagnosis.
 
 ## 5. Alternatives and trade-offs
 
@@ -102,7 +101,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** OpenJDK/JDK 25 diagnostic tools and JFR docs, Spring Boot 4.2 actuator/observability docs, async-profiler docs, SRE workbook postmortem guidance.
+- **Target official sources:** OpenJDK/JDK 27 diagnostic tools and JFR docs, Spring Boot 4.2.1 actuator/observability docs, async-profiler docs, SRE workbook postmortem guidance.
 - **Volume books:** Java Performance: The Definitive Guide 2e; Optimizing Java; Site Reliability Engineering; Systems Performance.
 - **Packet plan:** create `sources/excerpts/11-profiling-and-troubleshooting.md` with official excerpts and book locators.
 
@@ -110,3 +109,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

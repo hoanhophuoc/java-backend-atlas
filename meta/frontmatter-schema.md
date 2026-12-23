@@ -5,16 +5,16 @@ must start with YAML frontmatter. Validated by `scripts/verify_kb.py`.
 
 ```yaml
 ---
-id: java25.virtual-threads          # stable, unique, dot-separated
-title: "Virtual Threads in Java 25 LTS"
-part: "01-java-25-lts"              # volume directory name
+id: java27.virtual-threads          # stable, unique, dot-separated
+title: "Virtual Threads in Java 27"
+part: "01-java-27"              # volume directory name
 chapter: 3                          # order inside volume
 level: middle                       # junior | middle | senior | staff (max depth)
 status: outline                     # outline | research | draft | verified | stale
 verified_at: null                   # ISO date (YYYY-MM-DD) when status became verified
 versions:
-  java: "25"
-  spring_boot: "4.2.0"              # omit keys that do not apply
+  java: "27"
+  spring-boot: "4.2.1"              # omit keys that do not apply
 sources: []                         # list of source ids used (registry ids or URLs)
 prerequisites: []                   # chapter ids
 related: []                         # chapter ids

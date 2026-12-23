@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   spring-kafka: 4.2.1
 sources: []
@@ -41,18 +41,17 @@ tags:
 - Testing: duplicate requests/messages, concurrent duplicates, crash injection between steps, replay/DLQ, cleanup/retention tests.
 - Observability: dedup hits/metrics, key conflicts, replay alerts, audit/reconciliation.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring MVC/ProblemDetail, Spring Data JPA/PostgreSQL 19, Kafka 4/Spring Kafka; Testcontainers; Java 25.
+- **Version-pinned setup:** Boot 4.2.1, Spring MVC/ProblemDetail, Spring Data JPA/PostgreSQL 19, Kafka 4/Spring Kafka; Testcontainers; Java 27.
 - **Guided labs:** POST endpoint with `Idempotency-Key` + stored response; unique constraint/on-conflict handling concurrent duplicates; Kafka consumer inbox/outbox dedup test; crash/duplicate scenario tests.
 - **Best practices:** stable client key + request hash; atomic dedup+side effect; return original result on replay; TTL keys; idempotent consumers per message; test duplicates/concurrency/crashes.
 - **Code module (planned):** `code/java-idempotency/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring Data JPA/Hibernate 7 upsert/locking behavior, PostgreSQL 19 `ON CONFLICT`/features, Kafka 4 transactions/consumer behavior; verify docs.
-- Spring Kafka error handler/retry changes in Boot 4.2; Jackson 3 serialization.
-- Deprecated transaction/ack patterns in pinned versions.
+- Idempotency keys, deduplication, outbox, and delivery guarantees with Spring Kafka 4.2.1 and PostgreSQL 19.0.
+- Exactly-once vs at-least-once trade-offs and tests with Testcontainers 2.0.5.
 
 ## 5. Alternatives and trade-offs
 
@@ -112,3 +111,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

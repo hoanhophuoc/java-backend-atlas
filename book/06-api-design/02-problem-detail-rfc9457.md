@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -31,7 +31,7 @@ tags:
 
 ## 2. How it works (deep dive)
 
-- RFC 9457 fields/media type: `application/problem+json`, `type` URI, `title`, `status`, `detail`, `instance`, extension fields; difference from older RFC 7807 naming.
+- RFC 9457 fields/media type: `application/problem+json`, `type` URI, `title`, `status`, `detail`, `instance`, extension fields; comparison with other error media types RFC 7807 naming.
 - Spring APIs: `ProblemDetail`, `ErrorResponse`, `ResponseEntityExceptionHandler`, `ErrorResponseException`, status-driven HTTP status, Jackson/XML codecs.
 - Boot integration: `spring.mvc.problemdetails.enabled` default, auto-configured handler order 0, overriding specific exceptions with custom advice ordering.
 - Mapping matrix: validation (`MethodArgumentNotValidException`), binding/body errors, media type errors (406/415), missing resource, domain conflicts, auth errors (401/403), unexpected 500.
@@ -40,18 +40,17 @@ tags:
 - Handling `ProblemDetail.instance` via explicit URI/interceptor; content negotiation and error body serialization.
 - Testing error contracts with MockMvc and client-side tolerant parsing.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring Framework 7.1.1, `spring-boot-starter-validation`, MockMvc, Java 25; property enabled for built-in MVC exceptions.
+- **Version-pinned setup:** Boot 4.2.1, Spring Framework 7.1.1, `spring-boot-starter-validation`, MockMvc, Java 27; property enabled for built-in MVC exceptions.
 - **Guided labs:** custom 404/409 ProblemDetail advice; validation errors with `errors[]`; malformed JSON via Boot handler; verify 406/415; assert `instance` behavior and ordered override.
 - **Best practices:** stable `type` URIs; never expose internals; include validation field details; log correlation ID separately; document error catalog; test every 4xx/5xx path.
 - **Code module (planned):** `code/java-problem-detail/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Framework 7.1 `ProblemDetail.instance` automatic-path behavior removed; opt-in unhandled exception rendering; MVC handler/media-type changes.
-- Boot 4.2 property/default changes and Boot auto-configuration handler order.
-- Naming shift from RFC 7807 references to RFC 9457; update docs/book comparisons.
+- ProblemDetail and RFC 9457 error responses in Spring Framework 7.1.1 and Spring Boot 4.2.1.
+- `@ControllerAdvice`, validation errors, and media-type handling.
 
 ## 5. Alternatives and trade-offs
 
@@ -99,15 +98,16 @@ Path: `code/` — not written yet.
 1. What are the standard RFC 9457 fields and media type?
 2. How does `ProblemDetail.status` determine the HTTP status?
 3. How does Boot's auto-configured handler interact with a custom advice?
-4. What changed about `instance` and unhandled exceptions in Framework 7.1?
+4. How do `instance` and unhandled exceptions behave in Framework 7.1.1?
 
 ## 11. Sources
 
-- **Target official sources:** RFC 9457, Spring Framework 7.1 Error Responses reference, `ProblemDetail`/`ErrorResponse` Javadoc, Boot 4.2 servlet/application properties/testing docs, 7.1 release notes.
-- **Volume books:** API Design Patterns; Designing Web APIs; Pro Spring Boot 4.
+- **Target official sources:** RFC 9457, Spring Framework 7.1.1 Error Responses reference, `ProblemDetail`/`ErrorResponse` Javadoc, Boot 4.2.1 servlet/application properties/testing docs, 7.1 release notes.
+- **Volume books:** API Design Patterns; Designing Web APIs; Pro Spring Boot 4.2.1.
 - **Packet plan:** create `sources/excerpts/06-problem-detail-rfc9457.md` with RFC/Spring excerpts and book locators.
 
 ## 12. Changelog
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

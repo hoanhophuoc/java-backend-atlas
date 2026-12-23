@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   spring-kafka: 4.2.1
 sources: []
@@ -41,18 +41,17 @@ tags:
 - Schema evolution: event envelope/versioning, backward/forward compatibility, consumer-driven contracts, data retention/privacy.
 - Testing event flows: Testcontainers, Awaitility, deterministic outbox/consumer tests, failure injection.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / spring-kafka=4.2.1 / kafka-clients=4.4.0)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / spring-kafka=4.2.1 / kafka-clients=4.4.0)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring Kafka 4.2.1, Kafka 4 KRaft Testcontainers, PostgreSQL Testcontainers, Java 25; scheduled outbox publisher option.
+- **Version-pinned setup:** Boot 4.2.1, Spring Kafka 4.2.1, Kafka 4 KRaft Testcontainers, PostgreSQL Testcontainers, Java 27; scheduled outbox publisher option.
 - **Guided labs:** create order + outbox in one DB transaction; publish and consume idempotently; inject duplicate/downstream failure; implement retry/DLQ; run saga with compensation.
 - **Best practices:** publish after commit via outbox/CDC; idempotency unique constraint; monitor lag/DLQ; envelope events with IDs/versions; test failures not just happy path.
 - **Code module (planned):** `code/java-event-driven-patterns/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring Kafka/Spring Boot 4 transaction/outbox support changes, Kafka 4 client configs, Jackson 3 event serialization.
-- CDC/Debezium compatibility with PostgreSQL 19/Kafka 4 if covered; verify pinned versions.
-- Deprecated transaction/retry APIs in pinned line.
+- Outbox, saga, idempotent consumers, and delivery semantics with Spring Kafka 4.2.1 and Kafka 4.4.0.
+- Testcontainers 2.0.5 and JUnit 6.1.3 verification techniques.
 
 ## 5. Alternatives and trade-offs
 
@@ -104,7 +103,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Apache Kafka 4 docs (delivery/transactions), Spring Kafka 4.2 reference, Spring Boot 4.2 docs, Microservices Patterns/Enterprise Integration Patterns concepts, Debezium docs if CDC covered.
+- **Target official sources:** Apache Kafka 4 docs (delivery/transactions), Spring Kafka 4.2.1 reference, Spring Boot 4.2.1 docs, Microservices Patterns/Enterprise Integration Patterns concepts, Debezium docs if CDC covered.
 - **Volume books:** Microservices Patterns; Enterprise Integration Patterns; Kafka: The Definitive Guide 2e.
 - **Packet plan:** create `sources/excerpts/05-event-driven-patterns.md` with excerpts and book locators.
 
@@ -112,3 +111,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

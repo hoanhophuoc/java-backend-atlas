@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
 sources: []
 prerequisites: []
 related: []
@@ -37,21 +37,20 @@ tags:
 - Sizing/config: `-Xms/-Xmx`, `MaxRAMPercentage`, metaspace/direct limits, container memory headroom, thread count/virtual threads, native libs.
 - Diagnostics: `-Xlog:gc*`, JFR GC events, GC metrics via Micrometer/JMX, pause histograms, allocation profiling; distinguishing GC pauses from CPU/contention/IO.
 - Tuning process: establish SLO/latency goals, measure baseline, one change at a time, load test, compare p99/p999/pause times/throughput/footprint; avoid cargo-cult flags.
-- Virtual threads/structured concurrency effects on thread stacks/pinning and GC/allocation if relevant (verify JDK 25 details).
+- Virtual threads/structured concurrency effects on thread stacks/pinning and GC/allocation if relevant (verify JDK 27 details).
 - Capacity/cost: heap vs pod limits vs replica count; HPA/JVM warmup/readiness; memory leak hunting (heap dump/dominator tree).
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Java 25 with default G1, optional ZGC/Shenandoah flags, Boot 4.2 Actuator/Micrometer/JFR; container memory limits; load-test harness.
+- **Version-pinned setup:** Java 27 with default G1, optional ZGC/Shenandoah flags, Boot 4.2.1 Actuator/Micrometer/JFR; container memory limits; load-test harness.
 - **Guided labs:** enable GC logs/JFR; run allocation/latency load with G1 vs ZGC; size heap with MaxRAMPercentage; detect leak/wrong container limit; p99/pause comparison.
 - **Best practices:** measure with realistic load; leave native/container headroom; tune only after evidence; monitor GC pause/allocation/old-gen; test under container limits.
 - **Code module (planned):** `code/java-jvm-gc/` — not written (config/load artifacts).
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Java 25 GC defaults/flags/deprecations (e.g. old GC combos removed); JFR/JVM features; verify JDK 25 release notes.
-- Container memory/CPU awareness and virtual-thread interactions; verify current behavior.
-- Deprecated GC flags/tools (jmap/jstat options) in JDK 25.
+- Java 27 HotSpot collectors: G1 default in all environments (JEP 523), ZGC, Serial, Parallel, and Shenandoah.
+- Compact object headers by default (JEP 534), G1 throughput improvements (JEP 522), and JFR-based measurement.
 
 ## 5. Alternatives and trade-offs
 
@@ -92,7 +91,7 @@ tags:
 Path: `code/` — not written yet.
 
 - **Planned lab:** load test with GC logs/JFR; G1 vs ZGC comparison; container-limit sizing demo; pause/latency metrics and tuning report.
-- **Evidence required at verification:** reproducible load results, GC logs/JFR excerpts, and JDK 25 official docs.
+- **Evidence required at verification:** reproducible load results, GC logs/JFR excerpts, and JDK 27 official docs.
 
 ## 10. Self-check
 
@@ -103,7 +102,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Oracle/OpenJDK JDK 25 GC tuning/JFR docs, JEPs for ZGC generational/virtual threads, Spring Boot 4.2 JVM/container docs, Micrometer/JFR docs.
+- **Target official sources:** Oracle/OpenJDK JDK 27 GC tuning/JFR docs, JEPs for ZGC generational/virtual threads, Spring Boot 4.2.1 JVM/container docs, Micrometer/JFR docs.
 - **Volume books:** Java Performance: The Definitive Guide 2e; Optimizing Java; Site Reliability Engineering.
 - **Packet plan:** create `sources/excerpts/11-jvm-gc-tuning.md` with official excerpts and book locators.
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

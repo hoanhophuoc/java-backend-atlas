@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   postgresql: '19.0'
 sources: []
@@ -37,20 +37,19 @@ tags:
 - Transactions and isolation overview; autocommit/psql behavior; `EXPLAIN` preview.
 - psql workflow: meta-commands, scripts, variables, formatting, `\copy`; backup/restore basics (`pg_dump`/`pg_restore` at overview level).
 - Operations basics: `postgresql.conf`, `pg_hba.conf`, roles/authentication, logging, connection pools (HikariCP), health checks.
-- PostgreSQL 19 changes/new features (verify exact list from release notes before drafting).
+- PostgreSQL 19.0 features (verify exact list from release notes before drafting).
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / postgresql=19.0)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / postgresql=19.0)
 
 - **Version-pinned setup:** PostgreSQL 19 Docker image, psql, Spring Boot 4.2.1/HikariCP connection, Flyway or migration tool placeholder; no secrets committed.
 - **Guided labs:** create a schema with constraints/JSONB/UUID/time zones; run psql queries/transactions; connect from a Spring Boot test and verify connection pool behavior.
 - **Best practices:** explicit constraints; UTC timestamps; least-privilege roles; migrations; bound pool size; monitor connections.
 - **Code module (planned):** `code/java-postgresql-essentials/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- PostgreSQL 19 new/changed features and removed/deprecated settings; verify against official release notes.
-- JDBC driver changes relevant to PG 19 and Java 25.
-- Spring Boot 4 DataSource/HikariCP property changes.
+- PostgreSQL 19.0 features, SQL/JSON capabilities, data types, and current release-note changes.
+- PostgreSQL JDBC 42.7.15 behavior with Java 27 and Spring Boot 4.2.1 DataSource/HikariCP properties.
 
 ## 5. Alternatives and trade-offs
 
@@ -102,7 +101,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** PostgreSQL 19 documentation/release notes, JDBC driver docs, Spring Boot 4.2 data access docs.
+- **Target official sources:** PostgreSQL 19.0 documentation/release notes, JDBC driver docs, Spring Boot 4.2.1 data access docs.
 - **Volume books:** PostgreSQL 14 Internals; Just Use Postgres (2026); SQL Performance Explained.
 - **Packet plan:** create `sources/excerpts/04-postgresql-19-essentials.md` with official excerpts and book locators.
 
@@ -110,3 +109,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

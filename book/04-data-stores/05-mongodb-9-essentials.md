@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   mongodb: 9.0.9
 sources: []
@@ -40,18 +40,17 @@ tags:
 - Spring Data MongoDB: repositories/template, query derivation, `@Document`, converters, auditing, transactions, testing with Testcontainers.
 - Operations: sharding concepts, backups, profiling/slow queries, monitoring, security/auth/RBAC/TLS.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** MongoDB 9 via Testcontainers/replica set, MongoDB Java driver 5.17.0, Spring Boot 4.2.1 Spring Data MongoDB; Java 25 toolchain.
+- **Version-pinned setup:** MongoDB 9 via Testcontainers/replica set, MongoDB Java driver 5.17.0, Spring Boot 4.2.1 Spring Data MongoDB; Java 27 toolchain.
 - **Guided labs:** model catalog documents with embedded/referenced data; create compound/multikey indexes and inspect `explain`; run aggregation; test a multi-document transaction and bulk write.
 - **Best practices:** model for queries; embed bounded 1:few, reference unbounded 1:many; validate schema; use majority write concern for critical data; monitor slow queries.
 - **Code module (planned):** `code/java-mongodb-essentials/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- MongoDB 9 server/driver changes, removed/deprecated operators or driver APIs; Spring Data MongoDB 4.x changes.
-- Java driver reactive/legacy client changes; Spring Boot 4 property/auto-configuration changes.
-- Verify server/driver compatibility matrix from official docs before drafting.
+- MongoDB 9.0.9 server and driver features, transactions, aggregation, and search.
+- MongoDB Java Driver 5.17.0 sync/reactive APIs and Spring Boot 4.2.1 auto-configuration.
 
 ## 5. Alternatives and trade-offs
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

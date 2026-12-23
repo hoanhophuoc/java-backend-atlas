@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -40,18 +40,17 @@ tags:
 - Crypto agility/migration: algorithm/key versioning, re-encryption, dual-key windows, rollback; avoiding hard-coded algorithms/keys.
 - Testing/review: test vectors, property tests, known-answer tests, checking for accidental secret commit, threat-specific review.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Java 25 JCA/JCE, Spring Security 7.2 `PasswordEncoder`, Boot 4.2 config/actuator; AWS KMS/Vault example as external integration placeholder.
+- **Version-pinned setup:** Java 27 JCA/JCE, Spring Security 7.2 `PasswordEncoder`, Boot 4.2.1 config/actuator; AWS KMS/Vault example as external integration placeholder.
 - **Guided labs:** Argon2id/bcrypt password lifecycle; AES-GCM encrypt/decrypt + tamper test; JWT key rotation with `kid`; secret externalization and masking; negative tests for nonce reuse/weak config.
 - **Best practices:** use standard libraries; never invent crypto; rotate keys; least-privilege secrets; keep secrets out of repo/logs/errors; encrypt only what needs it; plan re-encryption.
 - **Code module (planned):** `code/java-crypto-secrets/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Java 25 JCA/JCE algorithms/providers/deprecations; Spring Security 7 password encoder defaults.
-- OWASP cryptographic storage/password guidance changes; NIST/RFC recommendations used as primary.
-- Deprecated KMS/Vault client APIs and Boot secret integration changes.
+- Java 27 `javax.crypto.KDF`/HKDF, TLS 1.3 post-quantum hybrid key exchange, and secure random.
+- Spring Boot 4.2.1 secret externalization and current vault/key-management integrations.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,7 +102,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Java 25 security/JCA docs, Spring Security 7.2 password storage docs, OWASP Cryptographic Storage/Password Storage Cheat Sheets, KMS/Vault official docs.
+- **Target official sources:** Java 27 security/JCA docs, Spring Security 7.2 password storage docs, OWASP Cryptographic Storage/Password Storage Cheat Sheets, KMS/Vault official docs.
 - **Volume books:** Designing Secure Software; Alice and Bob; Spring Security in Action 2e.
 - **Packet plan:** create `sources/excerpts/07-cryptography-and-secrets.md` with official excerpts and book locators.
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

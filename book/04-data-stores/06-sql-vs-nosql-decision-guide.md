@@ -41,18 +41,17 @@ tags:
 - Migration patterns: strangler, dual-write + reconciliation, CDC, backfill/validation, cutover/rollback.
 - Worked case studies: transactional commerce, content/catalog, session/cache, search, event/audit logs.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / postgresql=19.0 / redis=8.12.2 / mongodb=9.0.9)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / postgresql=19.0 / redis=8.12.2 / mongodb=9.0.9)
 
-- **Version-pinned setup:** Spring Boot 4.2.1 data access; PostgreSQL 19, Redis 8.12.2, MongoDB 9 via Testcontainers for labs; Java 25 toolchain.
+- **Version-pinned setup:** Spring Boot 4.2.1 data access; PostgreSQL 19, Redis 8.12.2, MongoDB 9 via Testcontainers for labs; Java 27 toolchain.
 - **Guided labs:** build the same catalog/order slice on PostgreSQL and MongoDB; measure query/transaction behavior; write an ADR-style decision record with evidence.
 - **Best practices:** choose the simplest store that meets requirements; prove with query plans/benchmarks; keep source-of-truth clear; document migration and ownership.
 - **Artifact (planned):** decision matrix, ADR template, and migration checklist — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Update comparisons when pinned versions add capabilities (JSONB/SQL features, MongoDB transactions/search, Redis modules).
-- Note features removed/deprecated or changed licensing/operations in the pinned versions.
-- Keep decision criteria stable; refresh concrete feature claims from official docs.
+- Current capabilities of PostgreSQL 19.0, Redis 8.12.2, and MongoDB 9.0.9.
+- Operations, consistency, and scaling trade-offs for each pinned store.
 
 ## 5. Alternatives and trade-offs
 
@@ -104,7 +103,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** PostgreSQL 19, MongoDB 9, Redis 8.12 official docs; Spring Boot 4.2 data access docs.
+- **Target official sources:** PostgreSQL 19, MongoDB 9, Redis 8.12 official docs; Spring Boot 4.2.1 data access docs.
 - **Volume books:** Just Use Postgres (2026); SQL Antipatterns; Designing Web APIs/API Design Patterns for API data contracts.
 - **Packet plan:** create `sources/excerpts/04-sql-vs-nosql-decision-guide.md` with official excerpts and book locators.
 
@@ -112,3 +111,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

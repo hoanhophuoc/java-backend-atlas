@@ -29,7 +29,7 @@
 
 ## Citations
 
-- Inline form: `[^src:java25-jep444]` or `([Java 25 JEP 444](https://openjdk.org/jeps/444))`.
+- Inline form: `[^src:java25-jep444]` or `([Java 27 JEP 444](https://openjdk.org/jeps/444))`.
 - Every version-sensitive or non-obvious claim has a citation.
 - Prefer primary sources: JEPs, official docs, release notes, API reference.
 - Book citations include page or chapter locator: `(Book: Effective Java 3e, p. 234)`.
@@ -42,7 +42,7 @@
 - Tables for version matrices and alternatives.
 - Mermaid `.mmd` for complex diagrams; inline small diagrams in code fences.
 - Headings: `#` for the chapter title only; `##` for sections; `###` for subsections.
-- Use relative repo links for internal references, e.g. `[Java 25](../01-java-25-lts/...md)`.
+- Use relative repo links for internal references, e.g. `[Java 27](../01-java-27/...md)`.
 
 ## Terminology
 

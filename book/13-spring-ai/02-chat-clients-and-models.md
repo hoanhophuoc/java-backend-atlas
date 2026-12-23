@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   spring-ai: 2.1.1
 sources: []
@@ -36,22 +36,21 @@ tags:
 - Conversation memory: `ChatMemory` implementations (in-memory/JDBC/Redis), message window/limit, trimming/summarization, persistence per user/session, multi-tenant isolation/privacy.
 - Streaming/SSE: `stream()`/Flux, cancellation/backpressure, error mid-stream, UI integration, timeouts.
 - Model routing/fallbacks: multiple ChatModel beans/qualifiers, task-based selection, fallback on outage/rate-limit, cost caps, A/B/experimentation; avoiding prompt divergence.
-- Provider specifics: request parameters, structured output support, image/multimodal options, tool calling, safety filters/content policy, model deprecations.
+- Provider specifics: request parameters, structured output support, image/multimodal options, tool calling, safety filters/content policy, model lifecycle.
 - Reliability/cost/observability: token budgets/truncation, caching repeated prompts, batching, retry-after handling, metrics/traces/token usage, request IDs, logging redaction.
 - Testing: fake models/qualifiers, WireMock provider endpoints, conversation/memory tests, streaming/error tests.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / spring-ai=2.0.x)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / spring-ai=2.1.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring AI 2.0.x, Java 25; two provider configs or fake models; Testcontainers/Redis JDBC memory option; WireMock for provider tests.
+- **Version-pinned setup:** Boot 4.2.1, Spring AI 2.1.1, Java 27; two provider configs or fake models; Testcontainers/Redis JDBC memory option; WireMock for provider tests.
 - **Guided labs:** multi-provider ChatClient with qualifier/fallback; persistent conversation memory/window test; advisor logging/guardrail; SSE streaming endpoint + cancellation test; token usage/cost metric.
 - **Best practices:** keep provider/model config external; isolate memory per tenant/user; bounded history; handle rate limits/fallback; stream cancel; redact logs; test with mocks.
 - **Code module (planned):** `code/java-chat-clients-models/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring AI 2.0 advisor/memory/ChatClient/model API changes, provider starter updates, Boot 4.2 observability integration; verify docs.
-- Model/provider deprecations/retirements and API parameter changes; verify current provider docs.
-- Deprecated memory implementations/options in Spring AI 2.0.
+- Spring AI 2.1.1 chat clients, model options, streaming, and tool calling.
+- Provider configuration, retries, observability, and deterministic tests.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,7 +102,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Spring AI 2.0 ChatClient/advisors/chat memory docs, Spring Boot 4.2 AI docs, provider model/parameters/rate-limit docs, Micrometer/OTel docs.
+- **Target official sources:** Spring AI 2.1.1 ChatClient/advisors/chat memory docs, Spring Boot 4.2.1 AI docs, provider model/parameters/rate-limit docs, Micrometer/OTel docs.
 - **Volume books:** AI Engineering; Spring AI in Action; Building LLM Powered Applications.
 - **Packet plan:** create `sources/excerpts/13-chat-clients-and-models.md` with official excerpts and book locators.
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

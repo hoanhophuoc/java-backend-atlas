@@ -45,11 +45,10 @@ tags:
 - **Best practices:** document impact continuously; seek feedback early/often; choose scope deliberately; leverage others; align with manager/company rubric.
 - **Artifact (planned):** level matrix, brag doc, growth plan, promotion packet outline, 1:1 template — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Update references when public engineering ladders/role expectations change; keep company-specific calibration caveats.
-- Refresh examples if the pinned stack/industry practices change; avoid stale title assumptions.
-- Mark advice that depends on company policy/region clearly; no universal promotion guarantees.
+- Current engineering ladders, role expectations, and interview calibration.
+- Evidence-based examples using Java 27 and Spring Boot 4.2.1 work.
 
 ## 5. Alternatives and trade-offs
 
@@ -109,3 +108,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

@@ -40,16 +40,15 @@ tags:
 
 ## 3. Modern usage (general engineering practice)
 
-- **Version-pinned setup:** GitHub/GitLab profile/repo docs, Markdown/README, diagrams/blog platform optional; examples use the book's Spring Boot 4.2/Java 25 projects.
+- **Version-pinned setup:** GitHub/GitLab profile/repo docs, Markdown/README, diagrams/blog platform optional; examples use the book's Spring Boot 4.2.1/Java 27 projects.
 - **Guided labs:** write portfolio README + case study from a project; prepare 2 impact stories with metrics/evidence; design a 10-min demo; peer review for clarity/evidence.
 - **Best practices:** show problem/trade-offs/evidence not just tech list; keep artifacts runnable/tested; redact secrets/private data; tailor to audience; iterate with feedback.
 - **Artifact (planned):** portfolio README, case-study template, impact-story examples, demo/presentation outline — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Refresh platform/profile guidance when GitHub/LinkedIn/conference norms change; keep privacy/security cautions.
-- Update example projects/stack references when pinned versions change; verify commands/links.
-- Avoid outdated tactical advice (e.g. generic portfolio sites); focus on evidence/communication principles.
+- Current GitHub/GitLab profile, README, diagram, and writing practices.
+- Example projects on Java 27 and Spring Boot 4.2.1 with reproducible checks.
 
 ## 5. Alternatives and trade-offs
 
@@ -109,3 +108,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

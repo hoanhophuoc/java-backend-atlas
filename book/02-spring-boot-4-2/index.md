@@ -1,10 +1,10 @@
-# Spring Boot 4.2
+# Spring Boot 4.2.1
 
-Spring Framework 7.1 and Spring Boot 4.2: IoC, auto-configuration, web, configuration, testing, and migration.
+Spring Framework 7.1.1 and Spring Boot 4.2.1: IoC, auto-configuration, web, configuration, testing, and migration.
 
 ## Chapters
 
-1. [Spring Framework 7.1 and Spring Boot 4.2: What's New](01-spring-7-1-boot-4-2-overview.md) — *middle*
+1. [Spring Framework 7.1.1 and Spring Boot 4.2.1: What's New](01-spring-7-1-boot-4-2-overview.md) — *middle*
 2. [IoC Container, Dependency Injection, and Bean Lifecycle](02-ioc-container-and-beans.md) — *junior*
 3. [Auto-Configuration and Starters](03-auto-configuration-and-starters.md) — *middle*
 4. [Spring MVC and REST Controllers](04-web-mvc-and-rest.md) — *middle*

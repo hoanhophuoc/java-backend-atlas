@@ -12,6 +12,6 @@ Site overview: [`index.md`](index.md)
 | 2 | [Spring Data JPA Repositories](02-spring-data-jpa-repositories.md) | `03.spring-data-jpa-repositories` | middle | outline |
 | 3 | [Transactions, Isolation Levels, and Locking](03-transactions-and-locking.md) | `03.transactions-and-locking` | senior | outline |
 | 4 | [Entity Mapping and Performance: N+1, Fetching, Batching](04-entity-mapping-and-performance.md) | `03.entity-mapping-and-performance` | senior | outline |
-| 5 | [Migrating from Hibernate 6 to 7](05-hibernate-6-to-7-migration.md) | `03.hibernate-6-to-7-migration` | senior | outline |
+| 5 | [Hibernate 7 Query and Schema Validation](05-hibernate-7-query-and-schema-validation.md) | `03.hibernate-7-query-and-schema-validation` | senior | outline |
 
 Authoring workflow: `meta/authoring-protocol.md`. Live status: `meta/STATE.md`.

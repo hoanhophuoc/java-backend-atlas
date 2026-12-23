@@ -43,11 +43,10 @@ tags:
 - **Best practices:** check status before trusting a claim; prefer primary sources; record exact locators; keep repo content English.
 - **Artifact (planned):** reading-plan checklist and a short guide for running the code modules — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Track changes to the status lifecycle, source tiers, verification template, and chapter depth standards.
-- Record replacements for old reading paths or outdated workflow instructions in the changelog.
-- Avoid promising features that the repository does not currently provide.
+- Current repository workflow: chapter statuses, source tiers, research packets, runnable code, and independent verification.
+- Current commands and paths for gates, site build, search, and chapter maintenance; verify against repository scripts.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,3 +102,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

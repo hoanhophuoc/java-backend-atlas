@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   spring-data-jpa: 4.2.1
 sources: []
@@ -39,18 +39,17 @@ tags:
 - Custom repository fragments, `save`/`saveAll` semantics, auditing (`@CreatedDate`, `@LastModifiedDate`), optimistic locking interaction.
 - Query execution internals: method metadata parsing, query lookup strategy, lazy initialization exceptions, transaction defaults at repository methods.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / spring-data-jpa=4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / spring-data-jpa=4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1 BOM, Spring Data JPA 4.2.1, Java 25 toolchain, PostgreSQL/Testcontainers for integration tests, `@DataJpaTest` for slice tests.
+- **Version-pinned setup:** Boot 4.2.1 BOM, Spring Data JPA 4.2.1, Java 27 toolchain, PostgreSQL/Testcontainers for integration tests, `@DataJpaTest` for slice tests.
 - **Guided labs:** implement derived queries, paginated search, JPQL/native projection, custom fragment, and auditing; inspect SQL generated.
 - **Best practices:** keep repository methods intention-revealing; prefer DTO projections for read models; bound page sizes; put multi-repository transactions in services.
 - **Code module (planned):** `code/java-spring-data-jpa/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring Data JPA 4.x API/default changes, Java/Spring Framework 7 baseline, removed/deprecated methods and query features.
-- Changes to pagination types, projections, auditing, or repository fragments in the pinned line; verify against official migration notes.
-- Hibernate 7 query behavior differences that affect generated SQL or JPQL.
+- Spring Data JPA 4.2.1 repository interfaces, query methods, projections, pagination, auditing, and fragments.
+- Hibernate ORM 7.4.18.Final query behavior under Spring Boot 4.2.1.
 
 ## 5. Alternatives and trade-offs
 
@@ -102,11 +101,12 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Spring Data JPA 4.2 reference, Spring Boot 4.2 data access/testing docs, Hibernate 7 query docs.
-- **Volume books:** High-Performance Java Persistence; Java Persistence with Spring Data and Hibernate; Learning Spring Boot 4.
+- **Target official sources:** Spring Data JPA 4.2.1 reference, Spring Boot 4.2.1 data access/testing docs, Hibernate 7 query docs.
+- **Volume books:** High-Performance Java Persistence; Java Persistence with Spring Data and Hibernate; Learning Spring Boot 4.2.1.
 - **Packet plan:** create `sources/excerpts/03-spring-data-jpa-repositories.md` with excerpts and book locators.
 
 ## 12. Changelog
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -39,18 +39,17 @@ tags:
 - OpenTelemetry conventions and pipeline: SDK/agent/collector, exporters, resource attributes, sampling/processing; vendor-neutral instrumentation.
 - Dashboards/alerts/runbooks: signal-to-action, alert fatigue, runbook links, ownership; observability cost management.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1 Actuator/Micrometer, Micrometer Tracing/OpenTelemetry, Logback structured logging, Java 25; local OTel collector/Jaeger/Prometheus/Grafana or logs placeholder.
+- **Version-pinned setup:** Boot 4.2.1 Actuator/Micrometer, Micrometer Tracing/OpenTelemetry, Logback structured logging, Java 27; local OTel collector/Jaeger/Prometheus/Grafana or logs placeholder.
 - **Guided labs:** instrument endpoint with metric+span+structured log with correlation; propagate trace across async/HTTP; build dashboard/alert for error rate/latency; test PII/cardinality guardrails.
 - **Best practices:** instrument for questions/SLOs; standard semantic conventions; consistent resource attributes/service names; bounded metric tags; sample traces smartly; correlate all pillars.
 - **Code module (planned):** `code/java-observability/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Boot 4.2 observability module/auto-config changes, Micrometer/OTel versions, structured logging support changes; verify docs.
-- Deprecated tracing bridges/properties and Actuator endpoint changes.
-- OpenTelemetry semantic convention updates; verify current attributes.
+- Micrometer, OpenTelemetry, structured logs, metrics, and traces with Spring Boot 4.2.1 Actuator.
+- Correlation, sampling, and sensitive-data redaction with current JFR features.
 
 ## 5. Alternatives and trade-offs
 
@@ -102,7 +101,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** OpenTelemetry docs/semantic conventions, Spring Boot 4.2 observability/actuator docs, Micrometer/Micrometer Tracing docs, Logback docs, SRE workbook.
+- **Target official sources:** OpenTelemetry docs/semantic conventions, Spring Boot 4.2.1 observability/actuator docs, Micrometer/Micrometer Tracing docs, Logback docs, SRE workbook.
 - **Volume books:** Site Reliability Engineering; Observability Engineering; Distributed Systems Observability; Building Microservices 2e.
 - **Packet plan:** create `sources/excerpts/11-observability-pillars.md` with official excerpts and book locators.
 
@@ -110,3 +109,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

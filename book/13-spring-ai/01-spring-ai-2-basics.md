@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   spring-ai: 2.1.1
 sources: []
@@ -41,18 +41,17 @@ tags:
 - Safety: prompt injection, data leakage, output validation/sanitization, PII/redaction, human-in-the-loop, content policies.
 - Testing: fake/stub ChatModel, WireMock/Testcontainers Ollama or mock server, deterministic assertions on prompts/outputs, contract/eval tests.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / spring-ai=2.0.x)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / spring-ai=2.1.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring AI 2.0.x (verify exact), Java 25; provider starter + local/mock model (Ollama/Testcontainers or WireMock) for tests.
+- **Version-pinned setup:** Boot 4.2.1, Spring AI 2.1.1 (verify exact), Java 27; provider starter + local/mock model (Ollama/Testcontainers or WireMock) for tests.
 - **Guided labs:** ChatClient chat/stream; prompt template + system message; structured entity output with validation; timeout/retry/rate-limit error handling; fake-model unit/slice tests.
 - **Best practices:** wrap provider behind ChatClient; externalize prompts/options; timeouts/token limits; validate structured output; keep secrets out of prompts/logs; test with fakes.
 - **Code module (planned):** `code/java-spring-ai-basics/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring AI 2.0 Boot 4/Spring Framework 7/Jackson 3 compatibility, package/artifact changes, ChatClient API updates; verify official docs/upgrade notes.
-- Provider starter versions/model defaults/retired models; verify current model catalog at research time.
-- Deprecated advisors/options/APIs in Spring AI 2.0.
+- Spring AI 2.1.1 BOM, Spring Boot 4.2.1 auto-configuration, and current chat/model abstractions.
+- Provider configuration, structured output, and testing with fake models.
 
 ## 5. Alternatives and trade-offs
 
@@ -93,7 +92,7 @@ tags:
 Path: `code/` — not written yet.
 
 - **Planned lab:** ChatClient with fake/mock provider; prompt template/structured output + validation; streaming test; timeout/error handling; token usage/redaction checks.
-- **Evidence required at verification:** Gradle test output, request/response assertions, and Spring AI 2.0 official citations.
+- **Evidence required at verification:** Gradle test output, request/response assertions, and Spring AI 2.1.1 official citations.
 
 ## 10. Self-check
 
@@ -104,7 +103,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Spring AI 2.0 reference/Javadoc/release notes (ChatClient, models, structured output, observability/testing), Spring Boot 4.2 AI docs, provider API docs.
+- **Target official sources:** Spring AI 2.1.1 reference/Javadoc/release notes (ChatClient, models, structured output, observability/testing), Spring Boot 4.2.1 AI docs, provider API docs.
 - **Volume books:** AI Engineering; Spring AI in Action; Building LLM Powered Applications.
 - **Packet plan:** create `sources/excerpts/13-spring-ai-2-basics.md` with official excerpts and book locators.
 
@@ -112,3 +111,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

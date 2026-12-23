@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -41,16 +41,15 @@ tags:
 
 ## 3. Modern usage (general engineering / spring context)
 
-- **Version-pinned setup:** ADR templates in repo (`docs/adr` or meta), ArchUnit/Spring Modulith checks, CI fitness functions; examples from Spring Boot 4.2 stack.
+- **Version-pinned setup:** ADR templates in repo (`docs/adr` or meta), ArchUnit/Spring Modulith checks, CI fitness functions; examples from Spring Boot 4.2.1 stack.
 - **Guided labs:** write 3 linked ADRs (e.g. modular monolith vs microservices, RabbitMQ vs Kafka, Postgres vs Mongo); build trade-off matrix; add ArchUnit/Modulith fitness check; run an architecture review with utility scenarios.
 - **Best practices:** one decision per ADR; state alternatives/consequences honestly; date/status/version; link code/tests; supersede rather than rewrite history; automate constraints where possible.
 - **Artifact (planned):** ADR template + worked ADR examples + review checklist + fitness-function examples — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Refresh examples when Boot/Spring versions or recommended patterns change; keep ADR format/tooling references current.
-- Update fitness-function tooling versions (ArchUnit/Modulith/CI tools) as pinned stack changes.
-- Mark superseded ADRs instead of deleting historical decisions.
+- Current architecture decision records and trade-off methods.
+- Evaluating modular monolith, services, events, and data ownership with the pinned stack.
 
 ## 5. Alternatives and trade-offs
 
@@ -102,7 +101,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** ArchUnit docs, Spring Modulith docs, ADR/MADR and ATAM references, Spring Boot 4.2 docs for examples.
+- **Target official sources:** ArchUnit docs, Spring Modulith docs, ADR/MADR and ATAM references, Spring Boot 4.2.1 docs for examples.
 - **Volume books:** Fundamentals of Software Architecture; Software Architecture: The Hard Parts; Building Evolutionary Architectures; Documenting Architecture Decisions.
 - **Packet plan:** create `sources/excerpts/09-architecture-tradeoffs-and-adrs.md` with official excerpts and book locators.
 
@@ -110,3 +109,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

@@ -2,8 +2,8 @@
 
 ## Mission
 
-Maintain a single, living, source-cited English knowledge base for Java 25 LTS +
-Spring Boot 4.2 backend development. Content ships only when it can be traced to a
+Maintain a single, living, source-cited English knowledge base for Java 27 +
+Spring Boot 4.2.1 backend development. Content ships only when it can be traced to a
 source and, for code, when it compiles and tests pass.
 
 ## Hard rules
@@ -20,7 +20,7 @@ source and, for code, when it compiles and tests pass.
 5. **Versions are not from memory.** Check latest GA/LTS from primary sources or
    Context7; record `verified_at`. Update `sources/registry/versions.yaml`.
 6. **Code must run.** Examples in chapters mirror files in `code/` that compile and
-   are tested with the pinned toolchain (Java 25, Spring Boot 4.2.1, Gradle wrapper).
+   are tested with the pinned toolchain (Java 27, Spring Boot 4.2.1, Gradle wrapper).
    Do not invent APIs.
 7. **Never touch originals.** `/home/phuochoan/BOOKS`, the latest Chrome bookmark
    export `/home/phuochoan/Projects/Bookmark/bookmarks.html` (and dated copies), and
@@ -32,7 +32,8 @@ source and, for code, when it compiles and tests pass.
 10. **English only** in repository files. Chat with the owner is Vietnamese.
 11. **Context safety.** One scoped task per session. Update `meta/STATE.md`, session
     log, and `meta/sessions/NEXT-SESSION.md` (resume prompt) before ending.
-12. **Ponytail:** smallest complete change; no speculative abstraction or options.
+12. **Latest-only:** write for Java 27, Spring Boot 4.2.1, and the newest pinned tools. Do not include legacy, deprecated, removed, or historical weakness commentary.
+13. **Ponytail:** smallest complete change; no speculative abstraction or options.
 
 ## Workflow for a chapter
 

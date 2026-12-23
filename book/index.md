@@ -1,7 +1,7 @@
 # Java Backend Bible
 
 A living, version-aware, source-cited English knowledge base for backend development
-with **Java 25 LTS** and **Spring Boot 4.2**.
+with **Java 27** and **Spring Boot 4.2.1**.
 
 > **Status:** Phase 1 in progress — Phase 0 foundation, sources registry, and audits are
 > in place; 13 chapters are `verified` and 73 remain `outline`. Chapters ship through the
@@ -20,8 +20,8 @@ with **Java 25 LTS** and **Spring Boot 4.2**.
 | # | Volume | What it covers |
 |---|---|---|
 | 00 | [Orientation](00-orientation/index.md) | How to use the Bible, learning paths, mental models |
-| 01 | [Java 25 LTS](01-java-25-lts/index.md) | Language, concurrency, JVM, memory, performance |
-| 02 | [Spring Boot 4.2](02-spring-boot-4-2/index.md) | Spring Framework 7.1, IoC, autoconfig, web, testing |
+| 01 | [Java 27](01-java-27/index.md) | Language, concurrency, JVM, memory, performance |
+| 02 | [Spring Boot 4.2.1](02-spring-boot-4-2/index.md) | Spring Framework 7.1.1, IoC, autoconfig, web, testing |
 | 03 | [Persistence](03-persistence/index.md) | JPA, Hibernate 7, Spring Data, transactions |
 | 04 | [Data Stores](04-data-stores/index.md) | PostgreSQL 19, Redis 8.12, MongoDB 9, SQL modeling |
 | 05 | [Messaging & EDA](05-messaging-eda/index.md) | Kafka 4, Spring Kafka, streams, event-driven patterns |

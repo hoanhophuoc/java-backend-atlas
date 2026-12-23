@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -39,18 +39,17 @@ tags:
 - Testing/reasoning: chaos experiments, Toxiproxy/fault-injection, deterministic simulation/property tests, postmortems/drill scenarios.
 - Observability for partial failure: correlation IDs, retries/errors metrics, traces with delays, SLOs/timeouts.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring MVC/WebClient, Resilience4j (version verified) or Spring retry/HTTP client timeouts, Testcontainers + Toxiproxy for fault injection; Java 25.
+- **Version-pinned setup:** Boot 4.2.1, Spring MVC/WebClient, Resilience4j (version verified) or Spring retry/HTTP client timeouts, Testcontainers + Toxiproxy for fault injection; Java 27.
 - **Guided labs:** simulate slow/duplicate/partitioned dependency; apply timeout+retry+idempotency+circuit breaker; show retry storm with/without jitter/budget; verify behavior and metrics.
 - **Best practices:** explicit timeouts everywhere; retries only idempotent/classified errors; backoff+jitter+budget; bulkheads/backpressure; test failures; alert on saturation/retries.
 - **Code module (planned):** `code/java-failure-modes/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring Framework 7.1/HTTP client timeout/retry defaults, Resilience4j/Spring Retry versions and Boot 4 compatibility; verify pinned docs.
-- Virtual threads/JDK 25 networking/concurrency effects on timeouts/thread pools; verify behavior.
-- Deprecated client/resilience APIs in pinned line.
+- Partial failure, timeouts, backpressure, and observability with Spring Boot 4.2.1 and current Resilience4j.
+- Current patterns for safe remote calls with `RestClient`.
 
 ## 5. Alternatives and trade-offs
 
@@ -102,7 +101,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** RFC/HTTP semantics for retries/idempotency, Resilience4j docs, Spring Framework 7.1 HTTP client docs, Toxiproxy docs, AWS architecture/failure-mode references.
+- **Target official sources:** RFC/HTTP semantics for retries/idempotency, Resilience4j docs, Spring Framework 7.1.1 HTTP client docs, Toxiproxy docs, AWS architecture/failure-mode references.
 - **Volume books:** Designing Data-Intensive Applications; Release It! 2e; Building Microservices 2e; Site Reliability Engineering.
 - **Packet plan:** create `sources/excerpts/10-failure-modes-and-partial-failure.md` with official excerpts and book locators.
 
@@ -110,3 +109,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

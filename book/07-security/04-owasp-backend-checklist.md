@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -40,18 +40,17 @@ tags:
 - Supply chain: dependency vulnerabilities/licenses, SBOM, build integrity, image scanning.
 - Mapping to OWASP ASVS/Cheat Sheets and automated/manual verification tests.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
 - **Version-pinned setup:** Boot 4.2.1, Spring Security 7.2.1, Spring MVC validation/ProblemDetail, Spring Data JPA; OWASP ASVS/Cheat Sheets current version (verify).
 - **Guided labs:** vulnerable vs hardened endpoint; add ownership check, validation, parameterized query, SSRF allowlist, safe ProblemDetail; tests for each fix; dependency scan demo.
 - **Best practices:** threat-informed checklist; secure defaults; test controls not just code; review config/actuator/CORS; keep dependencies patched; log security events safely.
 - **Code module (planned):** `code/java-owasp-checklist/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- OWASP Top 10/ASVS/Cheat Sheet versions and changed categories; verify current editions.
-- Spring Security 7/Boot 4 defaults and removed config APIs; Jackson 3 deserialization defaults.
-- Dependency/tooling versions for scanning and SBOM.
+- OWASP Top 10 controls mapped to Spring Security 7.2.1 and Spring Boot 4.2.1.
+- Current headers, CSRF, CORS, session, and secret-handling practices.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,7 +102,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** OWASP Top 10/ASVS/Cheat Sheets, Spring Security 7.2 docs, Spring Boot 4.2 actuator/security docs, RFC/security references as needed.
+- **Target official sources:** OWASP Top 10/ASVS/Cheat Sheets, Spring Security 7.2 docs, Spring Boot 4.2.1 actuator/security docs, RFC/security references as needed.
 - **Volume books:** API Security in Action; Spring Security in Action 2e; Designing Secure Software; Alice and Bob.
 - **Packet plan:** create `sources/excerpts/07-owasp-backend-checklist.md` with official excerpts and book locators.
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

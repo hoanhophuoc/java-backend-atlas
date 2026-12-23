@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   redis: 8.12.2
 sources: []
@@ -42,18 +42,17 @@ tags:
 - HTTP/CDN caching: Cache-Control/ETag/Vary, TTL/invalidation/purge, per-user caching risks.
 - Testing/metrics: hit/miss ratio, latency, eviction/expiry, stampede/failure injection; Testcontainers Redis; cache-aside correctness tests.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1 Spring Cache, Caffeine, Spring Data Redis/Lettuce, Testcontainers Redis; Java 25; virtual threads implications.
+- **Version-pinned setup:** Boot 4.2.1 Spring Cache, Caffeine, Spring Data Redis/Lettuce, Testcontainers Redis; Java 27; virtual threads implications.
 - **Guided labs:** `@Cacheable` local + Redis; TTL/jitter and invalidation on update; stampede protection (single-flight/lock); negative cache; Redis container test; cache metrics.
 - **Best practices:** cache only measured hot reads; key includes tenant/version; TTL+jitter; invalidate deliberately; bound memory/evictions; handle Redis outage gracefully; observe hit ratio.
 - **Code module (planned):** `code/java-distributed-caching/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring Framework 7.1 Cache/Spring Data Redis/Lettuce versions, Boot 4.2 cache auto-config changes; verify docs.
-- Redis/Valkey version features/failover; deprecated client configs.
-- Jackson 3 cache serialization changes; Caffeine version compatibility.
+- Distributed caching with Redis 8.12.2, Spring Cache, and Spring Data Redis 4.2.1.
+- Invalidation, TTLs, stampede protection, consistency, and observability.
 
 ## 5. Alternatives and trade-offs
 
@@ -105,7 +104,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Spring Framework 7.1 Cache abstraction docs, Spring Data Redis docs, Caffeine docs, Redis/Valkey docs, HTTP caching RFC 9111, Boot 4.2 cache docs.
+- **Target official sources:** Spring Framework 7.1.1 Cache abstraction docs, Spring Data Redis docs, Caffeine docs, Redis/Valkey docs, HTTP caching RFC 9111, Boot 4.2.1 cache docs.
 - **Volume books:** Designing Data-Intensive Applications; High Performance Browser Networking; Site Reliability Engineering; Release It! 2e.
 - **Packet plan:** create `sources/excerpts/10-distributed-caching.md` with official excerpts and book locators.
 
@@ -113,3 +112,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

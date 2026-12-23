@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   spring-kafka: 4.2.1
   kafka-clients: 4.4.0
@@ -36,24 +36,23 @@ tags:
 - Auto-configuration: `KafkaProperties`, producer/consumer factories, `KafkaTemplate`, listener container factory, Boot property binding.
 - Producing: `send`/`sendDefault`, callbacks/futures, headers, keys, partitions, serializers, transaction usage, idempotence, batching/compression.
 - Consuming: `@KafkaListener` binding, topics/partitions/pattern, concurrency, manual vs record/batch ack modes, `Acknowledgment`, `ConsumerSeekAware`, container lifecycle.
-- Conversion: `JsonSerializer`/`JsonDeserializer` (Jackson 3 in Boot 4), type mappings/trusted packages (security), string/byte/header converters, error handling for poison messages.
+- Conversion: `JsonSerializer`/`JsonDeserializer` (Jackson 3 in Boot 4.2.1), type mappings/trusted packages (security), string/byte/header converters, error handling for poison messages.
 - Error handling: `CommonErrorHandler`, `DefaultErrorHandler`, fixed/backoff retry, `DeadLetterPublishingRecoverer`, non-retryable exceptions, retry topics vs DLQ, idempotent consumers.
 - Transactions/outbox: Kafka transactions vs DB transaction/outbox pattern; exactly-once caveats.
 - Testing/observability: `@EmbeddedKafka` vs Testcontainers, `@SpringBootTest` listener tests, Awaitility, Micrometer/Kafka client metrics, consumer lag.
 - Concurrency: partition assignment vs concurrency, ordering per partition, rebalance behavior and graceful shutdown.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / spring-kafka=4.2.1 / kafka-clients=4.4.0)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / spring-kafka=4.2.1 / kafka-clients=4.4.0)
 
-- **Version-pinned setup:** Boot 4.2.1 BOM, Spring Kafka 4.2.1, Kafka clients 4.4.0, Kafka 4 KRaft Testcontainers, Java 25 toolchain.
+- **Version-pinned setup:** Boot 4.2.1 BOM, Spring Kafka 4.2.1, Kafka clients 4.4.0, Kafka 4 KRaft Testcontainers, Java 27 toolchain.
 - **Guided labs:** produce JSON event and consume with `@KafkaListener`; poison message → retry → DLQ; manual ack after service call; batch listener/concurrency test; transaction/outbox stub.
 - **Best practices:** explicit error handler/DLQ; idempotent listener; manual ack for side effects; JSON type constraints; test against real Kafka; monitor lag/retries.
 - **Code module (planned):** `code/java-spring-kafka/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring Kafka 4.x/Jackson 3 converter changes, removed/deprecated container/error-handler APIs, Boot 4 property changes.
-- Kafka client 4.4 config changes; verify compatibility and defaults from official docs.
-- Retry/error handler packages or default behavior changes in the pinned line.
+- Spring Kafka 4.2.1 producers, consumers, listeners, containers, error handlers, and retry topics.
+- Kafka clients 4.4.0 and Jackson 3.1.9 converter behavior under Spring Boot 4.2.1.
 
 ## 5. Alternatives and trade-offs
 
@@ -105,11 +104,12 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Spring Kafka 4.2 reference, Spring Boot 4.2 Kafka docs/properties, Apache Kafka 4 client docs, Jackson 3 converter docs.
-- **Volume books:** Kafka: The Definitive Guide 2e; Enterprise Integration Patterns; Learning Spring Boot 4.
+- **Target official sources:** Spring Kafka 4.2.1 reference, Spring Boot 4.2.1 Kafka docs/properties, Apache Kafka 4 client docs, Jackson 3 converter docs.
+- **Volume books:** Kafka: The Definitive Guide 2e; Enterprise Integration Patterns; Learning Spring Boot 4.2.1.
 - **Packet plan:** create `sources/excerpts/05-spring-kafka.md` with official excerpts and book locators.
 
 ## 12. Changelog
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -39,18 +39,17 @@ tags:
 - Build performance/reproducibility: dependency layer cache, BuildKit cache, Gradle daemon off in CI, deterministic image build, multi-arch buildx, registries/tags/digests.
 - Testing/ops: container smoke tests, vulnerability/scanning, image size/layers inspection, log handling, SIGTERM drain test.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Java 25, Gradle `bootBuildImage`/Dockerfile multi-stage, distroless or UBI/JRE runtime (verified current image tags), BuildKit/cosign/Trivy or equivalent.
+- **Version-pinned setup:** Boot 4.2.1, Java 27, Gradle `bootBuildImage`/Dockerfile multi-stage, distroless or UBI/JRE runtime (verified current image tags), BuildKit/cosign/Trivy or equivalent.
 - **Guided labs:** multi-stage Dockerfile + layered jar cache; non-root distroless image; cgroup-aware JVM run; health/readiness + graceful shutdown test; image scan/sign.
 - **Best practices:** reproducible/pinned base; minimal runtime; non-root/read-only; never bake secrets; correct JVM/container limits; expose health; scan/sign/SBOM.
 - **Code module (planned):** `code/java-docker/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Boot 4.2 `bootBuildImage`/Paketo defaults, JDK 25 container support/virtual threads, image base tag deprecations; verify docs.
-- Docker BuildKit/Buildx features and legacy builder deprecations; verify.
-- Distroless/alpine/UBI availability/glibc/musl caveats; verify image tags.
+- Current containerization for Java 27 with Spring Boot 4.2.1 layered jars, CDS/AOT cache, and distroless images.
+- Buildpacks, multi-stage builds, and image hardening.
 
 ## 5. Alternatives and trade-offs
 
@@ -102,7 +101,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Docker docs/BuildKit, OCI image spec, Spring Boot 4.2 container images/`bootBuildImage` docs, JDK 25 container-aware docs, distroless/Docker official image docs, cosign/Trivy docs.
+- **Target official sources:** Docker docs/BuildKit, OCI image spec, Spring Boot 4.2.1 container images/`bootBuildImage` docs, JDK 27 container-aware docs, distroless/Docker official image docs, cosign/Trivy docs.
 - **Volume books:** Docker Deep Dive; Continuous Delivery; Cloud Native Spring in Action.
 - **Packet plan:** create `sources/excerpts/12-docker-for-java.md` with official excerpts and book locators.
 
@@ -110,3 +109,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

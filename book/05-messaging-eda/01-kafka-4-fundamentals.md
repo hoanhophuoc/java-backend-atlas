@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   kafka-clients: 4.4.0
 sources: []
 prerequisites: []
@@ -36,21 +36,20 @@ tags:
 - Producers: batching, compression, retries/idempotent producer, delivery timeout, max in-flight, partitioner, headers, serialization.
 - Consumers: poll loop, group coordinator, offset commit (auto vs manual), rebalance protocols, session/heartbeat timeout, max.poll.interval, static membership, cooperative rebalance.
 - Delivery semantics: at-most/at-least/exactly-once, idempotent producer, transactions/read_committed, duplicate handling.
-- Kafka 4 changes: KRaft-only/ZooKeeper removal, protocol/version changes, client compatibility (verify exact Kafka 4 release notes).
+- Kafka 4.4.0 clients, KRaft mode, protocol compatibility, and broker/client configuration.
 - Operations/labs: CLI (`kafka-topics`, `kafka-console-producer/consumer`, `kafka-consumer-groups`), logs, metrics, topic configs, rebalance diagnosis.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / kafka-clients=4.4.0)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / kafka-clients=4.4.0)
 
-- **Version-pinned setup:** Kafka 4.x KRaft via Testcontainers/Docker, `kafka-clients` 4.4.0 or Boot-managed client, Java 25; no ZooKeeper.
+- **Version-pinned setup:** Kafka 4.4.0-compatible broker via Testcontainers/Docker, `kafka-clients` 4.4.0 or Boot-managed client, Java 27; KRaft mode.
 - **Guided labs:** create partitioned topic; produce keyed records and observe partition/order; run two consumer groups; simulate consumer failure/rebalance; inspect retention/compaction.
 - **Best practices:** key for ordering; size partitions deliberately; manual commits for side effects; monitor lag/ISR/rebalances; set idempotence/acks/min.insync.replicas.
 - **Code module (planned):** `code/java-kafka-fundamentals/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Kafka 4 KRaft-only changes, ZooKeeper removal, removed/deprecated broker/client configs/APIs.
-- Protocol/version compatibility between brokers and clients; Spring Kafka/Boot managed client versions.
-- Verify exact 4.4.0 client and Kafka 4 broker release notes before drafting.
+- Kafka 4.4.0 clients, KRaft operation, protocol compatibility, and broker/client configuration.
+- Spring Kafka 4.2.1 and Spring Boot 4.2.1 managed client versions.
 
 ## 5. Alternatives and trade-offs
 
@@ -98,7 +97,7 @@ Path: `code/` — not written yet.
 1. How do partitions, keys, and offsets determine ordering?
 2. What do ISR, `acks`, and `min.insync.replicas` protect against?
 3. When should a consumer commit offsets manually?
-4. What changed in Kafka 4 KRaft mode?
+4. How does KRaft mode operate?
 
 ## 11. Sources
 
@@ -110,3 +109,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

@@ -33,22 +33,21 @@ tags:
 - Structure/formatting: headings, tables, diagrams (C4/sequence), code blocks, links, checklists, version/owner/date, status badges; minimal-but-complete templates.
 - Precision in technical claims: separating fact/assumption/unknown, version pinning, reproducible commands, citing sources, avoiding stale screenshots/paths.
 - Editing/review: cut filler, check consistency/terminology, read aloud, peer review, test commands/links, accessibility/readability.
-- Maintenance: doc ownership, freshness reviews, docs near code, automated checks (spelling/links), deprecation/superseding, changelog.
+- Maintenance: doc ownership, freshness reviews, docs near code, automated checks (spelling/links), superseding/archiving, changelog.
 - Writing workflow: think/outline/draft/edit/revise; timebox; using AI assistance responsibly (verify facts/avoid hallucination).
 - Communication formats: incident updates, status reports, decision memos, emails/messages, review comments; brevity/actionability.
 
 ## 3. Modern usage (general engineering / repo docs)
 
-- **Version-pinned setup:** Markdown docs in repo (`docs/`/ADRs), Mermaid/PlantUML diagrams if used, docs site (e.g. Zensical) optional; examples from Boot 4.2 repo.
+- **Version-pinned setup:** Markdown docs in repo (`docs/`/ADRs), Mermaid/PlantUML diagrams if used, docs site (e.g. Zensical) optional; examples from Boot 4.2.1 repo.
 - **Guided labs:** write/improve README; author ADR with alternatives/consequences; runbook for an alert; peer review/rewrite exercise; link/fact check pass.
 - **Best practices:** start with audience/outcome; use templates; provide runnable examples; keep docs close to code; version/owner/date; review like code.
 - **Artifact (planned):** templates (README/ADR/RFC/runbook/postmortem), worked examples, review checklist — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Update tooling/templates when docs site/Markdown tooling changes; keep references current.
-- Refresh examples when pinned stack/APIs shift; verify commands/links.
-- Mark superseded decisions/runbooks clearly rather than leaving stale docs active.
+- Current Zensical site, Markdown/lint tooling, ADR templates, and docs-as-code workflow.
+- API docs from current Spring Boot 4.2.1/OpenAPI tooling.
 
 ## 5. Alternatives and trade-offs
 
@@ -66,7 +65,7 @@ tags:
 | Architecture decision | ADR with context/alternatives/consequences | Chat-only decision |
 | Complex feature design | RFC/design doc + review | Surprise big PR |
 | Production alert | Runbook with diagnosis/mitigation | Tribal knowledge |
-| Stale doc | Update or mark deprecated/owner review | Leaving misleading docs active |
+| Stale doc | Update or archive with owner approval | Leaving misleading docs active |
 
 ## 7. Production checklist
 
@@ -108,3 +107,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

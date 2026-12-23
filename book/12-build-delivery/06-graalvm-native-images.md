@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -40,18 +40,17 @@ tags:
 - Troubleshooting: `--report-unsupported-elements-at-runtime`, `-H:+ReportExceptionStackTraces`, missing hint errors, class initialization errors, agent tracing configuration, build logs.
 - Decision criteria: serverless/cold-start/CLI/cost vs batch/high-peak throughput/libraries with heavy reflection; hybrid/keep JVM option.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1 AOT/native support, GraalVM for JDK 25 native-image or Boot buildpacks, Gradle plugin; Java 25; verify supported GraalVM version.
+- **Version-pinned setup:** Boot 4.2.1 AOT/native support, GraalVM for JDK 27 native-image or Boot buildpacks, Gradle plugin; Java 27; verify supported GraalVM version.
 - **Guided labs:** build native executable/image; add custom `RuntimeHintsRegistrar`/Jackson serialization hint; compare JVM vs native startup/memory/load; trigger/fix a native reflection failure; test native smoke.
 - **Best practices:** keep hints explicit/tested; prefer AOT-friendly patterns; test native path in CI; compare JVM/native under realistic load; use JVM if throughput critical.
 - **Code module (planned):** `code/java-graalvm-native/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring Boot 4.2 native/AOT property/plugin changes, GraalVM JDK 25 version/support, Jackson 3 AOT hint changes, Hibernate native support limits; verify.
-- Deprecated GraalVM build args/Paketo builders; update pins.
-- Spring Framework 7 AOT/runtime hints API changes.
+- Current GraalVM Native Image support for Spring Boot 4.2.1 and Java 27.
+- AOT hints, buildpacks, native tests, and performance trade-offs.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,7 +102,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** GraalVM native-image docs, Spring Boot 4.2 native image/AOT docs, Spring Framework 7.1 RuntimeHints docs, Paketo/GraalVM builder docs, Jackson 3 docs.
+- **Target official sources:** GraalVM native-image docs, Spring Boot 4.2.1 native image/AOT docs, Spring Framework 7.1.1 RuntimeHints docs, Paketo/GraalVM builder docs, Jackson 3 docs.
 - **Volume books:** Optimizing Java; Cloud Native Spring in Action; Java Performance: The Definitive Guide 2e.
 - **Packet plan:** create `sources/excerpts/12-graalvm-native-images.md` with official excerpts and book locators.
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

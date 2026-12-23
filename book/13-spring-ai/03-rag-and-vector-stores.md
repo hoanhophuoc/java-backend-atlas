@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   spring-ai: 2.1.1
   postgresql: '19.0'
@@ -43,18 +43,17 @@ tags:
 - Security/privacy: access control per document/tenant, prompt injection from retrieved content, data leakage in embeddings/logs, PII, deletion/retention/GDPR.
 - Evaluation: retrieval metrics (recall/precision/MRR), answer groundedness/faithfulness, eval datasets, manual review, regression tests; observability for retrieval traces/tokens.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / spring-ai=2.0.x)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / spring-ai=2.1.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring AI 2.0.x, PostgreSQL 19 + pgvector via Testcontainers or in-memory/SimpleVectorStore for tests; Java 25.
+- **Version-pinned setup:** Boot 4.2.1, Spring AI 2.1.1, PostgreSQL 19 + pgvector via Testcontainers or in-memory/SimpleVectorStore for tests; Java 27.
 - **Guided labs:** ingest docs with splitter/metadata into pgvector; filtered retrieval; QuestionAnswerAdvisor/RAG advisor with citations; injection/tenant-isolation test; eval set with retrieval/answer assertions.
 - **Best practices:** chunk by semantics/metadata; test retrieval separately from generation; isolate tenants; cite sources; limit context tokens; reindex on embedding model change; evaluate regression set.
 - **Code module (planned):** `code/java-rag-vector/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring AI 2.0 vector store/document/advisor API changes, Boot 4.2 auto-config, pgvector/image versions; verify docs.
-- Deprecated readers/splitters/advisor names and embedding model changes; verify current Spring AI docs.
-- Jackson 3 metadata serialization and PostgreSQL vector extension version notes.
+- Spring AI 2.1.1 document readers, splitters, embeddings, vector stores, and RetrievalAugmentor.
+- PostgreSQL 19.0 + pgvector via Testcontainers 2.0.5 and evaluation.
 
 ## 5. Alternatives and trade-offs
 
@@ -106,7 +105,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Spring AI 2.0 RAG/vector store/ETL docs, pgvector README, PostgreSQL 19 docs, OWASP LLM Top 10 (prompt injection/sensitive info).
+- **Target official sources:** Spring AI 2.1.1 RAG/vector store/ETL docs, pgvector README, PostgreSQL 19 docs, OWASP LLM Top 10 (prompt injection/sensitive info).
 - **Volume books:** AI Engineering; Building LLM Powered Applications; Spring AI in Action.
 - **Packet plan:** create `sources/excerpts/13-rag-and-vector-stores.md` with official excerpts and book locators.
 
@@ -114,3 +113,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

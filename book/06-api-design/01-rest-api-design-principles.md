@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -40,18 +40,17 @@ tags:
 - Errors/observability/security boundaries: uniform ProblemDetail shape, correlation IDs, rate limiting, auth status codes, no internal details.
 - API review checklist and anti-patterns (RPC-in-REST, verbs in URLs, leaking DB schema, returning 200 on error).
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring MVC, ProblemDetail, `@Valid`, OpenAPI 3.1 spec; Java 25 toolchain.
+- **Version-pinned setup:** Boot 4.2.1, Spring MVC, ProblemDetail, `@Valid`, OpenAPI 3.1 spec; Java 27 toolchain.
 - **Guided labs:** design a resource model and endpoint table; implement 201/Location, 204, 409, idempotency key, ETag; review a bad API and refactor it.
 - **Best practices:** consistent naming/status/error format; document idempotency/versioning/pagination; validate inputs; bound responses; avoid exposing internals.
 - **Code module (planned):** `code/java-rest-api-design/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- RFC 9457 replaces the older “RFC 7807” naming in current Spring docs.
-- Framework 7.1 API versioning/first-class support and stricter MIME parsing affect contract design.
-- OpenAPI 3.1/JSON Schema changes and tooling support; verify current versions.
+- Spring Framework 7.1.1 and Spring Boot 4.2.1 MVC, `RestClient`, HTTP interfaces, and ProblemDetail.
+- Resource modeling, status codes, idempotency, caching, and versioning with current APIs.
 
 ## 5. Alternatives and trade-offs
 
@@ -86,7 +85,7 @@ tags:
 2. **Leaking database entities/columns** — couples API to schema and exposes sensitive fields; use DTOs.
 3. **Verbs in resource URLs for CRUD** — inconsistent; reserve action endpoints for true commands.
 4. **Unbounded collections** — memory/latency/database overload; cap page size and require filters.
-5. **Breaking change without versioning/deprecation** — client outages; define compatibility and deprecation policy.
+5. **Breaking change without versioning/retirement** — client outages; define compatibility and retirement policy.
 
 ## 9. Verified example
 
@@ -100,11 +99,11 @@ Path: `code/` — not written yet.
 1. Which HTTP methods are safe and idempotent, and why does it matter?
 2. When do you return 400, 404, 409, and 422?
 3. How do offset and cursor pagination differ at scale?
-4. How should an API signal versioning and deprecation?
+4. How should an API signal versioning and retirement?
 
 ## 11. Sources
 
-- **Target official sources:** RFC 9110 (HTTP semantics), RFC 9457 (Problem Details), OpenAPI 3.1 spec, Spring Framework 7.1 MVC/versioning docs, Zalando guidelines.
+- **Target official sources:** RFC 9110 (HTTP semantics), RFC 9457 (Problem Details), OpenAPI 3.1 spec, Spring Framework 7.1.1 MVC/versioning docs, Zalando guidelines.
 - **Volume books:** API Design Patterns; Designing Web APIs.
 - **Packet plan:** create `sources/excerpts/06-rest-api-design-principles.md` with RFC/official excerpts and book locators.
 
@@ -112,3 +111,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   spring-security: 7.2.1
 sources: []
@@ -40,18 +40,17 @@ tags:
 - Testing auth flows: MockMvc with mock JWT/`jwt()` post-processor, Testcontainers Keycloak/mock auth server if needed, deterministic clock for expiry.
 - Failure handling/observability: 401 vs 403, invalid token logging without secrets, key rotation alerts, clock skew, session store scaling.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / spring-security=7.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / spring-security=7.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring Security 7.2.1, Java 25; resource server starter/JWT decoder, OAuth2 client; test issuer/JWK or local mock.
+- **Version-pinned setup:** Boot 4.2.1, Spring Security 7.2.1, Java 27; resource server starter/JWT decoder, OAuth2 client; test issuer/JWK or local mock.
 - **Guided labs:** session login with CSRF/logout; JWT resource server with issuer/audience/expiry validation; claim-to-authority mapping; invalid/expired/rotated token tests; PKCE flow walkthrough.
 - **Best practices:** use managed OIDC provider; validate issuer/audience/expiry/signature; short-lived access tokens + refresh rotation; store browser tokens safely; rotate keys; test 401/403 and revocation.
 - **Code module (planned):** `code/java-authentication/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring Security 7 OAuth2/JWT APIs, deprecated `NimbusJwtDecoder`/DSL patterns or property changes; Boot 4 auto-config changes.
-- OAuth2/OIDC specs/security best current practice updates (PKCE, token handling); verify official docs.
-- Removed/deprecated session or security context APIs.
+- Spring Security 7.2.1 sessions, JWT resource server, OAuth2/OIDC client, and password encoding.
+- `RestClient` and MVC integration under Spring Boot 4.2.1.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,7 +102,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Spring Security 7.2 OAuth2/JWT/session reference, Spring Boot 4.2 security docs, OAuth 2.0/OIDC specs and security BCP, RFC 8725 JWT BCP.
+- **Target official sources:** Spring Security 7.2 OAuth2/JWT/session reference, Spring Boot 4.2.1 security docs, OAuth 2.0/OIDC specs and security BCP, RFC 8725 JWT BCP.
 - **Volume books:** Spring Security in Action 2e; OAuth 2 in Action; API Security in Action.
 - **Packet plan:** create `sources/excerpts/07-authentication-sessions-jwt-oidc.md` with official excerpts and book locators.
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

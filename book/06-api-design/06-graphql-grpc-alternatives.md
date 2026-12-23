@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -32,7 +32,7 @@ tags:
 
 ## 2. How it works (deep dive)
 
-- GraphQL: schema SDL/types/queries/mutations/subscriptions, resolvers, context/auth, variables/fragments/directives, error model, introspection, schema evolution/deprecation.
+- GraphQL: schema SDL/types/queries/mutations/subscriptions, resolvers, context/auth, variables/fragments/directives, error model, introspection, schema evolution/retirement.
 - GraphQL performance/ops: N+1 resolvers, DataLoader/batching, query depth/complexity limits, persisted queries, caching, persisted response strategies, subscriptions/transport.
 - gRPC: Protocol Buffers messages/services, unary/server/client/bidirectional streaming, HTTP/2 framing, metadata/interceptors, status codes/error model, deadlines/cancellation, code generation.
 - gRPC in Spring: starter/server, client stubs, interceptors, health/reflection, testing, TLS/mTLS, load balancing/proxies.
@@ -41,18 +41,17 @@ tags:
 - Decision criteria: contract/typing, browser support, caching/proxies, performance, observability, tooling, team skills, operational cost.
 - Migration patterns: strangler/BFF adapter, REST + gRPC internal/external split, schema federation caveats.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Java 25; Spring GraphQL and Spring gRPC/protobuf modules with versions verified in research; Testcontainers/in-process tests.
+- **Version-pinned setup:** Boot 4.2.1, Java 27; Spring GraphQL and Spring gRPC/protobuf modules with versions verified in research; Testcontainers/in-process tests.
 - **Guided labs:** GraphQL schema/resolver + DataLoader batching test; gRPC unary + streaming service test with deadline/cancellation; compare with REST endpoint using same data.
 - **Best practices:** schema-first contracts; depth/complexity limits; deadlines/retries; generated code pinned; auth per field/service; observe per-resolver/RPC latency.
 - **Code module (planned):** `code/java-graphql-grpc/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring GraphQL/Spring gRPC module versions and Boot 4 starter/module changes; verify official docs.
-- Protocol Buffers/gRPC Java/Kotlin generator changes; GraphQL spec/transport changes.
-- Deprecated clients/servers/libraries in pinned line.
+- Spring GraphQL and gRPC Java current releases compatible with Spring Boot 4.2.1.
+- Protocol trade-offs, schema design, and observability.
 
 ## 5. Alternatives and trade-offs
 
@@ -112,3 +111,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

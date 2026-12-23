@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   testcontainers: 2.0.5
 sources: []
@@ -33,7 +33,7 @@ tags:
 ## 2. How it works (deep dive)
 
 - Contract testing concepts: consumer-driven contracts (Pact-style), provider verification, broker/pact files/versioning, can-i-deploy gates; OpenAPI/schema-driven contract checks.
-- Spring contract tooling: Pact/JUnit 5/6 Spring integration, provider states, message contracts, Pact broker/CI; REST Docs/OpenAPI schema assertions; verify current versions.
+- Spring contract tooling: Pact/JUnit 6 Spring integration, provider states, message contracts, Pact broker/CI; REST Docs/OpenAPI schema assertions; verify current versions.
 - Schema/breaking-change checks: OpenAPI diff, JSON Schema compatibility, GraphQL schema checks, protobuf compatibility.
 - E2E design: critical journey selection, environments, browser/API level (`Playwright`/`RestAssured`/`TestRestTemplate`), test data/auth setup, isolation, cleanup.
 - E2E reliability: wait strategies, retries policy, timeouts, idempotent setup, external dependency stubs, flake diagnosis, artifact capture (logs/screenshots/traces).
@@ -41,18 +41,17 @@ tags:
 - Security/auth in E2E: test users/tokens, secret handling, tenant isolation, avoiding production data.
 - Observability for test failures: correlation IDs/tracing, container logs, network capture.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / testcontainers=2.0.5)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / testcontainers=2.0.5)
 
-- **Version-pinned setup:** Boot 4.2.1, JUnit 6.1.3, Testcontainers 2.0.5, OpenAPI schema validator, Pact (version verified); Java 25.
+- **Version-pinned setup:** Boot 4.2.1, JUnit 6.1.3, Testcontainers 2.0.5, OpenAPI schema validator, Pact (version verified); Java 27.
 - **Guided labs:** consumer Pact for book API + provider verification in Spring; OpenAPI contract assertion; small E2E flow against Testcontainers-backed app; CI gate/can-i-deploy exercise.
 - **Best practices:** contract-test interfaces not implementations; verify provider in CI; keep E2E tiny/critical; isolate test data; fix flakes with root cause; publish test artifacts.
 - **Code module (planned):** `code/java-contract-e2e/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Pact/JUnit 6/Spring integration versions and Boot 4 test module changes; OpenAPI contract validator versions.
-- Boot 4 removed `@MockBean` impacts contract test setup; update imports.
-- Browser/E2E tooling deprecations; pin versions in research.
+- Current contract testing, end-to-end tests, and performance tests with JUnit 6.1.3 and Testcontainers 2.0.5.
+- Spring Boot 4.2.1 `RestTestClient`, WireMock, and CI reliability practices.
 
 ## 5. Alternatives and trade-offs
 
@@ -104,7 +103,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Pact docs/Pact JVM, Spring Boot 4.2 testing docs, OpenAPI 3.1 spec/validator docs, Testcontainers docs, Playwright/RestAssured docs as used.
+- **Target official sources:** Pact docs/Pact JVM, Spring Boot 4.2.1 testing docs, OpenAPI 3.1 spec/validator docs, Testcontainers docs, Playwright/RestAssured docs as used.
 - **Volume books:** Testing Spring Boot Applications Demystified; Building Microservices 2e; Effective Software Testing.
 - **Packet plan:** create `sources/excerpts/08-contract-and-e2e-testing.md` with official excerpts and book locators.
 
@@ -112,3 +111,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

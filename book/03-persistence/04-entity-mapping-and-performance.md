@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   hibernate-orm: 7.4.18.Final
 sources: []
@@ -41,18 +41,17 @@ tags:
 - Mapping decisions: identifiers, inheritance, embeddables, lazy collections, orphan removal, indexes/constraints; Hibernate statistics/metrics.
 - PostgreSQL query plan basics as they interact with ORM SQL (index use, sort, joins).
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / hibernate-orm 7.4.18.Final)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / hibernate-orm 7.4.18.Final)
 
 - **Version-pinned setup:** Boot 4.2.1, Hibernate 7.4.18.Final, PostgreSQL/Testcontainers; Hibernate statistics/SQL logging in test profile.
 - **Guided labs:** reproduce N+1 on an author-book-review graph; fix with entity graph/batch fetch; prove query counts; chunked batch insert with timing/row counts.
 - **Best practices:** assert query counts in tests; use projections for read APIs; keep collections lazy; paginate before fetching collections; measure before tuning.
 - **Code module (planned):** `code/java-entity-performance/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Hibernate 7 fetch/batch/statistics APIs and removed settings; Spring Boot 4 property names.
-- Deprecated Hibernate mapping/fetch features relevant to performance; update to current equivalents.
-- Java 25/Jakarta interaction with entity graphs and records/DTOs.
+- Hibernate ORM 7.4.18.Final fetch plans, batch fetching, statistics, entity graphs, and DTO projections.
+- Spring Boot 4.2.1 JPA properties and Java 27 record/DTO boundaries.
 
 ## 5. Alternatives and trade-offs
 
@@ -104,7 +103,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Hibernate ORM 7.4 user guide (fetching, batching, statistics), Spring Data JPA 4.2 reference, Spring Boot 4.2 JPA docs, PostgreSQL 19 EXPLAIN/index docs.
+- **Target official sources:** Hibernate ORM 7.4.18.Final user guide (fetching, batching, statistics), Spring Data JPA 4.2.1 reference, Spring Boot 4.2.1 JPA docs, PostgreSQL 19 EXPLAIN/index docs.
 - **Volume books:** High-Performance Java Persistence; Java Persistence with Spring Data and Hibernate; SQL Performance Explained.
 - **Packet plan:** create `sources/excerpts/03-entity-mapping-and-performance.md` with excerpts and book locators.
 
@@ -112,3 +111,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

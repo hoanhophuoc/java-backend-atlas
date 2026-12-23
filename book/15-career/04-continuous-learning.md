@@ -33,24 +33,23 @@ tags:
 - Learning science: active recall, spaced repetition, interleaving, deliberate practice, projects/teaching (Feynman), feedback; avoiding passive consumption/illusion of competence.
 - Source strategy: primary docs/specs/release notes/repos + books/courses/blogs; source tiers/verification (book chapter 00); evaluating bias/currency/depth; reading release notes/rfcs/issues.
 - Goal setting: skills map for backend (Java/Spring/SQL/Kafka/cloud/architecture/security/soft skills); gap analysis; 30/90-day goals; time budget/energy.
-- Project-based learning: building labs/small systems, contributing to OSS, migrating demos, writing notes/ADRs/blog; deliberate constraints/retrospective.
-- Ecosystem tracking: JDK/Spring release trains, LTS/upgrades, Spring blog/release notes, JEPs, PostgreSQL/Kafka releases, security advisories; low-noise tracking/cadence.
+- Project-based learning: building labs/small systems, contributing to OSS, expanding demos, writing notes/ADRs/blog; deliberate constraints/retrospective.
+- Ecosystem tracking: JDK 27 and Spring Boot 4.2.1 release trains, Spring blog/release notes, JEPs, PostgreSQL/Kafka releases, security advisories; low-noise tracking/cadence.
 - Community/mentoring: pair programming, code review, meetups/conferences, asking good questions, teaching/mentoring, building network.
 - Habits/sustainability: fixed learning blocks, note capture/retrieval, avoiding context switching/burnout, work-life balance, learning with AI tools critically (verify, understand, don't outsource reasoning).
 - Measuring progress: retro every quarter, portfolio/evidence, gaps closed, feedback from peers/manager; adjusting plan.
 
 ## 3. Modern usage (general practice / pinned ecosystem examples)
 
-- **Version-pinned setup:** JDK 25/Spring Boot 4.2 release notes/blogs, PostgreSQL/Kafka docs, this book's learning paths; tools for notes/spaced repetition (e.g. Anki/Obsidian) optional.
+- **Version-pinned setup:** JDK 27/Spring Boot 4.2.1 release notes/blogs, PostgreSQL/Kafka docs, this book's learning paths; tools for notes/spaced repetition (e.g. Anki/Obsidian) optional.
 - **Guided labs:** build personal skills map/gap analysis; 90-day plan with one project + reading + teaching artifact; source evaluation exercise; weekly retro template.
 - **Best practices:** learn by building; read primary sources; space repetition/teach; limit inputs; track release notes/security advisories; review plan quarterly.
 - **Artifact (planned):** learning plan, skills map, source checklist, weekly/quarterly retro template — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Refresh release-note/JDK/Spring references as versions move; keep learning principles stable.
-- Update tooling suggestions when note/spaced-repetition tools change; avoid vendor lock-in in notes.
-- Revisit book learning paths when chapters/verified content change.
+- Current JDK 27, Spring Boot 4.2.1, PostgreSQL 19.0, Kafka 4.4.0, and ecosystem release-note sources.
+- Note-taking, spaced repetition, practice, and feedback loops.
 
 ## 5. Alternatives and trade-offs
 
@@ -110,3 +109,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

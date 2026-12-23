@@ -1,13 +1,13 @@
 ---
 id: 11.micrometer-and-opentelemetry
-title: Micrometer and OpenTelemetry in Spring Boot 4
+title: Micrometer and OpenTelemetry in Spring Boot 4.2.1
 part: 11-observability-jvm
 chapter: 2
 level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -17,7 +17,7 @@ tags:
 - opentelemetry
 ---
 
-# Micrometer and OpenTelemetry in Spring Boot 4
+# Micrometer and OpenTelemetry in Spring Boot 4.2.1
 
 > **Status:** outline — structure only, no verified claims yet.
 > Author this chapter via `meta/authoring-protocol.md` (research packet → draft → independent verification).
@@ -40,18 +40,17 @@ tags:
 - Cardinality/performance: tag allowlists, timers/histograms cost, sampling, dropping sensitive labels, avoiding registry contention on hot paths.
 - Testing: `SimpleMeterRegistry`/assertions, span exporter/assertions, context propagation tests, Testcontainers collector optional.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1 Actuator/Micrometer, Micrometer Tracing/OTel bridge, OTLP exporter, Logback; Java 25; OTel Collector config example.
+- **Version-pinned setup:** Boot 4.2.1 Actuator/Micrometer, Micrometer Tracing/OTel bridge, OTLP exporter, Logback; Java 27; OTel Collector config example.
 - **Guided labs:** custom Timer/Counter tags; `@Observed`/Observation span; trace across WebClient + Kafka/async; Prometheus/OTLP export test; trace/span assertion tests; collector redaction/sampling config.
 - **Best practices:** use Observation API for unified metrics/traces; standard names/units/attributes; bounded tags; sample non-critical traces; propagate context; validate instrumentation.
 - **Code module (planned):** `code/java-micrometer-otel/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Boot 4.2 Micrometer/Micrometer Tracing versions and observability module consolidation/property changes; verify docs.
-- Deprecated `micrometer-tracing` bridges/Spring Cloud Sleuth removal history; OTel API/SDK version changes.
-- Prometheus/OTLP exporter config changes; semantic convention renames.
+- Micrometer and OpenTelemetry current releases with Spring Boot 4.2.1 Actuator auto-configuration.
+- Metrics, tracing, context propagation, and exporter configuration.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,7 +102,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Micrometer/Micrometer Tracing docs, Spring Boot 4.2 observability/actuator docs, OpenTelemetry Java instrumentation/semantic conventions/collector docs.
+- **Target official sources:** Micrometer/Micrometer Tracing docs, Spring Boot 4.2.1 observability/actuator docs, OpenTelemetry Java instrumentation/semantic conventions/collector docs.
 - **Volume books:** Observability Engineering; Site Reliability Engineering; Building Microservices 2e; Spring Boot observability references.
 - **Packet plan:** create `sources/excerpts/11-micrometer-and-opentelemetry.md` with official excerpts and book locators.
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

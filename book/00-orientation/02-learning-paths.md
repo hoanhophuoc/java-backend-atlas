@@ -38,16 +38,15 @@ tags:
 
 ## 3. Modern usage (general engineering)
 
-- **Version-pinned setup:** start with Java 25 LTS and Spring Boot 4.2.1 modules already in `code/`; keep a single local JDK/toolchain file.
+- **Version-pinned setup:** start with Java 27 LTS and Spring Boot 4.2.1 modules already in `code/`; keep a single local JDK/toolchain file.
 - **Guided labs:** build a 12-week junior plan; build a 16-week middle/senior plan; review a capstone architecture against a checklist.
 - **Best practices:** one active project per phase; revisit fundamentals; track reading with status and verification dates.
 - **Artifact (planned):** learning-path matrix and capstone rubric — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Update paths when new versions, volumes, or verified chapters change the prerequisite graph.
-- Retire paths that depend on removed APIs or outdated editions.
-- Keep career guidance separate from version-sensitive technical claims.
+- Current reading paths for Java 27 and Spring Boot 4.2.1 based on the verified chapter graph.
+- Version-pinned setup guidance using the Java 27 modules in `code/`.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,3 +102,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

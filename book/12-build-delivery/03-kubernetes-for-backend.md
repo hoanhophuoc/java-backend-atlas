@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -41,18 +41,17 @@ tags:
 - Deployments/CI/CD: image digests, GitOps/Helm/Kustomize, migrations/jobs, rollback, deployment strategies, multi-env promotion.
 - Security: non-root/securityContext, read-only fs, RBAC least privilege, network policies, image scanning/admission, secret access.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2 Actuator Kubernetes probes/health, Java 25, Kubernetes current supported version, gateway API/Ingress controller (verified), kind/minikube for lab.
+- **Version-pinned setup:** Boot 4.2.1 Actuator Kubernetes probes/health, Java 27, Kubernetes current supported version, gateway API/Ingress controller (verified), kind/minikube for lab.
 - **Guided labs:** deploy Boot app with startup/readiness/liveness; wrong vs right probes; zero-downtime rollout + rollback; resource limits/eviction; PDB/HPA; ConfigMap/Secret mount.
 - **Best practices:** probes mapped to real readiness/liveness; resource requests/limits + headroom; graceful shutdown; immutable image digests; least privilege/securityContext; observe events/metrics.
 - **Code module (planned):** `code/java-kubernetes/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Boot 4.2 Kubernetes probe/actuator properties and health group changes; verify docs.
-- Kubernetes API/deprecated Ingress/PodSecurityPolicy/etc.; current Ingress/Gateway APIs; verify.
-- Helm/Kustomize/operator versions; update manifests to supported APIs.
+- Current Kubernetes deployment for Spring Boot 4.2.1 with probes, graceful shutdown, resource limits, and configuration.
+- Java 27 container awareness, observability, and autoscaling.
 
 ## 5. Alternatives and trade-offs
 
@@ -104,7 +103,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Kubernetes docs (Deployments/probes/resources/config/RBAC/network policy), Spring Boot 4.2 Kubernetes/actuator docs, Helm/Kustomize docs, gateway/Ingress docs.
+- **Target official sources:** Kubernetes docs (Deployments/probes/resources/config/RBAC/network policy), Spring Boot 4.2.1 Kubernetes/actuator docs, Helm/Kustomize docs, gateway/Ingress docs.
 - **Volume books:** Kubernetes Up & Running; Cloud Native Spring in Action; Site Reliability Engineering.
 - **Packet plan:** create `sources/excerpts/12-kubernetes-for-backend.md` with official excerpts and book locators.
 
@@ -112,3 +111,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

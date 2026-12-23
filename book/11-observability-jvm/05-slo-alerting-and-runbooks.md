@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -40,18 +40,17 @@ tags:
 - Measuring reliability: SLI/SLO reviews, error-budget reports, toil tracking, reliability tests/chaos/game days, capacity planning.
 - Tooling: Prometheus alert rules/Alertmanager or OTel-based alerting, Grafana dashboards, runbook links; verifiable config.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2 Actuator/Micrometer/Prometheus/OTLP, Prometheus alert rules + Alertmanager/Grafana (or equivalent) configs; Java 25.
+- **Version-pinned setup:** Boot 4.2.1 Actuator/Micrometer/Prometheus/OTLP, Prometheus alert rules + Alertmanager/Grafana (or equivalent) configs; Java 27.
 - **Guided labs:** define SLIs from Micrometer metrics; multi-window burn-rate alert; dashboard JSON/config; runbook + game-day incident; error-budget policy artifact.
 - **Best practices:** alert on user symptoms/SLO burn; link every page to runbook; clear ownership/escalation; test alerts/runbooks; review SLOs regularly; reduce noise with inhibition/grouping.
 - **Artifact (planned):** SLO/alert rule configs, dashboard definition, runbook template + worked example, incident/postmortem template — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Prometheus alerting rule syntax/Alertmanager features, Grafana dashboard schema, Micrometer metric names/OTel semantic conventions; verify current versions.
-- Boot 4.2 Actuator metrics/properties changes affecting SLI queries.
-- Deprecated tooling/config formats; update examples.
+- SLO design, alerting, and runbooks with Micrometer/OpenTelemetry on Spring Boot 4.2.1.
+- Error budgets, burn-rate alerts, and incident response metrics.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,7 +102,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Google SRE Workbook SLO/alerting chapters, Prometheus alerting rules/Alertmanager docs, Grafana docs, OpenTelemetry semantic conventions, Spring Boot 4.2 metrics docs.
+- **Target official sources:** Google SRE Workbook SLO/alerting chapters, Prometheus alerting rules/Alertmanager docs, Grafana docs, OpenTelemetry semantic conventions, Spring Boot 4.2.1 metrics docs.
 - **Volume books:** Site Reliability Engineering; The Site Reliability Workbook; Implementing SLOs; Observability Engineering.
 - **Packet plan:** create `sources/excerpts/11-slo-alerting-and-runbooks.md` with official excerpts and book locators.
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

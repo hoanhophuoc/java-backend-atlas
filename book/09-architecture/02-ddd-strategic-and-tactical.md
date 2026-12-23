@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -40,18 +40,17 @@ tags:
 - Boundaries/over-engineering: when DDD is worth it, avoiding ceremony for CRUD, using modular monolith/microservices boundaries, evolving model.
 - Testing domain model: pure unit tests of invariants/value objects/aggregates, property tests, event assertions.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring Data JPA/Hibernate 7, Spring Modulith context for boundaries; Java 25 records/value objects; Testcontainers for persistence tests.
+- **Version-pinned setup:** Boot 4.2.1, Spring Data JPA/Hibernate 7, Spring Modulith context for boundaries; Java 27 records/value objects; Testcontainers for persistence tests.
 - **Guided labs:** event storming for book lending/order domain; context map; rich aggregate with invariants/value objects; domain events + Spring persistence mapping; unit + integration tests.
 - **Best practices:** ubiquitous language in code/tests; keep aggregates small; enforce invariants inside aggregate; map persistence separately; document context map; model only complexity that pays off.
 - **Code module (planned):** `code/java-ddd-model/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- JPA/Hibernate 7 mapping details, Spring Modulith context integration, Java records/value-object style; verify pinned framework changes.
-- DDD library/tooling deprecations if examples use them; keep framework-agnostic principles clear.
-- Update examples where Boot 4/Spring 7 changes repositories/events.
+- DDD tactical patterns with Java 27 records/sealed types and Spring Boot 4.2.1.
+- Bounded contexts, aggregates, domain events, and hexagonal boundaries.
 
 ## 5. Alternatives and trade-offs
 
@@ -67,7 +66,7 @@ tags:
 |---|---|---|
 | Complex business invariants | Aggregates/value objects/domain services | Anemic getters/setters everywhere |
 | Multiple teams/domains | Bounded contexts + context map | One shared model across all teams |
-| Legacy/external model mismatch | Anticorruption layer | Spreading external schema into domain |
+| External model mismatch | Anticorruption layer | Spreading external schema into domain |
 | Simple CRUD subdomain | Simple service + database | Heavy DDD ceremony |
 | Cross-aggregate change | Domain events/sagas/eventual consistency | One huge aggregate transaction |
 | Generic subdomain | Buy/adopt standard tool | Custom-building all generic logic |
@@ -112,3 +111,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

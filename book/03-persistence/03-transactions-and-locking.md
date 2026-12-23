@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   hibernate-orm: 7.4.18.Final
 sources: []
@@ -40,18 +40,18 @@ tags:
 - Transaction boundaries around external calls (HTTP, messaging), outbox/long transaction risks, read replicas and stale reads.
 - Testing concurrency with deterministic latches/executors and real PostgreSQL.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / hibernate-orm 7.4.18.Final)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / hibernate-orm 7.4.18.Final)
 
-- **Version-pinned setup:** Boot 4.2.1, Hibernate 7.4.18.Final, PostgreSQL/Testcontainers; Java 25 concurrency utilities (`CountDownLatch`, virtual threads) for concurrency tests.
+- **Version-pinned setup:** Boot 4.2.1, Hibernate 7.4.18.Final, PostgreSQL/Testcontainers; Java 27 concurrency utilities (`CountDownLatch`, virtual threads) for concurrency tests.
 - **Guided labs:** demonstrate lost update with and without `@Version`; implement retry on optimistic conflict; force and diagnose a deadlock with two transactions; test `REQUIRES_NEW` rollback behavior.
 - **Best practices:** keep transactions short; never hold transactions across remote calls; retry only idempotent/optimistic paths; set DB constraints too.
 - **Code module (planned):** `code/java-transactions-locking/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring Framework 7/Spring Boot 4 transaction APIs/defaults, Hibernate 7 locking/query changes, Java 25 concurrency impacts.
-- Deprecated transaction managers or properties; verify current defaults in official docs.
-- PostgreSQL 19 behavior/levels and driver changes relevant to lock timeouts and errors.
+- Spring Framework 7.1.1 transaction management, propagation, isolation, and locking APIs.
+- Hibernate ORM 7.4.18.Final lock modes and PostgreSQL 19.0 timeout and error behavior.
+- Java 27 concurrency utilities for contention tests.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,7 +103,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Spring Framework 7.1 transaction docs, Spring Data JPA transaction docs, Hibernate 7 locking docs, PostgreSQL 19 transaction/isolation docs.
+- **Target official sources:** Spring Framework 7.1.1 transaction docs, Spring Data JPA transaction docs, Hibernate 7 locking docs, PostgreSQL 19 transaction/isolation docs.
 - **Volume books:** High-Performance Java Persistence; Java Persistence with Spring Data and Hibernate; PostgreSQL 14 Internals.
 - **Packet plan:** create `sources/excerpts/03-transactions-and-locking.md` with excerpts and book locators.
 
@@ -111,3 +111,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

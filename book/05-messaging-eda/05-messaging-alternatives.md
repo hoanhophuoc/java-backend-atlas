@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -39,18 +39,17 @@ tags:
 - Architecture patterns: work queue, pub/sub, request/reply, routing, priority/delay, outbox into broker, schema/versioning, idempotency.
 - Local testing: Testcontainers RabbitMQ, LocalStack or SQS emulator; deterministic ack/redelivery tests.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Java 25; Spring AMQP with RabbitMQ Testcontainers; AWS SDK v2 SQS client or LocalStack (verify pinned versions during research).
+- **Version-pinned setup:** Boot 4.2.1, Java 27; Spring AMQP with RabbitMQ Testcontainers; AWS SDK v2 SQS client or LocalStack (verify pinned versions during research).
 - **Guided labs:** RabbitMQ topic exchange routing + manual ack/requeue/DLX; SQS visibility timeout/redelivery/DLQ; poison message idempotency test; broker comparison exercise.
 - **Best practices:** idempotent consumers; DLQ + replay; prefetch/batch tuning; encryption/IAM least privilege; monitor queue depth/age; avoid unbounded retries.
 - **Code module (planned):** `code/java-messaging-alternatives/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring AMQP/Spring Boot 4 changes, AWS SDK v2/SQS client migration notes, RabbitMQ version features (quorum queues/streams).
-- Deprecated queue/exchange arguments or client APIs; verify current docs.
-- Local emulator/Testcontainers compatibility in pinned versions.
+- RabbitMQ, Amazon SQS, and Kafka 4.4.0 trade-offs for current Spring Boot 4.2.1 integrations.
+- Spring AMQP and Spring Cloud AWS versions resolved by the Boot 4.2.1 BOM.
 
 ## 5. Alternatives and trade-offs
 
@@ -102,7 +101,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** RabbitMQ docs, AWS SQS docs, Spring AMQP reference, Spring Boot 4.2 messaging docs, AWS SDK v2 docs.
+- **Target official sources:** RabbitMQ docs, AWS SQS docs, Spring AMQP reference, Spring Boot 4.2.1 messaging docs, AWS SDK v2 docs.
 - **Volume books:** Enterprise Integration Patterns; Kafka: The Definitive Guide 2e; Cloud Native Spring in Action.
 - **Packet plan:** create `sources/excerpts/05-messaging-alternatives.md` with official excerpts and book locators.
 
@@ -110,3 +109,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

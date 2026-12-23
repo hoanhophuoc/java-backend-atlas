@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -37,21 +37,20 @@ tags:
 - Rate limiting/throttling: token bucket/leaky bucket/sliding window, per-tenant/client limits, distributed rate limiting (Redis/consistent hashing), 429/Retry-After.
 - Graceful degradation/fallback: cached/stale data, default responses, feature toggles, partial responses, queueing writes for later, avoiding cascading failure; fallback correctness/security risks.
 - Load shedding/admission control/backpressure: queue bounds, concurrency limits, priority traffic, health/readiness integration.
-- Resilience4j in Spring: annotations/programmatic, configuration properties, registries/metrics/events, integration with WebClient/RestClient/Feign, Boot 4 compatibility; Spring Retry alternatives.
+- Resilience4j in Spring: annotations/programmatic, configuration properties, registries/metrics/events, integration with WebClient/RestClient/Feign, Boot 4.2.1 compatibility; Spring Retry alternatives.
 - Testing/observability: fault injection, deterministic breaker transitions, metric/event alerts, dashboards, SLO-based alerting.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Resilience4j (pinned version verified), Spring Framework 7.1 HTTP clients, Micrometer metrics, Testcontainers/MockWebServer/Toxiproxy; Java 25.
+- **Version-pinned setup:** Boot 4.2.1, Resilience4j (pinned version verified), Spring Framework 7.1.1 HTTP clients, Micrometer metrics, Testcontainers/MockWebServer/Toxiproxy; Java 27.
 - **Guided labs:** Resilience4j timeout+retry+breaker+bulkhead on a flaky dependency; verify state transitions/metrics; rate limiter 429; fallback stale cache; compare failure behavior before/after.
 - **Best practices:** explicit timeouts; retries only idempotent transient failures; breakers per dependency; bounded queues; fallback only when semantically safe; monitor breaker/retry/fallback metrics.
 - **Code module (planned):** `code/java-resilience/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Resilience4j version/Boot 4 compatibility, Spring Resilience4j modules, Spring Retry deprecations; verify docs.
-- Spring Framework 7.1 HTTP client/scheduler/virtual-thread interactions with bulkheads; verify behavior.
-- Deprecated patterns/libraries (Hystrix long removed; Netflix stack changes).
+- Timeout, retry, circuit-breaker, bulkhead, and rate-limiter patterns with current Spring Boot 4.2.1 integrations.
+- Virtual threads, `RestClient`, and Resilience4j configuration.
 
 ## 5. Alternatives and trade-offs
 
@@ -104,7 +103,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Resilience4j docs (circuit breaker/retry/bulkhead/rate limiter), Spring Boot 4.2/Spring Framework 7.1 HTTP client and metrics docs, Micrometer docs, Toxiproxy docs.
+- **Target official sources:** Resilience4j docs (circuit breaker/retry/bulkhead/rate limiter), Spring Boot 4.2.1/Spring Framework 7.1.1 HTTP client and metrics docs, Micrometer docs, Toxiproxy docs.
 - **Volume books:** Release It! 2e; Building Microservices 2e; Site Reliability Engineering; Designing Data-Intensive Applications.
 - **Packet plan:** create `sources/excerpts/10-resilience-patterns.md` with official excerpts and book locators.
 
@@ -112,3 +111,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

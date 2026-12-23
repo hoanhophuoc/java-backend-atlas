@@ -46,11 +46,10 @@ tags:
 - **Best practices:** clarify first; simple baseline then scale; name bottlenecks/trade-offs; state assumptions; draw clear diagrams; leave time for failure/security.
 - **Artifact (planned):** framework checklist, estimation sheet, worked designs with diagrams/trade-offs, scorecard — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Update common system design expectations/tooling if interview norms/cloud patterns change.
-- Refresh worked designs when pinned stack choices (e.g. Kafka/PostgreSQL/Redis features) change; mark assumptions explicitly.
-- Avoid obsolete patterns as default (e.g. unpinned monolith vs microservices debate); present trade-offs.
+- Current system design expectations and Kafka/PostgreSQL/Redis capabilities.
+- Worked designs with explicit assumptions and trade-offs.
 
 ## 5. Alternatives and trade-offs
 
@@ -110,3 +109,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -39,18 +39,17 @@ tags:
 - Interaction with modular monolith/DDD/microservices: module API = ports; anticorruption layers; extraction readiness.
 - Worked refactor: before/after package layout, dependency tests (ArchUnit) enforcing direction.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring DI/transactions, JPA/Testcontainers, ArchUnit (version verified), Java 25 records; package layout examples.
+- **Version-pinned setup:** Boot 4.2.1, Spring DI/transactions, JPA/Testcontainers, ArchUnit (version verified), Java 27 records; package layout examples.
 - **Guided labs:** refactor order/book service into domain/application/adapters; in-memory fake repository test; JPA adapter test; ArchUnit dependency rule test; controller mapping test.
 - **Best practices:** dependencies inward; use cases own transactions; keep domain framework-free; map at adapters; test core with fakes; apply only where complexity warrants.
 - **Code module (planned):** `code/java-hexagonal/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Boot 4/Spring 7 DI/transaction/JPA changes affecting adapter wiring; verify current docs.
-- ArchUnit/test version compatibility with Java 25/JUnit 6; update pinned dependencies.
-- No architectural concept deprecations, but update examples for Jackson 3/MVC changes.
+- Hexagonal and clean architecture with Spring Framework 7.1.1 dependency injection and ports/adapters.
+- Testing boundaries and package rules with ArchUnit and Spring Modulith.
 
 ## 5. Alternatives and trade-offs
 
@@ -102,7 +101,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Spring Framework 7.1 DI/transaction docs, Spring Data JPA docs, ArchUnit docs, Boot 4.2 docs.
+- **Target official sources:** Spring Framework 7.1.1 DI/transaction docs, Spring Data JPA docs, ArchUnit docs, Boot 4.2.1 docs.
 - **Volume books:** Get Your Hands Dirty on Clean Architecture; Clean Architecture (Martin); Implementing Domain-Driven Design; Software Architecture: The Hard Parts.
 - **Packet plan:** create `sources/excerpts/09-hexagonal-and-clean-architecture.md` with official excerpts and book locators.
 
@@ -110,3 +109,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

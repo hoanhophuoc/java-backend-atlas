@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -40,18 +40,17 @@ tags:
 - Testing modules: module-level integration tests, `Scenario`/`@ApplicationModuleTest`, dependency verification in build.
 - Evolution: module extraction seams (events/API), strangler pattern, shared data/DB ownership, avoiding premature microservices.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / spring-modulith=2.0.x)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / spring-modulith=2.2.0)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring Modulith 2.0.x (verify exact), Spring Framework 7.1, Java 25; Testcontainers for event registry/JPA.
+- **Version-pinned setup:** Boot 4.2.1, Spring Modulith 2.2.0, Spring Framework 7.1.1, Java 27; Testcontainers for event registry/JPA.
 - **Guided labs:** create order/book/catalog modules with API/internal boundaries; `verify()` failure/repair; domain event + transactional listener; externalized event registry test; generate module docs.
 - **Best practices:** enforce boundaries in tests/build; keep API small/explicit; use events for cross-module decoupling; document modules; extract only with scaling/team need.
 - **Code module (planned):** `code/java-spring-modulith/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring Modulith 2.0 Boot 4/Spring Framework 7 compatibility, package/API changes (event publication registry/Jackson 3), and starter changes; verify docs/release notes.
-- Boot 4/Spring 7 changes affecting module tests/events; deprecated APIs.
-- Verify current Modulith version at research time.
+- Spring Modulith 2.2.0 with Spring Boot 4.2.1 module verification, events, and documentation.
+- Boundary tests and observability for modular monoliths.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,7 +102,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Spring Modulith reference/Javadoc/release notes, Spring Boot 4.2 docs, Spring Framework 7.1 event/transaction docs.
+- **Target official sources:** Spring Modulith reference/Javadoc/release notes, Spring Boot 4.2.1 docs, Spring Framework 7.1.1 event/transaction docs.
 - **Volume books:** Software Architecture: The Hard Parts; Building Microservices 2e; Monolith to Microservices.
 - **Packet plan:** create `sources/excerpts/09-modular-monolith-and-spring-modulith.md` with official excerpts and book locators.
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

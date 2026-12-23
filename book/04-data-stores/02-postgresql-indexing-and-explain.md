@@ -39,18 +39,17 @@ tags:
 - Index bloat/maintenance, concurrent index creation, unused/duplicate indexes, write amplification, HOT updates.
 - Workflow: capture slow query → EXPLAIN → fix stats/query/index → verify with buffers/timing; monitoring `pg_stat_statements`.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / postgresql=19.0)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / postgresql=19.0)
 
 - **Version-pinned setup:** PostgreSQL 19 Testcontainers or local container; pgbench/seed data generator; `psql` capture of JSON/plain plans; Java/Spring queries via JDBC/JPA.
 - **Guided labs:** seed 100k+ rows; diagnose a sequential scan; add composite/partial index; optimize a join; compare buffers/timing before/after.
 - **Best practices:** index for real predicates/orders; keep indexes minimal; verify with actual data; use `pg_stat_statements`; avoid functions on indexed columns unless matching expression index.
 - **Code module (planned):** `code/java-postgresql-indexing/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- PostgreSQL 19 planner/EXPLAIN/index features or changes; verify release notes.
-- Deprecated/removed `EXPLAIN` options or monitoring views; update examples.
-- PostgreSQL JDBC/ORM plan differences (prepared statements, bind parameters) in pinned versions.
+- PostgreSQL 19.0 planner, EXPLAIN options, index types, and monitoring views.
+- PostgreSQL JDBC 42.7.15 prepared statements and bind-parameter plan behavior.
 
 ## 5. Alternatives and trade-offs
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

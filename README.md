@@ -1,7 +1,7 @@
 # Java Backend Bible
 
 A living, version-aware, source-cited English knowledge base for backend development
-with **Java 25 LTS** and **Spring Boot 4.2**, designed to grow into a wider Software
+with **Java 27** and **Spring Boot 4.2.1**, designed to grow into a wider Software
 Engineering reference without restructuring.
 
 > Canonical form: Markdown + Git. Generated outputs: static site (Zensical) and
@@ -14,7 +14,7 @@ Engineering reference without restructuring.
 | `book/` | The Bible itself (result). Volumes -> chapters. English Markdown. |
 | `sources/` | Provenance: version matrix, official-source catalog, book/bookmark registries, research packets, excerpts. |
 | `audits/` | Audit reports and proposals (books, bookmarks, gaps, archive). |
-| `code/` | Compile/test-verified Java 25 + Spring Boot 4.2 examples. |
+| `code/` | Compile/test-verified Java 27 + Spring Boot 4.2.1 examples. |
 | `cloud/` | Free cloud compute job templates and runbooks (Kaggle, Colab, AWS, Modal). |
 | `meta/` | Rules: style guide, frontmatter schema, authoring protocol, update runbook, STATE, session logs, ADRs. |
 | `scripts/` | Deterministic tooling: audits, verification, indexing, building. |
@@ -56,7 +56,7 @@ Read `AGENTS.md` before editing. Non-negotiables:
 Phase 0 (foundation) complete. Book verdicts re-verified against live sources
 (`audits/books/BOOK_VERIFICATION.md`), coverage sheet added, and book text extracted
 locally for all 104 active in-scope books. Phase 1 is in progress: thirteen chapters are
-verified with runnable code (`code/java25-overview/`, `code/java-language-features/`,
+verified with runnable code (`code/java27-overview/`, `code/java-language-features/`,
 `code/java-virtual-threads/`, `code/java-structured-concurrency/`,
 `code/java-collections-streams/`, `code/java-jvm-memory-and-gc/`,
 `code/java-jvm-performance-profiling/`, `code/spring-boot-4-2-overview/`,

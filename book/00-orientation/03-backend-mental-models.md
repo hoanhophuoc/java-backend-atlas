@@ -37,16 +37,15 @@ tags:
 
 ## 3. Modern usage (general engineering)
 
-- **Version-pinned setup:** illustrate with Java 25 virtual threads and Spring Boot 4.2 request flow where examples need a runtime.
+- **Version-pinned setup:** illustrate with Java 27 virtual threads and Spring Boot 4.2.1 request flow where examples need a runtime.
 - **Guided labs:** diagram a REST create flow with DB transaction and outbox event; inject a timeout at one hop and trace the failure.
 - **Best practices:** draw boundaries before choosing tools; state assumptions; keep diagrams version-neutral but examples pinned.
 - **Artifact (planned):** reusable backend architecture canvas and failure-mode checklist — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Separate durable mental models from version-specific details; update examples when Java/Spring change concurrency or HTTP behavior.
-- Retire diagrams that assume removed deployment patterns or APIs.
-- Track evolving topics such as virtual threads, observability standards, and zero-trust boundaries.
+- Current runtime examples with Java 27 virtual threads and Spring Boot 4.2.1 request flow.
+- Durable mental models for concurrency, HTTP, data, and distributed failure modes.
 
 ## 5. Alternatives and trade-offs
 
@@ -95,10 +94,11 @@ Path: `code/` — not written yet.
 ## 11. Sources
 
 - **Target official sources:** Spring Framework/Boot request lifecycle docs, Java concurrency docs, HTTP/observability specifications as needed.
-- **Volume books:** architecture, distributed systems, and Spring books (Pro Spring Boot 4, Learning Spring Boot 4, DDIA 2e, Fundamentals of Software Architecture 2e).
+- **Volume books:** architecture, distributed systems, and Spring books (Pro Spring Boot 4.2.1, Learning Spring Boot 4.2.1, DDIA 2e, Fundamentals of Software Architecture 2e).
 - **Packet plan:** create `sources/excerpts/00-backend-mental-models.md` with excerpts and locators.
 
 ## 12. Changelog
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

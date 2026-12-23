@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -38,20 +38,19 @@ tags:
 - Contract validation: request/response schema tests, MockMvc/RestAssured assertions, validators, example-based tests, compatibility/breaking-change diff tools in CI.
 - Documentation quality: descriptions/examples/error models/ProblemDetail/auth flows/pagination/versioning; docs portal rendering and versioned specs.
 - Security: auth scheme declarations, scopes, sensitive examples, avoiding leaking internals/servers.
-- Workflow: spec review → implementation → contract tests → publish → deprecation/versioned specs.
+- Workflow: spec review → implementation → contract tests → publish → retirement/versioned specs.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring MVC, ProblemDetail, OpenAPI 3.1 spec + chosen generator/validator (versions verified in research); Java 25.
+- **Version-pinned setup:** Boot 4.2.1, Spring MVC, ProblemDetail, OpenAPI 3.1 spec + chosen generator/validator (versions verified in research); Java 27.
 - **Guided labs:** author spec for book API with errors/validation/auth; assert controller responses match schema; generate docs/client; detect a breaking schema diff in CI.
 - **Best practices:** one source of truth; include examples and ProblemDetail schema; validate in CI; version specs with API versions; keep docs close to code.
 - **Code module (planned):** `code/java-openapi-contract/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- OpenAPI 3.1 / JSON Schema changes; 3.0 tooling differences and migration caveats.
-- Springdoc/REST Docs/OpenAPI generator version compatibility with Spring Boot 4.2/Spring Framework 7.1 (verify at research time).
-- Deprecated OpenAPI keywords/formats in chosen toolchain.
+- OpenAPI 3.1 contract-first workflow with Spring Boot 4.2.1 and current generator tooling.
+- Contract tests, schema validation, and generated server/client checks.
 
 ## 5. Alternatives and trade-offs
 
@@ -76,7 +75,7 @@ tags:
 - [ ] Spec covers all paths, params, bodies, statuses, errors, auth, and pagination.
 - [ ] Examples are valid and sensitive data is not leaked.
 - [ ] CI validates implementation responses against schemas and detects breaking diffs.
-- [ ] Docs/spec version matches deployed API version; deprecation documented.
+- [ ] Docs/spec version matches deployed API version; retirement documented.
 - [ ] Generated code/build artifacts reproducible and committed or generated on demand.
 
 ## 8. Pitfalls
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

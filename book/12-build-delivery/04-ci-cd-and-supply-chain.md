@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   gradle: 9.9.4
 sources: []
 prerequisites: []
@@ -40,18 +40,17 @@ tags:
 - Observability of deploys: deployment events/annotations, DORA metrics (lead time/deploy frequency/change failure/MTTR), pipeline metrics/alerts.
 - Testing the pipeline: dry runs, ephemeral preview envs, replay/rollback drills, pipeline as code review.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Gradle/Java 25, GitHub Actions (or equivalent) pinned versions, OIDC to cloud/registry, Docker buildx, cosign/Syft/Grype or equivalents, Kubernetes/Helm (verified versions).
+- **Version-pinned setup:** Gradle/Java 27, GitHub Actions (or equivalent) pinned versions, OIDC to cloud/registry, Docker buildx, cosign/Syft/Grype or equivalents, Kubernetes/Helm (verified versions).
 - **Guided labs:** pipeline with test/scan/build/sign/SBOM; OIDC auth/no stored keys; digest promotion; deployment smoke/rollback; DORA metrics dashboard or artifact.
 - **Best practices:** immutable signed artifacts; OIDC short-lived creds; least privilege; fast PR feedback; expand-contract migrations; progressive delivery + rollback; audit pipeline changes.
 - **Code module (planned):** `code/java-ci-cd/` — not written (workflow/config artifacts).
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- GitHub Actions/provider actions deprecations, runner/tool versions; OIDC/JWT claims changes; verify provider docs.
-- Sigstore/cosign/SLSA/SBOM spec versions; Kubernetes deploy tooling versions.
-- Boot 4.2 native/container build changes affecting pipelines; verify.
+- Current CI/CD, SBOM, signing, and supply-chain security with Gradle 9.9.4 and Spring Boot 4.2.1.
+- Test, build, and release pipelines with reproducibility and provenance.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,7 +102,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** GitHub Actions/other CI docs, SLSA/Sigstore/cosign/SBOM specs/docs, Kubernetes/Helm/Argo CD docs, Spring Boot 4.2 deployment docs, DORA research.
+- **Target official sources:** GitHub Actions/other CI docs, SLSA/Sigstore/cosign/SBOM specs/docs, Kubernetes/Helm/Argo CD docs, Spring Boot 4.2.1 deployment docs, DORA research.
 - **Volume books:** Continuous Delivery; Accelerate; Site Reliability Engineering; Building Secure and Reliable Systems.
 - **Packet plan:** create `sources/excerpts/12-ci-cd-and-supply-chain.md` with official excerpts and book locators.
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

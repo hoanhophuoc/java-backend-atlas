@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -40,22 +40,21 @@ tags:
 - Operations: IaC (CDK/CloudFormation/Terraform/OpenTofu), CI/CD/OIDC, observability (CloudWatch/X-Ray/OTel), runbooks, patching/managed services.
 - Portability/strategy: lock-in vs managed benefits, abstraction seams (Spring Cloud AWS/ports/adapters), migration waves/replatform/refactor, exit/DR plan.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
 - **Version-pinned setup:** Boot 4.2.1, Spring Cloud AWS (version verified), AWS SDK v2 SQS/SNS/S3/KMS, PostgreSQL 19 RDS/Aurora option; IaC tool pinned (CDK/Terraform verified).
 - **Guided labs:** architecture diagram for Boot API + PostgreSQL + SQS + S3 + ECS/EKS/Lambda option; IAM least-privilege policy sketch; cost estimate/trade-off table; portability ADR.
 - **Best practices:** managed services where sensible; least privilege/OIDC; private networking/secrets manager; tagging/budgets; backups/DR; avoid per-request NAT/data-transfer traps.
 - **Code module (planned):** `code/java-cloud-aws/` — not written (architecture/IaC artifact).
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- AWS service deprecations/renames/quotas and Spring Cloud AWS/Boot 4 compatibility; AWS SDK v2 features; verify docs.
-- Amazon Linux/JDK support/EOL images, RDS/Aurora versions; verify.
-- IAM best practice changes (long-lived keys discouraged), Lambda runtime/JDK 25 support; verify.
+- Current AWS Java SDK v2 and Spring Cloud AWS releases compatible with Spring Boot 4.2.1.
+- Deployment options, managed services, cost, and resilience trade-offs.
 
 ## 5. Alternatives and trade-offs
 
-- **EC2 vs ECS/EKS vs Lambda:** EC2 gives control/legacy fit; containers give flexible scaling/ecosystem; Lambda is event-driven/serverless but cold starts/time limits/cost profile.
+- **EC2 vs ECS/EKS vs Lambda:** EC2 gives control and lift-and-shift fit; containers give flexible scaling/ecosystem; Lambda is event-driven/serverless but cold starts/time limits/cost profile.
 - **Managed RDS/Aurora vs self-managed DB:** managed reduces ops/backups/HA but costs/licensing/feature lag; self-managed gives control at high ops burden.
 - **SQS/SNS/EventBridge vs Kafka/MSK:** managed queues are simple/ops-light; Kafka gives replay/streaming/ecosystem but ops/cost.
 - **AWS-native vs portable abstraction:** native gives best integration; portable reduces lock-in but may lose features.
@@ -103,7 +102,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** AWS Well-Architected Framework/service docs (ECS/EKS/Lambda/RDS/Aurora/SQS/SNS/EventBridge/S3/IAM/KMS), Spring Cloud AWS docs, AWS SDK v2 docs, Boot 4.2 docs.
+- **Target official sources:** AWS Well-Architected Framework/service docs (ECS/EKS/Lambda/RDS/Aurora/SQS/SNS/EventBridge/S3/IAM/KMS), Spring Cloud AWS docs, AWS SDK v2 docs, Boot 4.2.1 docs.
 - **Volume books:** Cloud Native Spring in Action; AWS Well-Architected/cloud architecture references; Designing Data-Intensive Applications.
 - **Packet plan:** create `sources/excerpts/12-cloud-strategy-aws.md` with official excerpts and book locators.
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

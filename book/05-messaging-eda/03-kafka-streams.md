@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   kafka-clients: 4.4.0
 sources: []
 prerequisites: []
@@ -40,18 +40,17 @@ tags:
 - ksqlDB: streams/tables, persistent/transient queries, push/pull queries, materialized views, joins/aggregations, limitations/ops.
 - Topology testing: `TopologyTestDriver`, test input/output/state, integration with Kafka; observability (metrics, lag, state store errors).
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / spring-kafka=4.2.1 / kafka-clients=4.4.0)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / spring-kafka=4.2.1 / kafka-clients=4.4.0)
 
-- **Version-pinned setup:** Kafka Streams client aligned with Kafka 4.x/clients 4.4, Boot 4.2.1/Spring Kafka 4.2.1; Java 25; Testcontainers Kafka for integration tests.
+- **Version-pinned setup:** Kafka Streams client aligned with Kafka 4.x/clients 4.4, Boot 4.2.1/Spring Kafka 4.2.1; Java 27; Testcontainers Kafka for integration tests.
 - **Guided labs:** topology filter/map; keyed aggregation/window; stream-table join; state store query; topology test + Testcontainers end-to-end test; ksqlDB query (if image available).
 - **Best practices:** co-partition inputs; bound state/windows; handle late events; monitor lag/state stores; choose exactly-once only where needed; test with deterministic timestamps.
 - **Code module (planned):** `code/java-kafka-streams/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Kafka Streams 4.x API/config changes, serde/JSON/Jackson 3 changes, removed/deprecated DSL operators or configs.
-- ksqlDB version compatibility with Kafka 4; verify in official release docs.
-- Exactly-once/transaction config defaults in pinned versions.
+- Kafka Streams 4.4.0 DSL, state stores, windowing, exactly-once processing, and ksqlDB features.
+- Spring Kafka 4.2.1 stream support and Spring Boot 4.2.1 configuration.
 
 ## 5. Alternatives and trade-offs
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

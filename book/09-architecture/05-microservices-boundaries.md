@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -41,18 +41,17 @@ tags:
 - Testing/contracts: consumer-driven contracts, service tests, E2E smoke, chaos/ failure drills.
 - Cost modelling and team ownership (inverse Conway, team topologies).
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring Cloud/Config/Bus versions verified in research, Spring Modulith for extraction seams, Testcontainers for service tests; Java 25.
+- **Version-pinned setup:** Boot 4.2.1, Spring Cloud/Config/Bus versions verified in research, Spring Modulith for extraction seams, Testcontainers for service tests; Java 27.
 - **Guided labs:** boundary canvas for book/commerce domain; design one extracted service with API/event contract and DB ownership; outbox + idempotent consumer; failure-mode walkthrough (timeout/retry/DLQ).
 - **Best practices:** extract only with a driver; own data per service; contract-test; automate deployment/observability; design for failure/idempotency; avoid shared DB and chatty sync chains.
 - **Code module (planned):** `code/java-microservice-boundaries/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring Cloud/Spring Boot 4.2 compatibility versions, Spring Cloud Config/Bus/Gateway changes; verify release notes.
-- Service discovery/load balancer/client libraries changing (e.g. Netflix components); verify current supported options.
-- Kubernetes/tooling/API versions and Spring Modulith extraction docs.
+- Service boundaries, contracts, and data ownership with Spring Boot 4.2.1 and Spring Cloud 2026.0.1.
+- Observability, resilience, and deployment trade-offs.
 
 ## 5. Alternatives and trade-offs
 
@@ -104,7 +103,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Spring Cloud/Spring Boot 4.2 docs, Spring Modulith docs, Kubernetes/docs as used, microservices/DDD canonical references.
+- **Target official sources:** Spring Cloud/Spring Boot 4.2.1 docs, Spring Modulith docs, Kubernetes/docs as used, microservices/DDD canonical references.
 - **Volume books:** Building Microservices 2e; Monolith to Microservices; Software Architecture: The Hard Parts; Team Topologies; Domain-Driven Design.
 - **Packet plan:** create `sources/excerpts/09-microservices-boundaries.md` with official excerpts and book locators.
 
@@ -112,3 +111,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

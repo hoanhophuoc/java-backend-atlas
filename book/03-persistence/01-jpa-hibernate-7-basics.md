@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   hibernate-orm: 7.4.18.Final
 sources: []
@@ -38,20 +38,20 @@ tags:
 - Mapping basics: `@Entity`, `@Id`, identity/sequence/table strategies, `@Column`, `@Enumerated`, temporal types, embedded objects, inheritance strategies.
 - JPQL vs Criteria vs native SQL; query lifecycle; when SQL is generated; pagination basics.
 - `equals`/`hashCode`, entity vs DTO boundaries, Lombok/proxy pitfalls, and transaction boundaries around persistence.
-- Boot auto-configuration for DataSource/JPA, schema generation (dev vs production migrations), SQL logging/statistics, and Hibernate 7 changes.
+- Boot auto-configuration for DataSource/JPA, schema generation (dev vs production migrations), SQL logging/statistics, and Hibernate ORM 7.4.18.Final capabilities.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / hibernate-orm 7.4.18.Final)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / hibernate-orm 7.4.18.Final)
 
-- **Version-pinned setup:** Boot 4.2.1 BOM, Java 25 toolchain, Spring Data JPA/PostgreSQL (or H2 only for fast unit checks), Hibernate ORM 7.4.18.Final, Testcontainers PostgreSQL for real SQL tests.
+- **Version-pinned setup:** Boot 4.2.1 BOM, Java 27 toolchain, Spring Data JPA/PostgreSQL (or H2 only for fast unit checks), Hibernate ORM 7.4.18.Final, Testcontainers PostgreSQL for real SQL tests.
 - **Guided labs:** map a Book/Author model with sequence IDs and constraints; observe dirty checking/flush in a service; write JPQL and native queries; prove rollback and identity behavior.
 - **Best practices:** keep persistence context small; use DTO projections at boundaries; don't rely on `toString()` on lazy associations; use migrations in production.
 - **Code module (planned):** `code/java-jpa-hibernate/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Hibernate 7 baseline/API changes, Jakarta persistence baseline, removed/deprecated annotations and configuration keys.
-- Spring Boot 4 JPA/property changes and Hibernate integration changes; verify current defaults via official docs.
-- Java 25/record interactions with entities vs embeddables/DTOs; avoid assuming records are entities.
+- Hibernate ORM 7.4.18.Final mapping, persistence-context, JPQL, and schema-validation APIs.
+- Spring Boot 4.2.1 DataSource/JPA auto-configuration and current property defaults.
+- Java 27 record and DTO interaction with entities and embeddables.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,11 +103,12 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Jakarta Persistence spec, Hibernate ORM 7.4 docs/release notes, Spring Data JPA 4.2 reference, Spring Boot 4.2 data access docs.
-- **Volume books:** High-Performance Java Persistence; Java Persistence with Spring Data and Hibernate; Pro Spring Boot 4.
+- **Target official sources:** Jakarta Persistence spec, Hibernate ORM 7.4.18.Final docs and release notes, Spring Data JPA 4.2.1 reference, Spring Boot 4.2.1 data access docs.
+- **Volume books:** High-Performance Java Persistence; Java Persistence with Spring Data and Hibernate; Pro Spring Boot 4.2.1.
 - **Packet plan:** create `sources/excerpts/03-jpa-hibernate-7-basics.md` with official excerpts and book PDF locators.
 
 ## 12. Changelog
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

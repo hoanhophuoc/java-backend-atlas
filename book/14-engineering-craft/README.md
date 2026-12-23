@@ -11,7 +11,7 @@ Site overview: [`index.md`](index.md)
 | 1 | [Code Quality, Static Analysis, and SonarQube](01-code-quality-and-sonarqube.md) | `14.code-quality-and-sonarqube` | middle | outline |
 | 2 | [Code Review and Git Workflow](02-code-review-and-git-workflow.md) | `14.code-review-and-git-workflow` | junior | outline |
 | 3 | [Technical Writing, API Docs, and ADRs](03-technical-writing-and-adrs.md) | `14.technical-writing-and-adrs` | middle | outline |
-| 4 | [Working with Legacy Code and Refactoring](04-legacy-code-and-refactoring.md) | `14.legacy-code-and-refactoring` | senior | outline |
+| 4 | [Refactoring Brownfield Codebases](04-refactoring-brownfield-codebases.md) | `14.refactoring-brownfield-codebases` | senior | outline |
 | 5 | [Dependency Hygiene and Supply Chain Security](05-dependency-and-security-hygiene.md) | `14.dependency-and-security-hygiene` | senior | outline |
 
 Authoring workflow: `meta/authoring-protocol.md`. Live status: `meta/STATE.md`.

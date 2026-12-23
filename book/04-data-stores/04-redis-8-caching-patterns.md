@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   redis: 8.12.2
 sources: []
@@ -40,18 +40,17 @@ tags:
 - Distribution/operations: Redis Cluster/slots, replication/failover, persistence RDB/AOF, maxmemory/eviction, latency/blocking commands, monitoring (`INFO`, slowlog), security (ACL/TLS/network).
 - Spring Data Redis/Lettuce: template, serializer choice (JSON vs JDK), TTL, transactions/pipelines, connection pooling, error handling.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / redis=8.12.2)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / redis=8.12.2)
 
 - **Version-pinned setup:** Redis 8.12.2 container/Testcontainers, Spring Boot 4.2.1 Spring Data Redis/Lettuce, JSON serializer; store serializable DTOs.
 - **Guided labs:** cache-aside GET with TTL; measure stampede and add single-flight; test Redis outage fallback; verify invalidation on update; inspect eviction/TTL behavior.
 - **Best practices:** set TTLs everywhere; avoid unbounded keys; monitor hit ratio/evictions; fail safe (DB fallback) with timeouts; do not use Redis as source of truth for critical data unless designed.
 - **Code module (planned):** `code/java-redis-caching/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Redis 8.x features/stack changes, licensing/packaging notes if relevant; Spring Data Redis 4.x/Lettuce changes.
-- Deprecated serializer/API/config properties in Spring Boot 4.2.
-- Redis 8.12.2-specific behavior verified from official docs.
+- Redis 8.12.2 data types, modules, eviction, and persistence features.
+- Spring Data Redis 4.2.1/Lettuce serializers, caching, and Spring Boot 4.2.1 properties.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,7 +102,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Redis 8.12 docs (data types, expiration/eviction, persistence, cluster, security), Spring Data Redis 4.2 and Spring Boot 4.2 caching docs.
+- **Target official sources:** Redis 8.12 docs (data types, expiration/eviction, persistence, cluster, security), Spring Data Redis 4.2.1 and Spring Boot 4.2.1 caching docs.
 - **Volume books:** Redis 8 docs primary; SQL/NoSQL/caching references from volume README.
 - **Packet plan:** create `sources/excerpts/04-redis-8-caching-patterns.md` with official excerpts and book locators.
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

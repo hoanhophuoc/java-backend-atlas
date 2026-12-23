@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   gradle: 9.9.4
 sources: []
 prerequisites: []
@@ -33,25 +33,24 @@ tags:
 
 - Inventory/SBOM: Gradle dependency graphs/plugins, lockfiles, CycloneDX/SPDX, container SBOM, transitive dependencies/classpath conflicts, dependency management BOM.
 - Vulnerability scanning: CVE/CVSS/EPSS/KEV, reachability/exploitability vs presence, SCA tools (Dependabot/Renovate/Trivy/Grype/Snyk/OWASP Dependency-Check), false positives/suppression policy, triage SLAs.
-- Patching/upgrades: patch/minor/major policy, automated update PRs + CI tests, Spring Boot release train/Jakarta major boundaries, Java 25/toolchain, deprecation inventory, rollback.
+- Patching/upgrades: patch/minor/major policy, automated update PRs + CI tests, Spring Boot release train/Jakarta major boundaries, Java 27/toolchain, version-support inventory, rollback.
 - Supply-chain integrity: dependency verification/checksums, lockfiles, repositories allowlist/proxy, namespace confusion/dependency confusion, typosquatting, signed artifacts/SLSA, plugin verification.
 - License/compliance: license types/obligations (Apache/MIT/GPL/AGPL/commercial), license scanning/policy, attribution/NOTICE, approved dependencies.
 - Secrets/security hygiene: secret scanning, credential rotation, minimal dependencies, removing unused libs, transitive vuln overrides/exclusions with checks.
 - CI/process: scan PRs/main/images/containers, fail thresholds/policies, security advisories/subscriptions, ownership of updates, dashboards/MTTR for vulnerabilities.
 - Runtime: patching base images/containers, Java runtime updates, emergency CVE playbook (detect → assess → patch/mitigate → verify → notify).
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Gradle dependency verification/locking, Boot 4.2 dependency management, Java 25 toolchain, OWASP Dependency-Check/Trivy/Grype/Syft or equivalent, Renovate/Dependabot; versions verified in research.
+- **Version-pinned setup:** Gradle dependency verification/locking, Boot 4.2.1 dependency management, Java 27 toolchain, OWASP Dependency-Check/Trivy/Grype/Syft or equivalent, Renovate/Dependabot; versions verified in research.
 - **Guided labs:** generate SBOM/dependency scan; triage CVE with reachability/severity; upgrade a dependency/Spring Boot patch with tests; add dependency verification/locks; license scan policy.
 - **Best practices:** automate updates + CI tests; pin/verify artifacts; remove unused deps; patch SLAs by severity; monitor advisories; rotate leaked secrets.
 - **Code module (planned):** `code/java-dependency-hygiene/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Scanning tool versions/rules, Boot 4.2/Java 25 support, Gradle dependency verification syntax/lockfile changes; verify docs.
-- Deprecated Java/Spring modules and CVE advisories relevant to pinned stack; check current advisories at research time.
-- Container/base-image scanning/license policy updates.
+- Current OWASP Dependency-Check, Trivy, Grype, Syft, Renovate/Dependabot, and Gradle 9.9.4 verification/locking.
+- Current CVE triage, SBOM, licence policy, and Java 27/Spring Boot 4.2.1 patch cadence.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,7 +102,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** OWASP Dependency-Check/SCA guidance, Spring Boot 4.2 release/migration notes, Gradle dependency verification docs, CycloneDX/SPDX specs, Trivy/Grype/Syft/Renovate docs, CISA KEV/EPSS references.
+- **Target official sources:** OWASP Dependency-Check/SCA guidance, Spring Boot 4.2.1 release/migration notes, Gradle dependency verification docs, CycloneDX/SPDX specs, Trivy/Grype/Syft/Renovate docs, CISA KEV/EPSS references.
 - **Volume books:** Building Secure and Reliable Systems; Software Supply Chain Security; Software Engineering at Google; Accelerate.
 - **Packet plan:** create `sources/excerpts/14-dependency-and-security-hygiene.md` with official excerpts and book locators.
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

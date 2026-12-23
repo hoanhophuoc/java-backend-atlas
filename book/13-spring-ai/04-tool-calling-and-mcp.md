@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   spring-ai: 2.1.1
 sources: []
@@ -40,18 +40,17 @@ tags:
 - Tool design: small well-described tools, minimal side effects, clear errors/feedback, pagination/limits, structured results, avoid arbitrary SQL/URL fetchers.
 - Testing/eval: mock models returning tool calls, tool unit/integration tests, authorization/negative tests, MCP server contract tests, trace tool latency/errors.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / spring-ai=2.0.x)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / spring-ai=2.1.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring AI 2.0.x tool/MCP modules, Java 25; MCP server/client sample, Testcontainers/mock model; verify module names/versions.
+- **Version-pinned setup:** Boot 4.2.1, Spring AI 2.1.1 tool/MCP modules, Java 27; MCP server/client sample, Testcontainers/mock model; verify module names/versions.
 - **Guided labs:** `@Tool` read + write endpoints with schema/validation/authorization; multi-step tool call test; invalid args/denied tool test; MCP client/server tool discovery; approval/idempotency/audit.
 - **Best practices:** tools enforce their own authz; validate args; limit tools/steps; read-only by default; approval for destructive ops; audit/log tool calls; isolate MCP servers.
 - **Code module (planned):** `code/java-spring-ai-tools-mcp/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring AI 2.0 tool-calling/MCP module/package/API changes, MCP spec/transport updates, Boot 4.2 auto-config; verify docs.
-- Deprecated `FunctionCallback`/tool APIs or naming changes; verify migration.
-- Jackson 3/MCP schema handling changes.
+- Spring AI 2.1.1 tool calling and MCP client/server integration with Spring Boot 4.2.1.
+- Tool schemas, security boundaries, and tests.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,7 +102,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Spring AI 2.0 tool calling/MCP docs, Model Context Protocol spec/docs, Spring Boot 4.2 AI docs, OWASP LLM Top 10 (excessive agency/prompt injection).
+- **Target official sources:** Spring AI 2.1.1 tool calling/MCP docs, Model Context Protocol spec/docs, Spring Boot 4.2.1 AI docs, OWASP LLM Top 10 (excessive agency/prompt injection).
 - **Volume books:** AI Engineering; Building LLM Powered Applications; Spring AI in Action.
 - **Packet plan:** create `sources/excerpts/13-tool-calling-and-mcp.md` with official excerpts and book locators.
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

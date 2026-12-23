@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -40,18 +40,17 @@ tags:
 - Performance/security: regex DoS, huge payloads, deep nesting limits (Framework 7.1 data-binding nesting), avoiding sensitive value echo, file upload validation.
 - Testing: unit validator tests + `@WebMvcTest` boundary tests + integration constraint tests; property-based/edge-case data.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1, `spring-boot-starter-validation`, Spring Framework 7.1, Java 25; records + Jakarta constraints; ProblemDetail advice.
+- **Version-pinned setup:** Boot 4.2.1, `spring-boot-starter-validation`, Spring Framework 7.1.1, Java 27; records + Jakarta constraints; ProblemDetail advice.
 - **Guided labs:** create request DTO with nested/cross-field/custom validation; handle both validation exceptions; test blank/oversized/regex/nested/unknown-field payloads; prove DB constraint backup.
 - **Best practices:** validate at boundary + enforce domain/DB; whitelist known fields/configure JSON; stable error codes; bound payload/nesting; localize messages; test invalid inputs.
 - **Code module (planned):** `code/java-validation-boundary/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring Framework 7.1 validation exception behavior (both `MethodArgumentNotValidException` and `HandlerMethodValidationException` handling).
-- Bean Validation 3.1/Jakarta baseline, Hibernate Validator 9.x changes, Boot 4 starter names.
-- Jackson 3 deserialization/unknown-property/nesting behavior; verify defaults.
+- Jakarta Bean Validation with the Spring Boot 4.2.1 validation starter and method validation.
+- `@Valid`/`@Validated`, record DTOs, error mapping, and boundary tests.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,7 +102,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Spring Framework 7.1 MVC Validation reference, Jakarta Bean Validation 3.1 spec, Hibernate Validator 9 docs, Boot 4.2 validation docs, 7.1 release notes.
+- **Target official sources:** Spring Framework 7.1.1 MVC Validation reference, Jakarta Bean Validation 3.1 spec, Hibernate Validator 9 docs, Boot 4.2.1 validation docs, 7.1 release notes.
 - **Volume books:** API Design Patterns; Designing Web APIs; Effective Software Testing.
 - **Packet plan:** create `sources/excerpts/06-validation-at-the-boundary.md` with official excerpts and book locators.
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

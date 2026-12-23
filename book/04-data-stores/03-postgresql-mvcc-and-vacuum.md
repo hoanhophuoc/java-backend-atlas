@@ -38,18 +38,17 @@ tags:
 - Transaction ID wraparound risks and monitoring; `idle_in_transaction_session_timeout`, `statement_timeout`.
 - Replication/VACUUM interaction (replica snapshots, slots), and vacuum impact on performance.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / postgresql=19.0)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / postgresql=19.0)
 
 - **Version-pinned setup:** PostgreSQL 19 container, `pg_stat_*` views, `pgstattuple` or query-based bloat checks; Spring Boot update workload for generating dead tuples.
 - **Guided labs:** hold an open transaction while updating rows; observe vacuum blocked/dead tuples; force bloat with repeated updates and inspect `pg_stat_user_tables`; test retry on serialization failure.
 - **Best practices:** keep transactions short; avoid idle-in-transaction; tune autovacuum for workloads; monitor wraparound; batch deletes/updates.
 - **Code module (planned):** `code/java-postgresql-mvcc-vacuum/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- PostgreSQL 19 changes to VACUUM/autovacuum/stats/MVCC behavior or monitoring views; verify release notes.
-- Removed/deprecated vacuum options and views.
-- Driver/Spring transaction/timeout defaults that affect long transactions.
+- PostgreSQL 19.0 MVCC, VACUUM, autovacuum, statistics, and monitoring views.
+- Spring Framework 7.1.1 transaction/timeout defaults and driver behavior for long transactions.
 
 ## 5. Alternatives and trade-offs
 
@@ -109,3 +108,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

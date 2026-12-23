@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
 sources: []
 prerequisites: []
@@ -47,11 +47,10 @@ tags:
 - **Best practices:** include engineers/product/ops; focus on boundaries and data; keep model living; tie mitigations to tests/owners; avoid boiling the ocean.
 - **Artifact (planned):** threat-model template, worked DFD/case study, risk register, review checklist — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Update references when OWASP/ASVS/STRIDE/privacy guidance or pinned Spring security architecture changes.
-- Refresh worked examples when auth/API/data-flow patterns change in the pinned stack.
-- Keep framework-agnostic principles stable; mark version-specific controls clearly.
+- Current threat-modeling methods, trust boundaries, STRIDE, and abuse-case review.
+- Mapping threats to controls in Spring Boot 4.2.1 and Spring Security 7.2.1.
 
 ## 5. Alternatives and trade-offs
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

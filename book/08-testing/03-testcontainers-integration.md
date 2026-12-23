@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   testcontainers: 2.0.5
 sources: []
 prerequisites: []
@@ -39,18 +39,17 @@ tags:
 - Testing behavior: real SQL types/constraints, transaction boundaries/rollback/timeouts, async consumer ordering/redelivery, connection pooling, migration/upgrade paths.
 - Performance: shared containers per suite, context caching, reuse, parallelization, avoiding starting a container for trivial unit tests.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / testcontainers=2.0.5)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / testcontainers=2.0.5)
 
-- **Version-pinned setup:** Boot 4.2.1, Testcontainers 2.0.5, PostgreSQL 19 image, Kafka 4 image, Java 25; Docker/Podman-compatible local runner.
+- **Version-pinned setup:** Boot 4.2.1, Testcontainers 2.0.5, PostgreSQL 19 image, Kafka 4 image, Java 27; Docker/Podman-compatible local runner.
 - **Guided labs:** PostgreSQL integration test with Flyway + real constraints; Kafka container test with consumer group/redelivery; `@ServiceConnection` wiring; shared container + cleanup pattern.
 - **Best practices:** pin image versions; use real DB/Kafka for risky paths; keep container tests focused; isolate data; diagnose container startup failures with logs.
 - **Code module (planned):** `code/java-testcontainers/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Testcontainers 2.0.x artifact/package changes (e.g. JDBC/PostgreSQL module coordinates), Docker client APIs, Java baseline; verify migration notes.
-- Spring Boot 4.2 `@ServiceConnection` support and Kafka container image changes (KRaft defaults); Boot starter test changes.
-- Image/tag deprecations for DB/Kafka; update pins.
+- Testcontainers 2.0.5 modules, `@Testcontainers`, `@ServiceConnection`, wait strategies, and reuse.
+- PostgreSQL 19.0 and other pinned images with Spring Boot 4.2.1.
 
 ## 5. Alternatives and trade-offs
 
@@ -102,7 +101,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Testcontainers Java docs, Spring Boot 4.2 Testcontainers support docs, PostgreSQL/Kafka container image docs, Flyway docs.
+- **Target official sources:** Testcontainers Java docs, Spring Boot 4.2.1 Testcontainers support docs, PostgreSQL/Kafka container image docs, Flyway docs.
 - **Volume books:** Testing Spring Boot Applications Demystified; Effective Software Testing; Spring in Practice.
 - **Packet plan:** create `sources/excerpts/08-testcontainers-integration.md` with official excerpts and book locators.
 
@@ -110,3 +109,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

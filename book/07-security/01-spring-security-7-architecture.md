@@ -7,7 +7,7 @@ level: middle
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   spring-security: 7.2.1
 sources: []
@@ -37,21 +37,20 @@ tags:
 - Authorization: `AuthorizationManager`, request authorization, method security (`@EnableMethodSecurity`, `@PreAuthorize`/`@PostAuthorize`/`@PreFilter`/`@PostFilter`), `PermissionEvaluator`.
 - Session/state: session fixation, concurrent sessions, remember-me, CSRF tokens, CORS integration, logout handlers, exception translation (401/403 entry points).
 - Servlet vs reactive differences; Boot auto-configuration and property/bean overrides; custom DSL lambdas in Security 7.
-- Security 7 API changes/removals; verify via migration/release notes.
+- Security 7.2.1 current APIs; verify via current reference and Javadoc.
 - Observability/testing: security events/logging, MockMvc `@WithMockUser`/SecurityMockMvcRequestPostProcessors, request post-processors, integration tests.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / spring-security=7.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / spring-security=7.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring Security 7.2.1, Java 25; `spring-boot-starter-security`, MVC test security support.
+- **Version-pinned setup:** Boot 4.2.1, Spring Security 7.2.1, Java 27; `spring-boot-starter-security`, MVC test security support.
 - **Guided labs:** configure two ordered filter chains (API vs admin); form/basic login; role-protected endpoints; CSRF/CORS test; method security test with MockMvc.
 - **Best practices:** deny by default; least privilege; explicit matcher ordering; stateless API vs session web profiles; test 401/403 paths; avoid custom filter hacks.
 - **Code module (planned):** `code/java-spring-security-architecture/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring Security 7 removed/deprecated APIs, lambda DSL changes, authorization manager defaults, path matcher changes (PathPattern/HandlerMappingIntrospector removal impact).
-- Boot 4 security auto-configuration/property changes and starter/module packaging.
-- Verify OAuth2/resource-server changes relevant to chapter 02.
+- Spring Security 7.2.1 architecture, filter chain, `SecurityFilterChain`, and `AuthenticationManager`.
+- Spring Boot 4.2.1 security auto-configuration and current defaults.
 
 ## 5. Alternatives and trade-offs
 
@@ -103,7 +102,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Spring Security 7.2 reference (servlet architecture, authentication, authorization, method security, CSRF/CORS, testing), Spring Boot 4.2 security docs, Spring Security 7 migration notes.
+- **Target official sources:** Spring Security 7.2 reference (servlet architecture, authentication, authorization, method security, CSRF/CORS, testing), Spring Boot 4.2.1 security docs, Spring Security 7 migration notes.
 - **Volume books:** Spring Security in Action 2e; API Security in Action.
 - **Packet plan:** create `sources/excerpts/07-spring-security-7-architecture.md` with official excerpts and book locators.
 
@@ -111,3 +110,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

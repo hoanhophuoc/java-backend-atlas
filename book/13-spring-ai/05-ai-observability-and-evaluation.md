@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   spring-ai: 2.1.1
 sources: []
@@ -42,18 +42,17 @@ tags:
 - Tracing/logging: capture model, prompt version, token counts, tool calls, retrieval docs/scores, run IDs; privacy/consent/retention; avoid logging secrets.
 - Tooling: Spring AI observability (Observation/tracing), Micrometer metrics, eval datasets stored in repo/DSL, harness/JUnit parameterized tests, external eval platforms optional.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / spring-ai=2.0.x)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / spring-ai=2.1.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring AI 2.0.x observability/eval support, Micrometer/OTel, JUnit 6; Java 25; fake/mock models + optional judge model.
+- **Version-pinned setup:** Boot 4.2.1, Spring AI 2.1.1 observability/eval support, Micrometer/OTel, JUnit 6; Java 27; fake/mock models + optional judge model.
 - **Guided labs:** eval dataset with deterministic schema/retrieval checks; LLM-as-judge rubric; regression run comparing prompt versions; token/latency metrics and trace of RAG/tool calls; redaction test.
 - **Best practices:** start with small real eval set; use deterministic checks where possible; version prompts/models/retrievers; gate changes in CI; track cost/quality online; redact sensitive data.
 - **Code module (planned):** `code/java-ai-evaluation/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring AI 2.0 observation/evaluation APIs and test support, Micrometer/OTel versions, Boot 4.2 observability changes; verify docs.
-- Deprecated model/judge interfaces or metric conventions; verify current references.
-- Provider pricing/model parameters change often; verify at research time.
+- Spring AI 2.1.1 observability, metrics, tracing, and evaluation APIs with Micrometer/OpenTelemetry.
+- Test datasets, deterministic evaluation, and cost/latency tracking.
 
 ## 5. Alternatives and trade-offs
 
@@ -105,7 +104,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Spring AI 2.0 observability/testing docs, Micrometer/OTel semantic conventions for GenAI, OWASP LLM Top 10, provider token/pricing docs.
+- **Target official sources:** Spring AI 2.1.1 observability/testing docs, Micrometer/OTel semantic conventions for GenAI, OWASP LLM Top 10, provider token/pricing docs.
 - **Volume books:** AI Engineering; Building LLM Powered Applications; Designing Machine Learning Systems; Observability Engineering.
 - **Packet plan:** create `sources/excerpts/13-ai-observability-and-evaluation.md` with official excerpts and book locators.
 
@@ -113,3 +112,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

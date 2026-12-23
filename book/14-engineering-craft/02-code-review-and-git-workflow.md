@@ -39,18 +39,17 @@ tags:
 - Merge/conflict handling: rebase conflicts, merge commits, lockfiles/generated files, semantic conflicts, resolving without losing changes; rebase vs merge team policy.
 - Automation: linters/formatters/tests/CI gates, code owners, PR templates, review SLAs, stacked PR tools; avoiding bottleneck reviewers.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** Git, GitHub/GitLab flow/tooling, Gradle/Java 25 CI checks, conventional commits/release tooling if used; examples tied to Boot 4.2 repo.
+- **Version-pinned setup:** Git, GitHub/GitLab flow/tooling, Gradle/Java 27 CI checks, conventional commits/release tooling if used; examples tied to Boot 4.2.1 repo.
 - **Guided labs:** review a seeded buggy PR with checklist; clean up messy history interactively (local); resolve a conflict; configure PR template + required checks; compare merge/rebase/squash history outcomes.
 - **Best practices:** small PRs; intent/why in description; review with checklist; automated style/tests first; trunk-based + feature flags; protect main; no force-push shared branches.
 - **Artifact (planned):** PR template, review checklist, Git workflow policy, commit-message examples — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Git hosting platform features (protected branches/rulesets, required checks, merge queue), GitHub Actions/CI defaults; verify provider docs.
-- Conventional Commits/commit signing/release tooling versions; update examples.
-- Git advice tied to old branching models/PR processes; mark platform-specific items clearly.
+- Current GitHub/GitLab rulesets, required checks, merge queue, and conventional commit/signing tooling.
+- Review checklists, small PRs, trunk-based development, and automated checks.
 
 ## 5. Alternatives and trade-offs
 
@@ -110,3 +109,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

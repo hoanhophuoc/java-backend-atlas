@@ -44,11 +44,10 @@ tags:
 - **Best practices:** quote narrowly; record access dates; separate facts from open questions; log corrections in changelog.
 - **Artifact (planned):** checklist for source verification and a sample verification record — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Update schema fields, status lifecycle rules, and registry formats when governance changes.
-- Replace obsolete tool commands or source URLs promptly when they break.
-- Keep historical verification records as audit evidence; do not rewrite them silently.
+- Current schema fields, lifecycle rules, registry formats, and verification gates.
+- Fresh primary sources for Java 27, Spring Boot 4.2.1, and the pinned ecosystem.
 
 ## 5. Alternatives and trade-offs
 
@@ -106,3 +105,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

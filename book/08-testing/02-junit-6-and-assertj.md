@@ -7,7 +7,7 @@ level: junior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   junit: 6.1.3
 sources: []
 prerequisites: []
@@ -27,7 +27,7 @@ tags:
 - **Why it matters:** test code is production code for confidence; weak assertions, lifecycle mistakes, and poor parameterization make suites slow and misleading.
 - **Mental model:** JUnit Platform runs engines/tests with lifecycle/extensions; AssertJ expresses rich assertions; Mockito isolates collaborators when appropriate.
 - **Learning outcomes:** write expressive JUnit 6 tests; use parameterized/dynamic/conditional/nested features; build/extend tests; write clear AssertJ assertions; test exceptions and mocks.
-- **Prerequisites / artifact:** Java 25, testing strategy basics; lab with a JUnit 6/AssertJ test suite covering rich assertions, parameterized cases, extensions, and mocks.
+- **Prerequisites / artifact:** Java 27, testing strategy basics; lab with a JUnit 6/AssertJ test suite covering rich assertions, parameterized cases, extensions, and mocks.
 
 ## 2. How it works (deep dive)
 
@@ -39,18 +39,17 @@ tags:
 - Mockito essentials: `@Mock`/`@MockitoBean` distinction, stubbing, argument matchers/captors, verify/verifyNoInteractions, strict stubs, fakes vs mocks; avoid mocking value objects.
 - Test quality: naming, arrange-act-assert, assertions per behavior, property/edge cases, coverage vs mutation, test data builders.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / junit=6.1.3)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / junit=6.1.3)
 
-- **Version-pinned setup:** JUnit Jupiter 6.1.3, AssertJ, Mockito managed by Boot 4.2.1, Java 25; Gradle `useJUnitPlatform()` with modules/launcher.
+- **Version-pinned setup:** JUnit Jupiter 6.1.3, AssertJ, Mockito managed by Boot 4.2.1, Java 27; Gradle `useJUnitPlatform()` with modules/launcher.
 - **Guided labs:** parameterized validation cases, soft assertions on ProblemDetail, custom extension/temp dir, Mockito capture/verify, parallel execution test with isolated state.
 - **Best practices:** behavior names; parameterize data variations; use AssertJ for readability; isolate shared state; use mocks at boundaries; avoid testing private methods.
 - **Code module (planned):** `code/java-junit6-assertj/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- JUnit 6 baseline/package/module changes and removed/deprecated Jupiter APIs; Java baseline.
-- Boot 4.2.1 Managed AssertJ/Mockito/JUnit versions; Mockito inline/ByteBuddy notes if relevant.
-- Deprecated `@MockBean` guidance belongs to Boot tests, not plain JUnit; keep boundaries clear.
+- JUnit Jupiter 6.1.3, AssertJ, and Mockito versions managed by Spring Boot 4.2.1.
+- Parameterized tests, extensions, soft assertions, and parallel execution on Java 27.
 
 ## 5. Alternatives and trade-offs
 
@@ -102,7 +101,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** JUnit 6 user guide/release notes, AssertJ docs, Mockito docs, Gradle JUnit Platform docs, Spring Boot 4.2 testing docs.
+- **Target official sources:** JUnit 6 user guide/release notes, AssertJ docs, Mockito docs, Gradle JUnit Platform docs, Spring Boot 4.2.1 testing docs.
 - **Volume books:** Unit Testing (Khorikov); Effective Software Testing; Testing Spring Boot Applications Demystified.
 - **Packet plan:** create `sources/excerpts/08-junit-6-and-assertj.md` with official excerpts and book locators.
 
@@ -110,3 +109,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

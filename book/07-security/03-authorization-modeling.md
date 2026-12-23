@@ -7,7 +7,7 @@ level: senior
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
   spring-boot: 4.2.1
   spring-security: 7.2.1
 sources: []
@@ -41,18 +41,17 @@ tags:
 - Security testing: positive/negative cases per role/tenant/resource, MockMvc `@WithMockUser`/`jwt()` claims, property-based access tests.
 - Auditing/observability: authorization denials, audit logs, avoiding sensitive data leaks in errors/ProblemDetail.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1 / spring-security=7.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1 / spring-security=7.2.1)
 
-- **Version-pinned setup:** Boot 4.2.1, Spring Security 7.2.1, Java 25; JWT authorities/claims; MockMvc security tests.
+- **Version-pinned setup:** Boot 4.2.1, Spring Security 7.2.1, Java 27; JWT authorities/claims; MockMvc security tests.
 - **Guided labs:** role + ownership rules on book review API; custom authorization manager/permission evaluator; tenant-scoped repository; 401/403/404 IDOR tests; method security audit.
 - **Best practices:** deny by default; check ownership at query/service layer; return 404 vs 403 intentionally; map claims carefully; test cross-tenant access; audit admin actions.
 - **Code module (planned):** `code/java-authorization/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- Spring Security 7 authorization manager/method security APIs, SpEL/annotation changes, deprecated access decision voters.
-- Path matcher/dispatcher changes affecting URL authorization; verify migration notes.
-- OAuth2 scopes/authorities mapping changes in Spring Security 7.
+- Spring Security 7.2.1 method security, roles, scopes, and ABAC-style `AuthorizationManager`.
+- Tests with `@WithMockUser` and current authorization APIs.
 
 ## 5. Alternatives and trade-offs
 
@@ -104,7 +103,7 @@ Path: `code/` — not written yet.
 
 ## 11. Sources
 
-- **Target official sources:** Spring Security 7.2 authorization/method security reference, OAuth2 scopes docs, OWASP access-control guidance, Spring Boot 4.2 security docs.
+- **Target official sources:** Spring Security 7.2 authorization/method security reference, OAuth2 scopes docs, OWASP access-control guidance, Spring Boot 4.2.1 security docs.
 - **Volume books:** Spring Security in Action 2e; API Security in Action; Designing Secure Software.
 - **Packet plan:** create `sources/excerpts/07-authorization-modeling.md` with official excerpts and book locators.
 
@@ -112,3 +111,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.

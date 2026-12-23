@@ -7,7 +7,7 @@ level: staff
 status: outline
 verified_at: null
 versions:
-  java: '25'
+  java: '27'
 sources: []
 prerequisites: []
 related: []
@@ -34,23 +34,22 @@ tags:
 - Replication: single-leader, multi-leader, leaderless; sync vs async replication; replication lag, failover, split brain; conflict resolution (LWW, version vectors, CRDTs).
 - Quorums: N/R/W math, read-repair/hinted handoff, quorum consistency trade-offs, sloppy quorums.
 - Transactions across partitions: 2PC/3PC limits, sagas/compensation, outbox/inbox, idempotency; distributed transactions anti-patterns.
-- Consensus/coordination: Raft/Paxos/ZAB basics, leader election, logs/state machines, leases/fencing tokens, etcd/ZooKeeper/Kafka KRaft examples.
+- Consensus/coordination: Raft/Paxos/ZAB basics, leader election, logs/state machines, leases/fencing tokens, etcd/Kafka KRaft examples.
 - Clock/time: logical clocks/Lamport/vector clocks, hybrid clocks, TTL/expiry pitfalls; monotonic vs wall time.
 - Database specifics: PostgreSQL isolation levels/MVCC/streaming replication/failover, Kafka ISR/acks/min.insync.replicas, Redis replication/consistency caveats.
 - Testing/observability: Jepsen-style fault testing, deterministic simulation, lag/conflict metrics, read-your-writes tests.
 
-## 3. Modern usage (java 25 / spring-boot 4.2.1)
+## 3. Modern usage (java 27 / spring-boot 4.2.1)
 
-- **Version-pinned setup:** PostgreSQL 19 transactions/replication, Kafka 4 ISR/acks, Spring Data JPA/transactions; Java 25; Testcontainers for DB/Kafka; consensus examples conceptual (etcd/Raft docs).
+- **Version-pinned setup:** PostgreSQL 19 transactions/replication, Kafka 4 ISR/acks, Spring Data JPA/transactions; Java 27; Testcontainers for DB/Kafka; consensus examples conceptual (etcd/Raft docs).
 - **Guided labs:** demonstrate lost update/optimistic locking; stale read after async replica; outbox/saga flow; Kafka acks/ISR trade-off; model quorum R+W>N.
 - **Best practices:** pick consistency per read/write; version/optimistic locks; idempotent handlers; outbox/idempotency; monitor replication lag; test stale reads/conflicts.
 - **Code module (planned):** `code/java-consistency/` — not written.
 
-## 4. What changed, deprecated, or removed
+## 4. Latest capabilities in the pinned version (current APIs only)
 
-- PostgreSQL 19/streaming replication/failover changes, Kafka 4 KRaft/ISR changes, Hibernate 7 transaction/optimistic locking details; verify docs.
-- Spring Framework 7.1 transaction/retry changes; deprecated vendor consistency flags.
-- Update consensus/replication examples for pinned versions.
+- Consistency models, consensus, and idempotency with PostgreSQL 19.0, Kafka 4.4.0, and Redis 8.12.2.
+- Outbox/saga and transactional messaging with Spring Kafka 4.2.1.
 
 ## 5. Alternatives and trade-offs
 
@@ -67,7 +66,7 @@ tags:
 | Read-after-write UI | Sticky session/read-your-writes or sync read | Blindly reading async replica |
 | Concurrent edits | Version/optimistic lock + conflict response | Last-write-wins silently |
 | Cross-service workflow | Saga + idempotency + outbox | 2PC/XA across services |
-| Leader/election/config | Consensus service (etcd/ZooKeeper/KRaft) | Hand-rolled leases without fencing |
+| Leader/election/config | Consensus service (etcd or Kafka KRaft) | Hand-rolled leases without fencing |
 | High-throughput writes | Partitioned log/quorum tuned by use case | Global strong consistency everywhere |
 
 ## 7. Production checklist
@@ -110,3 +109,4 @@ Path: `code/` — not written yet.
 
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
+- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.
