@@ -956,6 +956,62 @@ sources:
     tier: 1
     verified_at: "2026-12-22"
     status: verified
+  - id: spring-boot-4-2-externalized-configuration
+    name: "Spring Boot 4.2 Reference: Externalized Configuration"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/features/external-config.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-profiles
+    name: "Spring Boot 4.2 Reference: Profiles"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/features/profiles.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-test-utilities
+    name: "Spring Boot 4.2 Reference: Test Utilities"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/testing/test-utilities.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-configuration-metadata-annotation-processor
+    name: "Spring Boot 4.2 Reference: Generating Your Own Metadata by Using the Annotation Processor"
+    url: "https://docs.spring.io/spring-boot/4.2/specification/configuration-metadata/annotation-processor.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-1-configuration-properties-javadoc
+    name: "Spring Boot 4.2.1 API: ConfigurationProperties"
+    url: "https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/context/properties/ConfigurationProperties.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-1-default-value-javadoc
+    name: "Spring Boot 4.2.1 API: DefaultValue"
+    url: "https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/context/properties/bind/DefaultValue.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-1-bind-validation-exception-javadoc
+    name: "Spring Boot 4.2.1 API: BindValidationException"
+    url: "https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/context/properties/bind/validation/BindValidationException.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
+  - id: spring-framework-7-1-bean-definition-profiles
+    name: "Spring Framework 7.1 Reference: Bean Definition Profiles"
+    url: "https://docs.spring.io/spring-framework/reference/7.1/core/beans/environment.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-22"
+    status: verified
   - id: spring-framework-7-1-1-problemdetail-javadoc
     name: "Spring Framework 7.1.1 API: ProblemDetail"
     url: "https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/http/ProblemDetail.html"

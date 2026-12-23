@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-22
 **Branch:** `phase-0-foundation`
-**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (11 verified chapters; refreshed to Spring Boot 4.2.1 / Spring Framework 7.1.1 on 2026-12-22; JVM performance and profiling verified 2026-12-22; IoC container, auto-configuration, and web MVC/REST chapters verified 2026-12-22).
+**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (12 verified chapters; refreshed to Spring Boot 4.2.1 / Spring Framework 7.1.1 on 2026-12-22; JVM performance and profiling verified 2026-12-22; IoC container, auto-configuration, web MVC/REST, and configuration/profiles chapters verified 2026-12-22).
 
 ## Verified snapshot (2026-12-22)
 
@@ -108,13 +108,13 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   report: `audits/bookmarks/YOUTUBE_TRANSCRIPTS.md`.
 - **Registries:** `sources/registry/versions.yaml` (22 rows, all verified; Spring rows
   and Java re-verified 2026-12-20; Maven 3.10.3 verified 2026-12-18),
-  `sources/registry/official-sources.yaml` (137 tier-1 sources; added Boot 4.2.1 and
+  `sources/registry/official-sources.yaml` (145 tier-1 sources; added Boot 4.2.1 and
   Framework 7.1.1 release notes 2026-12-22, JFR/JMH/JDK 25 JFR tool sources for
   chapter 07 on 2026-12-22, 26 official Spring Framework/Boot source entries for
   chapter 02 on 2026-12-22, 10 official auto-configuration reference/Javadoc/
   migration sources for chapter 03 on 2026-12-22, and 15 official MVC/REST,
   ProblemDetail, API versioning, and Jackson 3 reference/Javadoc/migration sources
-  for chapter 04 on 2026-12-22, plus a corrected error-responses URL).
+  for chapter 04 on 2026-12-22, plus a corrected error-responses URL; 8 official configuration, profile, metadata, test-utility, and Javadoc sources for chapter 05 on 2026-12-22).
 - **GitHub stars audit (2026-12-20 snapshot, read-only):** 2,381 starred repos classified
   into 21 categories (`audits/stars/categories/`, `audits/stars/star-categories.json`);
   `audits/stars/STARS_AUDIT.md`, `meta/star-guidelines.md`, local star dump
@@ -127,19 +127,20 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
 - **Agent memory (2026-12-20):** Basic Memory 0.18.5 project `central` at
   `~/.agents/memory`; MCP added to OpenCode, Codex, Freebuff; shared global AGENTS
   section added. Backups `*.bak-2026-12-20`.
-- **Book outline:** 16 volumes, 86 chapters; **11 verified**
+- **Book outline:** 16 volumes, 86 chapters; **12 verified**
   (`01.java-25-overview`, `01.language-features`, `01.virtual-threads`,
   `01.structured-concurrency-scoped-values`, `01.collections-streams-generics`,
   `01.jvm-memory-and-gc`, `01.jvm-performance-profiling`,
   `02.spring-7-1-boot-4-2-overview`, `02.ioc-container-and-beans`,
-  `02.auto-configuration-and-starters`, `02.web-mvc-and-rest`), 75 outline.
-  On 2026-12-22 all 75 outline files received chapter-specific detailed outlines,
+  `02.auto-configuration-and-starters`, `02.web-mvc-and-rest`,
+  `02.configuration-and-profiles`), 74 outline.
+  On 2026-12-22 all 75 files that were then outlines received chapter-specific detailed outlines,
   and `meta/style-guide.md` + `meta/authoring-protocol.md` were raised to a deeper
   chapter standard (core technical 6,000–10,000 prose words; conceptual/craft/career
   4,000–8,000; mandatory internals, labs/anchor files, failures, trade-offs, checks,
   and annotated sources). Observed gates: 75 outlines / 0 template bodies,
-  verify_kb 86 pages / 0 errors, 137 sources valid, 70 tests OK, zensical build OK.
-  Coverage matrix and volume READMEs updated.
+  verify_kb 86 pages / 0 errors, 145 sources valid, 70 tests OK, zensical build OK
+  (after chapter 05 verification). Coverage matrix and volume READMEs updated.
 - **Verified chapters and code:**
   - `book/01-java-25-lts/01-java-25-overview.md` + packet `sources/excerpts/01-java-25-overview.md`
     + verification `meta/verifications/01-java-25-overview.md`; code
@@ -205,6 +206,14 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
     `spring-boot-starter-webmvc-test`; 13 tests covering MVC routing, JSON conversion,
     validation, ProblemDetail/advice, 201 Location, 204, 406/415, and API behavior;
     verified 2026-12-22).
+  - `book/02-spring-boot-4-2/05-configuration-and-profiles.md` + packet
+    `sources/excerpts/02-configuration-and-profiles.md` + verification
+    `meta/verifications/05-configuration-and-profiles.md`; code
+    `code/java-configuration-and-profiles/` (Boot 4.2.1 + `spring-boot-starter` +
+    `spring-boot-starter-validation` + configuration processor; 9 tests covering
+    record/nested/default/relaxed binding, env-var map keys and test override,
+    validation failure root cause, `@Profile` selection/exclusion, config-data
+    profile group and CLI precedence, and generated metadata; verified 2026-12-22).
 - **Tooling:** `scripts/` — audit_books, audit_bookmarks, check_links, diagnose_links,
   apply_archive, verify_sources, verify_kb, kb_search, build_book_index; 70 unit tests
   in `tests/`.
@@ -250,10 +259,10 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   `meta/sessions/2026-12-22-bookmark-triage.md`,
   `meta/sessions/2026-12-21-track-b-book-ratings.md`, and
   `meta/sessions/2026-12-22-track-d-stars-review.md`.
-1. **Phase 1 next chapter:** `02-spring-boot-4-2/05-configuration-and-profiles.md`
-   (`02.configuration-and-profiles`) — then the remaining volume 02 Spring chapters
+1. **Phase 1 next chapter:** `02-spring-boot-4-2/06-spring-boot-testing-overview.md`
+   (`02.spring-boot-testing-overview`) — then the remaining volume 02 Spring chapters
    and subsequent volumes. See `meta/sessions/NEXT-SESSION.md`.
-2. **75 detailed-outline chapters** remain to be researched, drafted, independently
+2. **74 detailed-outline chapters** remain to be researched, drafted, independently
    verified, and given runnable Gradle examples. Their detailed outlines are ready
    (see `meta/sessions/2026-12-22-outline-deepening.md`); draft to the deeper
    standard in `meta/style-guide.md` and `meta/authoring-protocol.md`.
@@ -288,6 +297,7 @@ python3 -m unittest discover -s tests -v
 (cd code/java-ioc-container-and-beans && ./gradlew build)
 (cd code/java-auto-configuration-and-starters && ./gradlew build)
 (cd code/java-web-mvc-and-rest && ./gradlew build)
+(cd code/java-configuration-and-profiles && ./gradlew build)
 vale book/01-java-25-lts/01-java-25-overview.md          # smoke
 ./node_modules/.bin/markdownlint-cli2 'book/01-java-25-lts/*.md'  # smoke
 lychee --config lychee.toml book/00-orientation/README.md # smoke
