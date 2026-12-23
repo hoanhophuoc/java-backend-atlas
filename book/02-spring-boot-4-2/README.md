@@ -13,7 +13,7 @@ Site overview: [`index.md`](index.md)
 | 3 | [Auto-Configuration and Starters](03-auto-configuration-and-starters.md) | `02.auto-configuration-and-starters` | middle | verified |
 | 4 | [Spring MVC and REST Controllers](04-web-mvc-and-rest.md) | `02.web-mvc-and-rest` | middle | verified |
 | 5 | [Configuration Properties, Profiles, and Validation](05-configuration-and-profiles.md) | `02.configuration-and-profiles` | middle | verified |
-| 6 | [Spring Boot Testing Slices](06-spring-boot-testing-overview.md) | `02.spring-boot-testing-overview` | middle | outline |
+| 6 | [Spring Boot Testing Slices](06-spring-boot-testing-overview.md) | `02.spring-boot-testing-overview` | middle | verified |
 | 7 | [Migrating from Spring Boot 3 to 4](07-migration-spring-boot-3-to-4.md) | `02.migration-spring-boot-3-to-4` | senior | outline |
 
 Authoring workflow: `meta/authoring-protocol.md`. Live status: `meta/STATE.md`.

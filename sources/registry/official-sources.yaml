@@ -508,6 +508,13 @@ sources:
     tier: 1
     verified_at: "2026-12-17"
     status: verified
+  - id: spring-boot-4-2-1-dependencies-pom
+    name: Spring Boot 4.2.1 Dependencies BOM (Maven Central POM)
+    url: "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-dependencies/4.2.1/spring-boot-dependencies-4.2.1.pom"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
   - id: spring-boot-4-2-1-release-notes
     name: Spring Boot 4.2.1 Release Notes (GitHub release)
     url: "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1"
@@ -1018,4 +1025,165 @@ sources:
     topic: api-design
     tier: 1
     verified_at: "2026-12-22"
+    status: verified
+  - id: spring-boot-4-2-testing-index
+    name: "Spring Boot 4.2 Reference: Testing"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/testing/index.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-boot-4-2-test-modules
+    name: "Spring Boot 4.2 Reference: Test Modules"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/testing/test-modules.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-boot-4-2-test-scope-dependencies
+    name: "Spring Boot 4.2 Reference: Test Scope Dependencies"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/testing/test-scope-dependencies.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-boot-4-2-testcontainers
+    name: "Spring Boot 4.2 Reference: Testcontainers"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/testing/testcontainers.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-boot-4-2-test-auto-configuration-slices
+    name: "Spring Boot 4.2 Appendix: Test Slices"
+    url: "https://docs.spring.io/spring-boot/4.2/appendix/test-auto-configuration/slices.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-boot-4-2-1-webmvctest-javadoc
+    name: "Spring Boot 4.2.1 API: WebMvcTest"
+    url: "https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/webmvc/test/autoconfigure/WebMvcTest.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-boot-4-2-1-datajpatest-javadoc
+    name: "Spring Boot 4.2.1 API: DataJpaTest"
+    url: "https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/data/jpa/test/autoconfigure/DataJpaTest.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-boot-4-2-1-json-test-javadoc
+    name: "Spring Boot 4.2.1 API: JsonTest"
+    url: "https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/test/autoconfigure/json/JsonTest.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-boot-4-2-1-restclienttest-javadoc
+    name: "Spring Boot 4.2.1 API: RestClientTest"
+    url: "https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/restclient/test/autoconfigure/RestClientTest.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-boot-4-2-1-serviceconnection-javadoc
+    name: "Spring Boot 4.2.1 API: ServiceConnection"
+    url: "https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/testcontainers/service/connection/ServiceConnection.html"
+    topic: spring-boot
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-framework-7-1-test-context-caching
+    name: "Spring Framework 7.1 Reference: Context Caching"
+    url: "https://docs.spring.io/spring-framework/reference/testing/testcontext-framework/ctx-management/caching.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-framework-7-1-test-dirtiescontext
+    name: "Spring Framework 7.1 Reference: @DirtiesContext"
+    url: "https://docs.spring.io/spring-framework/reference/testing/annotations/integration-spring/annotation-dirtiescontext.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-framework-7-1-test-bean-overriding
+    name: "Spring Framework 7.1 Reference: Bean Overriding in Tests"
+    url: "https://docs.spring.io/spring-framework/reference/testing/testcontext-framework/bean-overriding.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-framework-7-1-test-transactions
+    name: "Spring Framework 7.1 Reference: Transaction Management"
+    url: "https://docs.spring.io/spring-framework/reference/testing/testcontext-framework/tx.html"
+    topic: spring
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: junit-6-upgrading-guide
+    name: "JUnit 6: Upgrading to JUnit 6.0"
+    url: "https://github.com/junit-team/junit-framework/wiki/Upgrading-to-JUnit-6.0"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: junit-6-1-3-release-notes
+    name: "JUnit 6.1.3 Release Notes"
+    url: "https://docs.junit.org/6.1.3/release-notes.html"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: testcontainers-2-0-0-release-notes
+    name: "Testcontainers 2.0.0 Release Notes"
+    url: "https://github.com/testcontainers/testcontainers-java/releases/tag/2.0.0"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: testcontainers-java-junit-5-docs
+    name: "Testcontainers for Java: Jupiter / JUnit 5"
+    url: "https://java.testcontainers.org/test_framework_integration/junit_5/"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: testcontainers-java-postgres-module-docs
+    name: "Testcontainers for Java: Postgres Module"
+    url: "https://java.testcontainers.org/modules/databases/postgres/"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: testcontainers-java-startup-and-waits
+    name: "Testcontainers for Java: Waiting for containers to start or be ready"
+    url: "https://java.testcontainers.org/features/startup_and_waits"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: testcontainers-java-reuse
+    name: "Testcontainers for Java: Reusable Containers (Experimental)"
+    url: "https://java.testcontainers.org/features/reuse/"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: testcontainers-java-docker-environment
+    name: "Testcontainers for Java: Container runtime requirements"
+    url: "https://java.testcontainers.org/supported_docker_environment/"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: testcontainers-java-configuration
+    name: "Testcontainers for Java: Custom configuration"
+    url: "https://java.testcontainers.org/features/configuration"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
     status: verified
