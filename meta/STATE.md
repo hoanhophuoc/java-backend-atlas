@@ -320,6 +320,7 @@ python3 -m unittest discover -s tests -v
 (cd code/java-auto-configuration-and-starters && ./gradlew build)
 (cd code/java-web-mvc-and-rest && ./gradlew build)
 (cd code/java-configuration-and-profiles && ./gradlew build)
+(cd code/java-spring-boot-test-slices && ./gradlew build)
 vale book/01-java-27/01-java-27-overview.md          # smoke
 ./node_modules/.bin/markdownlint-cli2 'book/01-java-27/*.md'  # smoke
 lychee --config lychee.toml book/00-orientation/README.md # smoke

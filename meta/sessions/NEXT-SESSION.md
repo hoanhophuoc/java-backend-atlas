@@ -10,7 +10,7 @@ audits/books/BOOKS_AUDIT.md, and meta/sessions/NEXT-SESSION.md.
 Context: As of 2026-12-23 the latest-only migration is complete for all 13 verified
 chapters, 72 outlines, and 13 runnable labs: Java 27, Spring Boot 4.2.1, Spring
 Framework 7.1.1, JUnit 6.1.3, Testcontainers 2.0.5, Gradle 9.9.4. All 13 labs build
-and test on Temurin 27.0.1.1 (119 tests total). `meta/style-guide.md`,
+and test on Temurin 27.0.1.1 (139 tests total). `meta/style-guide.md`,
 `meta/authoring-protocol.md`, `meta/templates/chapter.md`, and AGENTS.md encode the
 latest-only rule. Verified chapters: 7 in `book/01-java-27/`, chapters 01-06 in
 `book/02-spring-boot-4-2/`. The excluded outline
