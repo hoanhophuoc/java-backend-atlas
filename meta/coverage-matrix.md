@@ -12,10 +12,10 @@ _No dedicated book; orientation authored from official docs/workflow rules._
 
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
-| 1 | How to Use This Bible | `00.how-to-use-this-bible` | junior | — | — | outline |
-| 2 | Learning Paths: Junior to Staff | `00.learning-paths` | junior | — | — | outline |
-| 3 | Backend Mental Models | `00.backend-mental-models` | middle | — | — | outline |
-| 4 | Source Tiers and the Verification Workflow | `00.source-tiers-and-verification` | junior | — | — | outline |
+| 1 | How to Use This Bible | `00.how-to-use-this-bible` | junior | — | — | verified |
+| 2 | Learning Paths: Junior to Staff | `00.learning-paths` | junior | — | — | verified |
+| 3 | Backend Mental Models | `00.backend-mental-models` | middle | — | — | verified |
+| 4 | Source Tiers and the Verification Workflow | `00.source-tiers-and-verification` | junior | — | — | verified |
 
 ## Java 27
 
@@ -43,7 +43,6 @@ _Books: Pro Spring Boot 4 (2026), Learning Spring Boot 4 (2026), Spring Start He
 | 4 | Spring MVC and REST Controllers | `02.web-mvc-and-rest` | middle | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1` | `sources/excerpts/04-web-mvc-and-rest.md` (21 official source ids + 2 books) | verified |
 | 5 | Configuration Properties, Profiles, and Validation | `02.configuration-and-profiles` | middle | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1` | `sources/excerpts/02-configuration-and-profiles.md` (13 official source ids + 2 books) | verified |
 | 6 | Spring Boot Testing Slices | `02.spring-boot-testing-overview` | middle | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `junit=6.1.3`, `testcontainers=2.0.5` | `sources/excerpts/02-spring-boot-testing-overview.md` (27 official source ids + 2 books) | verified |
-| 7 | Migrating from Spring Boot 3 to 4 | `02.migration-spring-boot-3-to-4` | senior | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1` | — | outline |
 
 ## Persistence
 

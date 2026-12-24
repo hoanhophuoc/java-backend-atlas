@@ -210,7 +210,7 @@ where a thread is suspended at a safepoint. If a profiler can walk Java stacks o
 safepoints, methods that reach safepoints more often are over-sampled; compiler
 optimizations such as loop unrolling can make a loop body disappear from samples
 entirely (Java Performance 2e, Ch. 3, pp. 65–66;
-Optimizing Cloud Native Java 2e, Ch. 12, pp. 314–316; JEP 518, Motivation). Legacy
+Optimizing Cloud Native Java 2e, Ch. 12, pp. 314–316; JEP 518, Motivation). Older
 profilers sometimes avoided safepoints with asynchronous stack-parsing heuristics, but
 JEP 518 notes those heuristics can produce incorrect stacks and crash the JVM.
 

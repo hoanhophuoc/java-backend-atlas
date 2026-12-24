@@ -17,7 +17,7 @@ sources:
     url: "https://docs.spring.io/spring-boot/4.2/reference/using/auto-configuration.html"
   - id: spring-boot-4-2-developing-auto-configuration
     type: official
-    locator: "Understanding Auto-configured Beans; Locating Auto-configuration Candidates; Deprecating and Replacing Auto-configuration Classes; Condition Annotations; Testing your Auto-configuration; Creating Your Own Starter"
+    locator: "Understanding Auto-configured Beans; Locating Auto-configuration Candidates; Customizing Auto-configuration; Replacing Auto-configuration Classes; Condition Annotations; Testing your Auto-configuration; Creating Your Own Starter"
     url: "https://docs.spring.io/spring-boot/4.2/reference/features/developing-auto-configuration.html"
   - id: spring-boot-4-2-build-systems
     type: official
@@ -531,7 +531,7 @@ Spring Boot 4.2.1. This table maps the current auto-configuration and starter su
 | A property exists and must not be `false` to activate | `@ConditionalOnProperty` | Using it for collection-valued properties ([ConditionalOnProperty Javadoc](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/autoconfigure/condition/ConditionalOnProperty.html)). |
 | One auto-configuration must react to another's bean | Order it with `@AutoConfiguration(after = ...)` or `@AutoConfigureAfter` | Assuming annotation declaration order defines bean creation order ([Creating Your Own Auto-configuration](https://docs.spring.io/spring-boot/4.2/reference/features/developing-auto-configuration.html)). |
 | You need to turn off a specific auto-configuration | `exclude`/`excludeName` on the annotation or `spring.autoconfigure.exclude` | Importing or subclassing internal nested classes of Boot's auto-configurations ([Auto-configuration](https://docs.spring.io/spring-boot/4.2/reference/using/auto-configuration.html)). |
-| A technology previously auto-configured from a library jar | Add its Boot 4 starter (for example `spring-boot-starter-flyway`) | Assuming presence of the third-party jar alone still activates the feature (). |
+| A technology auto-configured from a library jar | Add its Boot 4 starter (for example `spring-boot-starter-flyway`) | Assuming presence of the third-party jar alone still activates the feature (). |
 | Choosing web dependencies for a Servlet MVC service | `spring-boot-starter-webmvc` and `spring-boot-starter-webmvc-test` | Unfocused dependency bundles ([Build Systems: Starters](https://docs.spring.io/spring-boot/4.2/reference/using/build-systems.html)). |
 | Testing auto-configuration conditions | `ApplicationContextRunner` + `AutoConfigurations.of(...)` + `withUserConfiguration`/`withPropertyValues`/`FilteredClassLoader` | Only testing with `AutoConfigurations.of(...)` and never checking real imports-file discovery; remember native-image limitation ([Testing your Auto-configuration](https://docs.spring.io/spring-boot/4.2/reference/features/developing-auto-configuration.html)). |
 | Renaming an existing auto-configuration class | Add `AutoConfiguration.replacements` and update imports file to the new class | Silently dropping the previous name and breaking users' `before`/`after`/`exclude` references ([Creating Your Own Auto-configuration](https://docs.spring.io/spring-boot/4.2/reference/features/developing-auto-configuration.html)). |

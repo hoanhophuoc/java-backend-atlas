@@ -37,7 +37,7 @@ tags:
 - Flakiness: timing, shared state, ordering, concurrency, network/Docker, external clocks; detection/quarantine/root-cause fixes.
 - Coverage: line/branch/mutation/contract coverage; meaningful tests vs aiming for 100%; risk-based coverage.
 - CI/feedback: test pyramid budgets, parallelization, test splitting, caching, environment/containers, fast PR checks vs nightly integration/performance.
-- Legacy/test strategy: characterization tests, seams, strangler, risk backlog, pairing/monitoring; test debt tracking.
+- Brownfield test strategy: characterization tests, seams, strangler, risk backlog, pairing/monitoring; test debt tracking.
 
 ## 3. Modern usage (java 27 / spring-boot 4.2.1 / junit=6.1.3 / testcontainers=2.0.5)
 

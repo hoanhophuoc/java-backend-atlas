@@ -9,10 +9,9 @@ result: pass
 
 ## Scope
 
-All 72 outline chapters outside the excluded Boot 3-to-4 migration topic were migrated
-to the pinned stack: Java 27, Spring Framework 7.1.1, Spring Boot 4.2.1, Spring Modulith
-2.2.0, Spring Cloud 2026.0.1, Spring AI 2.1.1. `book/02-spring-boot-4-2/07-migration-spring-boot-3-to-4.md`
-was intentionally left unchanged per owner direction and remains an outline.
+All 72 remaining outline chapters were migrated to the pinned stack: Java 27, Spring
+Framework 7.1.1, Spring Boot 4.2.1, Spring Modulith 2.2.0, Spring Cloud 2026.0.1,
+Spring AI 2.1.1. The Boot 3-to-4 migration outline was deleted on owner direction.
 
 ## Changes checked
 
@@ -28,7 +27,7 @@ was intentionally left unchanged per owner direction and remains an outline.
 
 ## Gates
 
-- `python3 scripts/verify_kb.py` -> 86 pages, 13 verified / 73 outline, 0 errors.
+- `python3 scripts/verify_kb.py` -> 85 pages, 13 verified / 72 outline, 0 errors.
 - `python3 scripts/verify_sources.py` -> 22 version rows, 171 official sources valid.
 - Independent researcher-web check confirmed JDK 27/JEP and Spring Boot 4.2.1 baseline
   claims; resulting wording fixes applied to chapters 04 and 05.
@@ -36,4 +35,4 @@ was intentionally left unchanged per owner direction and remains an outline.
 ## Result
 
 pass — outlines are aligned to latest-only Java 27 / Boot 4.2.1 wording, with the
-excluded migration chapter untouched.
+former migration outline deleted.

@@ -206,8 +206,9 @@ pp. 547–549). Three rules carry most everyday code:
   unbounded (Core Java Vol I 14e, §8.2.1, pp. 563–564). Consequence: `List<String>` and
   `List<Integer>` are the same class at runtime — the verified example asserts this.
 
-Raw types are a legacy concession only: "The use of raw types is allowed only as a
-concession to compatibility of legacy code... strongly discouraged" (JLS §4.8). A raw
+Use raw types only when generic code requires compatibility: "The use of raw types is
+allowed only as a concession to compatibility of legacy code... strongly discouraged"
+(JLS §4.8). A raw
 type erases all checking — a `Date` can be inserted into a raw `ArrayList` reference and
 fields blow up later with `ClassCastException` (Effective Java 3e, Item 26, pp. 117–120).
 Unchecked-conversion warnings (JLS §5.1.9) must be eliminated where possible; where a
@@ -535,7 +536,7 @@ parallel windows.
    it?
 5. State PECS and the `Comparable<? super T>` bound. What does type erasure do to
    `List<String>` at runtime?
-6. Why are raw types legacy-only, and what warning does an unchecked conversion raise?
+6. Why does the JLS discourage raw types, and what warning does an unchecked conversion raise?
 7. What do laziness, side-effect latitude, and single-use imply for pipeline design?
 8. When should you choose `mapMulti` over `flatMap`, and `Stream.toList()` over
    `Collectors.toList()`?

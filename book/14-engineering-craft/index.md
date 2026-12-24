@@ -1,6 +1,6 @@
 # Engineering Craft
 
-Code quality, SonarQube, code review, technical writing, legacy refactoring, and dependency hygiene.
+Code quality, SonarQube, code review, technical writing, brownfield refactoring, and dependency hygiene.
 
 ## Chapters
 

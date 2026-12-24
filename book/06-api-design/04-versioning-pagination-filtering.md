@@ -66,7 +66,7 @@ tags:
 | New public API versioning | One documented strategy (URI or header) | Mixing several strategies randomly |
 | Large/live list | Cursor + unique sort tiebreaker | Huge OFFSET + unbounded limit |
 | Filter/sort from client | Allowlisted fields/operators | Raw SQL/column names from request |
-| Deprecating old version | `Sunset`/`Sunset` headers + docs | Silent breaking removal |
+| Retiring an API version | `Deprecation`/`Sunset`/`Link` headers + docs | Silent breaking change |
 | Expensive total count | Omit/cache total or provide approximate/next cursor | Count query dominating every page |
 
 ## 7. Production checklist

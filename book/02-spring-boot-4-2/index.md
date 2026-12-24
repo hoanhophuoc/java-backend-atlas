@@ -10,6 +10,5 @@ Spring Framework 7.1.1 and Spring Boot 4.2.1: IoC, auto-configuration, web, conf
 4. [Spring MVC and REST Controllers](04-web-mvc-and-rest.md) — *middle*
 5. [Configuration Properties, Profiles, and Validation](05-configuration-and-profiles.md) — *middle*
 6. [Spring Boot Testing Slices](06-spring-boot-testing-overview.md) — *middle*
-7. [Migrating from Spring Boot 3 to 4](07-migration-spring-boot-3-to-4.md) — *senior*
 
 > Each chapter starts as `status: outline` and is promoted only through the research/verify pipeline.

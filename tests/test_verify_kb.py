@@ -354,7 +354,7 @@ class VerifyKbTests(unittest.TestCase):
             today=TODAY,
         )
         self.assertEqual(res["errors"], [])
-        self.assertEqual(res["chapter_count"], 86)
+        self.assertEqual(res["chapter_count"], 85)
 
 
 if __name__ == "__main__":

@@ -2,7 +2,7 @@
 
 Owner direction: migrate remaining verified chapters and outlines to latest-only Java 27
 and Spring Boot 4.2.1, mention no old tools/versions/deprecated/removed content, in
-verified batches; skip `02-spring-boot-4-2/07-migration-spring-boot-3-to-4.md`.
+verified batches; later deleted the Boot 3-to-4 migration outline completely.
 
 ## Batch 0 — chapter 06 (committed `2d7d0b2`)
 
@@ -60,6 +60,5 @@ and authoring template.
 
 ## Remaining
 
-73 outline chapters remain to be authored to the deeper standard. The excluded
-Boot 3-to-4 migration outline stays untouched unless the owner explicitly requests it.
-Local commits only; no push.
+72 outline chapters remain to be authored to the deeper standard. The Boot 3-to-4
+migration outline was deleted. Local commits only; no push.

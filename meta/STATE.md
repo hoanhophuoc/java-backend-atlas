@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-23
 **Branch:** `phase-0-foundation`
-**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (13 verified chapters; latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework 7.1.1 completed on 2026-12-23 across all 13 verified chapters, 72 outlines, and 13 labs; the excluded Boot 3-to-4 migration outline is untouched).
+**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (17 verified chapters; latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework 7.1.1 completed on 2026-12-23; the Boot 3-to-4 migration outline is deleted; orientation chapters 01–04 authored and verified; 68 outlines and 13 labs remain).
 
 ## Verified snapshot (2026-12-23)
 
@@ -130,13 +130,15 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
 - **Agent memory (2026-12-20):** Basic Memory 0.18.5 project `central` at
   `~/.agents/memory`; MCP added to OpenCode, Codex, Freebuff; shared global AGENTS
   section added. Backups `*.bak-2026-12-20`.
-- **Book outline:** 16 volumes, 86 chapters; **13 verified**
+- **Book outline:** 16 volumes, 85 chapters; **17 verified**
   (`01.java-27-overview`, `01.language-features`, `01.virtual-threads`,
   `01.structured-concurrency-scoped-values`, `01.collections-streams-generics`,
   `01.jvm-memory-and-gc`, `01.jvm-performance-profiling`,
   `02.spring-7-1-boot-4-2-overview`, `02.ioc-container-and-beans`,
   `02.auto-configuration-and-starters`, `02.web-mvc-and-rest`,
-  `02.configuration-and-profiles`, `02.spring-boot-testing-overview`), 73 outline.
+  `02.configuration-and-profiles`, `02.spring-boot-testing-overview`,
+  `00.how-to-use-this-bible`, `00.learning-paths`, `00.backend-mental-models`,
+  `00.source-tiers-and-verification`), 68 outline.
   On 2026-12-22 all 75 files that were then outlines received chapter-specific detailed outlines,
   and `meta/style-guide.md` + `meta/authoring-protocol.md` were raised to a deeper
   chapter standard. On 2026-12-23 the 72 outlines outside the excluded migration topic
@@ -146,6 +148,11 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   labs pass on Java 27, zensical build OK, `git diff --check` OK. Coverage matrix and
   volume READMEs updated. See `meta/sessions/2026-12-23-latest-only-migration.md`.
 - **Verified chapters and code:**
+  - `book/00-orientation/` chapters 01–04 (`00.how-to-use-this-bible`,
+    `00.learning-paths`, `00.backend-mental-models`,
+    `00.source-tiers-and-verification`) + packets `sources/excerpts/00-*.md` +
+    verification records `meta/verifications/00-*.md`; authored and verified
+    2026-12-23; reference the 13 labs and repository workflow gates.
   - `book/01-java-27/01-java-27-overview.md` + packet `sources/excerpts/01-java-27-overview.md`
     + verification `meta/verifications/01-java-27-overview.md`; code
     `code/java27-overview/` (Gradle 9.9.4, Java 27, JUnit 6.1.3; 10 tests including
@@ -278,13 +285,12 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   `meta/sessions/2026-12-22-bookmark-triage.md`,
   `meta/sessions/2026-12-21-track-b-book-ratings.md`, and
   `meta/sessions/2026-12-22-track-d-stars-review.md`.
-1. **Latest-only migration (owner direction 2026-12-23):** complete for all 13 verified
-   chapters, 72 outlines, and 13 labs (Java 27, Spring Boot 4.2.1, Framework 7.1.1,
-   current APIs only). The excluded `02-spring-boot-4-2/07-migration-spring-boot-3-to-4.md`
-   outline stays untouched unless the owner explicitly requests it; the overall outline
-   count remains 73 because that file is still an outline. See
-   `meta/sessions/2026-12-23-latest-only-migration.md`.
-2. **73 detailed-outline chapters** remain to be researched, drafted, independently
+1. **Latest-only and outline authoring (owner direction 2026-12-23):** old-version
+   content and the Boot 3-to-4 migration outline are deleted; 17 chapters are verified
+   (13 Java/Spring + 4 orientation). Remaining work: author the 68 current outlines into
+   verified chapters in batches (packet, draft, lab, independent verification). See
+   `meta/sessions/2026-12-23-orientation-batch.md`.
+2. **68 detailed-outline chapters** remain to be researched, drafted, independently
    verified, and given runnable Gradle examples. Their detailed outlines are ready
    (see `meta/sessions/2026-12-22-outline-deepening.md`); draft to the deeper
    standard in `meta/style-guide.md` and `meta/authoring-protocol.md`.

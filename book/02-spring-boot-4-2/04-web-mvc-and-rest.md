@@ -355,7 +355,7 @@ Also note two subtleties from the same reference:
   ([Validation (Spring MVC)](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-validation.html)).
 - A class-level `@Validated` on a controller applies method validation through an AOP
   proxy. To use Spring MVC's built-in method validation support added in Spring
-  Framework 6.1, remove the class-level `@Validated` annotation
+  In Spring Framework 7.1.1, method validation uses the method-level constraint annotations without class-level `@Validated`
   ([Validation (Spring MVC)](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-controller/ann-validation.html)).
 
 Boot's validation reference adds that inline constraint annotations on target methods

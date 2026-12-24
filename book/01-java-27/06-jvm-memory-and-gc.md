@@ -111,7 +111,7 @@ Four questions organize the whole topic:
 - **Where does the data live?** Heap, per-thread stack, metaspace, code cache, or
   off-heap native memory (Troubleshooting Java 2e, §E.1, pp. 319–321; §E.4, pp.
   329–330; Java Performance 2e, p. 144).
-- **When is an object eligible for reclamation?** When it is no longer reachable through
+- **When is an object eligible for reclamation?** When it is unreachable through
   strong references; soft, weak, and phantom references change the rules (Java SE 27
   `java.lang.ref` package summary).
 - **Which collector runs, and what does it optimize?** Pause time, throughput, or
