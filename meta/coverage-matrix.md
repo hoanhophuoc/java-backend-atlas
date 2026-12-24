@@ -62,12 +62,12 @@ _Books: PostgreSQL 14 Internals, Just Use Postgres (2026), SQL Performance Expla
 
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
-| 1 | PostgreSQL 19 Essentials and New Features | `04.postgresql-19-essentials` | middle | `java=27`, `spring-boot=4.2.1`, `postgresql=19.0` | — | outline |
-| 2 | Indexing and EXPLAIN Analysis | `04.postgresql-indexing-and-explain` | senior | `postgresql=19.0` | — | outline |
-| 3 | Transactions, MVCC, and Vacuum | `04.postgresql-mvcc-and-vacuum` | senior | `postgresql=19.0` | — | outline |
-| 4 | Redis 8.12 Caching Patterns | `04.redis-8-caching-patterns` | middle | `java=27`, `spring-boot=4.2.1`, `redis=8.12.2` | — | outline |
-| 5 | MongoDB 9 Essentials and the Java Driver | `04.mongodb-9-essentials` | middle | `java=27`, `spring-boot=4.2.1`, `mongodb=9.0.9` | — | outline |
-| 6 | SQL vs NoSQL Decision Guide | `04.sql-vs-nosql-decision-guide` | senior | `postgresql=19.0`, `redis=8.12.2`, `mongodb=9.0.9` | — | outline |
+| 1 | PostgreSQL 19 Essentials and New Features | `04.postgresql-19-essentials` | middle | `java=27`, `spring-boot=4.2.1`, `postgresql=19.0` | `sources/excerpts/04-postgresql-19-essentials.md` (4 official source ids + 1 internal packet) | verified |
+| 2 | Indexing and EXPLAIN Analysis | `04.postgresql-indexing-and-explain` | senior | `postgresql=19.0` | `sources/excerpts/04-postgresql-indexing-and-explain.md` (4 official source ids + 1 internal packet) | verified |
+| 3 | Transactions, MVCC, and Vacuum | `04.postgresql-mvcc-and-vacuum` | senior | `postgresql=19.0` | `sources/excerpts/04-postgresql-mvcc-and-vacuum.md` (4 official source ids + 1 internal packet) | verified |
+| 4 | Redis 8.12 Caching Patterns | `04.redis-8-caching-patterns` | middle | `java=27`, `spring-boot=4.2.1`, `redis=8.12.2` | `sources/excerpts/04-redis-8-caching-patterns.md` (4 official source ids + 1 internal packet) | verified |
+| 5 | MongoDB 9 Essentials and the Java Driver | `04.mongodb-9-essentials` | middle | `java=27`, `spring-boot=4.2.1`, `mongodb=9.0.9` | `sources/excerpts/04-mongodb-9-essentials.md` (9 official source ids + 1 internal packet) | verified |
+| 6 | SQL vs NoSQL Decision Guide | `04.sql-vs-nosql-decision-guide` | senior | `postgresql=19.0`, `redis=8.12.2`, `mongodb=9.0.9` | `sources/excerpts/04-sql-vs-nosql-decision-guide.md` (7 official source ids + 1 internal packet) | verified |
 
 ## Messaging & Event-Driven Architecture
 

@@ -4,110 +4,196 @@ title: Indexing and EXPLAIN Analysis
 part: 04-data-stores
 chapter: 2
 level: senior
-status: outline
-verified_at: null
+status: verified
+verified_at: "2026-12-23"
 versions:
-  postgresql: '19.0'
-sources: []
-prerequisites: []
-related: []
+  postgresql: "19.0"
+  java: "27"
+  spring-boot: "4.2.1"
+  gradle: "9.9.4"
+sources:
+  - id: postgresql-19-using-explain
+    type: official
+    locator: "PostgreSQL 19 Documentation: Using EXPLAIN"
+    url: "https://www.postgresql.org/docs/19/using-explain.html"
+  - id: postgresql-19-create-index
+    type: official
+    locator: "PostgreSQL 19 Documentation: CREATE INDEX"
+    url: "https://www.postgresql.org/docs/19/sql-createindex.html"
+  - id: postgresql-19-json-types
+    type: official
+    locator: "PostgreSQL 19 Documentation: JSON Types (jsonb indexing)"
+    url: "https://www.postgresql.org/docs/19/datatype-json.html"
+  - id: postgresql-19-analyze
+    type: official
+    locator: "PostgreSQL 19 Documentation: ANALYZE"
+    url: "https://www.postgresql.org/docs/19/sql-analyze.html"
+  - id: packet-04-postgresql-indexing-and-explain
+    type: internal
+    locator: "sources/excerpts/04-postgresql-indexing-and-explain.md"
+prerequisites:
+  - 04.postgresql-19-essentials
+related:
+  - 04.postgresql-mvcc-and-vacuum
 tags:
-- postgresql
-- sql
-- performance
+  - postgresql
+  - sql
+  - performance
 ---
 
 # Indexing and EXPLAIN Analysis
 
-> **Status:** outline — structure only, no verified claims yet.
-> Author this chapter via `meta/authoring-protocol.md` (research packet → draft → independent verification).
+> **TL;DR.** Read plans from actual data, not guesses. `EXPLAIN` shows planner estimates; `EXPLAIN (ANALYZE, BUFFERS)` executes the statement and shows real rows, time, and buffer traffic. Match index shape to predicates and ordering: composite B-tree for equality/range/sort prefixes, partial indexes for small hot subsets, expression indexes for matching expressions, and GIN for JSONB containment. Every index adds write cost.
 
 ## 1. Why it matters / mental model
 
-- **Why it matters:** missing or wrong indexes and misread query plans cause most database latency incidents; adding indexes blindly makes writes slower.
-- **Mental model:** planner estimates cost from statistics, access paths, joins, and indexes; `EXPLAIN (ANALYZE, BUFFERS)` shows actual work and where rows/time go.
-- **Learning outcomes:** read plans; choose index types/columns/order; use EXPLAIN ANALYZE safely; design composite/covering/partial indexes; diagnose bad stats/bloat/joins.
-- **Prerequisites / artifact:** chapter 01; lab with a realistic dataset, slow queries, before/after indexes, and plan captures.
+The planner estimates cost from statistics, selectivity, access paths, and join options. A missing index causes sequential scans; a wrong composite order or an expression mismatch leaves a good index unused. The workflow is:
+
+```text
+slow query -> EXPLAIN (estimate) -> EXPLAIN (ANALYZE, BUFFERS) -> fix stats/query/index -> verify plan + buffers
+```
+
+`EXPLAIN` shows one line per node with planner cost estimates [Using EXPLAIN](https://www.postgresql.org/docs/19/using-explain.html). `ANALYZE` runs the query and adds actual rows/time; `BUFFERS` adds hits, reads, dirtied, and written blocks, and is enabled implicitly by `ANALYZE` [Using EXPLAIN](https://www.postgresql.org/docs/19/using-explain.html).
 
 ## 2. How it works (deep dive)
 
-- Planner/executor pipeline, cost estimates, selectivity, cardinality, statistics (`pg_statistic`, `ANALYZE`), autovacuum statistics interaction.
-- Index types: B-tree, GIN, GiST, BRIN, hash; operator classes, collations, NULLs, multi-column indexes, column order rules.
-- Specialized indexes: partial (`WHERE`), expression/functional, covering (`INCLUDE`), unique/exclusion; index-only scans and visibility map.
-- Query plans: seq scan vs index scan/bitmap scan, join methods (nested loop, hash, merge), sort/hash, parallel plans, buffers, actual rows vs estimates.
-- Reading `EXPLAIN (ANALYZE, BUFFERS)` without harming production: `EXPLAIN` first, `ANALYZE` caution on writes/locks, transaction rollback pattern.
-- Index bloat/maintenance, concurrent index creation, unused/duplicate indexes, write amplification, HOT updates.
-- Workflow: capture slow query → EXPLAIN → fix stats/query/index → verify with buffers/timing; monitoring `pg_stat_statements`.
+**Statistics:** `ANALYZE` samples table contents and stores statistics in `pg_statistic` for the planner [ANALYZE](https://www.postgresql.org/docs/19/sql-analyze.html). Run it after bulk load or large data changes; stale stats cause bad row estimates and bad join choices.
 
-## 3. Modern usage (java 27 / spring-boot 4.2.1 / postgresql=19.0)
+**Index types:**
 
-- **Version-pinned setup:** PostgreSQL 19 Testcontainers or local container; pgbench/seed data generator; `psql` capture of JSON/plain plans; Java/Spring queries via JDBC/JPA.
-- **Guided labs:** seed 100k+ rows; diagnose a sequential scan; add composite/partial index; optimize a join; compare buffers/timing before/after.
-- **Best practices:** index for real predicates/orders; keep indexes minimal; verify with actual data; use `pg_stat_statements`; avoid functions on indexed columns unless matching expression index.
-- **Code module (planned):** `code/java-postgresql-indexing/` — not written.
+- **B-tree:** equality, range, and ordered results; composite indexes help when predicates use leading columns and estimated order matches.
+- **GIN:** inverted indexes for composite values such as JSONB containment (`@>`), key existence, and `jsonpath` operators [JSON Types](https://www.postgresql.org/docs/19/datatype-json.html).
+- **GiST/BRIN/hash:** available index methods for specialized data and operator classes; choose by operator support and data distribution.
+
+**Index shapes** from `CREATE INDEX` [CREATE INDEX](https://www.postgresql.org/docs/19/sql-createindex.html):
+
+- **Composite:** `(customer_id, status, created_at desc)` supports equality on leading columns plus ordering.
+- **Partial:** `WHERE status = 'OPEN'` indexes only the small hot subset.
+- **Expression:** `(lower(status), created_at desc)` matches `WHERE lower(status) = 'open'`; a plain index on `status` does not match that expression.
+- **Covering:** `INCLUDE (columns)` can enable index-only scans when visibility map conditions are met.
+- **Concurrent creation:** `CREATE INDEX CONCURRENTLY` avoids blocking writes on production tables, with trade-offs in duration and failure cleanup.
+
+`EXPLAIN ANALYZE` executes the statement. For writes in production, run it inside `BEGIN; EXPLAIN ANALYZE UPDATE ...; ROLLBACK;` to inspect plans while rolling back transactional table changes; external side effects are outside that rollback [Using EXPLAIN](https://www.postgresql.org/docs/19/using-explain.html). Read actual rows vs estimated rows, loops, `Rows Removed by Filter`, `Buffers`, and `Execution Time`; a plan that looks cheap by cost can still read many buffers.
+
+## 3. Modern usage (Java 27 / Spring Boot 4.2.1 / PostgreSQL 19.0)
+
+The lab seeds 100,000 `orders` rows and captures JSON plans through `JdbcClient`:
+
+```java
+private String explain(String query) {
+    return jdbc.sql("explain (format json) " + query)
+            .query(String.class)
+            .single();
+}
+```
+
+Composite index for a selective customer/status query:
+
+```sql
+create index idx_orders_customer_status_created
+on orders (customer_id, status, created_at desc);
+analyze orders;
+```
+
+Partial, expression, and GIN indexes:
+
+```sql
+create index idx_orders_open
+on orders (created_at desc) where status = 'OPEN';
+
+create index idx_orders_lower_status_created
+on orders (lower(status), created_at desc);
+
+create index idx_orders_payload_gin
+on orders using gin (payload);
+```
+
+Before creating each index, the lab asserts the JSON plan contains `Seq Scan`; after creation and `ANALYZE`, it asserts the plan uses the named index and no sequential scan. For JSONB, the GIN plan shows `Bitmap Index Scan` on `idx_orders_payload_gin`.
 
 ## 4. Latest capabilities in the pinned version (current APIs only)
 
-- PostgreSQL 19.0 planner, EXPLAIN options, index types, and monitoring views.
-- PostgreSQL JDBC 42.7.15 prepared statements and bind-parameter plan behavior.
+- PostgreSQL 19.0 planner/executor and `EXPLAIN` options including `ANALYZE`, `BUFFERS`, `FORMAT JSON`, `MEMORY`, `WAL`, and `IO` [EXPLAIN](https://www.postgresql.org/docs/19/using-explain.html).
+- `CREATE INDEX` support for expressions, partial predicates, `INCLUDE`, and `CONCURRENTLY` [CREATE INDEX](https://www.postgresql.org/docs/19/sql-createindex.html).
+- JSONB GIN operator classes `jsonb_ops` and `jsonb_path_ops` [JSON Types](https://www.postgresql.org/docs/19/datatype-json.html).
+- PostgreSQL 19 `pg_plan_advice`/`pg_stash_advice` for targeted planner control [Release Notes](https://www.postgresql.org/docs/release/19.0).
 
 ## 5. Alternatives and trade-offs
 
-- **B-tree vs GIN/GiST/BRIN:** B-tree for ordered/equality, GIN for inverted/JSONB/arrays, GiST for ranges/geometric/trigram, BRIN for huge naturally ordered tables.
-- **Single vs composite index:** composite supports multiple predicates/order but column order matters; extra indexes slow writes.
-- **Partial/expression index vs schema change:** targeted indexes are flexible but require query/index matching.
-- **ORM vs raw SQL for complex plans:** ORM convenience vs explicit join/hints/CTEs; choose by query complexity.
-- **When not to add an index:** small tables, low selectivity, write-heavy tables, or queries returning most rows.
+- **Composite vs separate indexes:** a composite index can serve multiple predicates and ordering but only with matching leading columns; separate indexes may need bitmap combination and more write cost.
+- **Partial vs full index:** partial indexes shrink size and write cost for hot subsets but only help queries whose predicate matches the index predicate.
+- **Expression index vs query rewrite:** expression indexes match a specific expression; rewriting the query to a searchable normalized form may be simpler and reusable.
+- **GIN vs B-tree for JSONB:** GIN handles containment/key operators; B-tree is not a general JSONB search index.
+- **Index vs query change:** returning fewer rows, better pagination, or denormalized read models can beat adding indexes.
+- **When not to add an index:** small tables, low-selectivity predicates returning most rows, and write-heavy tables where index maintenance dominates.
 
 ## 6. Decision guide
 
 | Situation | Prefer | Avoid / note |
 |---|---|---|
-| Equality/range on high-selectivity column | B-tree index (composite order matches query) | Index every column |
-| JSONB/array containment | GIN with correct operator class | B-tree on whole JSON |
-| Frequently filtered subset | Partial index + matching WHERE | Full index when subset is tiny |
-| Case-insensitive search | Expression index + matching expression | `lower(col)` without expression index |
-| Slow query investigation | `EXPLAIN (ANALYZE, BUFFERS)` read-only check | Blind `ANALYZE` on heavy write query |
+| Equality/range plus order on high-selectivity columns | B-tree, composite order matches predicate and sort | Indexing every column |
+| JSONB containment/key search | GIN with the matching operator class | B-tree on whole JSONB |
+| Small frequently queried subset | Partial index with matching `WHERE` | Full index when subset is tiny |
+| Case-insensitive predicate | Expression index on `lower(col)` or normalized column | `lower(col)` with only a plain column index |
+| Production index creation | `CREATE INDEX CONCURRENTLY` when writes must continue | Blocking builds during peak traffic |
+| Write-heavy verification | `BEGIN; EXPLAIN ANALYZE ...; ROLLBACK;` | Blind `ANALYZE` of heavy writes in production |
 
 ## 7. Production checklist
 
-- [ ] Slow-query monitoring (`pg_stat_statements`, logs) enabled with sampling/rotation.
-- [ ] Indexes reviewed for usage, duplicates, and write overhead.
-- [ ] Stats autovacuum settings appropriate; plans rechecked after data growth.
-- [ ] Index creation uses concurrent option for production tables when required.
-- [ ] Query changes accompanied by before/after plan and timing evidence.
+- [ ] Slow-query monitoring is enabled; plans are reviewed with real data distribution.
+- [ ] Indexes match actual predicates and ordering; unused/duplicate indexes are removed.
+- [ ] Statistics are fresh after bulk changes; autovacuum analyze thresholds fit workload.
+- [ ] Production index builds use `CONCURRENTLY` when blocking is unacceptable.
+- [ ] Query changes include before/after plan and buffer evidence.
 
 ## 8. Pitfalls
 
-1. **Judging by cost number alone** — estimates can be wrong; compare actual rows/buffers and data distribution.
-2. **Index column order wrong** — composite index may be unused if leading columns don't match predicates/order.
-3. **Function on indexed column** — `WHERE lower(name)=...` ignores a plain index; create matching expression index or rewrite.
-4. **Too many indexes** — write amplification, bloat, maintenance; remove unused indexes.
-5. **Running ANALYZE on writes in production** — can lock/execute expensive work; be careful with timing/transaction.
-6. **Ignoring prepared statements** — bind parameters and generic plans affect actual plan choice; inspect real plans.
+1. **Cost number alone:** estimates can be wrong; compare estimated vs actual rows and buffers.
+2. **Wrong composite order:** leading columns must match equality/range usage and sort needs.
+3. **Expression mismatch:** `WHERE lower(name) = ...` does not use a plain index on `name`.
+4. **Too many indexes:** write amplification, bloat, and maintenance overhead; measure usage.
+5. **`EXPLAIN ANALYZE` on production writes:** it executes the statement; wrap in a rolled-back transaction or use plain `EXPLAIN`.
+6. **Stale statistics:** bulk loads without `ANALYZE` produce poor join and scan choices.
 
 ## 9. Verified example
 
-Path: `code/` — not written yet.
+`code/java-data-stores/` runs against `postgres:19.0-alpine` via Testcontainers on Java 27 / Spring Boot 4.2.1.
 
-- **Planned lab:** seeded PostgreSQL schema, slow queries, plan captures, composite/partial/expression index fixes, and before/after assertions on plan/index usage.
-- **Evidence required at verification:** Gradle/psql output, plan text, and deterministic functional tests.
+- `PostgresIndexingTest` (4 tests, 100,000 `orders` rows):
+  - `compositeIndexRemovesSequentialScanForCustomerStatusQuery`: plan moves from `Seq Scan` to `idx_orders_customer_status_created`.
+  - `partialIndexServesSmallOpenSubset`: partial index `idx_orders_open` serves 20 `OPEN` rows.
+  - `expressionIndexMatchesLowercasePredicate`: expression index serves `lower(status) = 'open'`.
+  - `ginIndexSupportsJsonbContainmentQuery`: GIN index serves `payload @> '{"vip": true}'` with `Bitmap Index Scan`.
+- Assertions use `EXPLAIN (FORMAT JSON)` before and after `ANALYZE`, plus result checks.
+
+Run:
+
+```bash
+cd code/java-data-stores
+./gradlew --no-daemon test build
+```
+
+The module passes 21 tests.
 
 ## 10. Self-check
 
 1. What is the difference between `EXPLAIN` and `EXPLAIN ANALYZE`?
-2. How does index column order affect a composite index?
-3. When would you use GIN, GiST, or BRIN instead of B-tree?
-4. How do statistics and data distribution affect plan choice?
+2. Why does composite index column order matter?
+3. When is a partial index better than a full index?
+4. What index type supports JSONB containment, and why?
+5. Why is stale statistics dangerous after a bulk load?
 
 ## 11. Sources
 
-- **Target official sources:** PostgreSQL 19 docs for indexes, EXPLAIN, planner statistics, `pg_stat_statements`; release notes.
-- **Volume books:** PostgreSQL 14 Internals; SQL Performance Explained; Just Use Postgres (2026).
-- **Packet plan:** create `sources/excerpts/04-postgresql-indexing-and-explain.md` with excerpts and book locators.
+| # | Source | Type | Used for | Verified |
+|---|---|---|---|---|
+| 1 | [PostgreSQL 19: Using EXPLAIN](https://www.postgresql.org/docs/19/using-explain.html) | official | `EXPLAIN`, `ANALYZE`, `BUFFERS`, safe write analysis | 2026-12-23 |
+| 2 | [PostgreSQL 19: CREATE INDEX](https://www.postgresql.org/docs/19/sql-createindex.html) | official | Expressions, partial, covering, concurrent indexes | 2026-12-23 |
+| 3 | [PostgreSQL 19: JSON Types](https://www.postgresql.org/docs/19/datatype-json.html) | official | JSONB GIN operator classes | 2026-12-23 |
+| 4 | [PostgreSQL 19: ANALYZE](https://www.postgresql.org/docs/19/sql-analyze.html) | official | Planner statistics | 2026-12-23 |
+| 5 | `sources/excerpts/04-postgresql-indexing-and-explain.md` | internal | Packet excerpts and lab evidence | 2026-12-23 |
 
 ## 12. Changelog
 
 - 2026-12-17: created (outline).
-- 2026-12-22: detailed chapter-specific outline added (plan only, no verified claims).
-- 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.
+- 2026-12-22: detailed outline added.
+- 2026-12-23: migrated outline to Java 27 / Boot 4.2.1; authored and verified with packet, lab, and verification record.
