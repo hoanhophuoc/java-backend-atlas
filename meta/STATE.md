@@ -1,14 +1,14 @@
 # STATE
 
-**Last updated:** 2026-12-23
+**Last updated:** 2026-12-24
 **Branch:** `phase-0-foundation`
-**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (28 verified chapters; latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework 7.1.1 completed on 2026-12-23; the Boot 3-to-4 migration outline is deleted; orientation chapters 01–04, Persistence volume 03 chapters 01–05, and Data Stores volume 04 chapters 01–06 authored and verified; 57 outlines and 15 labs exist).
+**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (33 verified chapters; latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework 7.1.1 completed on 2026-12-23; the Boot 3-to-4 migration outline is deleted; orientation chapters 01–04, Persistence volume 03 chapters 01–05, Data Stores volume 04 chapters 01–06, and Messaging & EDA volume 05 chapters 01–05 authored and verified; 52 outlines and 16 labs exist).
 
 ## Verified snapshot (2026-12-23)
 
 See `sources/registry/versions.yaml` for the full matrix and source URLs (most rows
 verified 2026-12-17; Spring rows, Java, and the version-pinned verified chapters
-re-verified 2026-12-22; Maven verified 2026-12-18).
+re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring AMQP, RabbitMQ, and AWS SDK SQS rows verified 2026-12-23).
 
 - Java 27 pinned target (non-LTS; current LTS Java 25; JDK 27.0.1.1 GA verified 2026-12-20)
 - Spring Boot 4.2.1; Spring Framework 7.1.1; Spring Data JPA 4.2.1
@@ -18,6 +18,7 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   Framework 7.1.1)
 - Hibernate ORM 7.4.18.Final; JUnit Jupiter 6.1.3; Testcontainers 2.0.5
 - PostgreSQL 19.0; Redis 8.12.2; MongoDB 9.0.9; MongoDB Java Driver 5.17.0; Kafka clients 4.4.0
+- Kafka 4.4.0, Kafka Streams 4.4.0, Spring AMQP 4.2.1, RabbitMQ 4.4.2, AWS SDK for Java v2 SQS 2.61.7
 - Gradle 9.9.4; qmd 2.9.0; Zensical 0.1.6; Node.js 26.15.0; Python 3.14.10
 - Local JDK: Temurin 27.0.1.1 default, Temurin 25.0.5.1 LTS fallback (2026-12-21);
   stable paths `~/.jdks/temurin-27` and `~/.jdks/temurin-25`
@@ -106,7 +107,7 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   gitignored); 51 channel/playlist links; 98 errors (93 IP-rate-limited HTTP 429,
   4 captions disabled, 1 unplayable). Retried 2026-12-18 over IPv4 (+46 transcripts);
   report: `audits/bookmarks/YOUTUBE_TRANSCRIPTS.md`.
-- **Registries:** `sources/registry/versions.yaml` (22 rows, all verified; Spring rows
+- **Registries:** `sources/registry/versions.yaml` (27 rows, all verified; Spring rows
   and Java re-verified 2026-12-20; Maven 3.10.3 verified 2026-12-18),
   `sources/registry/official-sources.yaml` (171 tier-1 sources; added Boot 4.2.1 and
   Framework 7.1.1 release notes 2026-12-22, JFR/JMH/JDK 25 JFR tool sources for
@@ -130,7 +131,7 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
 - **Agent memory (2026-12-20):** Basic Memory 0.18.5 project `central` at
   `~/.agents/memory`; MCP added to OpenCode, Codex, Freebuff; shared global AGENTS
   section added. Backups `*.bak-2026-12-20`.
-- **Book outline:** 16 volumes, 85 chapters; **28 verified**
+- **Book outline:** 16 volumes, 85 chapters; **33 verified**
   (`01.java-27-overview`, `01.language-features`, `01.virtual-threads`,
   `01.structured-concurrency-scoped-values`, `01.collections-streams-generics`,
   `01.jvm-memory-and-gc`, `01.jvm-performance-profiling`,
@@ -143,7 +144,9 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   `03.entity-mapping-and-performance`, `03.hibernate-7-query-and-schema-validation`,
   `04.postgresql-19-essentials`, `04.postgresql-indexing-and-explain`,
   `04.postgresql-mvcc-and-vacuum`, `04.redis-8-caching-patterns`,
-  `04.mongodb-9-essentials`, `04.sql-vs-nosql-decision-guide`), 57 outline.
+  `04.mongodb-9-essentials`, `04.sql-vs-nosql-decision-guide`,
+  `05.kafka-4-fundamentals`, `05.spring-kafka`, `05.kafka-streams`,
+  `05.event-driven-patterns`, `05.messaging-alternatives`), 52 outline.
   On 2026-12-22 all 75 files that were then outlines received chapter-specific detailed outlines,
   and `meta/style-guide.md` + `meta/authoring-protocol.md` were raised to a deeper
   chapter standard. On 2026-12-23 the 72 outlines outside the excluded migration topic
@@ -160,7 +163,14 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   and the 21-test lab `code/java-data-stores/`. Observed gates after that batch:
   28 verified / 57 outline, verify_kb 85 pages / 0 errors, 171 official sources valid,
   70 unit tests OK, all 15 labs pass on Java 27 (184 tests), zensical build OK,
-  `git diff --check` OK. See `meta/sessions/2026-12-23-data-stores-batch.md`.
+  `git diff --check` OK. See `meta/sessions/2026-12-23-data-stores-batch.md`. On 2026-12-23
+  the five Volume 05 Messaging & EDA chapters were authored and verified with packets
+  `sources/excerpts/05-*.md`, verification records `meta/verifications/05-*.md`, an
+  independent source verifier, and the 21-test lab `code/java-messaging-eda/`. Observed
+  gates after that batch: 33 verified / 52 outline, verify_kb 85 pages / 0 errors,
+  27 version rows / 171 official sources valid, 70 unit tests OK, all 16 labs pass on
+  Java 27 (205 tests), zensical build OK, `git diff --check` OK. See
+  `meta/sessions/2026-12-23-messaging-eda-batch.md`.
 - **Verified chapters and code:**
   - `book/00-orientation/` chapters 01–04 (`00.how-to-use-this-bible`,
     `00.learning-paths`, `00.backend-mental-models`,
@@ -269,6 +279,15 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
     21 tests covering PostgreSQL essentials/indexing/MVCC, Redis cache-aside/TTL/
     invalidation/single-flight/fallback, MongoDB validation/indexes/aggregation/bulk
     writes/replica-set transactions; authored and verified 2026-12-23).
+  - `book/05-messaging-eda/01`–`05` + packets `sources/excerpts/05-*.md` +
+    verification records `meta/verifications/05-*.md`; code
+    `code/java-messaging-eda/` (Java 27 toolchain, Spring Boot 4.2.1, Kafka 4.4.0,
+    Kafka Streams 4.4.0, Spring Kafka 4.2.1, Spring AMQP 4.2.1, RabbitMQ 4.4.2,
+    AWS SDK SQS 2.61.7, PostgreSQL 19.0, Testcontainers 2.0.5, ElasticMQ 1.6.11;
+    21 tests covering Kafka fundamentals, Spring Kafka listeners/errors/DLT,
+    Kafka Streams topology/windows/state store, outbox/inbox/saga/transactions,
+    RabbitMQ routing/DLX, and SQS visibility/redrive; authored and verified
+    2026-12-23).
 - **Tooling:** `scripts/` — audit_books, audit_bookmarks, check_links, diagnose_links,
   apply_archive, verify_sources, verify_kb, kb_search, build_book_index; 70 unit tests
   in `tests/`.
@@ -315,11 +334,11 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   `meta/sessions/2026-12-21-track-b-book-ratings.md`, and
   `meta/sessions/2026-12-22-track-d-stars-review.md`.
 1. **Latest-only and outline authoring (owner direction 2026-12-23):** old-version
-   content and the Boot 3-to-4 migration outline are deleted; 28 chapters are verified.
-   Remaining work: author the 57 current outlines into verified chapters in batches
-   (packet, draft, lab, independent verification). Volume 03 Persistence and Volume 04
-   Data Stores are complete; see the persistence and data-stores session logs.
-2. **57 detailed-outline chapters** remain to be researched, drafted, independently
+   content and the Boot 3-to-4 migration outline are deleted; 33 chapters are verified.
+   Remaining work: author the 52 current outlines into verified chapters in batches
+   (packet, draft, lab, independent verification). Volumes 03 Persistence, 04 Data
+   Stores, and 05 Messaging & EDA are complete; see their session logs.
+2. **52 detailed-outline chapters** remain to be researched, drafted, independently
    verified, and given runnable Gradle examples. Their detailed outlines are ready
    (see `meta/sessions/2026-12-22-outline-deepening.md`); draft to the deeper
    standard in `meta/style-guide.md` and `meta/authoring-protocol.md`.
@@ -358,6 +377,7 @@ python3 -m unittest discover -s tests -v
 (cd code/java-spring-boot-test-slices && ./gradlew build)
 (cd code/java-jpa-hibernate && ./gradlew build)
 (cd code/java-data-stores && ./gradlew build)
+(cd code/java-messaging-eda && ./gradlew build)
 vale book/01-java-27/01-java-27-overview.md          # smoke
 ./node_modules/.bin/markdownlint-cli2 'book/01-java-27/*.md'  # smoke
 lychee --config lychee.toml book/00-orientation/README.md # smoke

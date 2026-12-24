@@ -71,15 +71,15 @@ _Books: PostgreSQL 14 Internals, Just Use Postgres (2026), SQL Performance Expla
 
 ## Messaging & Event-Driven Architecture
 
-_Books: Kafka: The Definitive Guide 2e, Mastering Kafka Streams & ksqlDB, Enterprise Integration Patterns. Kafka 4 KRaft-only: official docs._
+_Books: Kafka: The Definitive Guide 2e, Mastering Kafka Streams & ksqlDB, Enterprise Integration Patterns. Kafka 4.4 KRaft-only, Spring Kafka 4.2.1, RabbitMQ 4.4.2, AWS SDK SQS 2.61.7: official docs. Lab: `code/java-messaging-eda/` (21 tests)._
 
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
-| 1 | Kafka 4 Fundamentals and KRaft | `05.kafka-4-fundamentals` | middle | `java=27`, `kafka-clients=4.4.0` | — | outline |
-| 2 | Spring Kafka Producers and Consumers | `05.spring-kafka` | middle | `java=27`, `spring-boot=4.2.1`, `spring-kafka=4.2.1`, `kafka-clients=4.4.0` | — | outline |
-| 3 | Kafka Streams and ksqlDB | `05.kafka-streams` | senior | `java=27`, `kafka-clients=4.4.0` | — | outline |
-| 4 | Outbox, Saga, Idempotency, and Delivery Semantics | `05.event-driven-patterns` | senior | `java=27`, `spring-boot=4.2.1`, `spring-kafka=4.2.1` | — | outline |
-| 5 | RabbitMQ, SQS, and Broker Trade-offs | `05.messaging-alternatives` | senior | `java=27`, `spring-boot=4.2.1` | — | outline |
+| 1 | Kafka 4 Fundamentals and KRaft | `05.kafka-4-fundamentals` | middle | `java=27`, `spring-boot=4.2.1`, `kafka=4.4.0`, `kafka-clients=4.4.0`, `gradle=9.9.4` | `sources/excerpts/05-kafka-4-fundamentals.md` (10 official source ids + 1 internal packet) | verified |
+| 2 | Spring Kafka Producers and Consumers | `05.spring-kafka` | middle | `java=27`, `spring-boot=4.2.1`, `spring-kafka=4.2.1`, `kafka-clients=4.4.0`, `gradle=9.9.4` | `sources/excerpts/05-spring-kafka.md` (13 official source ids + 1 internal packet) | verified |
+| 3 | Kafka Streams and ksqlDB | `05.kafka-streams` | senior | `java=27`, `spring-boot=4.2.1`, `spring-kafka=4.2.1`, `kafka-streams=4.4.0`, `kafka-clients=4.4.0`, `gradle=9.9.4` | `sources/excerpts/05-kafka-streams.md` (12 official source ids + 1 internal packet) | verified |
+| 4 | Outbox, Saga, Idempotency, and Delivery Semantics | `05.event-driven-patterns` | senior | `java=27`, `spring-boot=4.2.1`, `spring-kafka=4.2.1`, `kafka-clients=4.4.0`, `postgresql=19.0`, `gradle=9.9.4` | `sources/excerpts/05-event-driven-patterns.md` (13 official/reference source ids + 1 internal packet) | verified |
+| 5 | RabbitMQ, SQS, and Broker Trade-offs | `05.messaging-alternatives` | senior | `java=27`, `spring-boot=4.2.1`, `spring-amqp=4.2.1`, `rabbitmq=4.4.2`, `aws-sdk-sqs=2.61.7`, `kafka-clients=4.4.0`, `gradle=9.9.4` | `sources/excerpts/05-messaging-alternatives.md` (20 official/reference source ids + 1 internal packet) | verified |
 
 ## API Design
 

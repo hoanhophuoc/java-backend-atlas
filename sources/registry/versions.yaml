@@ -126,6 +126,44 @@ versions:
     source_url: "https://repo1.maven.org/maven2/org/apache/kafka/kafka-clients/maven-metadata.xml"
     affects: ["05-messaging-eda"]
 
+
+  - key: kafka
+    name: Apache Kafka
+    current: "4.4.0"
+    verified_at: "2026-12-23"
+    source_url: "https://kafka.apache.org/blog/2026/10/22/apache-kafka-4.4.0-release-announcement"
+    note: "Released 2026-10-22; KRaft-only. Maven Central kafka-clients and kafka-streams release=4.4.0."
+    affects: ["05-messaging-eda"]
+
+  - key: kafka-streams
+    name: Apache Kafka Streams
+    current: "4.4.0"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/org/apache/kafka/kafka-streams/maven-metadata.xml"
+    affects: ["05-messaging-eda"]
+
+  - key: spring-amqp
+    name: Spring AMQP
+    current: "4.2.1"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/org/springframework/amqp/spring-amqp/maven-metadata.xml"
+    affects: ["05-messaging-eda"]
+
+  - key: rabbitmq
+    name: RabbitMQ
+    current: "4.4.2"
+    verified_at: "2026-12-23"
+    source_url: "https://api.github.com/repos/rabbitmq/rabbitmq-server/releases/latest"
+    note: "RabbitMQ release information lists 4.4.2 as current; GitHub release published 2026-12-14; lab image rabbitmq:4.4.2-management."
+    affects: ["05-messaging-eda"]
+
+  - key: aws-sdk-sqs
+    name: AWS SDK for Java v2 (SQS)
+    current: "2.61.7"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/software/amazon/awssdk/sqs/maven-metadata.xml"
+    affects: ["05-messaging-eda"]
+
   - key: gradle
     name: Gradle
     current: "9.9.4"
