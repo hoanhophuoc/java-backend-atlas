@@ -7,23 +7,26 @@ Copy this into the next OpenCode session started in
 Read AGENTS.md, meta/STATE.md, audits/gaps/GAP_ANALYSIS.md,
 audits/books/BOOKS_AUDIT.md, and meta/sessions/NEXT-SESSION.md.
 
-Context: As of 2026-12-23 the latest-only migration is complete for 17 verified
-chapters, 68 outlines, and 13 runnable labs: Java 27, Spring Boot 4.2.1, Spring
-Framework 7.1.1, JUnit 6.1.3, Testcontainers 2.0.5, Gradle 9.9.4. All 13 labs build
-and test on Temurin 27.0.1.1 (139 tests total). `meta/style-guide.md`,
+Context: As of 2026-12-23 the latest-only migration is complete for 22 verified
+chapters, 63 outlines, and 14 runnable labs: Java 27, Spring Boot 4.2.1, Spring
+Framework 7.1.1, Spring Data JPA 4.2.1, Hibernate ORM 7.4.18.Final, JUnit 6.1.3,
+Testcontainers 2.0.5, Gradle 9.9.4. All 14 labs build and test on Temurin 27.0.1.1
+(163 tests total). Volume 03 Persistence chapters 01–05 are verified with the
+`code/java-jpa-hibernate/` lab (24 tests). `meta/style-guide.md`,
 `meta/authoring-protocol.md`, `meta/templates/chapter.md`, and AGENTS.md encode the
 latest-only rule. Verified chapters: 7 in `book/01-java-27/`, chapters 01-06 in
-`book/02-spring-boot-4-2/`; four orientation chapters in `book/00-orientation/`. The Boot 3-to-4 migration outline was deleted. 68 outlines remain to author to
+`book/02-spring-boot-4-2/`; four orientation chapters in `book/00-orientation/`;
+chapters 01–05 in `book/03-persistence/`. The Boot 3-to-4 migration outline was deleted. 63 outlines remain to author to
 the deeper standard (core technical 6,000-10,000 prose words; conceptual/craft/career
 4,000-8,000; internals, runnable labs, current failure paths, trade-offs, self-checks,
 annotated sources, current APIs only). Local commits only; no push. Track D unstar
 proposal still needs owner approval; no stars removed. Bookmark repo
 `Projects/Bookmark` at local commit e657c56 (not pushed). Raw Chrome exports and
 `/home/phuochoan/BOOKS` are read-only. See
-`meta/sessions/2026-12-23-latest-only-migration.md`.
+`meta/sessions/2026-12-23-persistence-batch.md`.
 
 Tasks this session, in order:
-1. Choose the next outline chapter from the remaining 68 (for example
+1. Choose the next outline chapter from the remaining 63 (for example
    `08-testing/02-junit-6-and-assertj.md`, `12-build-delivery/01-gradle-kotlin-dsl.md`,
    or a remaining Spring Boot 4.2.1 topic) and follow the full chapter workflow:
    research packet from current official docs + 2026 in-scope books, draft to the

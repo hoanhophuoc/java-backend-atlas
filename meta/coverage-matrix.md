@@ -46,15 +46,15 @@ _Books: Pro Spring Boot 4 (2026), Learning Spring Boot 4 (2026), Spring Start He
 
 ## Persistence
 
-_Books: High-Performance Java Persistence, Java Persistence with Spring Data and Hibernate. Hibernate 7 / Spring Data 4: official docs + migration guide._
+_Books: High-Performance Java Persistence, Java Persistence with Spring Data and Hibernate. Current official docs: Spring Boot 4.2.1, Spring Data JPA 4.2.1, Hibernate ORM 7.4.18.Final, Spring Framework 7.1.1._
 
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
-| 1 | JPA and Hibernate 7 Fundamentals | `03.jpa-hibernate-7-basics` | middle | `java=27`, `spring-boot=4.2.1`, `hibernate-orm=7.4.18.Final` | — | outline |
-| 2 | Spring Data JPA Repositories | `03.spring-data-jpa-repositories` | middle | `java=27`, `spring-boot=4.2.1`, `spring-data-jpa=4.2.1` | — | outline |
-| 3 | Transactions, Isolation Levels, and Locking | `03.transactions-and-locking` | senior | `java=27`, `spring-boot=4.2.1`, `hibernate-orm=7.4.18.Final` | — | outline |
-| 4 | Entity Mapping and Performance: N+1, Fetching, Batching | `03.entity-mapping-and-performance` | senior | `java=27`, `spring-boot=4.2.1`, `hibernate-orm=7.4.18.Final` | — | outline |
-| 5 | Hibernate 7 Query and Schema Validation | `03.hibernate-7-query-and-schema-validation` | senior | `java=27`, `spring-boot=4.2.1`, `hibernate-orm=7.4.18.Final` | — | outline |
+| 1 | JPA and Hibernate 7 Fundamentals | `03.jpa-hibernate-7-basics` | middle | `java=27`, `spring-boot=4.2.1`, `spring-data-jpa=4.2.1`, `hibernate-orm=7.4.18.Final` | `sources/excerpts/03-jpa-hibernate-7-basics.md` (3 official source ids + 1 internal packet) | verified |
+| 2 | Spring Data JPA Repositories | `03.spring-data-jpa-repositories` | middle | `java=27`, `spring-boot=4.2.1`, `spring-data-jpa=4.2.1`, `hibernate-orm=7.4.18.Final` | `sources/excerpts/03-spring-data-jpa-repositories.md` (3 official source ids + 1 internal packet) | verified |
+| 3 | Transactions, Isolation Levels, and Locking | `03.transactions-and-locking` | senior | `java=27`, `spring-boot=4.2.1`, `spring-framework=7.1.1`, `hibernate-orm=7.4.18.Final` | `sources/excerpts/03-transactions-and-locking.md` (3 official source ids + Hibernate guide + 1 internal packet) | verified |
+| 4 | Entity Mapping and Performance: N+1, Fetching, Batching | `03.entity-mapping-and-performance` | senior | `java=27`, `spring-boot=4.2.1`, `spring-data-jpa=4.2.1`, `hibernate-orm=7.4.18.Final` | `sources/excerpts/03-entity-mapping-and-performance.md` (3 official source ids + 1 internal packet) | verified |
+| 5 | Hibernate 7 Query and Schema Validation | `03.hibernate-7-query-and-schema-validation` | senior | `java=27`, `spring-boot=4.2.1`, `spring-data-jpa=4.2.1`, `hibernate-orm=7.4.18.Final` | `sources/excerpts/03-hibernate-7-query-and-schema-validation.md` (3 official source ids + 1 internal packet) | verified |
 
 ## Data Stores
 

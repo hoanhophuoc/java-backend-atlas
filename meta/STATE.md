@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-23
 **Branch:** `phase-0-foundation`
-**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (17 verified chapters; latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework 7.1.1 completed on 2026-12-23; the Boot 3-to-4 migration outline is deleted; orientation chapters 01–04 authored and verified; 68 outlines and 13 labs remain).
+**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (22 verified chapters; latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework 7.1.1 completed on 2026-12-23; the Boot 3-to-4 migration outline is deleted; orientation chapters 01–04 and Persistence volume 03 chapters 01–05 authored and verified; 63 outlines and 14 labs exist).
 
 ## Verified snapshot (2026-12-23)
 
@@ -130,7 +130,7 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
 - **Agent memory (2026-12-20):** Basic Memory 0.18.5 project `central` at
   `~/.agents/memory`; MCP added to OpenCode, Codex, Freebuff; shared global AGENTS
   section added. Backups `*.bak-2026-12-20`.
-- **Book outline:** 16 volumes, 85 chapters; **17 verified**
+- **Book outline:** 16 volumes, 85 chapters; **22 verified**
   (`01.java-27-overview`, `01.language-features`, `01.virtual-threads`,
   `01.structured-concurrency-scoped-values`, `01.collections-streams-generics`,
   `01.jvm-memory-and-gc`, `01.jvm-performance-profiling`,
@@ -138,15 +138,20 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   `02.auto-configuration-and-starters`, `02.web-mvc-and-rest`,
   `02.configuration-and-profiles`, `02.spring-boot-testing-overview`,
   `00.how-to-use-this-bible`, `00.learning-paths`, `00.backend-mental-models`,
-  `00.source-tiers-and-verification`), 68 outline.
+  `00.source-tiers-and-verification`, `03.jpa-hibernate-7-basics`,
+  `03.spring-data-jpa-repositories`, `03.transactions-and-locking`,
+  `03.entity-mapping-and-performance`, `03.hibernate-7-query-and-schema-validation`), 63 outline.
   On 2026-12-22 all 75 files that were then outlines received chapter-specific detailed outlines,
   and `meta/style-guide.md` + `meta/authoring-protocol.md` were raised to a deeper
   chapter standard. On 2026-12-23 the 72 outlines outside the excluded migration topic
   were migrated to latest-only Java 27 / Boot 4.2.1 (section 4 rewritten, versions and
-  nav updated; two off-standard outlines renamed). Observed gates: 13 verified / 73
-  outline, verify_kb 86 pages / 0 errors, 171 sources valid, 70 unit tests OK, all 13
-  labs pass on Java 27, zensical build OK, `git diff --check` OK. Coverage matrix and
-  volume READMEs updated. See `meta/sessions/2026-12-23-latest-only-migration.md`.
+  nav updated; two off-standard outlines renamed). On 2026-12-23 the five Volume 03
+  Persistence chapters were authored and verified with packets `sources/excerpts/03-*.md`,
+  verification records `meta/verifications/03-*.md`, and the 24-test lab
+  `code/java-jpa-hibernate/`. Observed gates after that batch: 22 verified / 63 outline,
+  verify_kb 85 pages / 0 errors, 171 official sources valid, 70 unit tests OK, all 14
+  labs pass on Java 27 (163 tests), zensical build OK, `git diff --check` OK. See
+  `meta/sessions/2026-12-23-persistence-batch.md`.
 - **Verified chapters and code:**
   - `book/00-orientation/` chapters 01–04 (`00.how-to-use-this-bible`,
     `00.learning-paths`, `00.backend-mental-models`,
@@ -240,6 +245,14 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
     `@JsonTest`, `@RestClientTest`, full-context H2 MockMvc/RestTestClient, and
     Spring-managed `@ServiceConnection` PostgreSQL; refreshed for Java 27 and
     latest-only APIs; verified 2026-12-23).
+  - `book/03-persistence/01`–`05` + packets `sources/excerpts/03-*.md` +
+    verification records `meta/verifications/03-*.md`; code
+    `code/java-jpa-hibernate/` (Java 27 toolchain, Spring Boot 4.2.1, Spring Data JPA
+    4.2.1, Hibernate ORM 7.4.18.Final, H2 runtime; 24 tests covering persistence
+    context/validation, repository queries and projections, transaction/rollback and
+    optimistic/pessimistic locking, Hibernate-statistics N+1/batch/entity-graph query
+    counts, and `ddl-auto=validate` schema validation; authored and verified
+    2026-12-23).
 - **Tooling:** `scripts/` — audit_books, audit_bookmarks, check_links, diagnose_links,
   apply_archive, verify_sources, verify_kb, kb_search, build_book_index; 70 unit tests
   in `tests/`.
@@ -287,10 +300,10 @@ re-verified 2026-12-22; Maven verified 2026-12-18).
   `meta/sessions/2026-12-22-track-d-stars-review.md`.
 1. **Latest-only and outline authoring (owner direction 2026-12-23):** old-version
    content and the Boot 3-to-4 migration outline are deleted; 17 chapters are verified
-   (13 Java/Spring + 4 orientation). Remaining work: author the 68 current outlines into
-   verified chapters in batches (packet, draft, lab, independent verification). See
-   `meta/sessions/2026-12-23-orientation-batch.md`.
-2. **68 detailed-outline chapters** remain to be researched, drafted, independently
+   (13 Java/Spring + 4 orientation). Remaining work: author the 63 current outlines into
+   verified chapters in batches (packet, draft, lab, independent verification). Volume 03
+   Persistence is complete; see `meta/sessions/2026-12-23-persistence-batch.md`.
+2. **63 detailed-outline chapters** remain to be researched, drafted, independently
    verified, and given runnable Gradle examples. Their detailed outlines are ready
    (see `meta/sessions/2026-12-22-outline-deepening.md`); draft to the deeper
    standard in `meta/style-guide.md` and `meta/authoring-protocol.md`.
@@ -327,6 +340,7 @@ python3 -m unittest discover -s tests -v
 (cd code/java-web-mvc-and-rest && ./gradlew build)
 (cd code/java-configuration-and-profiles && ./gradlew build)
 (cd code/java-spring-boot-test-slices && ./gradlew build)
+(cd code/java-jpa-hibernate && ./gradlew build)
 vale book/01-java-27/01-java-27-overview.md          # smoke
 ./node_modules/.bin/markdownlint-cli2 'book/01-java-27/*.md'  # smoke
 lychee --config lychee.toml book/00-orientation/README.md # smoke

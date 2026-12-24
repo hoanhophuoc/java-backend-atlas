@@ -10,4 +10,4 @@ JPA, Hibernate ORM 7, Spring Data JPA repositories, transactions, locking, and q
 4. [Entity Mapping and Performance: N+1, Fetching, Batching](04-entity-mapping-and-performance.md) — *senior*
 5. [Hibernate 7 Query and Schema Validation](05-hibernate-7-query-and-schema-validation.md) — *senior*
 
-> Each chapter starts as `status: outline` and is promoted only through the research/verify pipeline.
+> All five chapters are `verified` (2026-12-24) with packets under `sources/excerpts/03-*.md`, verification records under `meta/verifications/03-*.md`, and the shared lab `code/java-jpa-hibernate/`.
