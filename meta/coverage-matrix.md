@@ -83,16 +83,16 @@ _Books: Kafka: The Definitive Guide 2e, Mastering Kafka Streams & ksqlDB, Enterp
 
 ## API Design
 
-_Books: API Design Patterns, Designing Web APIs. RFC 9457 ProblemDetail, OpenAPI 3.1, Zalando guidelines: official sources._
+_Books: API Design Patterns, Designing Web APIs. RFC 9110/9457/9745/8594, OpenAPI 3.2.1, Spring Framework 7.1 API versioning/errors/validation, GraphQL September 2026, Spring GraphQL 2.1.1, Spring gRPC 1.1.2: official sources. Lab: `code/java-api-design/` (28 tests)._
 
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
-| 1 | REST API Design Principles | `06.rest-api-design-principles` | middle | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 2 | Error Handling with ProblemDetail and RFC 9457 | `06.problem-detail-rfc9457` | middle | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 3 | Validation at the Boundary | `06.validation-at-the-boundary` | middle | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 4 | Versioning, Pagination, and Filtering | `06.versioning-pagination-filtering` | senior | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 5 | OpenAPI and Contract-First Design | `06.openapi-contract-first` | middle | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 6 | GraphQL, gRPC, and Alternatives | `06.graphql-grpc-alternatives` | senior | `java=27`, `spring-boot=4.2.1` | — | outline |
+| 1 | REST API Design Principles | `06.rest-api-design-principles` | middle | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1` | `sources/excerpts/06-rest-api-design-principles.md` (7 official source ids + 1 internal packet) | verified |
+| 2 | Error Handling with ProblemDetail and RFC 9457 | `06.problem-detail-rfc9457` | middle | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1` | `sources/excerpts/06-problem-detail-rfc9457.md` (6 official source ids + 1 internal packet) | verified |
+| 3 | Validation at the Boundary | `06.validation-at-the-boundary` | middle | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `hibernate-validator=9.1.6.Final` | `sources/excerpts/06-validation-at-the-boundary.md` (6 official source ids + 1 internal packet) | verified |
+| 4 | Versioning, Pagination, and Filtering | `06.versioning-pagination-filtering` | senior | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1` | `sources/excerpts/06-versioning-pagination-filtering.md` (7 official source ids + 1 internal packet) | verified |
+| 5 | OpenAPI and Contract-First Design | `06.openapi-contract-first` | middle | `java=27`, `spring-boot=4.2.1`, `openapi=3.2.1`, `springdoc-openapi=3.3.1`, `json-schema-validator=3.0.9` | `sources/excerpts/06-openapi-contract-first.md` (6 official source ids + 1 internal packet) | verified |
+| 6 | GraphQL, gRPC, and Alternatives | `06.graphql-grpc-alternatives` | senior | `java=27`, `spring-boot=4.2.1`, `spring-graphql=2.1.1`, `graphql-java=26.2`, `graphql-spec=2026-09`, `spring-grpc=1.1.2`, `grpc-java=1.84.1`, `protobuf=4.36.2` | `sources/excerpts/06-graphql-grpc-alternatives.md` (8 official source ids + 1 internal packet) | verified |
 
 ## Security
 

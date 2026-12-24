@@ -1,0 +1,313 @@
+openapi: 3.2.1
+info:
+  title: Book API
+  version: 1.1.0
+  description: Contract for the current book API version.
+servers:
+  - url: https://api.example.com
+paths:
+  /api/books:
+    get:
+      summary: List books with cursor pagination
+      parameters:
+        - name: X-API-Version
+          in: header
+          required: true
+          schema:
+            type: string
+            enum: ["1.1"]
+        - name: limit
+          in: query
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 50
+            default: 20
+        - name: cursor
+          in: query
+          schema:
+            type: string
+        - name: genre
+          in: query
+          schema:
+            type: string
+        - name: sort
+          in: query
+          schema:
+            type: string
+            enum: [title, year, author]
+      responses:
+        "200":
+          description: Page of books
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/BookPage'
+        "400":
+          description: Invalid query or validation failure
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/ValidationProblem'
+    post:
+      summary: Create a book
+      parameters:
+        - name: X-API-Version
+          in: header
+          required: true
+          schema:
+            type: string
+            enum: ["1.1"]
+        - name: Idempotency-Key
+          in: header
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateBook'
+      responses:
+        "201":
+          description: Created book
+          headers:
+            Location:
+              schema:
+                type: string
+                format: uri
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Book'
+        "400":
+          description: Validation failure
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/ValidationProblem'
+        "409":
+          description: Duplicate ISBN
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+  /api/books/{id}:
+    get:
+      summary: Get a book by ID
+      parameters:
+        - name: X-API-Version
+          in: header
+          required: true
+          schema:
+            type: string
+            enum: ["1.1"]
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Book representation
+          headers:
+            ETag:
+              schema:
+                type: string
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Book'
+        "304":
+          description: Not modified
+        "404":
+          description: Book not found
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+    put:
+      summary: Replace a book using an ETag precondition
+      parameters:
+        - name: X-API-Version
+          in: header
+          required: true
+          schema:
+            type: string
+            enum: ["1.1"]
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+        - name: If-Match
+          in: header
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UpdateBook'
+      responses:
+        "204":
+          description: Updated
+        "400":
+          description: Validation failure
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/ValidationProblem'
+        "404":
+          description: Book not found
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+        "412":
+          description: ETag precondition failed
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+    delete:
+      summary: Delete a book
+      parameters:
+        - name: X-API-Version
+          in: header
+          required: true
+          schema:
+            type: string
+            enum: ["1.1"]
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "204":
+          description: Deleted
+        "404":
+          description: Book not found
+          content:
+            application/problem+json:
+              schema:
+                $ref: '#/components/schemas/Problem'
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+  schemas:
+    Book:
+      type: object
+      additionalProperties: false
+      required: [id, author, year, isbn, genre, publisher]
+      properties:
+        id:
+          type: string
+        author:
+          type: string
+        year:
+          type: integer
+        isbn:
+          type: string
+        genre:
+          type: string
+        publisher:
+          type: string
+    BookPage:
+      type: object
+      additionalProperties: false
+      required: [items]
+      properties:
+        items:
+          type: array
+          items:
+            $ref: '#/components/schemas/Book'
+        nextCursor:
+          type:
+            - string
+            - "null"
+    CreateBook:
+      type: object
+      additionalProperties: false
+      required: [title, author, year, isbn, genre, publisher]
+      properties:
+        title:
+          type: string
+          minLength: 1
+          maxLength: 120
+        author:
+          type: string
+          minLength: 1
+        year:
+          type: integer
+          minimum: 1900
+          maximum: 2100
+        isbn:
+          type: string
+          pattern: '^\d{13}$'
+        genre:
+          type: string
+          minLength: 1
+        publisher:
+          type: object
+          additionalProperties: false
+          required: [name, country]
+          properties:
+            name:
+              type: string
+              minLength: 1
+            country:
+              type: string
+              minLength: 1
+    UpdateBook:
+      type: object
+      additionalProperties: false
+      required: [title, year, genre]
+      properties:
+        title:
+          type: string
+          minLength: 1
+        year:
+          type: integer
+          minimum: 1900
+          maximum: 2100
+        genre:
+          type: string
+          minLength: 1
+    Problem:
+      type: object
+      required: [type, title, status, detail]
+      properties:
+        type:
+          type: string
+          format: uri
+        title:
+          type: string
+        status:
+          type: integer
+        detail:
+          type: string
+        instance:
+          type: string
+    ValidationProblem:
+      allOf:
+        - $ref: '#/components/schemas/Problem'
+        - type: object
+          required: [errors]
+          properties:
+            errors:
+              type: array
+              items:
+                type: object
+                required: [field, message]
+                properties:
+                  field:
+                    type: string
+                  message:
+                    type: string

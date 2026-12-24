@@ -1201,3 +1201,157 @@ sources:
     tier: 1
     verified_at: "2026-12-23"
     status: verified
+  - id: rfc9110
+    name: "RFC 9110: HTTP Semantics"
+    url: "https://www.rfc-editor.org/rfc/rfc9110.html"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: rfc9745
+    name: "RFC 9745: The Deprecation HTTP Response Header Field"
+    url: "https://www.rfc-editor.org/rfc/rfc9745.html"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: rfc8594
+    name: "RFC 8594: The Sunset HTTP Header Field"
+    url: "https://www.rfc-editor.org/rfc/rfc8594.html"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: openapi-3-2-1
+    name: "OpenAPI Specification v3.2.1"
+    url: "https://spec.openapis.org/oas/v3.2.1.html"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: springdoc-openapi
+    name: "springdoc-openapi Documentation"
+    url: "https://springdoc.org/"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: networknt-json-schema-validator
+    name: "NetworkNT JSON Schema Validator"
+    url: "https://github.com/networknt/json-schema-validator"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: graphql-spec-september-2026
+    name: "GraphQL Specification, September 2026 Edition"
+    url: "https://spec.graphql.org/September2026/"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: graphql-september-2026-announcement
+    name: "GraphQL Foundation: September 2026 GraphQL Spec released"
+    url: "https://graphql.org/blog/2026-11-13-september-2026-graphql-spec/"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-graphql-2-1-controllers
+    name: "Spring for GraphQL 2.1: Annotated Controllers"
+    url: "https://docs.spring.io/spring-graphql/reference/2.1/controllers.html"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-graphql-2-1-data
+    name: "Spring for GraphQL 2.1: Data"
+    url: "https://docs.spring.io/spring-graphql/reference/2.1/data.html"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-graphql-2-1-testing
+    name: "Spring for GraphQL 2.1: Testing"
+    url: "https://docs.spring.io/spring-graphql/reference/2.1/testing.html"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-grpc-1-1-server
+    name: "Spring gRPC 1.1: gRPC Server"
+    url: "https://docs.spring.io/spring-grpc/reference/1.1/server.html"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-grpc-1-1-client
+    name: "Spring gRPC 1.1: gRPC Clients"
+    url: "https://docs.spring.io/spring-grpc/reference/1.1/client.html"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: grpc-core-concepts
+    name: "gRPC: Core Concepts"
+    url: "https://grpc.io/docs/what-is-grpc/core-concepts/"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: protobuf-proto3
+    name: "Protocol Buffers Language Guide (proto 3)"
+    url: "https://protobuf.dev/programming-guides/proto3/"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: mdn-server-sent-events
+    name: "MDN: Using Server-Sent Events"
+    url: "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: mdn-websockets
+    name: "MDN: WebSockets API"
+    url: "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-framework-7-1-api-version-config
+    name: "Spring Framework 7.1: API Version MVC Config"
+    url: "https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-config/api-version.html"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-framework-7-1-standard-api-version-deprecation-handler
+    name: "Spring Framework 7.1.1 Javadoc: StandardApiVersionDeprecationHandler"
+    url: "https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/web/accept/StandardApiVersionDeprecationHandler.html"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-framework-7-1-api-version-configurer
+    name: "Spring Framework 7.1.1 Javadoc: ApiVersionConfigurer"
+    url: "https://docs.spring.io/spring-framework/docs/7.1.1/javadoc-api/org/springframework/web/servlet/config/annotation/ApiVersionConfigurer.html"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: boot-4-2-graphql
+    name: "Spring Boot 4.2 Reference: Spring for GraphQL"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/web/spring-graphql.html"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: boot-4-2-grpc
+    name: "Spring Boot 4.2 Reference: gRPC"
+    url: "https://docs.spring.io/spring-boot/4.2/reference/io/grpc.html"
+    topic: api
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified

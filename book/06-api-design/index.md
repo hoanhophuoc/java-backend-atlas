@@ -11,4 +11,4 @@ REST design, RFC 9457 errors, boundary validation, versioning, pagination, OpenA
 5. [OpenAPI and Contract-First Design](05-openapi-contract-first.md) — *middle*
 6. [GraphQL, gRPC, and Alternatives](06-graphql-grpc-alternatives.md) — *senior*
 
-> Each chapter starts as `status: outline` and is promoted only through the research/verify pipeline.
+> All six chapters are `verified` (2026-12-23), backed by official-source packets in `sources/excerpts/06-*.md`, verification records in `meta/verifications/06-*.md`, and the 28-test lab `code/java-api-design/` (Java 27, Spring Boot 4.2.1, Spring Framework 7.1.1, springdoc-openapi 3.3.1, NetworkNT 3.0.9, Spring GraphQL 2.1.1, Spring gRPC 1.1.2).

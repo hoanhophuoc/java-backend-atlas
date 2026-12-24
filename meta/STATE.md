@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-24
 **Branch:** `phase-0-foundation`
-**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (33 verified chapters; latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework 7.1.1 completed on 2026-12-23; the Boot 3-to-4 migration outline is deleted; orientation chapters 01–04, Persistence volume 03 chapters 01–05, Data Stores volume 04 chapters 01–06, and Messaging & EDA volume 05 chapters 01–05 authored and verified; 52 outlines and 16 labs exist).
+**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (39 verified chapters; latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework 7.1.1 completed on 2026-12-23; the Boot 3-to-4 migration outline is deleted; orientation chapters 01–04, Persistence volume 03 chapters 01–05, Data Stores volume 04 chapters 01–06, Messaging & EDA volume 05 chapters 01–05, and API Design volume 06 chapters 01–06 authored and verified; 46 outlines and 17 labs exist).
 
 ## Verified snapshot (2026-12-23)
 
@@ -12,10 +12,12 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
 
 - Java 27 pinned target (non-LTS; current LTS Java 25; JDK 27.0.1.1 GA verified 2026-12-20)
 - Spring Boot 4.2.1; Spring Framework 7.1.1; Spring Data JPA 4.2.1
+- OpenAPI 3.2.1; springdoc-openapi 3.3.1; NetworkNT JSON Schema Validator 3.0.9; Hibernate Validator 9.1.6.Final
+- Spring GraphQL 2.1.1; GraphQL Java 26.2; GraphQL Specification September 2026; Spring gRPC 1.1.2; gRPC Java 1.84.1; Protobuf 4.36.2
 - Spring Security 7.2.1; Spring Kafka 4.2.1; Spring AI 2.1.1
   (all re-verified from Maven Central metadata; the 2026-12-22 refresh updated the two
   version-pinned verified chapters and `code/spring-boot-4-2-overview` to Boot 4.2.1 /
-  Framework 7.1.1)
+  Framework 7.1.1; API Design rows verified 2026-12-23)
 - Hibernate ORM 7.4.18.Final; JUnit Jupiter 6.1.3; Testcontainers 2.0.5
 - PostgreSQL 19.0; Redis 8.12.2; MongoDB 9.0.9; MongoDB Java Driver 5.17.0; Kafka clients 4.4.0
 - Kafka 4.4.0, Kafka Streams 4.4.0, Spring AMQP 4.2.1, RabbitMQ 4.4.2, AWS SDK for Java v2 SQS 2.61.7
@@ -107,7 +109,7 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
   gitignored); 51 channel/playlist links; 98 errors (93 IP-rate-limited HTTP 429,
   4 captions disabled, 1 unplayable). Retried 2026-12-18 over IPv4 (+46 transcripts);
   report: `audits/bookmarks/YOUTUBE_TRANSCRIPTS.md`.
-- **Registries:** `sources/registry/versions.yaml` (27 rows, all verified; Spring rows
+- **Registries:** `sources/registry/versions.yaml` (37 rows, all verified; Spring rows
   and Java re-verified 2026-12-20; Maven 3.10.3 verified 2026-12-18),
   `sources/registry/official-sources.yaml` (171 tier-1 sources; added Boot 4.2.1 and
   Framework 7.1.1 release notes 2026-12-22, JFR/JMH/JDK 25 JFR tool sources for
@@ -131,7 +133,7 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
 - **Agent memory (2026-12-20):** Basic Memory 0.18.5 project `central` at
   `~/.agents/memory`; MCP added to OpenCode, Codex, Freebuff; shared global AGENTS
   section added. Backups `*.bak-2026-12-20`.
-- **Book outline:** 16 volumes, 85 chapters; **33 verified**
+- **Book outline:** 16 volumes, 85 chapters; **39 verified**
   (`01.java-27-overview`, `01.language-features`, `01.virtual-threads`,
   `01.structured-concurrency-scoped-values`, `01.collections-streams-generics`,
   `01.jvm-memory-and-gc`, `01.jvm-performance-profiling`,
@@ -146,7 +148,10 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
   `04.postgresql-mvcc-and-vacuum`, `04.redis-8-caching-patterns`,
   `04.mongodb-9-essentials`, `04.sql-vs-nosql-decision-guide`,
   `05.kafka-4-fundamentals`, `05.spring-kafka`, `05.kafka-streams`,
-  `05.event-driven-patterns`, `05.messaging-alternatives`), 52 outline.
+  `05.event-driven-patterns`, `05.messaging-alternatives`,
+  `06.rest-api-design-principles`, `06.problem-detail-rfc9457`,
+  `06.validation-at-the-boundary`, `06.versioning-pagination-filtering`,
+  `06.openapi-contract-first`, `06.graphql-grpc-alternatives`), 46 outline.
   On 2026-12-22 all 75 files that were then outlines received chapter-specific detailed outlines,
   and `meta/style-guide.md` + `meta/authoring-protocol.md` were raised to a deeper
   chapter standard. On 2026-12-23 the 72 outlines outside the excluded migration topic
@@ -170,7 +175,14 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
   gates after that batch: 33 verified / 52 outline, verify_kb 85 pages / 0 errors,
   27 version rows / 171 official sources valid, 70 unit tests OK, all 16 labs pass on
   Java 27 (205 tests), zensical build OK, `git diff --check` OK. See
-  `meta/sessions/2026-12-23-messaging-eda-batch.md`.
+  `meta/sessions/2026-12-23-messaging-eda-batch.md`. On 2026-12-23 the six Volume 06
+  API Design chapters were authored and verified with packets `sources/excerpts/06-*.md`,
+  verification records `meta/verifications/06-*.md`, an independent source verifier,
+  and the 28-test lab `code/java-api-design/`. Observed gates after that batch:
+  39 verified / 46 outline, verify_kb 85 pages / 0 errors, 37 version rows /
+  193 official sources valid, 70 unit tests OK, all 17 labs pass on Java 27
+  (233 tests), zensical build OK, `git diff --check` OK. See
+  `meta/sessions/2026-12-23-api-design-batch.md`.
 - **Verified chapters and code:**
   - `book/00-orientation/` chapters 01–04 (`00.how-to-use-this-bible`,
     `00.learning-paths`, `00.backend-mental-models`,
@@ -288,6 +300,16 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
     Kafka Streams topology/windows/state store, outbox/inbox/saga/transactions,
     RabbitMQ routing/DLX, and SQS visibility/redrive; authored and verified
     2026-12-23).
+  - `book/06-api-design/01`–`06` + packets `sources/excerpts/06-*.md` +
+    verification records `meta/verifications/06-*.md`; code
+    `code/java-api-design/` (Java 27 toolchain, Spring Boot 4.2.1, Spring
+    Framework 7.1.1, springdoc-openapi 3.3.1, NetworkNT 3.0.9, Hibernate
+    Validator 9.1.6.Final, Spring GraphQL 2.1.1 / GraphQL Java 26.2, Spring gRPC
+    1.1.2 / gRPC Java 1.84.1 / Protobuf 4.36.2; 28 tests covering REST
+    semantics/idempotency/ETags, ProblemDetail, validation boundaries, API
+    versioning/cursor pagination, OpenAPI contract validation/breaking guard,
+    GraphQL batch loading, and gRPC unary/streaming/deadline; authored and
+    verified 2026-12-23).
 - **Tooling:** `scripts/` — audit_books, audit_bookmarks, check_links, diagnose_links,
   apply_archive, verify_sources, verify_kb, kb_search, build_book_index; 70 unit tests
   in `tests/`.
@@ -334,11 +356,11 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
   `meta/sessions/2026-12-21-track-b-book-ratings.md`, and
   `meta/sessions/2026-12-22-track-d-stars-review.md`.
 1. **Latest-only and outline authoring (owner direction 2026-12-23):** old-version
-   content and the Boot 3-to-4 migration outline are deleted; 33 chapters are verified.
-   Remaining work: author the 52 current outlines into verified chapters in batches
+   content and the Boot 3-to-4 migration outline are deleted; 39 chapters are verified.
+   Remaining work: author the 46 current outlines into verified chapters in batches
    (packet, draft, lab, independent verification). Volumes 03 Persistence, 04 Data
-   Stores, and 05 Messaging & EDA are complete; see their session logs.
-2. **52 detailed-outline chapters** remain to be researched, drafted, independently
+   Stores, 05 Messaging & EDA, and 06 API Design are complete; see their session logs.
+2. **46 detailed-outline chapters** remain to be researched, drafted, independently
    verified, and given runnable Gradle examples. Their detailed outlines are ready
    (see `meta/sessions/2026-12-22-outline-deepening.md`); draft to the deeper
    standard in `meta/style-guide.md` and `meta/authoring-protocol.md`.
@@ -378,6 +400,7 @@ python3 -m unittest discover -s tests -v
 (cd code/java-jpa-hibernate && ./gradlew build)
 (cd code/java-data-stores && ./gradlew build)
 (cd code/java-messaging-eda && ./gradlew build)
+(cd code/java-api-design && ./gradlew build)
 vale book/01-java-27/01-java-27-overview.md          # smoke
 ./node_modules/.bin/markdownlint-cli2 'book/01-java-27/*.md'  # smoke
 lychee --config lychee.toml book/00-orientation/README.md # smoke

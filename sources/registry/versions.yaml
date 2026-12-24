@@ -164,6 +164,87 @@ versions:
     source_url: "https://repo1.maven.org/maven2/software/amazon/awssdk/sqs/maven-metadata.xml"
     affects: ["05-messaging-eda"]
 
+
+  - key: openapi
+    name: OpenAPI Specification
+    current: "3.2.1"
+    verified_at: "2026-12-23"
+    source_url: "https://spec.openapis.org/oas/v3.2.1.html"
+    note: "OpenAPI Specification v3.2.1 published 2026-09-10; latest at spec.openapis.org/oas/latest.html."
+    affects: ["06-api-design"]
+
+  - key: springdoc-openapi
+    name: springdoc-openapi
+    current: "3.3.1"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/org/springdoc/springdoc-openapi-starter-webmvc-ui/maven-metadata.xml"
+    note: "springdoc-openapi 3.3.1; springdoc 3.x supports Spring Boot 4; compatibility matrix lists 3.2.1-3.3.x for Boot 4.2.x."
+    affects: ["06-api-design"]
+
+  - key: json-schema-validator
+    name: NetworkNT JSON Schema Validator
+    current: "3.0.9"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/com/networknt/json-schema-validator/maven-metadata.xml"
+    note: "3.0.9 uses Jackson 3 and supports JSON Schema 2020-12."
+    affects: ["06-api-design"]
+
+  - key: hibernate-validator
+    name: Hibernate Validator
+    current: "9.1.6.Final"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-dependencies/4.2.1/spring-boot-dependencies-4.2.1.pom"
+    note: "Boot 4.2.1 BOM manages hibernate-validator 9.1.6.Final; Jakarta Bean Validation 3.1 baseline."
+    affects: ["06-api-design"]
+
+  - key: spring-graphql
+    name: Spring for GraphQL
+    current: "2.1.1"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/org/springframework/graphql/spring-graphql/maven-metadata.xml"
+    note: "Boot 4.2.1 BOM manages Spring GraphQL 2.1.1; Spring GraphQL 2.1.x targets Boot 4.2.x."
+    affects: ["06-api-design"]
+
+  - key: graphql-java
+    name: GraphQL Java
+    current: "26.2"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-dependencies/4.2.1/spring-boot-dependencies-4.2.1.pom"
+    note: "Boot 4.2.1 BOM manages graphql-java 26.2; Spring GraphQL 2.1.x baseline."
+    affects: ["06-api-design"]
+
+  - key: graphql-spec
+    name: GraphQL Specification
+    current: "2026-09"
+    verified_at: "2026-12-23"
+    source_url: "https://spec.graphql.org/September2026/"
+    note: "September 2026 edition (version tag 2026-09), published 2026-11-12."
+    affects: ["06-api-design"]
+
+  - key: spring-grpc
+    name: Spring gRPC
+    current: "1.1.2"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/org/springframework/grpc/spring-grpc-core/maven-metadata.xml"
+    note: "Boot 4.2.1 BOM manages spring-grpc-core 1.1.2; Boot provides spring-boot-starter-grpc-server/-client/-test."
+    affects: ["06-api-design"]
+
+  - key: grpc-java
+    name: gRPC Java
+    current: "1.84.1"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-dependencies/4.2.1/spring-boot-dependencies-4.2.1.pom"
+    note: "Boot 4.2.1 BOM manages grpc-java 1.84.1 and protobuf-java 4.36.2."
+    affects: ["06-api-design"]
+
+  - key: protobuf
+    name: Protocol Buffers (Java)
+    current: "4.36.2"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-dependencies/4.2.1/spring-boot-dependencies-4.2.1.pom"
+    note: "Boot 4.2.1 BOM manages protobuf-java 4.36.2; lab generates gRPC stubs with protoc 4.36.2 and protoc-gen-grpc-java 1.84.1."
+    affects: ["06-api-design"]
+
   - key: gradle
     name: Gradle
     current: "9.9.4"
