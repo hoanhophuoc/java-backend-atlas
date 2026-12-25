@@ -40,8 +40,25 @@ versions:
   - key: spring-security
     name: Spring Security
     current: "7.2.1"
-    verified_at: "2026-12-20"
-    source_url: "https://repo1.maven.org/maven2/org/springframework/security/spring-security-core/maven-metadata.xml"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/org/springframework/boot/spring-boot-dependencies/4.2.1/spring-boot-dependencies-4.2.1.pom"
+    note: "Spring Boot 4.2.1 BOM manages Spring Security 7.2.1 (spring-security.version=7.2.1); Maven Central confirms 7.2.1 GA."
+    affects: ["07-security"]
+
+  - key: owasp-top10
+    name: OWASP Top 10
+    current: "2025"
+    verified_at: "2026-12-23"
+    source_url: "https://owasp.org/Top10/2025/"
+    note: "Current edition is OWASP Top 10:2025; SSRF is under A01, with A03 Software Supply Chain Failures and A10 Mishandling of Exceptional Conditions."
+    affects: ["07-security"]
+
+  - key: owasp-asvs
+    name: OWASP Application Security Verification Standard
+    current: "5.0.0"
+    verified_at: "2026-12-23"
+    source_url: "https://asvs.owasp.org/"
+    note: "ASVS 5.0.0 stable release published 2025-05-30."
     affects: ["07-security"]
 
   - key: spring-kafka

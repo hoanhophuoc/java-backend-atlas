@@ -96,16 +96,16 @@ _Books: API Design Patterns, Designing Web APIs. RFC 9110/9457/9745/8594, OpenAP
 
 ## Security
 
-_Books: Spring Security in Action 2e, API Security in Action, OAuth 2 in Action, Alice and Bob, Designing Secure Software. Current: OWASP ASVS/Cheat Sheets + Spring Security 7.2 docs._
+_Books: Spring Security in Action 2e, API Security in Action, OAuth 2 in Action, Alice and Bob, Designing Secure Software. OWASP Top 10:2025, ASVS 5.0.0, OWASP Cheat Sheets, Spring Security 7.2 docs, RFC 9700/8725/7636, OIDC Core, Java 27 JEPs, NIST FIPS 203/204/205. Lab: `code/java-security/` (38 tests)._
 
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
-| 1 | Spring Security 7 Architecture | `07.spring-security-7-architecture` | middle | `java=27`, `spring-boot=4.2.1`, `spring-security=7.2.1` | — | outline |
-| 2 | Authentication: Sessions, JWT, OAuth2, and OIDC | `07.authentication-sessions-jwt-oidc` | middle | `java=27`, `spring-boot=4.2.1`, `spring-security=7.2.1` | — | outline |
-| 3 | Authorization: Roles, Scopes, and ABAC | `07.authorization-modeling` | senior | `java=27`, `spring-boot=4.2.1`, `spring-security=7.2.1` | — | outline |
-| 4 | OWASP Backend Security Checklist | `07.owasp-backend-checklist` | middle | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 5 | Cryptography and Secrets Management | `07.cryptography-and-secrets` | senior | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 6 | Threat Modeling for Backend Services | `07.threat-modeling` | senior | `java=27`, `spring-boot=4.2.1` | — | outline |
+| 1 | Spring Security 7 Architecture | `07.spring-security-7-architecture` | middle | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `spring-security=7.2.1` | `sources/excerpts/07-spring-security-7-architecture.md` (11 official source ids + 1 internal packet) | verified |
+| 2 | Authentication: Sessions, JWT, OAuth2, and OIDC | `07.authentication-sessions-jwt-oidc` | middle | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `spring-security=7.2.1` | `sources/excerpts/07-authentication-sessions-jwt-oidc.md` (12 official source ids + 1 internal packet) | verified |
+| 3 | Authorization: Roles, Scopes, and ABAC | `07.authorization-modeling` | senior | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `spring-security=7.2.1` | `sources/excerpts/07-authorization-modeling.md` (6 official source ids + 1 internal packet) | verified |
+| 4 | OWASP Backend Security Checklist | `07.owasp-backend-checklist` | middle | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `spring-security=7.2.1`, `owasp-top10=2025`, `owasp-asvs=5.0.0` | `sources/excerpts/07-owasp-backend-checklist.md` (12 official source ids + 1 internal packet) | verified |
+| 5 | Cryptography and Secrets Management | `07.cryptography-and-secrets` | senior | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `spring-security=7.2.1` | `sources/excerpts/07-cryptography-and-secrets.md` (14 official source ids + 1 internal packet) | verified |
+| 6 | Threat Modeling for Backend Services | `07.threat-modeling` | senior | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `spring-security=7.2.1` | `sources/excerpts/07-threat-modeling.md` (6 official source ids + 1 internal packet) | verified |
 
 ## Testing
 

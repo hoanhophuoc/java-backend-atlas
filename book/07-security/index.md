@@ -11,4 +11,4 @@ Spring Security 7 architecture, authentication, authorization, OWASP, cryptograp
 5. [Cryptography and Secrets Management](05-cryptography-and-secrets.md) — *senior*
 6. [Threat Modeling for Backend Services](06-threat-modeling.md) — *senior*
 
-> Each chapter starts as `status: outline` and is promoted only through the research/verify pipeline.
+All six chapters are verified with official-source packets (`sources/excerpts/07-*.md`), verification records (`meta/verifications/07-*.md`), and the runnable lab `code/java-security/` (38 tests on Java 27 / Spring Boot 4.2.1 / Spring Security 7.2.1).

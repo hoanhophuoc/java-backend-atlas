@@ -1,10 +1,10 @@
 # STATE
 
-**Last updated:** 2026-12-24
+**Last updated:** 2026-12-25
 **Branch:** `phase-0-foundation`
-**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (39 verified chapters; latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework 7.1.1 completed on 2026-12-23; the Boot 3-to-4 migration outline is deleted; orientation chapters 01–04, Persistence volume 03 chapters 01–05, Data Stores volume 04 chapters 01–06, Messaging & EDA volume 05 chapters 01–05, and API Design volume 06 chapters 01–06 authored and verified; 46 outlines and 17 labs exist).
+**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (45 verified chapters; latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework 7.1.1 completed on 2026-12-23; the Boot 3-to-4 migration outline is deleted; orientation chapters 01–04, Persistence volume 03 chapters 01–05, Data Stores volume 04 chapters 01–06, Messaging & EDA volume 05 chapters 01–05, and API Design volume 06 chapters 01–06, and Security volume 07 chapters 01–06 authored and verified; 40 outlines and 18 labs exist).
 
-## Verified snapshot (2026-12-23)
+## Verified snapshot (2026-12-25)
 
 See `sources/registry/versions.yaml` for the full matrix and source URLs (most rows
 verified 2026-12-17; Spring rows, Java, and the version-pinned verified chapters
@@ -14,7 +14,7 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
 - Spring Boot 4.2.1; Spring Framework 7.1.1; Spring Data JPA 4.2.1
 - OpenAPI 3.2.1; springdoc-openapi 3.3.1; NetworkNT JSON Schema Validator 3.0.9; Hibernate Validator 9.1.6.Final
 - Spring GraphQL 2.1.1; GraphQL Java 26.2; GraphQL Specification September 2026; Spring gRPC 1.1.2; gRPC Java 1.84.1; Protobuf 4.36.2
-- Spring Security 7.2.1; Spring Kafka 4.2.1; Spring AI 2.1.1
+- Spring Security 7.2.1 (managed by Boot 4.2.1); OWASP Top 10:2025; OWASP ASVS 5.0.0; Spring Kafka 4.2.1; Spring AI 2.1.1
   (all re-verified from Maven Central metadata; the 2026-12-22 refresh updated the two
   version-pinned verified chapters and `code/spring-boot-4-2-overview` to Boot 4.2.1 /
   Framework 7.1.1; API Design rows verified 2026-12-23)
@@ -109,7 +109,7 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
   gitignored); 51 channel/playlist links; 98 errors (93 IP-rate-limited HTTP 429,
   4 captions disabled, 1 unplayable). Retried 2026-12-18 over IPv4 (+46 transcripts);
   report: `audits/bookmarks/YOUTUBE_TRANSCRIPTS.md`.
-- **Registries:** `sources/registry/versions.yaml` (37 rows, all verified; Spring rows
+- **Registries:** `sources/registry/versions.yaml` (39 rows, all verified; Spring rows
   and Java re-verified 2026-12-20; Maven 3.10.3 verified 2026-12-18),
   `sources/registry/official-sources.yaml` (171 tier-1 sources; added Boot 4.2.1 and
   Framework 7.1.1 release notes 2026-12-22, JFR/JMH/JDK 25 JFR tool sources for
@@ -133,7 +133,7 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
 - **Agent memory (2026-12-20):** Basic Memory 0.18.5 project `central` at
   `~/.agents/memory`; MCP added to OpenCode, Codex, Freebuff; shared global AGENTS
   section added. Backups `*.bak-2026-12-20`.
-- **Book outline:** 16 volumes, 85 chapters; **39 verified**
+- **Book outline:** 16 volumes, 85 chapters; **45 verified**
   (`01.java-27-overview`, `01.language-features`, `01.virtual-threads`,
   `01.structured-concurrency-scoped-values`, `01.collections-streams-generics`,
   `01.jvm-memory-and-gc`, `01.jvm-performance-profiling`,
@@ -151,7 +151,10 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
   `05.event-driven-patterns`, `05.messaging-alternatives`,
   `06.rest-api-design-principles`, `06.problem-detail-rfc9457`,
   `06.validation-at-the-boundary`, `06.versioning-pagination-filtering`,
-  `06.openapi-contract-first`, `06.graphql-grpc-alternatives`), 46 outline.
+  `06.openapi-contract-first`, `06.graphql-grpc-alternatives`,
+  `07.spring-security-7-architecture`, `07.authentication-sessions-jwt-oidc`,
+  `07.authorization-modeling`, `07.owasp-backend-checklist`,
+  `07.cryptography-and-secrets`, `07.threat-modeling`), 40 outline.
   On 2026-12-22 all 75 files that were then outlines received chapter-specific detailed outlines,
   and `meta/style-guide.md` + `meta/authoring-protocol.md` were raised to a deeper
   chapter standard. On 2026-12-23 the 72 outlines outside the excluded migration topic
@@ -182,7 +185,14 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
   39 verified / 46 outline, verify_kb 85 pages / 0 errors, 37 version rows /
   193 official sources valid, 70 unit tests OK, all 17 labs pass on Java 27
   (233 tests), zensical build OK, `git diff --check` OK. See
-  `meta/sessions/2026-12-23-api-design-batch.md`.
+  `meta/sessions/2026-12-23-api-design-batch.md`. On 2026-12-25 the six Volume 07
+  Security chapters were authored and verified with packets `sources/excerpts/07-*.md`,
+  verification records `meta/verifications/07-*.md`, an independent fresh-context
+  source verifier, and the 38-test lab `code/java-security/`. Observed gates after
+  that batch: 45 verified / 40 outline, verify_kb 85 pages / 0 errors, 39 version
+  rows / 236 official sources valid, 70 unit tests OK, all 18 labs pass on Java 27
+  (271 tests), zensical build OK, `git diff --check` OK. See
+  `meta/sessions/2026-12-25-security-batch.md`.
 - **Verified chapters and code:**
   - `book/00-orientation/` chapters 01–04 (`00.how-to-use-this-bible`,
     `00.learning-paths`, `00.backend-mental-models`,
@@ -310,6 +320,13 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
     versioning/cursor pagination, OpenAPI contract validation/breaking guard,
     GraphQL batch loading, and gRPC unary/streaming/deadline; authored and
     verified 2026-12-23).
+  - `book/07-security/01`–`06` + packets `sources/excerpts/07-*.md` +
+    verification records `meta/verifications/07-*.md`; code
+    `code/java-security/` (Java 27 toolchain, Spring Boot 4.2.1, Spring Framework
+    7.1.1, Spring Security 7.2.1, H2; 38 tests covering security filter chains,
+    JWT/form-login authentication, tenant/owner/method authorization, OWASP
+    headers/CORS/SSRF/SQLi/error controls, password/AES-GCM/key rotation/secret
+    masking, and threat-model validation; authored and verified 2026-12-25).
 - **Tooling:** `scripts/` — audit_books, audit_bookmarks, check_links, diagnose_links,
   apply_archive, verify_sources, verify_kb, kb_search, build_book_index; 70 unit tests
   in `tests/`.
@@ -356,11 +373,12 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
   `meta/sessions/2026-12-21-track-b-book-ratings.md`, and
   `meta/sessions/2026-12-22-track-d-stars-review.md`.
 1. **Latest-only and outline authoring (owner direction 2026-12-23):** old-version
-   content and the Boot 3-to-4 migration outline are deleted; 39 chapters are verified.
-   Remaining work: author the 46 current outlines into verified chapters in batches
+   content and the Boot 3-to-4 migration outline are deleted; 45 chapters are verified.
+   Remaining work: author the 40 current outlines into verified chapters in batches
    (packet, draft, lab, independent verification). Volumes 03 Persistence, 04 Data
-   Stores, 05 Messaging & EDA, and 06 API Design are complete; see their session logs.
-2. **46 detailed-outline chapters** remain to be researched, drafted, independently
+   Stores, 05 Messaging & EDA, 06 API Design, and 07 Security are complete; see their
+   session logs.
+2. **40 detailed-outline chapters** remain to be researched, drafted, independently
    verified, and given runnable Gradle examples. Their detailed outlines are ready
    (see `meta/sessions/2026-12-22-outline-deepening.md`); draft to the deeper
    standard in `meta/style-guide.md` and `meta/authoring-protocol.md`.
@@ -401,6 +419,7 @@ python3 -m unittest discover -s tests -v
 (cd code/java-data-stores && ./gradlew build)
 (cd code/java-messaging-eda && ./gradlew build)
 (cd code/java-api-design && ./gradlew build)
+(cd code/java-security && ./gradlew build)
 vale book/01-java-27/01-java-27-overview.md          # smoke
 ./node_modules/.bin/markdownlint-cli2 'book/01-java-27/*.md'  # smoke
 lychee --config lychee.toml book/00-orientation/README.md # smoke
