@@ -1790,3 +1790,186 @@ sources:
     tier: 1
     verified_at: "2026-12-23"
     status: verified
+  - id: spring-modulith-2-2-fundamentals
+    name: 'Spring Modulith 2.2 Reference: Fundamentals'
+    url: "https://docs.spring.io/spring-modulith/reference/fundamentals.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-modulith-2-2-verification
+    name: 'Spring Modulith 2.2 Reference: Verifying Application Module Structure'
+    url: "https://docs.spring.io/spring-modulith/reference/verification.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-modulith-2-2-events
+    name: 'Spring Modulith 2.2 Reference: Working with Application Events'
+    url: "https://docs.spring.io/spring-modulith/reference/events.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-modulith-2-2-testing
+    name: 'Spring Modulith 2.2 Reference: Integration Testing Application Modules'
+    url: "https://docs.spring.io/spring-modulith/reference/testing.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-modulith-2-2-documentation
+    name: 'Spring Modulith 2.2 Reference: Documenting Application Modules'
+    url: "https://docs.spring.io/spring-modulith/reference/documentation.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-modulith-2-2-runtime
+    name: 'Spring Modulith 2.2 Reference: Runtime Support'
+    url: "https://docs.spring.io/spring-modulith/reference/runtime.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-modulith-2-2-production-ready
+    name: 'Spring Modulith 2.2 Reference: Production-ready Features'
+    url: "https://docs.spring.io/spring-modulith/reference/production-ready.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-modulith-2-2-bom-metadata
+    name: Spring Modulith BOM Maven metadata
+    url: "https://repo1.maven.org/maven2/org/springframework/modulith/spring-modulith-bom/maven-metadata.xml"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: archunit-userguide
+    name: ArchUnit User Guide
+    url: "https://www.archunit.org/userguide/html/000_Index.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: archunit-maven-metadata
+    name: ArchUnit Maven metadata
+    url: "https://repo1.maven.org/maven2/com/tngtech/archunit/archunit/maven-metadata.xml"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: architecture-decision-records
+    name: Architectural Decision Records (ADRs)
+    url: "https://adr.github.io/"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: madr-docs
+    name: Markdown Architectural Decision Records (MADR)
+    url: "https://adr.github.io/madr/"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: aws-prescriptive-guidance-adr-process
+    name: 'AWS Prescriptive Guidance: Architectural decision record process'
+    url: "https://docs.aws.amazon.com/prescriptive-guidance/latest/architectural-decision-records/adr-process.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: alistair-cockburn-hexagonal
+    name: 'Alistair Cockburn: Hexagonal Architecture (Ports and Adapters)'
+    url: "https://alistair.cockburn.us/hexagonal-architecture/"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: clean-architecture-blog
+    name: The Clean Architecture
+    url: "https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: microservices-io-microservices
+    name: 'microservices.io: Pattern: Microservice Architecture'
+    url: "https://microservices.io/patterns/microservices.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: microservices-io-database-per-service
+    name: 'microservices.io: Pattern: Database per service'
+    url: "https://microservices.io/patterns/data/database-per-service.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: microservices-io-messaging
+    name: 'microservices.io: Pattern: Messaging'
+    url: "https://microservices.io/patterns/communication-style/messaging.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: microservices-io-saga
+    name: 'microservices.io: Pattern: Saga'
+    url: "https://microservices.io/patterns/data/saga.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: kubernetes-architecture
+    name: 'Kubernetes Documentation: Kubernetes Components'
+    url: "https://kubernetes.io/docs/concepts/architecture/"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: kubernetes-liveness-readiness-startup-probes
+    name: 'Kubernetes Documentation: Configure Liveness, Readiness and Startup Probes'
+    url: "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-framework-7-1-transaction-event-listener
+    name: 'Spring Framework 7.1 Reference: Transaction-bound Events'
+    url: "https://docs.spring.io/spring-framework/reference/data-access/transaction/event.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-framework-7-1-context-events
+    name: 'Spring Framework 7.1 Reference: The IoC Container — Events'
+    url: "https://docs.spring.io/spring-framework/reference/core/beans/context-introduction.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-data-jpa-4-2-entity-persistence
+    name: 'Spring Data JPA 4.2 Reference: Persisting Entities'
+    url: "https://docs.spring.io/spring-data/jpa/reference/jpa/entity-persistence.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+
+  - id: microservices-io-idempotent-consumer
+    name: "microservices.io: Pattern: Idempotent Consumer"
+    url: "https://microservices.io/patterns/communication-style/idempotent-consumer.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: microservices-io-transactional-outbox
+    name: "microservices.io: Pattern: Transactional outbox"
+    url: "https://microservices.io/patterns/data/transactional-outbox.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified

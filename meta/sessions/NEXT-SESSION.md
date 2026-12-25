@@ -1,16 +1,16 @@
 # Next Session — Resume Prompt
 
-Current state: **50 verified / 35 outline chapters, 19 labs, 329 lab tests,
-41 version rows, 255 official sources**. Latest batch: Volume 08 Testing completed
-at local commit (not pushed). See `meta/sessions/2026-12-25-testing-batch.md`.
+Current state: **55 verified / 30 outline chapters, 20 labs, 370 lab tests,
+43 version rows, 281 official sources**. Latest batch: Volume 09 Architecture completed
+at local commit (not pushed). See `meta/sessions/2026-12-25-architecture-batch.md`.
 
 You are working in `/home/phuochoan/Projects/Learning-Java-Spring Boot-Backend`
 on branch `phase-0-foundation`, after a clean local commit. Raw Chrome exports and
 `/home/phuochoan/BOOKS` are read-only.
 
 Tasks this session, in order:
-1. Choose the next volume among the remaining 35 outlines (Volume 09 Architecture,
-   Volume 10 Distributed Systems, and others) and follow the full chapter workflow:
+1. Choose the next volume among the remaining 30 outlines (Volume 10 Distributed Systems
+   and others) and follow the full chapter workflow:
    research packet from current official docs + in-scope books, draft to the deeper
    standard, runnable Gradle module with deterministic tests on Java 27 / Boot 4.2.1,
    fresh-context verifier, verification record, bookkeeping update, local commit.

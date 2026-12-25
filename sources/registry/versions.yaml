@@ -323,3 +323,19 @@ versions:
     source_url: "https://maven.apache.org/download.cgi"
     note: "Latest stable (released 2026-12-07; Maven 4.0.0-rc-7 is preview); Gradle remains the default build tool for code/."
     affects: ["12-build-delivery"]
+
+  - key: spring-modulith
+    name: Spring Modulith
+    current: "2.2.0"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/org/springframework/modulith/spring-modulith-bom/maven-metadata.xml"
+    note: "Maven Central latest release 2.2.0 (metadata lastUpdated 2026-11-19); the Boot 4.2.1 lab resolves Spring Modulith 2.2.0. Do not use the reference appendix compatibility table as a Boot 4.2.1 compatibility source."
+    affects: ["09-architecture"]
+
+  - key: archunit
+    name: ArchUnit
+    current: "1.5.1"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/com/tngtech/archunit/archunit/maven-metadata.xml"
+    note: "Maven Central latest release 1.5.1 (metadata lastUpdated 2026-09-25)."
+    affects: ["09-architecture"]

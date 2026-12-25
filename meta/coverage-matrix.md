@@ -121,15 +121,15 @@ _Books: Unit Testing (Khorikov), Effective Software Testing, GOOS, TDD by Exampl
 
 ## Architecture
 
-_Books: Fundamentals of Software Architecture 2e, Hard Parts, DDIA 2e, Microservices Patterns, Implementing DDD, Monolith to Microservices, Balancing Coupling. Spring Modulith: official docs._
+_Books: Fundamentals of Software Architecture 2e, Hard Parts, DDIA 2e, Microservices Patterns, Implementing DDD, Monolith to Microservices, Balancing Coupling. Current: Spring Modulith 2.2.0, ArchUnit 1.5.1, Spring Framework 7.1.1, Spring Boot 4.2.1, Spring Data JPA 4.2.1, ADR/MADR, microservices.io, Kubernetes: official sources. Lab: `code/java-architecture/` (41 tests)._
 
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
-| 1 | Modular Monolith and Spring Modulith | `09.modular-monolith-and-spring-modulith` | senior | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 2 | DDD: Strategic and Tactical Patterns | `09.ddd-strategic-and-tactical` | senior | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 3 | Hexagonal and Clean Architecture | `09.hexagonal-and-clean-architecture` | middle | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 4 | Architecture Trade-offs and ADRs | `09.architecture-tradeoffs-and-adrs` | senior | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 5 | Microservices Boundaries and Decomposition | `09.microservices-boundaries` | senior | `java=27`, `spring-boot=4.2.1` | — | outline |
+| 1 | Modular Monolith and Spring Modulith | `09.modular-monolith-and-spring-modulith` | senior | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `spring-modulith=2.2.0`, `archunit=1.5.1` | `sources/excerpts/09-modular-monolith-and-spring-modulith.md` (9 official source ids + 1 internal packet) | verified |
+| 2 | DDD: Strategic and Tactical Patterns | `09.ddd-strategic-and-tactical` | senior | `java=27`, `spring-boot=4.2.1`, `spring-modulith=2.2.0`, `spring-data-jpa=4.2.1` | `sources/excerpts/09-ddd-strategic-and-tactical.md` (5 official source ids + 1 internal packet) | verified |
+| 3 | Hexagonal and Clean Architecture | `09.hexagonal-and-clean-architecture` | middle | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `archunit=1.5.1` | `sources/excerpts/09-hexagonal-and-clean-architecture.md` (4 official source ids + 1 internal packet) | verified |
+| 4 | Architecture Trade-offs and ADRs | `09.architecture-tradeoffs-and-adrs` | senior | `java=27`, `spring-boot=4.2.1`, `spring-modulith=2.2.0`, `archunit=1.5.1` | `sources/excerpts/09-architecture-tradeoffs-and-adrs.md` (6 official source ids + 1 internal packet) | verified |
+| 5 | Microservices Boundaries and Decomposition | `09.microservices-boundaries` | senior | `java=27`, `spring-boot=4.2.1`, `spring-modulith=2.2.0` | `sources/excerpts/09-microservices-boundaries.md` (10 official source ids + 1 internal packet) | verified |
 
 ## Distributed Systems
 

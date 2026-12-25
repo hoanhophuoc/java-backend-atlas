@@ -10,4 +10,4 @@ Modular monoliths, DDD, hexagonal/clean architecture, trade-offs, and microservi
 4. [Architecture Trade-offs and ADRs](04-architecture-tradeoffs-and-adrs.md) — *senior*
 5. [Microservices Boundaries and Decomposition](05-microservices-boundaries.md) — *senior*
 
-> Each chapter starts as `status: outline` and is promoted only through the research/verify pipeline.
+> All five chapters are `status: verified` (2026-12-23) with research packets, an independent source verifier, and runnable lab tests in `code/java-architecture/` (41 tests).
