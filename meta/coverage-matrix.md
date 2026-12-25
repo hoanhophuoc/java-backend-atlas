@@ -109,15 +109,15 @@ _Books: Spring Security in Action 2e, API Security in Action, OAuth 2 in Action,
 
 ## Testing
 
-_Books: Unit Testing (Khorikov), Effective Software Testing, GOOS, TDD by Example, Testing Spring Boot Applications Demystified. Current: JUnit 6, Testcontainers 2.0.5, Boot 4.2 test slices docs._
+_Books: Unit Testing (Khorikov), Effective Software Testing, GOOS, TDD by Example, Testing Spring Boot Applications Demystified, Building Microservices 2e. Current: JUnit 6.1.3, AssertJ 3.27.7, Mockito 5.24.0, Testcontainers 2.0.5, Boot 4.2.1 test slices, Pact, JMH, WireMock, JSON Schema draft 2020-12: official sources. Lab: `code/java-testing/` (58 tests)._
 
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
-| 1 | Testing Strategy and the Test Pyramid | `08.testing-strategy` | middle | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 2 | JUnit 6 and AssertJ | `08.junit-6-and-assertj` | junior | `java=27`, `junit=6.1.3` | — | outline |
-| 3 | Testcontainers Integration Tests | `08.testcontainers-integration` | middle | `java=27`, `testcontainers=2.0.5` | — | outline |
-| 4 | Spring Boot Test Slices and Mocking | `08.spring-boot-test-slices` | middle | `java=27`, `spring-boot=4.2.1`, `junit=6.1.3` | — | outline |
-| 5 | Contract, E2E, and Performance Testing | `08.contract-and-e2e-testing` | senior | `java=27`, `spring-boot=4.2.1`, `testcontainers=2.0.5` | — | outline |
+| 1 | Testing Strategy and the Test Pyramid | `08.testing-strategy` | middle | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `junit=6.1.3`, `testcontainers=2.0.5` | `sources/excerpts/08-testing-strategy.md` (7 official source ids + 1 internal packet) | verified |
+| 2 | JUnit 6 and AssertJ | `08.junit-6-and-assertj` | junior | `java=27`, `spring-boot=4.2.1`, `junit=6.1.3`, `assertj=3.27.7`, `mockito=5.24.0` | `sources/excerpts/08-junit-6-and-assertj.md` (14 official source ids + 1 internal packet) | verified |
+| 3 | Testcontainers Integration Tests | `08.testcontainers-integration` | middle | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `testcontainers=2.0.5`, `postgresql=19.0` | `sources/excerpts/08-testcontainers-integration.md` (8 official source ids + 1 internal packet) | verified |
+| 4 | Spring Boot Test Slices and Mocking | `08.spring-boot-test-slices` | middle | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `junit=6.1.3` | `sources/excerpts/08-spring-boot-test-slices.md` (8 official source ids + 1 internal packet) | verified |
+| 5 | Contract, E2E, and Performance Testing | `08.contract-and-e2e-testing` | senior | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `junit=6.1.3`, `testcontainers=2.0.5` | `sources/excerpts/08-contract-and-e2e-testing.md` (11 official source ids + 1 internal packet) | verified |
 
 ## Architecture
 

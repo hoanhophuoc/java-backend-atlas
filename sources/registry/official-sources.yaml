@@ -1656,3 +1656,137 @@ sources:
     tier: 1
     verified_at: "2026-12-23"
     status: verified
+
+  - id: junit-6-1-3-user-guide
+    name: "JUnit 6.1.3 User Guide"
+    url: "https://docs.junit.org/6.1.3/user-guide/index.html"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: junit-6-1-3-parameterized
+    name: "JUnit 6.1.3 User Guide: Parameterized Classes and Tests"
+    url: "https://docs.junit.org/6.1.3/writing-tests/parameterized-classes-and-tests.html"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: junit-6-1-3-dynamic-tests
+    name: "JUnit 6.1.3 User Guide: Dynamic Tests"
+    url: "https://docs.junit.org/6.1.3/writing-tests/dynamic-tests.html"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: junit-6-1-3-parallel-execution
+    name: "JUnit 6.1.3 User Guide: Parallel Execution"
+    url: "https://docs.junit.org/6.1.3/writing-tests/parallel-execution.html"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: junit-6-1-3-built-in-extensions
+    name: "JUnit 6.1.3 User Guide: Built-in Extensions"
+    url: "https://docs.junit.org/6.1.3/writing-tests/built-in-extensions.html"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: junit-6-1-3-assertions
+    name: "JUnit 6.1.3 User Guide: Assertions"
+    url: "https://docs.junit.org/6.1.3/writing-tests/assertions.html"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: junit-6-1-3-extensions
+    name: "JUnit 6.1.3 User Guide: Extensions"
+    url: "https://docs.junit.org/6.1.3/extensions/overview.html"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: junit-6-1-3-lifecycle-callbacks
+    name: "JUnit 6.1.3 User Guide: Test Lifecycle Callbacks"
+    url: "https://docs.junit.org/6.1.3/extensions/test-lifecycle-callbacks.html"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: junit-6-1-3-registering-extensions
+    name: "JUnit 6.1.3 User Guide: Registering Extensions"
+    url: "https://docs.junit.org/6.1.3/extensions/registering-extensions.html"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: assertj-core-docs
+    name: "AssertJ Core Documentation"
+    url: "https://assertj.github.io/doc/"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: mockito-docs
+    name: "Mockito Framework Site"
+    url: "https://site.mockito.org/"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: pact-docs
+    name: "Pact Documentation"
+    url: "https://docs.pact.io/"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: pact-how-pact-works
+    name: "Pact Docs: How Pact Works"
+    url: "https://docs.pact.io/getting_started/how_pact_works"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: pact-jvm-provider-junit5
+    name: "Pact JVM: Provider Verification with JUnit 5"
+    url: "https://docs.pact.io/implementation_guides/jvm/provider/junit5"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: pact-jvm-consumer-junit5
+    name: "Pact JVM: Consumer Testing with JUnit 5"
+    url: "https://docs.pact.io/implementation_guides/jvm/consumer/junit5"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: pact-can-i-deploy
+    name: "Pact Broker: can-i-deploy"
+    url: "https://docs.pact.io/pact_broker/can_i_deploy"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: jmh-docs
+    name: "OpenJDK JMH"
+    url: "https://github.com/openjdk/jmh"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: wiremock-docs
+    name: "WireMock Documentation"
+    url: "https://wiremock.org/docs/"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: json-schema-2020-12
+    name: "JSON Schema Draft 2020-12"
+    url: "https://json-schema.org/draft/2020-12/"
+    topic: testing
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified

@@ -1,6 +1,6 @@
 # Testing
 
-Testing strategy, JUnit 6, AssertJ, Testcontainers, Spring Boot test slices, and contract/E2E testing.
+Testing strategy, JUnit 6, AssertJ, Testcontainers, Spring Boot test slices, and contract/E2E/performance testing. All five chapters are verified against official sources, a research packet, an independent verifier, and runnable tests in `code/java-testing/`.
 
 ## Chapters
 
@@ -10,4 +10,4 @@ Testing strategy, JUnit 6, AssertJ, Testcontainers, Spring Boot test slices, and
 4. [Spring Boot Test Slices and Mocking](04-spring-boot-test-slices.md) — *middle*
 5. [Contract, E2E, and Performance Testing](05-contract-and-e2e-testing.md) — *senior*
 
-> Each chapter starts as `status: outline` and is promoted only through the research/verify pipeline.
+Lab: [`code/java-testing/`](../../code/java-testing) — 58 tests, Java 27, Spring Boot 4.2.1, JUnit 6.1.3, AssertJ 3.27.7, Mockito 5.24.0, Testcontainers 2.0.5, PostgreSQL 19.

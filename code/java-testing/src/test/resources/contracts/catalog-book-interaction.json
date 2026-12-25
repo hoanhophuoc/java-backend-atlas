@@ -1,0 +1,15 @@
+{
+  "contract": "book-api -> catalog-service",
+  "consumer": "book-api",
+  "provider": "catalog-service",
+  "interaction": "fetch a known catalog book",
+  "request": {
+    "method": "GET",
+    "path": "/internal/catalog/9780134685991",
+    "headers": {"Accept": "application/json"}
+  },
+  "response": {
+    "status": 200,
+    "body": {"isbn": "9780134685991", "title": "Effective Java", "pages": 416}
+  }
+}
