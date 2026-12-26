@@ -10,4 +10,6 @@ Logs, metrics, traces, Micrometer, OpenTelemetry, GC tuning, profiling, SLOs, an
 4. [Profiling and Troubleshooting JVM Applications](04-profiling-and-troubleshooting.md) — *senior*
 5. [SLOs, Alerting, and Runbooks](05-slo-alerting-and-runbooks.md) — *senior*
 
-> Each chapter starts as `status: outline` and is promoted only through the research/verify pipeline.
+All five chapters are `verified` (2026-12-23) with research packets under
+`sources/excerpts/11-*.md`, verification records under `meta/verifications/11-*.md`,
+and the runnable lab `code/java-observability/` (41 tests).

@@ -145,15 +145,15 @@ _Books: DDIA 2e (2026), Understanding Distributed Systems 2e, Microservices Patt
 
 ## Observability & JVM Performance
 
-_Books: Observability Engineering 2e, SRE 2e, Release It! 2e, Java Performance 2e, Troubleshooting Java 2e. Micrometer/OpenTelemetry: official docs._
+_Books: Observability Engineering 2e, SRE 2e, Release It! 2e, Java Performance 2e, Troubleshooting Java 2e. Micrometer/OpenTelemetry: official docs. Current: Micrometer 1.18.1, Micrometer Tracing 1.8.1, OpenTelemetry 1.68.0, Spring Boot 4.2.1, Java 27. Lab: `code/java-observability/` (41 tests)._
 
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
-| 1 | Logs, Metrics, and Traces: Pillars of Observability | `11.observability-pillars` | middle | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 2 | Micrometer and OpenTelemetry in Spring Boot 4 | `11.micrometer-and-opentelemetry` | middle | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 3 | Garbage Collection Tuning: G1, ZGC, Generational ZGC | `11.jvm-gc-tuning` | senior | `java=27` | — | outline |
-| 4 | Profiling and Troubleshooting JVM Applications | `11.profiling-and-troubleshooting` | senior | `java=27` | — | outline |
-| 5 | SLOs, Alerting, and Runbooks | `11.slo-alerting-and-runbooks` | senior | `java=27`, `spring-boot=4.2.1` | — | outline |
+| 1 | Logs, Metrics, and Traces: Pillars of Observability | `11.observability-pillars` | middle | `java=27`, `spring-boot=4.2.1`, `micrometer=1.18.1`, `opentelemetry=1.68.0` | `sources/excerpts/11-observability-pillars.md` (11 official source ids + 1 internal packet) | verified |
+| 2 | Micrometer and OpenTelemetry in Spring Boot 4 | `11.micrometer-and-opentelemetry` | middle | `java=27`, `spring-boot=4.2.1`, `micrometer=1.18.1`, `micrometer-tracing=1.8.1`, `opentelemetry=1.68.0` | `sources/excerpts/11-micrometer-and-opentelemetry.md` (15 official source ids + 1 internal packet) | verified |
+| 3 | Garbage Collection Tuning: G1, ZGC, Generational ZGC | `11.jvm-gc-tuning` | senior | `java=27`, `spring-boot=4.2.1` | `sources/excerpts/11-jvm-gc-tuning.md` (10 official source ids + 1 internal packet) | verified |
+| 4 | Profiling and Troubleshooting JVM Applications | `11.profiling-and-troubleshooting` | senior | `java=27`, `spring-boot=4.2.1` | `sources/excerpts/11-profiling-and-troubleshooting.md` (13 official source ids + 1 internal packet) | verified |
+| 5 | SLOs, Alerting, and Runbooks | `11.slo-alerting-and-runbooks` | senior | `java=27`, `spring-boot=4.2.1`, `micrometer=1.18.1`, `opentelemetry=1.68.0` | `sources/excerpts/11-slo-alerting-and-runbooks.md` (10 official source ids + 1 internal packet) | verified |
 
 ## Build & Delivery
 

@@ -1,0 +1,65 @@
+groups:
+  - name: catalog-api-availability-slo
+    rules:
+      - alert: CatalogApiFastBurn
+        expr: |
+          (
+            sum(rate(http_server_requests_seconds_count{application="catalog-api",status=~"5.."}[1h]))
+            /
+            sum(rate(http_server_requests_seconds_count{application="catalog-api"}[1h]))
+          ) > (14.4 * 0.001)
+          and
+          (
+            sum(rate(http_server_requests_seconds_count{application="catalog-api",status=~"5.."}[5m]))
+            /
+            sum(rate(http_server_requests_seconds_count{application="catalog-api"}[5m]))
+          ) > (14.4 * 0.001)
+        for: 2m
+        labels:
+          severity: page
+          slo: catalog-api-availability
+        annotations:
+          summary: "Catalog API is burning error budget fast (14.4x over 1h and 5m)"
+          runbook: "observability/runbooks/catalog-api.md"
+
+      - alert: CatalogApiMediumBurn
+        expr: |
+          (
+            sum(rate(http_server_requests_seconds_count{application="catalog-api",status=~"5.."}[6h]))
+            /
+            sum(rate(http_server_requests_seconds_count{application="catalog-api"}[6h]))
+          ) > (6 * 0.001)
+          and
+          (
+            sum(rate(http_server_requests_seconds_count{application="catalog-api",status=~"5.."}[30m]))
+            /
+            sum(rate(http_server_requests_seconds_count{application="catalog-api"}[30m]))
+          ) > (6 * 0.001)
+        for: 5m
+        labels:
+          severity: page
+          slo: catalog-api-availability
+        annotations:
+          summary: "Catalog API is burning error budget at 6x over 6h and 30m"
+          runbook: "observability/runbooks/catalog-api.md"
+
+      - alert: CatalogApiSlowBurn
+        expr: |
+          (
+            sum(rate(http_server_requests_seconds_count{application="catalog-api",status=~"5.."}[3d]))
+            /
+            sum(rate(http_server_requests_seconds_count{application="catalog-api"}[3d]))
+          ) > (1 * 0.001)
+          and
+          (
+            sum(rate(http_server_requests_seconds_count{application="catalog-api",status=~"5.."}[6h]))
+            /
+            sum(rate(http_server_requests_seconds_count{application="catalog-api"}[6h]))
+          ) > (1 * 0.001)
+        for: 30m
+        labels:
+          severity: ticket
+          slo: catalog-api-availability
+        annotations:
+          summary: "Catalog API is slowly consuming the 30-day error budget"
+          runbook: "observability/runbooks/catalog-api.md"

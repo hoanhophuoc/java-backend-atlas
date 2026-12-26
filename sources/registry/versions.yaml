@@ -355,3 +355,25 @@ versions:
     source_url: "https://repo1.maven.org/maven2/com/github/ben-manes/caffeine/caffeine/maven-metadata.xml"
     note: "Maven Central latest release 3.3.1 (metadata lastUpdated 2026-10-13); the lab uses Caffeine 3.3.1 for in-process caching and Spring Cache."
     affects: ["10-distributed-systems"]
+
+  - key: micrometer
+    name: Micrometer
+    current: "1.18.1"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/io/micrometer/micrometer-core/maven-metadata.xml"
+    note: "Maven Central latest release 1.18.1 (metadata lastUpdated 2026-12-17T12:14:15Z); Spring Boot 4.2.1 manages Micrometer 1.18.1, and the lab uses Micrometer core, Observation, Prometheus registry, and OTLP registry."
+    affects: ["11-observability-jvm"]
+  - key: micrometer-tracing
+    name: Micrometer Tracing
+    current: "1.8.1"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/io/micrometer/micrometer-tracing/maven-metadata.xml"
+    note: "Maven Central latest release 1.8.1 (metadata lastUpdated 2026-12-17T12:14:19Z); Spring Boot 4.2.1 manages Micrometer Tracing 1.8.1 and the lab uses the OpenTelemetry bridge."
+    affects: ["11-observability-jvm"]
+  - key: opentelemetry
+    name: OpenTelemetry Java
+    current: "1.68.0"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/io/opentelemetry/opentelemetry-sdk/maven-metadata.xml"
+    note: "Spring Boot 4.2.1 manages OpenTelemetry 1.68.0; Maven Central latest release is 1.69.1 (metadata lastUpdated 2026-12-17T20:23:44Z). The lab keeps the BOM-managed 1.68.0 for Spring Boot compatibility."
+    affects: ["11-observability-jvm"]

@@ -2225,3 +2225,269 @@ sources:
     tier: 1
     verified_at: "2026-12-23"
     status: verified
+  - id: opentelemetry-signals
+    name: 'OpenTelemetry: Signals'
+    url: "https://opentelemetry.io/docs/concepts/signals/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: opentelemetry-traces
+    name: 'OpenTelemetry: Traces'
+    url: "https://opentelemetry.io/docs/concepts/signals/traces/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: opentelemetry-metrics
+    name: 'OpenTelemetry: Metrics'
+    url: "https://opentelemetry.io/docs/concepts/signals/metrics/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: opentelemetry-logs
+    name: 'OpenTelemetry: Logs'
+    url: "https://opentelemetry.io/docs/concepts/signals/logs/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: opentelemetry-context-propagation
+    name: 'OpenTelemetry: Context Propagation'
+    url: "https://opentelemetry.io/docs/concepts/context-propagation/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: opentelemetry-sampling
+    name: 'OpenTelemetry: Sampling'
+    url: "https://opentelemetry.io/docs/concepts/sampling/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: opentelemetry-collector
+    name: 'OpenTelemetry: Collector'
+    url: "https://opentelemetry.io/docs/collector/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: opentelemetry-collector-architecture
+    name: 'OpenTelemetry: Collector Architecture'
+    url: "https://opentelemetry.io/docs/collector/architecture/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: opentelemetry-semantic-conventions
+    name: 'OpenTelemetry: Semantic Conventions'
+    url: "https://opentelemetry.io/docs/concepts/semantic-conventions/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: micrometer-concepts
+    name: 'Micrometer: Concepts'
+    url: "https://docs.micrometer.io/micrometer/reference/concepts.html"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: micrometer-meters
+    name: 'Micrometer: Meters'
+    url: "https://docs.micrometer.io/micrometer/reference/concepts/meters.html"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: micrometer-naming
+    name: 'Micrometer: Naming Meters'
+    url: "https://docs.micrometer.io/micrometer/reference/concepts/naming.html"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: micrometer-observation
+    name: 'Micrometer: Observation'
+    url: "https://docs.micrometer.io/micrometer/reference/observation.html"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: micrometer-prometheus
+    name: 'Micrometer: Prometheus'
+    url: "https://docs.micrometer.io/micrometer/reference/implementations/prometheus.html"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: micrometer-otlp
+    name: 'Micrometer: OTLP'
+    url: "https://docs.micrometer.io/micrometer/reference/implementations/otlp.html"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: micrometer-tracing
+    name: 'Micrometer Tracing Reference'
+    url: "https://docs.micrometer.io/tracing/reference/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-boot-4-2-metrics
+    name: 'Spring Boot 4.2: Metrics'
+    url: "https://docs.spring.io/spring-boot/4.2/reference/actuator/metrics.html"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-boot-4-2-observability
+    name: 'Spring Boot 4.2: Observability'
+    url: "https://docs.spring.io/spring-boot/4.2/reference/actuator/observability.html"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-boot-4-2-tracing
+    name: 'Spring Boot 4.2: Tracing'
+    url: "https://docs.spring.io/spring-boot/4.2/reference/actuator/tracing.html"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-boot-4-2-logging
+    name: 'Spring Boot 4.2: Logging'
+    url: "https://docs.spring.io/spring-boot/4.2/reference/features/logging.html"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: jdk27-gctuning
+    name: 'Oracle HotSpot Garbage Collection Tuning Guide, Java SE 27'
+    url: "https://docs.oracle.com/en/java/javase/27/gctuning/"
+    topic: jvm
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: jdk27-jfr-man
+    name: 'Java SE 27 jfr Command Reference'
+    url: "https://docs.oracle.com/en/java/javase/27/docs/specs/man/jfr.html"
+    topic: jvm
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: jdk27-jcmd-man
+    name: 'Java SE 27 jcmd Command Reference'
+    url: "https://docs.oracle.com/en/java/javase/27/docs/specs/man/jcmd.html"
+    topic: jvm
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: jdk27-jstack-man
+    name: 'Java SE 27 jstack Command Reference'
+    url: "https://docs.oracle.com/en/java/javase/27/docs/specs/man/jstack.html"
+    topic: jvm
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: jdk27-troubleshoot
+    name: 'Java SE 27 Troubleshooting Guide'
+    url: "https://docs.oracle.com/en/java/javase/27/troubleshoot/"
+    topic: jvm
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: jdk27-diagnostic-tools
+    name: 'Java SE 27 Troubleshooting Guide: Diagnostic Tools'
+    url: "https://docs.oracle.com/en/java/javase/27/troubleshoot/diagnostic-tools.html"
+    topic: jvm
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: openjdk-jep522
+    name: 'JEP 522: G1 GC: Improve Throughput by Reducing Synchronization'
+    url: "https://openjdk.org/jeps/522"
+    topic: jvm
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: openjdk-jep523
+    name: 'JEP 523: Make G1 the Default Garbage Collector in All Environments'
+    url: "https://openjdk.org/jeps/523"
+    topic: jvm
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: openjdk-jep534
+    name: 'JEP 534: Compact Object Headers by Default'
+    url: "https://openjdk.org/jeps/534"
+    topic: jvm
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: openjdk-jep536
+    name: 'JEP 536: JFR In-Process Data Redaction'
+    url: "https://openjdk.org/jeps/536"
+    topic: jvm
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: google-sre-implementing-slos
+    name: 'Google SRE Workbook: Implementing SLOs'
+    url: "https://sre.google/workbook/implementing-slos/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: google-sre-alerting-on-slos
+    name: 'Google SRE Workbook: Alerting on SLOs'
+    url: "https://sre.google/workbook/alerting-on-slos/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: google-sre-service-level-objectives
+    name: 'Google SRE Book: Service Level Objectives'
+    url: "https://sre.google/sre-book/service-level-objectives/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: google-sre-monitoring-distributed-systems
+    name: 'Google SRE Book: Monitoring Distributed Systems'
+    url: "https://sre.google/sre-book/monitoring-distributed-systems/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: google-sre-postmortem-culture
+    name: 'Google SRE Book: Postmortem Culture: Learning from Failure'
+    url: "https://sre.google/sre-book/postmortem-culture/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: prometheus-alerting-rules
+    name: 'Prometheus: Alerting Rules'
+    url: "https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: prometheus-alertmanager
+    name: 'Prometheus: Alertmanager'
+    url: "https://prometheus.io/docs/alerting/latest/alertmanager/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: async-profiler
+    name: 'async-profiler: Sampling CPU and HEAP Profiler for Java'
+    url: "https://github.com/async-profiler/async-profiler"
+    topic: jvm
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
