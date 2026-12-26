@@ -133,15 +133,15 @@ _Books: Fundamentals of Software Architecture 2e, Hard Parts, DDIA 2e, Microserv
 
 ## Distributed Systems
 
-_Books: DDIA 2e (2026), Understanding Distributed Systems 2e, Microservices Patterns, Release It! 2e. Resilience4j/idempotency: official docs._
+_Books: DDIA 2e (2026), Understanding Distributed Systems 2e, Microservices Patterns, Release It! 2e. Current: Resilience4j 2.4.0, Caffeine 3.3.1, Redis 8.12.2, PostgreSQL 19.0, Spring Framework 7.1.1, Spring Boot 4.2.1, Spring Kafka 4.2.1, HTTP RFCs: official sources. Lab: `code/java-distributed-systems/` (40 tests)._
 
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
-| 1 | Failure Modes and Partial Failure | `10.failure-modes-and-partial-failure` | senior | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 2 | Consistency Models and Consensus | `10.consistency-models-and-consensus` | staff | `java=27` | — | outline |
-| 3 | Resilience: Timeouts, Retries, Circuit Breakers, Bulkheads | `10.resilience-patterns` | senior | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 4 | Idempotency and Delivery Guarantees | `10.idempotency-and-delivery-guarantees` | senior | `java=27`, `spring-boot=4.2.1`, `spring-kafka=4.2.1` | — | outline |
-| 5 | Distributed Caching and Invalidation | `10.distributed-caching` | senior | `java=27`, `spring-boot=4.2.1`, `redis=8.12.2` | — | outline |
+| 1 | Failure Modes and Partial Failure | `10.failure-modes-and-partial-failure` | senior | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `resilience4j=2.4.0` | `sources/excerpts/10-failure-modes-and-partial-failure.md` (10 official source ids + 1 internal packet) | verified |
+| 2 | Consistency Models and Consensus | `10.consistency-models-and-consensus` | staff | `java=27`, `spring-boot=4.2.1`, `spring-data-jpa=4.2.1`, `postgresql=19.0` | `sources/excerpts/10-consistency-models-and-consensus.md` (9 official source ids + 1 internal packet) | verified |
+| 3 | Resilience: Timeouts, Retries, Circuit Breakers, Bulkheads | `10.resilience-patterns` | senior | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `resilience4j=2.4.0` | `sources/excerpts/10-resilience-patterns.md` (13 official source ids + 1 internal packet) | verified |
+| 4 | Idempotency and Delivery Guarantees | `10.idempotency-and-delivery-guarantees` | senior | `java=27`, `spring-boot=4.2.1`, `spring-kafka=4.2.1`, `kafka-clients=4.4.0`, `postgresql=19.0` | `sources/excerpts/10-idempotency-and-delivery-guarantees.md` (11 official source ids + 1 internal packet) | verified |
+| 5 | Distributed Caching and Invalidation | `10.distributed-caching` | senior | `java=27`, `spring-framework=7.1.1`, `spring-boot=4.2.1`, `caffeine=3.3.1`, `redis=8.12.2` | `sources/excerpts/10-distributed-caching.md` (11 official source ids + 1 internal packet) | verified |
 
 ## Observability & JVM Performance
 

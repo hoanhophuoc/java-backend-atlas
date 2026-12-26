@@ -339,3 +339,19 @@ versions:
     source_url: "https://repo1.maven.org/maven2/com/tngtech/archunit/archunit/maven-metadata.xml"
     note: "Maven Central latest release 1.5.1 (metadata lastUpdated 2026-09-25)."
     affects: ["09-architecture"]
+
+  - key: resilience4j
+    name: Resilience4j
+    current: "2.4.0"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/io/github/resilience4j/resilience4j-core/maven-metadata.xml"
+    note: "Maven Central latest release 2.4.0 (metadata lastUpdated 2026-03-14); the lab uses the core retry, circuitbreaker, bulkhead, ratelimiter, and timelimiter modules."
+    affects: ["10-distributed-systems"]
+
+  - key: caffeine
+    name: Caffeine
+    current: "3.3.1"
+    verified_at: "2026-12-23"
+    source_url: "https://repo1.maven.org/maven2/com/github/ben-manes/caffeine/caffeine/maven-metadata.xml"
+    note: "Maven Central latest release 3.3.1 (metadata lastUpdated 2026-10-13); the lab uses Caffeine 3.3.1 for in-process caching and Spring Cache."
+    affects: ["10-distributed-systems"]

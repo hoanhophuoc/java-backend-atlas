@@ -10,4 +10,4 @@ Failure modes, consistency, resilience patterns, idempotency, and distributed ca
 4. [Idempotency and Delivery Guarantees](04-idempotency-and-delivery-guarantees.md) — *senior*
 5. [Distributed Caching and Invalidation](05-distributed-caching.md) — *senior*
 
-> Each chapter starts as `status: outline` and is promoted only through the research/verify pipeline.
+> All five chapters are `status: verified` (2026-12-23) with research packets, an independent source verifier, and runnable lab tests in `code/java-distributed-systems/` (40 tests).

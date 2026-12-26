@@ -1973,3 +1973,255 @@ sources:
     tier: 1
     verified_at: "2026-12-23"
     status: verified
+  - id: resilience4j-circuitbreaker-docs
+    name: 'Resilience4j: CircuitBreaker'
+    url: "https://resilience4j.readme.io/docs/circuitbreaker"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: resilience4j-retry-docs
+    name: 'Resilience4j: Retry'
+    url: "https://resilience4j.readme.io/docs/retry"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: resilience4j-bulkhead-docs
+    name: 'Resilience4j: Bulkhead'
+    url: "https://resilience4j.readme.io/docs/bulkhead"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: resilience4j-ratelimiter-docs
+    name: 'Resilience4j: RateLimiter'
+    url: "https://resilience4j.readme.io/docs/ratelimiter"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: resilience4j-timelimiter-docs
+    name: 'Resilience4j: TimeLimiter'
+    url: "https://resilience4j.readme.io/docs/timeout"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: resilience4j-maven-metadata
+    name: 'Resilience4j core Maven metadata'
+    url: "https://repo1.maven.org/maven2/io/github/resilience4j/resilience4j-core/maven-metadata.xml"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: caffeine-maven-metadata
+    name: 'Caffeine Maven metadata'
+    url: "https://repo1.maven.org/maven2/com/github/ben-manes/caffeine/caffeine/maven-metadata.xml"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: caffeine-wiki-eviction
+    name: 'Caffeine Wiki: Eviction'
+    url: "https://github.com/ben-manes/caffeine/wiki/Eviction"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: caffeine-wiki-population
+    name: 'Caffeine Wiki: Population'
+    url: "https://github.com/ben-manes/caffeine/wiki/Population"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: caffeine-wiki-statistics
+    name: 'Caffeine Wiki: Statistics'
+    url: "https://github.com/ben-manes/caffeine/wiki/Statistics"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: aws-builders-library-timeouts-retries-backoff-jitter
+    name: 'AWS Builders Library: Timeouts, retries, and backoff with jitter'
+    url: "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: aws-builders-library-challenges-distributed-systems
+    name: 'AWS Builders Library: Challenges with distributed systems'
+    url: "https://aws.amazon.com/builders-library/challenges-with-distributed-systems/"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: google-sre-cascading-failures
+    name: 'Google SRE Book: Addressing Cascading Failures'
+    url: "https://sre.google/sre-book/addressing-cascading-failures/"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: google-sre-handling-overload
+    name: 'Google SRE Book: Handling Overload'
+    url: "https://sre.google/sre-book/handling-overload/"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: azure-architecture-retry-pattern
+    name: 'Azure Architecture Center: Retry pattern'
+    url: "https://learn.microsoft.com/en-us/azure/architecture/patterns/retry"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: azure-architecture-circuit-breaker-pattern
+    name: 'Azure Architecture Center: Circuit Breaker pattern'
+    url: "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: rfc6585
+    name: 'RFC 6585: Additional HTTP Status Codes'
+    url: "https://www.rfc-editor.org/rfc/rfc6585.html"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: rfc9111
+    name: 'RFC 9111: HTTP Caching'
+    url: "https://www.rfc-editor.org/rfc/rfc9111.html"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: jepsen-consistency
+    name: 'Jepsen: Consistency Models'
+    url: "https://jepsen.io/consistency"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: raft-consensus
+    name: 'The Raft Consensus Algorithm'
+    url: "https://raft.github.io/"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: etcd-documentation
+    name: 'etcd Documentation'
+    url: "https://etcd.io/docs/"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: postgresql-19-transaction-isolation
+    name: 'PostgreSQL 19: Transaction Isolation'
+    url: "https://www.postgresql.org/docs/19/transaction-iso.html"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: postgresql-19-sql-insert
+    name: 'PostgreSQL 19: INSERT'
+    url: "https://www.postgresql.org/docs/19/sql-insert.html"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-data-jpa-locking
+    name: 'Spring Data JPA: Locking'
+    url: "https://docs.spring.io/spring-data/jpa/reference/jpa/locking.html"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: stripe-idempotent-requests
+    name: 'Stripe API: Idempotent requests'
+    url: "https://docs.stripe.com/api/idempotent_requests"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: ietf-httpapi-idempotency-key-header
+    name: 'IETF draft-ietf-httpapi-idempotency-key-header: The Idempotency-Key HTTP Header Field'
+    url: "https://datatracker.ietf.org/doc/draft-ietf-httpapi-idempotency-key-header/"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-framework-cache-abstraction
+    name: 'Spring Framework: Cache Abstraction'
+    url: "https://docs.spring.io/spring-framework/reference/integration/cache.html"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-framework-cache-annotations
+    name: 'Spring Framework: Declarative Annotation-based Caching'
+    url: "https://docs.spring.io/spring-framework/reference/integration/cache/annotations.html"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-boot-caching-reference
+    name: 'Spring Boot 4.2: Caching'
+    url: "https://docs.spring.io/spring-boot/4.2/reference/io/caching.html"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-data-redis-template
+    name: 'Spring Data Redis: Working with Objects through RedisTemplate'
+    url: "https://docs.spring.io/spring-data/redis/reference/redis/template.html"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: redis-key-eviction
+    name: 'Redis Docs: Key eviction'
+    url: "https://redis.io/docs/latest/develop/reference/eviction/"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-framework-rest-clients
+    name: 'Spring Framework: REST Clients'
+    url: "https://docs.spring.io/spring-framework/reference/integration/rest-clients.html"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-boot-rest-client-reference
+    name: 'Spring Boot 4.2: REST Clients'
+    url: "https://docs.spring.io/spring-boot/4.2/reference/io/rest-client.html"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-kafka-4-2-transactions
+    name: 'Spring Kafka 4.2: Transactions'
+    url: "https://docs.spring.io/spring-kafka/reference/4.2/kafka/transactions.html"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: spring-kafka-4-2-annotation-error-handling
+    name: 'Spring Kafka 4.2: Handling Exceptions'
+    url: "https://docs.spring.io/spring-kafka/reference/4.2/kafka/annotation-error-handling.html"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
+  - id: redis-cache-aside
+    name: 'Redis Docs: Cache-aside use case'
+    url: "https://redis.io/docs/latest/develop/use-cases/cache-aside"
+    topic: distributed
+    tier: 1
+    verified_at: "2026-12-23"
+    status: verified
