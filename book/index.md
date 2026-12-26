@@ -4,7 +4,7 @@ A living, version-aware, source-cited English knowledge base for backend develop
 with **Java 27** and **Spring Boot 4.2.1**.
 
 > **Status:** Phase 1 in progress — Phase 0 foundation, sources registry, and audits are
-> in place; 65 chapters are `verified` and 20 remain `outline`. Chapters ship through the
+> in place; 71 chapters are `verified` and 14 remain `outline`. Chapters ship through the
 > research-packet → draft → independent verification pipeline
 > (`meta/authoring-protocol.md`).
 
@@ -31,7 +31,7 @@ with **Java 27** and **Spring Boot 4.2.1**.
 | 09 | [Architecture](09-architecture/index.md) | Modular monolith, DDD, hexagonal, trade-offs |
 | 10 | [Distributed Systems](10-distributed-systems/index.md) | Failure modes, consistency, resilience, idempotency |
 | 11 | [Observability & JVM](11-observability-jvm/index.md) | Micrometer, OpenTelemetry, GC tuning, profiling |
-| 12 | [Build & Delivery](12-build-delivery/index.md) | Gradle, Docker, Kubernetes, CI/CD, cloud |
+| 12 | [Build & Delivery](12-build-delivery/index.md) | Gradle, Docker, Kubernetes, CI/CD, AWS, GraalVM native images |
 | 13 | [Spring AI](13-spring-ai/index.md) | Spring AI 2.1, RAG, tools, MCP, evaluation |
 | 14 | [Engineering Craft](14-engineering-craft/index.md) | Code quality, reviews, docs, refactoring |
 | 15 | [Career](15-career/index.md) | Levels, system design interviews, communication |

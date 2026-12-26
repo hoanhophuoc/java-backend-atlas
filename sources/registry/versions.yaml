@@ -281,8 +281,9 @@ versions:
   - key: gradle
     name: Gradle
     current: "9.9.4"
-    verified_at: "2026-12-17"
+    verified_at: "2026-12-26"
     source_url: "https://services.gradle.org/versions/current"
+    note: "Gradle 9.9.4 is current; the Volume 12 lab pins the wrapper distribution checksum and enables configuration cache, build cache, and parallel execution."
     affects: ["12-build-delivery"]
 
   - key: node
@@ -377,3 +378,35 @@ versions:
     source_url: "https://repo1.maven.org/maven2/io/opentelemetry/opentelemetry-sdk/maven-metadata.xml"
     note: "Spring Boot 4.2.1 manages OpenTelemetry 1.68.0; Maven Central latest release is 1.69.1 (metadata lastUpdated 2026-12-17T20:23:44Z). The lab keeps the BOM-managed 1.68.0 for Spring Boot compatibility."
     affects: ["11-observability-jvm"]
+
+  - key: kubernetes
+    name: Kubernetes
+    current: "1.38.0"
+    verified_at: "2026-12-26"
+    source_url: "https://dl.k8s.io/release/stable.txt"
+    note: "Current stable release is v1.38.0; the Kubernetes releases page lists 1.38, 1.37, and 1.36 as supported minor releases at verification."
+    affects: ["12-build-delivery"]
+
+  - key: slsa
+    name: SLSA
+    current: "1.2"
+    verified_at: "2026-12-26"
+    source_url: "https://slsa.dev/spec/v1.2/build-track-basics"
+    note: "SLSA specification v1.2 defines Build levels L0-L3; provenance and hosted build platform are L1/L2 prerequisites, hardened isolation and isolated signing are L3."
+    affects: ["12-build-delivery"]
+
+  - key: cyclonedx
+    name: CycloneDX
+    current: "1.7"
+    verified_at: "2026-12-26"
+    source_url: "https://cyclonedx.org/specification/overview/"
+    note: "CycloneDX 1.7 is the current specification and is published as ECMA-424; lab pipeline enables BuildKit SBOM generation and records the policy."
+    affects: ["12-build-delivery"]
+
+  - key: graalvm
+    name: GraalVM
+    current: "25.6.5.1"
+    verified_at: "2026-12-26"
+    source_url: "https://www.graalvm.org/downloads/"
+    note: "Spring Boot 4.2.1 system requirements state GraalVM 25 or above and Native Build Tools 1.1.18; current GraalVM downloads are 25i/25.0 LTS and SDKMAN lists 25.6.5.1-graal. No GraalVM JDK 27 distribution was listed at verification; the Volume 12 lab runs JVM tests on Java 27 and does not compile a native image."
+    affects: ["12-build-delivery"]

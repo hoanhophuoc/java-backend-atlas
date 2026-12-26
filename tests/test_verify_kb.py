@@ -15,7 +15,7 @@ from verify_kb import (  # noqa: E402
     validate_kb,
 )
 
-TODAY = date(2026, 12, 23)
+TODAY = date(2026, 12, 26)
 
 
 def _versions(tmp: Path) -> Path:
@@ -242,7 +242,7 @@ class VerifyKbTests(unittest.TestCase):
                 cid="01.c",
                 chapter=3,
                 status="verified",
-                verified_at="2026-12-25",
+                verified_at="2026-12-28",
                 sources=["openjdk-jdk25"],
             )
             _page(

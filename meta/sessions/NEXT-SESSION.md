@@ -1,16 +1,16 @@
 # Next Session — Resume Prompt
 
-Current state: **65 verified / 20 outline chapters, 22 labs, 451 lab tests,
-48 version rows, 355 official sources**. Latest batch: Volume 11 Observability & JVM
+Current state: **71 verified / 14 outline chapters, 23 labs, 491 lab tests,
+52 version rows, 419 official sources**. Latest batch: Volume 12 Build & Delivery
 completed at local commit (not pushed). See
-`meta/sessions/2026-12-25-observability-jvm-batch.md`.
+`meta/sessions/2026-12-26-build-delivery-batch.md`.
 
 You are working in `/home/phuochoan/Projects/Learning-Java-Spring Boot-Backend`
 on branch `phase-0-foundation`, after a clean local commit. Raw Chrome exports and
 `/home/phuochoan/BOOKS` are read-only.
 
 Tasks this session, in order:
-1. Choose the next volume among the remaining 20 outlines and follow the full chapter
+1. Choose the next volume among the remaining 14 outlines and follow the full chapter
    workflow: research packet from current official docs + in-scope books, draft to the
    deeper standard, runnable Gradle module with deterministic tests on Java 27 /
    Boot 4.2.1, fresh-context verifier, verification record, bookkeeping update, local

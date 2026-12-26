@@ -1,0 +1,13 @@
+.git
+.github
+.gradle
+.idea
+.env
+*.log
+src
+delivery
+build/classes
+build/generated
+build/test-results
+build/reports
+build/tmp

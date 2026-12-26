@@ -11,4 +11,4 @@ Gradle Kotlin DSL, containers, Kubernetes, CI/CD, cloud strategy, and GraalVM na
 5. [Cloud Strategy and AWS for Java Backends](05-cloud-strategy-aws.md) — *senior*
 6. [GraalVM Native Images with Spring Boot](06-graalvm-native-images.md) — *senior*
 
-> Each chapter starts as `status: outline` and is promoted only through the research/verify pipeline.
+> All six chapters are `verified` against research packets and official sources. See [`README.md`](README.md) and `meta/STATE.md` for live status.

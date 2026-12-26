@@ -495,11 +495,11 @@ sources:
     verified_at: "2026-12-17"
     status: verified
   - id: spring-boot-system-requirements
-    name: Spring Boot System Requirements
-    url: "https://docs.spring.io/spring-boot/system-requirements.html"
+    name: 'Spring Boot 4.2: System Requirements'
+    url: "https://docs.spring.io/spring-boot/4.2/system-requirements.html"
     topic: spring-boot
     tier: 1
-    verified_at: "2026-12-22"
+    verified_at: "2026-12-26"
     status: verified
   - id: spring-boot-4-2-release-notes
     name: Spring Boot 4.2 Release Notes (GitHub wiki)
@@ -2490,4 +2490,452 @@ sources:
     topic: jvm
     tier: 1
     verified_at: "2026-12-23"
+    status: verified
+  - id: gradle-kotlin-dsl
+    name: 'Gradle 9.9.4: Kotlin DSL Primer'
+    url: "https://docs.gradle.org/9.9.4/userguide/kotlin_dsl.html"
+    topic: build
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: gradle-version-catalogs
+    name: 'Gradle 9.9.4: Version Catalogs'
+    url: "https://docs.gradle.org/9.9.4/userguide/version_catalogs.html"
+    topic: build
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: gradle-toolchains
+    name: 'Gradle 9.9.4: Toolchains for JVM Projects'
+    url: "https://docs.gradle.org/9.9.4/userguide/toolchains.html"
+    topic: build
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: gradle-configuration-cache
+    name: 'Gradle 9.9.4: Configuration Cache'
+    url: "https://docs.gradle.org/9.9.4/userguide/configuration_cache.html"
+    topic: build
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: gradle-build-cache
+    name: 'Gradle 9.9.4: Build Cache'
+    url: "https://docs.gradle.org/9.9.4/userguide/build_cache.html"
+    topic: build
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: gradle-dependency-verification
+    name: 'Gradle 9.9.4: Securing Dependencies'
+    url: "https://docs.gradle.org/9.9.4/userguide/securing_dependencies.html"
+    topic: build
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: gradle-current
+    name: 'Gradle: Current Version'
+    url: "https://services.gradle.org/versions/current"
+    topic: build
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-boot-gradle-plugin
+    name: 'Spring Boot 4.2: Gradle Plugin'
+    url: "https://docs.spring.io/spring-boot/4.2/gradle-plugin/index.html"
+    topic: build
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-boot-managing-dependencies
+    name: 'Spring Boot 4.2: Managing Dependencies'
+    url: "https://docs.spring.io/spring-boot/4.2/gradle-plugin/managing-dependencies.html"
+    topic: build
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: docker-multi-stage
+    name: 'Docker Docs: Multi-stage Builds'
+    url: "https://docs.docker.com/build/building/multi-stage/"
+    topic: containers
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: docker-build-cache
+    name: 'Docker Docs: Build Cache'
+    url: "https://docs.docker.com/build/cache/"
+    topic: containers
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: docker-buildkit
+    name: 'Docker Docs: BuildKit'
+    url: "https://docs.docker.com/build/buildkit/"
+    topic: containers
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: docker-engine-security
+    name: 'Docker Docs: Engine Security'
+    url: "https://docs.docker.com/engine/security/"
+    topic: containers
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: oci-image-spec
+    name: 'OCI Image Format Specification'
+    url: "https://github.com/opencontainers/image-spec/blob/main/spec.md"
+    topic: containers
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: distroless
+    name: 'GoogleContainerTools Distroless'
+    url: "https://github.com/GoogleContainerTools/distroless"
+    topic: containers
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: temurin-docker
+    name: 'Eclipse Temurin Docker Official Image'
+    url: "https://hub.docker.com/_/eclipse-temurin"
+    topic: containers
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-boot-dockerfiles
+    name: 'Spring Boot 4.2: Dockerfiles'
+    url: "https://docs.spring.io/spring-boot/4.2/reference/packaging/container-images/dockerfiles.html"
+    topic: containers
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-boot-efficient-images
+    name: 'Spring Boot 4.2: Efficient Container Images'
+    url: "https://docs.spring.io/spring-boot/4.2/reference/packaging/container-images/efficient-images.html"
+    topic: containers
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-boot-buildpacks
+    name: 'Spring Boot 4.2: Cloud Native Buildpacks'
+    url: "https://docs.spring.io/spring-boot/4.2/reference/packaging/container-images/cloud-native-buildpacks.html"
+    topic: containers
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-boot-aot-cache
+    name: 'Spring Boot 4.2: AOT Cache'
+    url: "https://docs.spring.io/spring-boot/4.2/reference/packaging/aot-cache.html"
+    topic: containers
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-boot-cloud
+    name: 'Spring Boot 4.2: Cloud Deployment'
+    url: "https://docs.spring.io/spring-boot/4.2/how-to/deployment/cloud.html"
+    topic: containers
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-boot-application
+    name: 'Spring Boot 4.2: SpringApplication'
+    url: "https://docs.spring.io/spring-boot/4.2/reference/features/spring-application.html"
+    topic: containers
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-boot-endpoints
+    name: 'Spring Boot 4.2: Actuator Endpoints'
+    url: "https://docs.spring.io/spring-boot/4.2/reference/actuator/endpoints.html"
+    topic: containers
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: k8s-deployment
+    name: 'Kubernetes: Deployments'
+    url: "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+    topic: kubernetes
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: k8s-probes
+    name: 'Kubernetes: Configure Liveness, Readiness and Startup Probes'
+    url: "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/"
+    topic: kubernetes
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: k8s-resources
+    name: 'Kubernetes: Resource Management for Pods and Containers'
+    url: "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"
+    topic: kubernetes
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: k8s-pdb
+    name: 'Kubernetes: Specifying a Disruption Budget for your Application'
+    url: "https://kubernetes.io/docs/tasks/run-application/configure-pdb/"
+    topic: kubernetes
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: k8s-pod-security
+    name: 'Kubernetes: Pod Security Standards'
+    url: "https://kubernetes.io/docs/concepts/security/pod-security-standards/"
+    topic: kubernetes
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: k8s-network-policy
+    name: 'Kubernetes: Network Policies'
+    url: "https://kubernetes.io/docs/concepts/services-networking/network-policies/"
+    topic: kubernetes
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: k8s-hpa
+    name: 'Kubernetes: Horizontal Pod Autoscaling'
+    url: "https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/"
+    topic: kubernetes
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: k8s-rbac
+    name: 'Kubernetes: RBAC Good Practices'
+    url: "https://kubernetes.io/docs/concepts/security/rbac-good-practices/"
+    topic: kubernetes
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: k8s-releases
+    name: 'Kubernetes Releases'
+    url: "https://kubernetes.io/releases/"
+    topic: kubernetes
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: github-oidc
+    name: 'GitHub Docs: OpenID Connect'
+    url: "https://docs.github.com/en/actions/concepts/security/openid-connect"
+    topic: ci-cd
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: github-security-hardening
+    name: 'GitHub Docs: Security Hardening for GitHub Actions'
+    url: "https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions"
+    topic: ci-cd
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: github-artifact-attestations
+    name: 'GitHub Docs: Artifact Attestations'
+    url: "https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations"
+    topic: ci-cd
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: slsa-v1-2-build
+    name: 'SLSA v1.2: Build Track Basics'
+    url: "https://slsa.dev/spec/v1.2/build-track-basics"
+    topic: ci-cd
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: sigstore
+    name: 'Sigstore Documentation'
+    url: "https://docs.sigstore.dev/"
+    topic: ci-cd
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: cyclonedx
+    name: 'CycloneDX Specification Overview'
+    url: "https://cyclonedx.org/specification/overview/"
+    topic: ci-cd
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: dora-metrics
+    name: 'DORA: DORA Metrics'
+    url: "https://dora.dev/guides/dora-metrics-four-keys/"
+    topic: ci-cd
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: argocd
+    name: 'Argo CD Documentation'
+    url: "https://argo-cd.readthedocs.io/en/stable/"
+    topic: ci-cd
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: aws-well-architected
+    name: 'AWS Well-Architected Framework'
+    url: "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html"
+    topic: aws
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: aws-ecs-fargate
+    name: 'Amazon ECS on AWS Fargate'
+    url: "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html"
+    topic: aws
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: aws-eks
+    name: 'Amazon EKS User Guide'
+    url: "https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html"
+    topic: aws
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: aws-lambda
+    name: 'AWS Lambda Developer Guide'
+    url: "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html"
+    topic: aws
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: aws-rds
+    name: 'Amazon RDS User Guide'
+    url: "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html"
+    topic: aws
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: aws-aurora
+    name: 'Amazon Aurora User Guide'
+    url: "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html"
+    topic: aws
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: aws-sqs
+    name: 'Amazon SQS Developer Guide'
+    url: "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html"
+    topic: aws
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: aws-eventbridge
+    name: 'Amazon EventBridge User Guide'
+    url: "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html"
+    topic: aws
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: aws-iam-best-practices
+    name: 'AWS IAM Security Best Practices'
+    url: "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+    topic: aws
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: aws-kms
+    name: 'AWS KMS Developer Guide'
+    url: "https://docs.aws.amazon.com/kms/latest/developerguide/overview.html"
+    topic: aws
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: aws-secrets-manager
+    name: 'AWS Secrets Manager User Guide'
+    url: "https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html"
+    topic: aws
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: aws-s3
+    name: 'Amazon S3 User Guide'
+    url: "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html"
+    topic: aws
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: aws-sdk-java-v2
+    name: 'AWS SDK for Java 2.x Developer Guide'
+    url: "https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/home.html"
+    topic: aws
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: aws-sdk-sqs-metadata
+    name: 'Maven Central: AWS SDK for Java v2 SQS metadata'
+    url: "https://repo1.maven.org/maven2/software/amazon/awssdk/sqs/maven-metadata.xml"
+    topic: aws
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: aws-vpc-endpoints
+    name: 'AWS PrivateLink and VPC Endpoints'
+    url: "https://docs.aws.amazon.com/vpc/latest/privatelink/what-is-privatelink.html"
+    topic: aws
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: graalvm-native-image
+    name: 'GraalVM Native Image'
+    url: "https://www.graalvm.org/latest/reference-manual/native-image/"
+    topic: native-image
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: graalvm-reachability-metadata
+    name: 'GraalVM Reachability Metadata'
+    url: "https://www.graalvm.org/latest/reference-manual/native-image/metadata/"
+    topic: native-image
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: graalvm-downloads
+    name: 'GraalVM Downloads'
+    url: "https://www.graalvm.org/downloads/"
+    topic: native-image
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-framework-aot
+    name: 'Spring Framework 7.1: Ahead of Time Optimizations'
+    url: "https://docs.spring.io/spring-framework/reference/7.1/core/aot.html"
+    topic: native-image
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-boot-native-intro
+    name: 'Spring Boot 4.2: Introducing GraalVM Native Images'
+    url: "https://docs.spring.io/spring-boot/4.2/reference/packaging/native-image/introducing-graalvm-native-images.html"
+    topic: native-image
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-boot-native-advanced
+    name: 'Spring Boot 4.2: Native Image Advanced Topics'
+    url: "https://docs.spring.io/spring-boot/4.2/reference/packaging/native-image/advanced-topics.html"
+    topic: native-image
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-boot-native-developing
+    name: 'Spring Boot 4.2: Developing Your First GraalVM Native Application'
+    url: "https://docs.spring.io/spring-boot/4.2/how-to/native-image/developing-your-first-application.html"
+    topic: native-image
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-boot-native-testing
+    name: 'Spring Boot 4.2: Testing Native Applications'
+    url: "https://docs.spring.io/spring-boot/4.2/how-to/native-image/testing-native-applications.html"
+    topic: native-image
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-boot-aot-howto
+    name: 'Spring Boot 4.2: AOT Processing on the JVM'
+    url: "https://docs.spring.io/spring-boot/4.2/how-to/aot.html"
+    topic: native-image
+    tier: 1
+    verified_at: "2026-12-26"
     status: verified

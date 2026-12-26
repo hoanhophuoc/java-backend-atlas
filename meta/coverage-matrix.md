@@ -157,16 +157,16 @@ _Books: Observability Engineering 2e, SRE 2e, Release It! 2e, Java Performance 2
 
 ## Build & Delivery
 
-_Books: Docker Deep Dive, Kubernetes in Action 2e, IaC 3e, Terraform Up & Running 3e, Accelerate, DevOps Handbook 2e, Stratospheric. Gradle/AWS: official docs._
+_Books: Docker Deep Dive, Kubernetes in Action 2e, IaC 3e, Terraform Up & Running 3e, Accelerate, DevOps Handbook 2e, Stratospheric. Gradle 9.9.4, Spring Boot 4.2.1, Kubernetes 1.38.0, SLSA 1.2, CycloneDX 1.7, AWS SDK SQS 2.61.7, GraalVM 25: official docs. Lab: `code/java-build-delivery/` (40 tests)._
 
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
-| 1 | Gradle Kotlin DSL and Dependency Management | `12.gradle-kotlin-dsl` | middle | `java=27`, `gradle=9.9.4` | — | outline |
-| 2 | Containerizing Java Applications | `12.docker-for-java` | middle | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 3 | Kubernetes for Backend Engineers | `12.kubernetes-for-backend` | senior | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 4 | CI/CD and Software Supply Chain Security | `12.ci-cd-and-supply-chain` | senior | `java=27`, `gradle=9.9.4` | — | outline |
-| 5 | Cloud Strategy and AWS for Java Backends | `12.cloud-strategy-aws` | senior | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 6 | GraalVM Native Images with Spring Boot | `12.graalvm-native-images` | senior | `java=27`, `spring-boot=4.2.1` | — | outline |
+| 1 | Gradle Kotlin DSL and Dependency Management | `12.gradle-kotlin-dsl` | middle | `java=27`, `gradle=9.9.4`, `spring-boot=4.2.1` | `sources/excerpts/12-gradle-kotlin-dsl.md` (9 official source ids + 1 internal packet) | verified |
+| 2 | Containerizing Java Applications | `12.docker-for-java` | middle | `java=27`, `spring-boot=4.2.1` | `sources/excerpts/12-docker-for-java.md` (14 official source ids + 1 internal packet) | verified |
+| 3 | Kubernetes for Backend Engineers | `12.kubernetes-for-backend` | senior | `java=27`, `spring-boot=4.2.1`, `kubernetes=1.38.0` | `sources/excerpts/12-kubernetes-for-backend.md` (12 official source ids + 1 internal packet) | verified |
+| 4 | CI/CD and Software Supply Chain Security | `12.ci-cd-and-supply-chain` | senior | `java=27`, `gradle=9.9.4`, `spring-boot=4.2.1`, `slsa=1.2`, `cyclonedx=1.7` | `sources/excerpts/12-ci-cd-and-supply-chain.md` (10 official source ids + 1 internal packet) | verified |
+| 5 | Cloud Strategy and AWS for Java Backends | `12.cloud-strategy-aws` | senior | `java=27`, `spring-boot=4.2.1`, `aws-sdk-sqs=2.61.7`, `postgresql=19.0` | `sources/excerpts/12-cloud-strategy-aws.md` (15 official source ids + 1 internal packet) | verified |
+| 6 | GraalVM Native Images with Spring Boot | `12.graalvm-native-images` | senior | `java=27`, `spring-boot=4.2.1`, `graalvm=25.6.5.1` | `sources/excerpts/12-graalvm-native-images.md` (10 official source ids + 1 internal packet) | verified |
 
 ## Spring AI
 
