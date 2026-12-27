@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: java-spring-ai
+  ai:
+    chat:
+      observations:
+        log-prompt: false
+        log-completion: false
+        include-error-logging: false
+      client:
+        observations:
+          log-prompt: false
+          log-completion: false
+    tools:
+      observations:
+        include-content: false
+    vectorstore:
+      observations:
+        log-query-response: false
+    mcp:
+      server:
+        protocol: STREAMABLE
+        annotation-scanner:
+          enabled: true
+  lifecycle:
+    timeout-per-shutdown-phase: 20s
+server:
+  shutdown: graceful
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

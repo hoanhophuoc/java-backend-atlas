@@ -71,7 +71,7 @@ versions:
   - key: spring-ai
     name: Spring AI (BOM)
     current: "2.1.1"
-    verified_at: "2026-12-20"
+    verified_at: "2026-12-26"
     source_url: "https://repo1.maven.org/maven2/org/springframework/ai/spring-ai-bom/maven-metadata.xml"
     affects: ["13-spring-ai"]
 

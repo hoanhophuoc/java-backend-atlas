@@ -10,4 +10,4 @@ Spring AI 2.1 fundamentals, chat clients, RAG, vector stores, tool calling, MCP,
 4. [Tool Calling and MCP](04-tool-calling-and-mcp.md) — *senior*
 5. [AI Observability and Evaluation](05-ai-observability-and-evaluation.md) — *senior*
 
-> Each chapter starts as `status: outline` and is promoted only through the research/verify pipeline.
+> Each chapter starts as `status: outline` and is promoted only through the research/verify pipeline. All five chapters are verified (2026-12-26) with the shared lab `code/java-spring-ai/`.

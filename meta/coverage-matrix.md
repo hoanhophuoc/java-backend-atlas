@@ -174,11 +174,11 @@ _Books: Spring AI in Action (2026), AI Engineering (2025). Spring AI 2.1 referen
 
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
-| 1 | Spring AI 2.1 Fundamentals | `13.spring-ai-2-basics` | middle | `java=27`, `spring-boot=4.2.1`, `spring-ai=2.1.1` | — | outline |
-| 2 | Chat Clients and Model Configuration | `13.chat-clients-and-models` | middle | `java=27`, `spring-boot=4.2.1`, `spring-ai=2.1.1` | — | outline |
-| 3 | RAG and Vector Stores | `13.rag-and-vector-stores` | senior | `java=27`, `spring-boot=4.2.1`, `spring-ai=2.1.1`, `postgresql=19.0` | — | outline |
-| 4 | Tool Calling and MCP | `13.tool-calling-and-mcp` | senior | `java=27`, `spring-boot=4.2.1`, `spring-ai=2.1.1` | — | outline |
-| 5 | AI Observability and Evaluation | `13.ai-observability-and-evaluation` | senior | `java=27`, `spring-boot=4.2.1`, `spring-ai=2.1.1` | — | outline |
+| 1 | Spring AI 2.1 Fundamentals | `13.spring-ai-2-basics` | middle | `java=27`, `spring-boot=4.2.1`, `spring-ai=2.1.1` | `sources/excerpts/13-spring-ai-2-basics.md` (8 official source ids + 1 internal packet) | verified |
+| 2 | Chat Clients and Model Configuration | `13.chat-clients-and-models` | middle | `java=27`, `spring-boot=4.2.1`, `spring-ai=2.1.1` | `sources/excerpts/13-chat-clients-and-models.md` (7 official source ids + 1 internal packet) | verified |
+| 3 | RAG and Vector Stores | `13.rag-and-vector-stores` | senior | `java=27`, `spring-boot=4.2.1`, `spring-ai=2.1.1`, `postgresql=19.0` | `sources/excerpts/13-rag-and-vector-stores.md` (8 official source ids + 1 internal packet) | verified |
+| 4 | Tool Calling and MCP | `13.tool-calling-and-mcp` | senior | `java=27`, `spring-boot=4.2.1`, `spring-ai=2.1.1` | `sources/excerpts/13-tool-calling-and-mcp.md` (7 official source ids + 1 internal packet) | verified |
+| 5 | AI Observability and Evaluation | `13.ai-observability-and-evaluation` | senior | `java=27`, `spring-boot=4.2.1`, `spring-ai=2.1.1` | `sources/excerpts/13-ai-observability-and-evaluation.md` (7 official source ids + 1 internal packet) | verified |
 
 ## Engineering Craft
 

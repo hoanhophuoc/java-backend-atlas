@@ -2939,3 +2939,178 @@ sources:
     tier: 1
     verified_at: "2026-12-26"
     status: verified
+  - id: spring-ai-project-setup
+    name: 'Spring AI 2.1: Project Setup'
+    url: "https://docs.spring.io/spring-ai/reference/get-started/project-setup.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-2-1-1-release
+    name: 'Spring AI 2.1.1 and 2.0.4 Available Now'
+    url: "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-upgrade-2-1
+    name: 'Spring AI: Upgrading to 2.1'
+    url: "https://docs.spring.io/spring-ai/reference/upgrading/spring-ai-2-1.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-chatclient
+    name: 'Spring AI: Chat Client'
+    url: "https://docs.spring.io/spring-ai/reference/api/chatclient.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-structured-output
+    name: 'Spring AI: Structured Output'
+    url: "https://docs.spring.io/spring-ai/reference/api/structured-output.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-session
+    name: 'Spring AI: Session Memory'
+    url: "https://docs.spring.io/spring-ai/reference/api/session.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-session-chat-client
+    name: 'Spring AI: Session Memory with ChatClient'
+    url: "https://docs.spring.io/spring-ai/reference/api/session/chat-client.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-advisors
+    name: 'Spring AI: Advisors'
+    url: "https://docs.spring.io/spring-ai/reference/api/advisors.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-tools
+    name: 'Spring AI: Tool Calling'
+    url: "https://docs.spring.io/spring-ai/reference/api/tools.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-guardrails
+    name: 'Spring AI: Guardrails'
+    url: "https://docs.spring.io/spring-ai/reference/resilience/guardrails.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-rag
+    name: 'Spring AI: Retrieval Augmented Generation'
+    url: "https://docs.spring.io/spring-ai/reference/api/retrieval-augmented-generation.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-etl-pipeline
+    name: 'Spring AI: ETL Pipeline'
+    url: "https://docs.spring.io/spring-ai/reference/api/etl-pipeline.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-pgvector
+    name: 'Spring AI: PGvector Vector Store'
+    url: "https://docs.spring.io/spring-ai/reference/api/vectordbs/pgvector.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-mcp-overview
+    name: 'Spring AI: MCP Overview'
+    url: "https://docs.spring.io/spring-ai/reference/api/mcp/mcp-overview.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-mcp-annotations-server
+    name: 'Spring AI: MCP Annotations Server'
+    url: "https://docs.spring.io/spring-ai/reference/api/mcp/mcp-annotations-server.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-observability
+    name: 'Spring AI: Observability'
+    url: "https://docs.spring.io/spring-ai/reference/observability/index.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-testing
+    name: 'Spring AI: Evaluation Testing'
+    url: "https://docs.spring.io/spring-ai/reference/api/testing.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-usage-handling
+    name: 'Spring AI: Token Usage Handling'
+    url: "https://docs.spring.io/spring-ai/reference/api/usage-handling.html"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-test-module
+    name: 'Spring AI Test Module README'
+    url: "https://github.com/spring-projects/spring-ai/blob/main/spring-ai-test/README.md"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spring-ai-bom-metadata
+    name: 'Spring AI BOM Maven metadata'
+    url: "https://repo1.maven.org/maven2/org/springframework/ai/spring-ai-bom/maven-metadata.xml"
+    topic: spring-ai
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: mcp-specification
+    name: 'Model Context Protocol Specification'
+    url: "https://modelcontextprotocol.io/specification/"
+    topic: mcp
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: owasp-llm-top-10
+    name: 'OWASP Top 10 for LLM Applications'
+    url: "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+    topic: security
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: pgvector-readme
+    name: 'pgvector: Open-source vector similarity search for Postgres'
+    url: "https://github.com/pgvector/pgvector"
+    topic: postgresql
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: postgresql-19-docs
+    name: 'PostgreSQL 19 Documentation'
+    url: "https://www.postgresql.org/docs/19/index.html"
+    topic: postgresql
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: otel-genai-semconv
+    name: 'OpenTelemetry GenAI Semantic Conventions'
+    url: "https://opentelemetry.io/docs/specs/semconv/gen-ai/"
+    topic: observability
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified

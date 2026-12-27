@@ -1,0 +1,23 @@
+[versions]
+java = "27"
+spring-boot = "4.2.1"
+spring-ai = "2.1.1"
+
+[plugins]
+spring-boot = { id = "org.springframework.boot", version.ref = "spring-boot" }
+
+[libraries]
+spring-boot-bom = { module = "org.springframework.boot:spring-boot-dependencies", version.ref = "spring-boot" }
+spring-ai-bom = { module = "org.springframework.ai:spring-ai-bom", version.ref = "spring-ai" }
+spring-boot-webmvc = { module = "org.springframework.boot:spring-boot-starter-webmvc" }
+spring-boot-actuator = { module = "org.springframework.boot:spring-boot-starter-actuator" }
+spring-boot-validation = { module = "org.springframework.boot:spring-boot-starter-validation" }
+spring-boot-test = { module = "org.springframework.boot:spring-boot-starter-test" }
+spring-boot-webmvc-test = { module = "org.springframework.boot:spring-boot-starter-webmvc-test" }
+spring-ai-client-chat = { module = "org.springframework.ai:spring-ai-client-chat" }
+spring-ai-session = { module = "org.springframework.ai:spring-ai-session" }
+spring-ai-session-advisor = { module = "org.springframework.ai:spring-ai-session-advisor" }
+spring-ai-rag = { module = "org.springframework.ai:spring-ai-rag" }
+spring-ai-vector-store-advisor = { module = "org.springframework.ai:spring-ai-vector-store-advisor" }
+spring-ai-mcp-annotations = { module = "org.springframework.ai:spring-ai-mcp-annotations" }
+spring-ai-test = { module = "org.springframework.ai:spring-ai-test" }
