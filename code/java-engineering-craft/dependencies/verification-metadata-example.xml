@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Example only. Generate the real file with:
+     ./gradlew --write-verification-metadata sha256 help -->
+<verification-metadata xmlns="https://schema.gradle.org/dependency-verification">
+  <configuration>
+    <verify-metadata>true</verify-metadata>
+    <verify-signatures>false</verify-signatures>
+  </configuration>
+  <components>
+    <component group="org.springframework.boot" name="spring-boot-dependencies" version="4.2.1">
+      <artifact name="spring-boot-dependencies-4.2.1.pom">
+        <sha256 value="0000000000000000000000000000000000000000000000000000000000000000" />
+      </artifact>
+    </component>
+  </components>
+</verification-metadata>

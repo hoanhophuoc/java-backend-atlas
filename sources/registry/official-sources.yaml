@@ -3114,3 +3114,227 @@ sources:
     tier: 1
     verified_at: "2026-12-26"
     status: verified
+  - id: sonar-quality-gates
+    name: 'SonarQube Server 2026.6: Understanding quality gates'
+    url: "https://docs.sonarsource.com/sonarqube-server/quality-standards-administration/managing-quality-gates/introduction-to-quality-gates"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: sonar-new-code
+    name: 'SonarQube Server: Quality standards and new code'
+    url: "https://docs.sonarsource.com/sonarqube-server/user-guide/about-new-code"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: sonar-metrics
+    name: 'SonarQube Server: Understanding measures and metrics'
+    url: "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: sonar-fudge-factor
+    name: 'SonarQube Server: Managing a project quality gate'
+    url: "https://docs.sonarsource.com/sonarqube-server/project-administration/adjusting-analysis/changing-quality-gate-and-fudge-factor"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: error-prone
+    name: Error Prone documentation
+    url: "https://errorprone.info/"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spotbugs
+    name: SpotBugs documentation
+    url: "https://spotbugs.github.io/"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spotless
+    name: Spotless documentation
+    url: "https://github.com/diffplug/spotless"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: jacoco
+    name: JaCoCo documentation
+    url: "https://www.jacoco.org/jacoco/trunk/doc/"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: pitest
+    name: PIT mutation testing documentation
+    url: "https://pitest.org/"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: conventional-commits
+    name: Conventional Commits 1.0.0 specification
+    url: "https://www.conventionalcommits.org/en/v1.0.0/"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: git-docs
+    name: Git reference documentation
+    url: "https://git-scm.com/docs"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: pro-git
+    name: Pro Git book
+    url: "https://git-scm.com/book/en/v2"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: github-merge-queue
+    name: 'GitHub Docs: Managing a merge queue'
+    url: "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: github-protected-branches
+    name: 'GitHub Docs: About protected branches'
+    url: "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: google-eng-practices-review
+    name: 'Google Engineering Practices: Code Review'
+    url: "https://google.github.io/eng-practices/review/"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: google-eng-practices-standard
+    name: 'Google Engineering Practices: The Standard of Code Review'
+    url: "https://google.github.io/eng-practices/review/reviewer/standard.html"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: google-eng-practices-looking-for
+    name: 'Google Engineering Practices: What to Look For In a Code Review'
+    url: "https://google.github.io/eng-practices/review/reviewer/looking-for.html"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: google-eng-practices-developer
+    name: 'Google Engineering Practices: The CL Author Guide'
+    url: "https://google.github.io/eng-practices/review/developer/"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: google-tech-writing
+    name: 'Google Technical Writing Courses'
+    url: "https://developers.google.com/tech-writing/overview"
+    topic: documentation
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: google-cloud-adr
+    name: 'Google Cloud Architecture Center: Architecture decision records overview'
+    url: "https://docs.cloud.google.com/architecture/architecture-decision-records"
+    topic: documentation
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: write-the-docs-docs-as-code
+    name: 'Write the Docs: Docs as Code'
+    url: "https://www.writethedocs.org/guide/docs-as-code/"
+    topic: documentation
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: refactoring-catalog
+    name: 'Martin Fowler: Catalog of Refactorings'
+    url: "https://refactoring.com/catalog/"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: strangler-fig
+    name: 'Martin Fowler: Strangler Fig'
+    url: "https://martinfowler.com/bliki/StranglerFigApplication.html"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: legacy-seam
+    name: 'Martin Fowler: Legacy Seam'
+    url: "https://martinfowler.com/bliki/LegacySeam.html"
+    topic: quality
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: owasp-dependency-check
+    name: 'OWASP Dependency-Check'
+    url: "https://owasp.org/www-project-dependency-check/"
+    topic: security
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: dependency-check-gradle
+    name: 'OWASP Dependency-Check Gradle Plugin'
+    url: "https://dependency-check.github.io/DependencyCheck/dependency-check-gradle/index.html"
+    topic: security
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: trivy-sbom
+    name: 'Trivy: SBOM'
+    url: "https://trivy.dev/latest/docs/supply-chain/sbom/"
+    topic: security
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: renovate-docs
+    name: 'Mend Renovate CLI documentation'
+    url: "https://docs.renovatebot.com/"
+    topic: security
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: cisa-kev
+    name: 'CISA Known Exploited Vulnerabilities Catalog'
+    url: "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    topic: security
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: first-epss
+    name: 'FIRST: Exploit Prediction Scoring System (EPSS)'
+    url: "https://www.first.org/epss/"
+    topic: security
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: syft
+    name: 'Anchore Syft'
+    url: "https://github.com/anchore/syft"
+    topic: security
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: spdx
+    name: 'SPDX specification'
+    url: "https://spdx.dev/"
+    topic: security
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified

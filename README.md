@@ -55,8 +55,8 @@ Read `AGENTS.md` before editing. Non-negotiables:
 
 Phase 0 (foundation) complete. Book verdicts re-verified against live sources
 (`audits/books/BOOK_VERIFICATION.md`), coverage sheet added, and book text extracted
-locally for all 104 active in-scope books. Phase 1 is in progress: 76 chapters are verified,
-9 remain `outline`, and 24 runnable labs pass on Java 27 / Spring Boot 4.2.1
-(543 tests). The latest completed volume is Volume 13 Spring AI
-(`code/java-spring-ai/`, 52 tests). See `meta/STATE.md`
+locally for all 104 active in-scope books. Phase 1 is in progress: 81 chapters are verified,
+4 remain `outline`, and 25 runnable labs pass on Java 27 / Spring Boot 4.2.1
+(594 tests). The latest completed volume is Volume 14 Engineering Craft
+(`code/java-engineering-craft/`, 51 tests). See `meta/STATE.md`
 for live status and `meta/sessions/NEXT-SESSION.md` for the next resume prompt.

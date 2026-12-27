@@ -410,3 +410,27 @@ versions:
     source_url: "https://www.graalvm.org/downloads/"
     note: "Spring Boot 4.2.1 system requirements state GraalVM 25 or above and Native Build Tools 1.1.18; current GraalVM downloads are 25i/25.0 LTS and SDKMAN lists 25.6.5.1-graal. No GraalVM JDK 27 distribution was listed at verification; the Volume 12 lab runs JVM tests on Java 27 and does not compile a native image."
     affects: ["12-build-delivery"]
+
+  - key: sonarqube
+    name: SonarQube Server
+    current: "2026.6"
+    verified_at: "2026-12-26"
+    source_url: "https://docs.sonarsource.com/sonarqube-server/quality-standards-administration/managing-quality-gates/introduction-to-quality-gates"
+    note: "Current SonarQube Server documentation is versioned 2026.6; Sonar way lists four new-code conditions (0 new issues, all new Security Hotspots reviewed, coverage >= 80%, duplication <= 3%). Docs also state Security Hotspots are being phased out in favor of vulnerabilities/security issues."
+    affects: ["14-engineering-craft"]
+
+  - key: conventional-commits
+    name: Conventional Commits
+    current: "1.0.0"
+    verified_at: "2026-12-26"
+    source_url: "https://www.conventionalcommits.org/en/v1.0.0/"
+    note: "Conventional Commits specification version 1.0.0; fix=PATCH, feat=MINOR, BREAKING CHANGE or ! = MAJOR."
+    affects: ["14-engineering-craft"]
+
+  - key: madr
+    name: Markdown Architectural Decision Records (MADR)
+    current: "4.0.0"
+    verified_at: "2026-12-26"
+    source_url: "https://adr.github.io/madr/"
+    note: "MADR 4.0.0 released 2024-09-17 per the MADR project site; template sections include Context and Problem Statement, Considered Options, Decision Outcome, Consequences, and Confirmation."
+    affects: ["14-engineering-craft"]

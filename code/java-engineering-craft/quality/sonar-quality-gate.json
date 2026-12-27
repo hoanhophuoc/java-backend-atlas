@@ -1,0 +1,35 @@
+{
+  "name": "craft-new-code",
+  "description": "Sonar way-style gate focused on new code, mirrored by QualityGatePolicy in the lab.",
+  "conditions": [
+    {
+      "metric": "new_issues",
+      "operator": "GT",
+      "threshold": 0,
+      "description": "No new issues are introduced"
+    },
+    {
+      "metric": "new_security_hotspots_reviewed",
+      "operator": "LT",
+      "threshold": 100,
+      "description": "All new Security Hotspots are reviewed"
+    },
+    {
+      "metric": "new_coverage",
+      "operator": "LT",
+      "threshold": 80,
+      "description": "New code test coverage is at least 80.0%"
+    },
+    {
+      "metric": "new_duplicated_lines_density",
+      "operator": "GT",
+      "threshold": 3,
+      "description": "Duplication in new code is at most 3.0%"
+    }
+  ],
+  "smallChangeFudgeFactor": {
+    "enabled": true,
+    "minimumNewLines": 20,
+    "note": "Coverage and duplication conditions are ignored below 20 new lines, matching the SonarQube quality gate fudge factor."
+  }
+}

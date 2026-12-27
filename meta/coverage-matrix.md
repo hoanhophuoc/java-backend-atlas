@@ -186,11 +186,13 @@ _Books: Pragmatic Programmer, A Philosophy of Software Design 2e, Refactoring 2e
 
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
-| 1 | Code Quality, Static Analysis, and SonarQube | `14.code-quality-and-sonarqube` | middle | `java=27`, `gradle=9.9.4` | — | outline |
-| 2 | Code Review and Git Workflow | `14.code-review-and-git-workflow` | junior | — | — | outline |
-| 3 | Technical Writing, API Docs, and ADRs | `14.technical-writing-and-adrs` | middle | — | — | outline |
-| 4 | Refactoring Brownfield Codebases | `14.refactoring-brownfield-codebases` | senior | `java=27`, `spring-boot=4.2.1` | — | outline |
-| 5 | Dependency Hygiene and Supply Chain Security | `14.dependency-and-security-hygiene` | senior | `java=27`, `gradle=9.9.4` | — | outline |
+| 1 | Code Quality, Static Analysis, and SonarQube | `14.code-quality-and-sonarqube` | middle | `java=27`, `gradle=9.9.4`, `spring-boot=4.2.1`, `sonarqube=2026.6` | `sources/excerpts/14-code-quality-and-sonarqube.md` (10 official source ids + 1 internal packet) | verified |
+| 2 | Code Review and Git Workflow | `14.code-review-and-git-workflow` | junior | `java=27`, `gradle=9.9.4`, `spring-boot=4.2.1`, `conventional-commits=1.0.0` | `sources/excerpts/14-code-review-and-git-workflow.md` (9 official source ids + 1 internal packet) | verified |
+| 3 | Technical Writing, API Docs, and ADRs | `14.technical-writing-and-adrs` | middle | `java=27`, `spring-boot=4.2.1`, `madr=4.0.0` | `sources/excerpts/14-technical-writing-and-adrs.md` (6 official source ids + 1 internal packet) | verified |
+| 4 | Refactoring Brownfield Codebases | `14.refactoring-brownfield-codebases` | senior | `java=27`, `gradle=9.9.4`, `spring-boot=4.2.1` | `sources/excerpts/14-refactoring-brownfield-codebases.md` (6 official source ids + 1 internal packet) | verified |
+| 5 | Dependency Hygiene and Supply Chain Security | `14.dependency-and-security-hygiene` | senior | `java=27`, `gradle=9.9.4`, `spring-boot=4.2.1`, `cyclonedx=1.7`, `slsa=1.2` | `sources/excerpts/14-dependency-and-security-hygiene.md` (12 official source ids + 1 internal packet) | verified |
+
+Lab: `code/java-engineering-craft/` (51 tests; artifacts under `quality/`, `review/`, `docs/`, `refactor/`, `dependencies/`).
 
 ## Career
 

@@ -1,0 +1,6 @@
+unit=2500,qty=2,tier=VIP,rush=true,coupon=10 => 5025
+unit=1000,qty=12,tier=GOLD,rush=false,coupon=0 => 10260
+unit=1999,qty=3,tier=STANDARD,rush=true,coupon=50 => 5398
+unit=333,qty=7,tier=STANDARD,rush=false,coupon=5 => 2214
+unit=500,qty=10,tier=VIP,rush=true,coupon=25 => 4228
+unit=100,qty=1,tier=STANDARD,rush=false,coupon=0 => 100
