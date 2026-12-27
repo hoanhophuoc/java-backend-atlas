@@ -200,7 +200,9 @@ _Books: Software Engineer's Guidebook, Staff Engineer, Staff Engineer's Path, Mi
 
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
-| 1 | Junior to Staff: Expectations at Each Level | `15.engineering-levels` | junior | — | — | outline |
-| 2 | System Design Interviews | `15.system-design-interviews` | senior | — | — | outline |
-| 3 | Portfolio, Writing, and Communication | `15.portfolio-and-communication` | middle | — | — | outline |
-| 4 | Continuous Learning and Staying Current | `15.continuous-learning` | junior | — | — | outline |
+| 1 | Junior to Staff: Expectations at Each Level | `15.engineering-levels` | junior | `java=27`, `gradle=9.9.4`, `spring-boot=4.2.1` | `sources/excerpts/15-engineering-levels.md` (6 official source ids + 1 internal packet) | verified |
+| 2 | System Design Interviews | `15.system-design-interviews` | senior | `java=27`, `gradle=9.9.4`, `spring-boot=4.2.1`, `postgresql=19.0`, `kafka=4.4.0` | `sources/excerpts/15-system-design-interviews.md` (8 official source ids + 1 internal packet) | verified |
+| 3 | Portfolio, Writing, and Communication | `15.portfolio-and-communication` | middle | `java=27`, `gradle=9.9.4`, `spring-boot=4.2.1` | `sources/excerpts/15-portfolio-and-communication.md` (5 official source ids + 1 internal packet) | verified |
+| 4 | Continuous Learning and Staying Current | `15.continuous-learning` | junior | `java=27`, `gradle=9.9.4`, `spring-boot=4.2.1`, `postgresql=19.0`, `kafka=4.4.0` | `sources/excerpts/15-continuous-learning.md` (8 official source ids + 1 internal packet) | verified |
+
+Lab: `code/java-career/` (47 tests; artifacts under `levels/`, `interview/`, `portfolio/`, `learning/`).

@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: java-career
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

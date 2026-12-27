@@ -3338,3 +3338,122 @@ sources:
     tier: 1
     verified_at: "2026-12-26"
     status: verified
+  - id: openjdk-jdk27
+    name: OpenJDK JDK 27 project page
+    url: "https://openjdk.org/projects/jdk/27/"
+    topic: java
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: gitlab-career-framework
+    name: GitLab Engineering Career Framework
+    url: "https://handbook.gitlab.com/handbook/engineering/careers/matrix/"
+    topic: career
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: gitlab-career-framework-staff
+    name: 'GitLab Engineering Career Framework: Staff'
+    url: "https://handbook.gitlab.com/handbook/engineering/careers/matrix/staff/"
+    topic: career
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: dropbox-career-framework
+    name: Dropbox Engineering Career Framework
+    url: "https://dropbox.github.io/dbx-career-framework/"
+    topic: career
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: dropbox-ic4-software-engineer
+    name: 'Dropbox Engineering Career Framework: IC4 Software Engineer'
+    url: "https://dropbox.github.io/dbx-career-framework/ic4_software_engineer.html"
+    topic: career
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: aws-well-architected-definitions
+    name: 'AWS Well-Architected Framework: Definitions'
+    url: "https://docs.aws.amazon.com/wellarchitected/latest/framework/definitions.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: aws-well-architected-design-principles
+    name: 'AWS Well-Architected Framework: General design principles'
+    url: "https://docs.aws.amazon.com/wellarchitected/latest/framework/general-design-principles.html"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: azure-design-principles
+    name: 'Azure Architecture Center: Design principles for Azure applications'
+    url: "https://learn.microsoft.com/en-us/azure/architecture/guide/design-principles/"
+    topic: architecture
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: google-sre-slo
+    name: 'Google SRE Book: Service Level Objectives'
+    url: "https://sre.google/sre-book/service-level-objectives/"
+    topic: reliability
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: google-rework-structured-interviewing
+    name: 'Google re:Work: A guide to structured interviewing for better hiring practices'
+    url: "https://rework.withgoogle.com/intl/en/guides/a-guide-to-structured-interviewing-for-better-hiring-practices"
+    topic: career
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: github-about-readmes
+    name: 'GitHub Docs: About the repository README file'
+    url: "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+    topic: documentation
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: github-profile-readme
+    name: 'GitHub Docs: Managing your profile README'
+    url: "https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme"
+    topic: career
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: github-profile-resume
+    name: 'GitHub Docs: Using your GitHub profile to enhance your resume'
+    url: "https://docs.github.com/en/account-and-profile/tutorials/using-your-github-profile-to-enhance-your-resume"
+    topic: career
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: gitlab-talent-development
+    name: 'GitLab Handbook: Talent Development'
+    url: "https://handbook.gitlab.com/handbook/people-group/learning-and-development/"
+    topic: career
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: github-advisory-database
+    name: 'GitHub Docs: GitHub Advisory Database'
+    url: "https://docs.github.com/en/code-security/security-advisories/working-with-global-security-advisories-from-the-github-advisory-database/about-the-github-advisory-database"
+    topic: security
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: kafka-4-4-announcement
+    name: Apache Kafka 4.4.0 Release Announcement
+    url: "https://kafka.apache.org/blog/2026/10/22/apache-kafka-4.4.0-release-announcement"
+    topic: messaging
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified
+  - id: postgresql-19-release-notes
+    name: PostgreSQL 19 Release Notes
+    url: "https://www.postgresql.org/docs/19/release-19.html"
+    topic: postgresql
+    tier: 1
+    verified_at: "2026-12-26"
+    status: verified

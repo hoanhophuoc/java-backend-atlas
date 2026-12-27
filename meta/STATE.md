@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-26
 **Branch:** `phase-0-foundation`
-**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (81 verified chapters; latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework 7.1.1 completed on 2026-12-23; the Boot 3-to-4 migration outline is deleted; orientation chapters 01–04, Persistence volume 03 chapters 01–05, Data Stores volume 04 chapters 01–06, Messaging & EDA volume 05 chapters 01–05, API Design volume 06 chapters 01–06, Security volume 07 chapters 01–06, Testing volume 08 chapters 01–05, Architecture volume 09 chapters 01–05, Distributed Systems volume 10 chapters 01–05, Observability & JVM volume 11 chapters 01–05, Build & Delivery volume 12 chapters 01–06, Spring AI volume 13 chapters 01–05, and Engineering Craft volume 14 chapters 01–05 authored and verified; 4 outlines and 25 labs exist).
+**Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (85 verified chapters; latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework 7.1.1 completed on 2026-12-23; the Boot 3-to-4 migration outline is deleted; orientation chapters 01–04, Persistence volume 03 chapters 01–05, Data Stores volume 04 chapters 01–06, Messaging & EDA volume 05 chapters 01–05, API Design volume 06 chapters 01–06, Security volume 07 chapters 01–06, Testing volume 08 chapters 01–05, Architecture volume 09 chapters 01–05, Distributed Systems volume 10 chapters 01–05, Observability & JVM volume 11 chapters 01–05, Build & Delivery volume 12 chapters 01–06, Spring AI volume 13 chapters 01–05, Engineering Craft volume 14 chapters 01–05, and Career volume 15 chapters 01–04 authored and verified; 0 outlines and 26 labs exist).
 
 ## Verified snapshot (2026-12-26)
 
@@ -122,7 +122,7 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
   for chapter 04 on 2026-12-22, plus a corrected error-responses URL; 8 official configuration, profile, metadata, test-utility, and Javadoc sources   for chapter 05 on 2026-12-22, plus 24 official testing, Testcontainers, JUnit 6, and
   4.2.1 BOM sources for chapter 06 on 2026-12-23, plus 2 revision sources:
   RestTestClient.BodySpec 7.1.1 Javadoc and Testcontainers 2.0.5 PostgreSQLContainer
-  source; plus AssertJ 3.27.7, Mockito 5.24.0, JUnit 6.1.3 user-guide pages, AssertJ/Mockito/Pact/JMH/WireMock/JSON Schema sources, and 18 new Wave 08 testing entries on 2026-12-23, plus 26 architecture entries for Spring Modulith 2.2, ArchUnit 1.5.1, ADR/MADR, hexagonal/clean architecture, microservices patterns, Kubernetes probes, and event/JPA references on 2026-12-23, plus 36 distributed-systems entries for Resilience4j 2.4.0, Caffeine 3.3.1, AWS/Azure/SRE reliability guidance, RFC 9110/9111/6585, the IETF Idempotency-Key draft, Stripe, PostgreSQL 19, Spring Data JPA/Redis/Kafka, Redis eviction/cache-aside, and Raft/etcd/Jepsen references on 2026-12-23, plus 38 observability/JVM entries for OpenTelemetry, Micrometer, Micrometer Tracing, Spring Boot 4.2 observability, JDK 27 JFR/jcmd/jstack/GC tuning, JEPs 522/523/534/536, Google SRE SLO/alerting/postmortems, Prometheus alerting/Alertmanager, and async-profiler on 2026-12-23, plus 64 Volume 12 build/delivery entries for Gradle 9.9.4, Docker/OCI, Kubernetes 1.38, GitHub OIDC/attestations, SLSA 1.2, Sigstore, CycloneDX 1.7, DORA, Argo CD, AWS, and GraalVM Native Image/Spring AOT on 2026-12-26, plus 25 Volume 13 Spring AI/MCP/OWASP/pgvector/OTel entries on 2026-12-26, plus 32 Volume 14 quality/review/docs/refactoring/dependency entries on 2026-12-26; 476 tier-1 sources).
+  source; plus AssertJ 3.27.7, Mockito 5.24.0, JUnit 6.1.3 user-guide pages, AssertJ/Mockito/Pact/JMH/WireMock/JSON Schema sources, and 18 new Wave 08 testing entries on 2026-12-23, plus 26 architecture entries for Spring Modulith 2.2, ArchUnit 1.5.1, ADR/MADR, hexagonal/clean architecture, microservices patterns, Kubernetes probes, and event/JPA references on 2026-12-23, plus 36 distributed-systems entries for Resilience4j 2.4.0, Caffeine 3.3.1, AWS/Azure/SRE reliability guidance, RFC 9110/9111/6585, the IETF Idempotency-Key draft, Stripe, PostgreSQL 19, Spring Data JPA/Redis/Kafka, Redis eviction/cache-aside, and Raft/etcd/Jepsen references on 2026-12-23, plus 38 observability/JVM entries for OpenTelemetry, Micrometer, Micrometer Tracing, Spring Boot 4.2 observability, JDK 27 JFR/jcmd/jstack/GC tuning, JEPs 522/523/534/536, Google SRE SLO/alerting/postmortems, Prometheus alerting/Alertmanager, and async-profiler on 2026-12-23, plus 64 Volume 12 build/delivery entries for Gradle 9.9.4, Docker/OCI, Kubernetes 1.38, GitHub OIDC/attestations, SLSA 1.2, Sigstore, CycloneDX 1.7, DORA, Argo CD, AWS, and GraalVM Native Image/Spring AOT on 2026-12-26, plus 25 Volume 13 Spring AI/MCP/OWASP/pgvector/OTel entries on 2026-12-26, plus 32 Volume 14 quality/review/docs/refactoring/dependency entries on 2026-12-26, plus 17 Volume 15 career/architecture/reliability/portfolio/learning entries on 2026-12-26; 493 tier-1 sources).
 - **GitHub stars audit (2026-12-20 snapshot, read-only):** 2,381 starred repos classified
   into 21 categories (`audits/stars/categories/`, `audits/stars/star-categories.json`);
   `audits/stars/STARS_AUDIT.md`, `meta/star-guidelines.md`, local star dump
@@ -135,7 +135,7 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
 - **Agent memory (2026-12-20):** Basic Memory 0.18.5 project `central` at
   `~/.agents/memory`; MCP added to OpenCode, Codex, Freebuff; shared global AGENTS
   section added. Backups `*.bak-2026-12-20`.
-- **Book outline:** 16 volumes, 85 chapters; **81 verified**
+- **Book outline:** 16 volumes, 85 chapters; **85 verified**
   (`01.java-27-overview`, `01.language-features`, `01.virtual-threads`,
   `01.structured-concurrency-scoped-values`, `01.collections-streams-generics`,
   `01.jvm-memory-and-gc`, `01.jvm-performance-profiling`,
@@ -172,8 +172,9 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
   `13.tool-calling-and-mcp`, `13.ai-observability-and-evaluation`,
   `14.code-quality-and-sonarqube`, `14.code-review-and-git-workflow`,
   `14.technical-writing-and-adrs`, `14.refactoring-brownfield-codebases`,
-  `14.dependency-and-security-hygiene`),
-  4 outline.
+  `14.dependency-and-security-hygiene`, `15.engineering-levels`, `15.system-design-interviews`,
+  `15.portfolio-and-communication`, `15.continuous-learning`),
+  0 outline.
   On 2026-12-22 all 75 files that were then outlines received chapter-specific detailed outlines,
   and `meta/style-guide.md` + `meta/authoring-protocol.md` were raised to a deeper
   chapter standard. On 2026-12-23 the 72 outlines outside the excluded migration topic
@@ -246,7 +247,13 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
   `code/java-build-delivery/`. Observed gates after that batch: 76 verified / 9 outline,
   verify_kb 85 pages / 0 errors, 52 version rows / 419 official sources valid, 70 unit
   tests OK, all 24 labs pass on Java 27 (543 tests), zensical build OK,
-  `git diff --check` OK. See `meta/sessions/2026-12-26-build-delivery-batch.md`.
+  `git diff --check` OK. See `meta/sessions/2026-12-26-build-delivery-batch.md`. On 2026-12-26
+  all four Volume 15 Career chapters were authored and verified with packets `sources/excerpts/15-*.md`,
+  verification records `meta/verifications/15-*.md`, four independent fresh-context source checks,
+  and the 47-test lab `code/java-career/`. Observed gates after that batch: 85 verified / 0 outline,
+  verify_kb 85 pages / 0 errors, 55 version rows / 493 official sources valid, 70 unit tests OK,
+  all 26 labs pass on Java 27 (641 tests), zensical build OK, `git diff --check` OK. See
+  `meta/sessions/2026-12-26-career-batch.md`.
   - **2026-12-25 Testing Volume 08:** `code/java-testing/` (Java 27, Spring Boot 4.2.1, JUnit 6.1.3, AssertJ 3.27.7, Mockito 5.24.0, Testcontainers 2.0.5, PostgreSQL 19, NetworkNT 3.0.9): 58 tests across `TestingStrategyTest` (5), `JUnit6AssertJTest` (22 including nested soft assertions), `TestcontainersIntegrationTest` (5), `BookControllerSliceTest` (6), `BookRepositorySliceTest` (4), `BookJsonSliceTest` (3), `CatalogClientSliceTest` (2), `ContractTest` (5), `E2eSmokeTest` (3), `PerformanceSmokeTest` (2); strategy artifact `testing/test-strategy.md`; contracts under `src/test/resources/contracts/`.
   - **2026-12-25 Architecture Volume 09:** `code/java-architecture/` (Java 27, Spring Boot 4.2.1, Spring Modulith 2.2.0, ArchUnit 1.5.1, H2): 41 tests across `ModularMonolithTest` (5), `ModulithViolationTest` (2), `ConsumerBoundaryTest` (4 rules), `ModuleEventsIntegrationTest` (2), `ModuleEventsRegistryTest` (1), `ModuleEventsCleanupTest` (1), `CatalogModuleIntegrationTest` (2), `LoanTest` (6), `LoanPersistenceTest` (2), `SendNotificationUseCaseTest` (3), `NotificationControllerTest` (2), `HexagonalArchitectureTest` (6 rules), `ArchitectureArtifactsTest` (5); ADR/trade-off/canvas artifacts under `architecture/`.
   - **2026-12-25 Distributed Systems Volume 10:** `code/java-distributed-systems/` (Java 27, Spring Boot 4.2.1, Resilience4j 2.4.0, Caffeine 3.3.1, PostgreSQL 19.0, Redis 8.12.2, Testcontainers 2.0.5): 40 tests across `FailureModesTest` (5), `HttpTimeoutTest` (2), `QuorumTest` (2), `SagaTest` (3), `ConsistencyIntegrationTest` (5), `ResiliencePatternsTest` (8), `IdempotencyIntegrationTest` (6), `CachingIntegrationTest` (5), and `CatalogCacheUnitTest` (4); verification records under `meta/verifications/10-*.md`.
@@ -254,7 +261,13 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
   - **2026-12-26 Build & Delivery Volume 12:** `code/java-build-delivery/` (Java 27, Spring Boot 4.2.1, Spring Web MVC, Actuator, GraalVM runtime hints, SnakeYAML): 40 tests across `BuildPolicyTest` (6), `DockerfileAuditTest` (5), `KubernetesManifestTest` (6), `SpringBootProbesIntegrationTest` (3), `PipelineSecurityTest` (4), `DoraMetricsTest` (2), `SlsaAssessmentTest` (2), `AwsArtifactsTest` (4), `AwsLogicTest` (4), and `NativeImageHintsTest` (4); artifacts under `delivery/`; verification records under `meta/verifications/12-*.md`.
   - **2026-12-26 Spring AI Volume 13:** `code/java-spring-ai/` (Java 27, Spring Boot 4.2.1, Spring AI 2.1.1, Spring Web MVC, Actuator, Validation, MCP annotations): 52 tests across `AiBasicsTest` (8), `ChatClientsAndModelsTest` (9), `RagVectorStoreTest` (8), `ToolCallingAndMcpTest` (9), `AiObservabilityAndEvaluationTest` (9), `AiWebIntegrationTest` (6), and `AiArtifactsTest` (3); artifacts under `ai/`; verification records under `meta/verifications/13-*.md`.
   - **2026-12-26 Engineering Craft Volume 14:** `code/java-engineering-craft/` (Java 27, Spring Boot 4.2.1, Spring Web MVC, Actuator, Validation): 51 tests across `QualityGateTest` (8), `SuppressionAndSonarConfigTest` (5), `ReviewAndGitWorkflowTest` (9), `DocsAndAdrTest` (8), `RefactorCharacterizationTest` (8), `DependencyHygieneTest` (7), `CraftArtifactsTest` (5), and `CraftApplicationTest` (1); artifacts under `quality/`, `review/`, `docs/`, `refactor/`, and `dependencies/`; verification records under `meta/verifications/14-*.md`.
+  - **2026-12-26 Career Volume 15:** `code/java-career/` (Java 27, Spring Boot 4.2.1, Spring Web MVC, Actuator, Validation): 47 tests across `CareerLevelsTest` (11), `SystemDesignInterviewTest` (10), `PortfolioAndCommunicationTest` (10), `ContinuousLearningTest` (10), `CareerArtifactsTest` (5), and `CareerApplicationTest` (1); artifacts under `levels/`, `interview/`, `portfolio/`, and `learning/`; verification records under `meta/verifications/15-*.md`.
 - **Verified chapters and code:**
+  - `book/15-career/` chapters 01–04 (`15.engineering-levels`, `15.system-design-interviews`,
+    `15.portfolio-and-communication`, `15.continuous-learning`) + packets
+    `sources/excerpts/15-*.md` + verification records `meta/verifications/15-*.md`;
+    code `code/java-career/` (47 tests; artifacts under `levels/`, `interview/`,
+    `portfolio/`, `learning/`); verified 2026-12-26.
   - `book/00-orientation/` chapters 01–04 (`00.how-to-use-this-bible`,
     `00.learning-paths`, `00.backend-mental-models`,
     `00.source-tiers-and-verification`) + packets `sources/excerpts/00-*.md` +
