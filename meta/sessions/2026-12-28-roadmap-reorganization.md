@@ -56,8 +56,26 @@ and Data Stores (9); 10 Persistence JPA (8); 11 Testing (7); 12 Security (8);
 85 existing chapters (01.05 splits into three, 06.06 splits into GraphQL + gRPC,
 02.06 merges into 11.4).
 
-**Next:** owner approves the 24-volume/204-chapter order, volume 01, Java/Spring
-splits, data reorder, and structural moves. Then: structural renumber commit
-(mechanical, no content rewrite), pilot rewrite of `05-ioc-container-and-beans`
-(was `02-...`), then rewrites in the new volume order, then new chapters in their
-new volumes.
+**Approval (2026-12-28):** the owner approved the 24-volume order, volume 01, the
+Java/Spring splits, the data reorder, and the structural moves, and asked for a
+volume-by-volume review of 00–23 to prove each runs from basics to advanced with
+nothing missing.
+
+**Revision 4 (same day) — per-volume completeness review.** Reviewed all 24 volume
+outlines and all 85 existing chapters at outline level (title, section template,
+H2/H3 headings, word count). Findings: all 85 are mapped in §6; 79 of 85 are under
+5,000 words (15 under 2,000), so every existing chapter still needs the rewrite to
+the new depth standard. Added §5A (per-volume review, 00–23) and 9 net chapters
+(204 → 213): 02.2 Maven essentials and build-tool selection; 03.10 annotations,
+reflection, and dynamic proxies; 08.7 views/functions/triggers/procedures; 08.8 SQL
+transactions; 15.9 distributed coordination and workflow; 17.4 frontend toolchain
+and project setup; 22.10 HoldFast M8 delivery and production infrastructure (old M8
+becomes M9); 23.4/23.5 split (coding interviews; concurrency, machine-coding, SQL,
+behavioral rounds) and 23.6 offers/negotiation/onboarding. Scope expansions inside
+existing chapters were written into §5 and listed per volume in §5A. Updated §4
+table and counts, §6 mapping (01.01 → 03.12, 15.04 → 23.7), §7 interview track, §8
+dependency numbers, §9 approved, §10 resolved, STATE, NEXT-SESSION.
+
+**Next:** structural renumber commit (mechanical, no content rewrite), pilot
+rewrite of `05-ioc-container-and-beans` (05.2, was `02-...`), then rewrites in the
+new volume order, then new chapters in their new volumes.

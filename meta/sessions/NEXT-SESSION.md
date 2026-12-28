@@ -18,20 +18,23 @@ a running example; Mermaid only where it clarifies; official docs fetched with
 `python3 scripts/official_docs.py fetch|sections|search|read <source-id>` (cache in
 gitignored `sources/official-cache/`). No Graphify/RTK/Context Mode.
 
-Q12–Q15 approved (`ok`). The owner requires a full roadmap reorder before any
-rewrite. Proposal: `audits/gaps/ROADMAP_REORGANIZATION_2026-12.md` (revision 3: 24 volumes,
-204 chapters, zero-to-master outline, see
+Q12–Q15 approved (`ok`) and the 24-volume order **approved by the owner on
+2026-12-28**. `audits/gaps/ROADMAP_REORGANIZATION_2026-12.md` is now **revision 4:
+24 volumes, 213 chapters**, zero-to-master outline, with a volume-by-volume review
+of all 24 volumes and all 85 existing chapters in §5A (see
 `meta/sessions/2026-12-28-roadmap-reorganization.md`). It adds Computer and Web
 Foundations (01), splits Java into 03/04 and Spring into 05/06, adds SQL (08), and
 adds foundation chapters to every domain; all 85 existing chapters have a mapped
-new home (roadmap §6).
+new home (roadmap §6). Revision 4 added 9 net chapters: 02.2 Maven, 03.10
+annotations/reflection/proxies, 08.7 database objects, 08.8 SQL transactions, 15.9
+distributed coordination/workflow, 17.4 frontend toolchain, 22.10 HoldFast delivery
+milestone, 23.6 offers/negotiation, and the 23.4 → 23.4/23.5 split.
 
 Tasks this session, in order:
-1. Check the owner's approval of the 24-volume/204-chapter order, the new volume 01,
-   the Java and Spring volume splits, the data reorder, and the structural moves
-   (Gradle → volume 02; `02.06` testing slices merges into `11 Testing`; `01.05`
-   and `06.06` splits), roadmap §10.
-2. After approval: structural renumber commit (pure move, no content rewrite; keep
+1. ~~Check the owner's approval~~ Done 2026-12-28: the 24-volume order, volume 01,
+   the Java and Spring splits, the data reorder, the structural moves, and the
+   revision-4 completeness review are approved.
+2. Structural renumber commit (pure move, no content rewrite; keep
    all 85 chapters `verified`, keep labs in `code/`, update ids, links, excerpts,
    verifications, READMEs, coverage matrix, index, learning paths; gates green).
 3. Pilot rewrite of the IoC chapter (now volume 05, `05-ioc-container-and-beans`) to
