@@ -3,7 +3,7 @@
 **Last updated:** 2026-12-28
 **Branch:** `phase-0-foundation`
 **Repository:** renamed to `hoanhophuoc/java-backend-atlas` (`origin` updated); book title is now **Java Backend Atlas**; local folder name unchanged.
-**Book standard (2026-12-28):** every technical chapter needs ≥10 tier-1 official sources (reference docs + API/Javadoc + release notes/JEP/spec where they exist), book voice with a running example, Mermaid only when it clarifies, ≥10,000 words technical / ≥6,000 conceptual, no hard cap. Official docs are fetched with `scripts/official_docs.py` into gitignored `sources/official-cache/`. Curriculum proposal for hyperscale + full-stack is at `audits/gaps/CURRICULUM_PROPOSAL_2026-12.md` (Q12–Q15 approved 2026-12-28). Roadmap reorder before any rewrite is at `audits/gaps/ROADMAP_REORGANIZATION_2026-12.md` (revision 2: 21 volumes, 153 chapters; adds SQL and Relational Data Modeling volume 05 and moves PostgreSQL before JPA; pending owner approval).
+**Book standard (2026-12-28):** every technical chapter needs ≥10 tier-1 official sources (reference docs + API/Javadoc + release notes/JEP/spec where they exist), book voice with a running example, Mermaid only when it clarifies, ≥10,000 words technical / ≥6,000 conceptual, no hard cap. Official docs are fetched with `scripts/official_docs.py` into gitignored `sources/official-cache/`. Curriculum proposal for hyperscale + full-stack is at `audits/gaps/CURRICULUM_PROPOSAL_2026-12.md` (Q12–Q15 approved 2026-12-28). Roadmap reorder before any rewrite is at `audits/gaps/ROADMAP_REORGANIZATION_2026-12.md` (revision 3: 24 volumes, 204 chapters, zero-to-master outline: Computer and Web Foundations, Developer Toolchain, Java Language Foundations, Java Concurrency and the JVM, Spring Foundations, Spring Web/Reactive/Production, API Design, SQL, PostgreSQL and Data Stores, JPA, Testing, Security, Architecture, Messaging, Distributed Systems, Observability, Modern Frontend, Delivery and Cloud, Platform/Ops, Hyperscale, Spring AI, HoldFast, Career; pending owner approval).
 **Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (85 verified chapters; latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework 7.1.1 completed on 2026-12-23; the Boot 3-to-4 migration outline is deleted; orientation chapters 01–04, Persistence volume 03 chapters 01–05, Data Stores volume 04 chapters 01–06, Messaging & EDA volume 05 chapters 01–05, API Design volume 06 chapters 01–06, Security volume 07 chapters 01–06, Testing volume 08 chapters 01–05, Architecture volume 09 chapters 01–05, Distributed Systems volume 10 chapters 01–05, Observability & JVM volume 11 chapters 01–05, Build & Delivery volume 12 chapters 01–06, Spring AI volume 13 chapters 01–05, Engineering Craft volume 14 chapters 01–05, and Career volume 15 chapters 01–04 authored and verified; 0 outlines and 26 labs exist).
 
 ## Verified snapshot (2026-12-26)
@@ -438,19 +438,24 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
 - **Curriculum proposal (2026-12-28):** `audits/gaps/CURRICULUM_PROPOSAL_2026-12.md`
   proposes volumes 16–19 (React 19.3.1 frontend, hyperscale systems, platform/ops,
   flagship project) and additions to existing volumes; Q12–Q15 approved.
-- **Roadmap reorganization (2026-12-28, revision 2):**
-  `audits/gaps/ROADMAP_REORGANIZATION_2026-12.md` reorders the whole book into
-  21 volumes / 153 chapters (00 Orientation → 01 Java 27 → 02 Engineering Craft and
-  Toolchain → 03 Spring Boot → 04 API Design → 05 SQL and Relational Data Modeling
-  [new] → 06 PostgreSQL and Data Stores → 07 Persistence: JPA and Hibernate →
-  08 Testing → 09 Security → 10 Architecture → 11 Messaging & EDA → 12 Distributed
-  Systems → 13 Observability & JVM → 14 Modern Frontend → 15 Delivery and Cloud →
-  16 Platform, Cloud, and Operations → 17 Hyperscale → 18 Spring AI → 19 Flagship
-  Project: HoldFast → 20 Career); pending owner approval before the structural
-  renumber commit and any rewrite. Database/SQL audit: the book has no SQL-language
-  or data-modeling chapter, and JPA stood before SQL/PostgreSQL; revision 2 adds
-  volume 05 (7 new chapters), 2 PostgreSQL chapters (06 ch. 4, 5, 9), and moves JPA
-  after SQL/PostgreSQL. See `meta/sessions/2026-12-28-roadmap-reorganization.md`.
+- **Roadmap reorganization (2026-12-28, revision 3):**
+  `audits/gaps/ROADMAP_REORGANIZATION_2026-12.md` is now a zero-to-master outline
+  of 24 volumes / 204 chapters: 00 Orientation, 01 Computer and Web Foundations,
+  02 Developer Toolchain and Engineering Craft, 03 Java Language Foundations,
+  04 Java Concurrency and the JVM, 05 Spring Framework and Spring Boot Foundations,
+  06 Spring Web, Reactive, and Production, 07 API Design, 08 SQL and Relational Data
+  Modeling, 09 PostgreSQL and Data Stores, 10 Persistence: JPA and Hibernate,
+  11 Testing, 12 Security, 13 Architecture, 14 Messaging & EDA, 15 Distributed
+  Systems, 16 Observability and JVM Operations, 17 Modern Frontend, 18 Delivery and
+  Cloud, 19 Platform/Cloud/Operations, 20 Hyperscale, 21 Spring AI, 22 Flagship
+  Project: HoldFast, 23 Career. Java and Spring Boot audits: Java had no beginner
+  chapters (language basics, OOP, exceptions, generics, lambdas, I/O, threads/JMM,
+  class loading/JIT) and Spring had no AOP, events, validation, logging, caching,
+  scheduling, Batch, MVC internals, HTTP clients, SSE/WebSocket, Reactor/WebFlux,
+  Actuator, or Spring Cloud; revision 3 splits Java into 03/04 and Spring into
+  05/06 and adds foundation chapters to every domain. All 85 existing chapters have
+  a mapped new home (§6). Pending owner approval before any rename or rewrite. See
+  `meta/sessions/2026-12-28-roadmap-reorganization.md`.
 - **Search/site:** qmd 2.9.0 local install, collections in `.qmd/index.yml` (book,
   excerpts, official, registry, booktexts); Zensical 0.1.6 in `.venv`, `.site/` builds.
   **Book full-text index (updated 2026-12-21):** `scripts/build_book_index.py` rebuilt

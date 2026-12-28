@@ -33,8 +33,31 @@ internals, partitioning/replication/HA, search/vector); Persistence JPA becomes
 volume 07; volumes 08–20 shift by one. Existing SQL chapters are 1,288–1,680 words
 (outline depth), pending the 10k-word upgrade.
 
-**Next:** owner approves the 21-volume/153-chapter order, the SQL volume, the data
-reorder, and the two structural moves (Gradle → vol 02; `02.06` + `08.04` merge).
-Then: structural renumber commit (mechanical, no content rewrite), pilot rewrite of
-`03-ioc-container-and-beans` (was `02-...`), then rewrites in the new volume order,
-then new chapters in their new volumes.
+**Revision 3 (same day, owner asked for zero-to-master coverage of every volume):**
+audited Java 27 (7 chapters, 2,362–8,076 words) and Spring Boot (6 chapters,
+2,453–12,089 words). Missing in Java: language basics, classes/objects, inheritance/
+interfaces, exceptions, generics from zero, lambdas/Optional, I/O/JSON/date-time,
+threads/JMM/`java.util.concurrent`, class loading/bytecode/JIT, FFM API. Missing in
+Spring: AOP/proxies, events, type conversion/Bean Validation, logging/startup/
+devtools, cache abstraction, `@Scheduled`/`@Async`, Spring Batch, MVC internals,
+HTTP clients, SSE/WebSocket, Reactor/WebFlux, Actuator, Spring Cloud. Same pattern
+in other domains: each assumed prior domain knowledge.
+
+Roadmap rewritten as a zero-to-master outline of 24 volumes / 204 chapters:
+new 01 Computer and Web Foundations (8); 02 Developer Toolchain (6); 03 Java
+Language Foundations (11, 8 new); 04 Java Concurrency and the JVM (10, 5 new);
+05 Spring Framework and Spring Boot Foundations (11, 6 new); 06 Spring Web,
+Reactive, and Production (9, 8 new); 07 API Design (8); 08 SQL (7); 09 PostgreSQL
+and Data Stores (9); 10 Persistence JPA (8); 11 Testing (7); 12 Security (8);
+13 Architecture (7); 14 Messaging & EDA (7); 15 Distributed Systems (8);
+16 Observability and JVM Operations (7); 17 Modern Frontend (14, adds HTML/CSS/JS);
+18 Delivery and Cloud (6); 19 Platform/Cloud/Ops (12); 20 Hyperscale (15);
+21 Spring AI (6); 22 HoldFast (11); 23 Career (5). Added §6 mapping table for all
+85 existing chapters (01.05 splits into three, 06.06 splits into GraphQL + gRPC,
+02.06 merges into 11.4).
+
+**Next:** owner approves the 24-volume/204-chapter order, volume 01, Java/Spring
+splits, data reorder, and structural moves. Then: structural renumber commit
+(mechanical, no content rewrite), pilot rewrite of `05-ioc-container-and-beans`
+(was `02-...`), then rewrites in the new volume order, then new chapters in their
+new volumes.
