@@ -288,7 +288,7 @@ and must stay outside component scanning
 
 The verified example models a small library that auto-configures a `GreetingService`
 and a `GreetingBanner`. This mirrors
-`code/java-auto-configuration-and-starters/src/main/java/bible/autoconfig/autoconfigure/GreetingAutoConfiguration.java`:
+`code/java-auto-configuration-and-starters/src/main/java/atlas/autoconfig/autoconfigure/GreetingAutoConfiguration.java`:
 
 ```java
 @AutoConfiguration
@@ -309,7 +309,7 @@ public class GreetingAutoConfiguration {
     @Bean
     @ConditionalOnMissingBean
     @ConditionalOnBooleanProperty(
-            prefix = "bible.greeting", name = "banner-enabled", matchIfMissing = true)
+            prefix = "atlas.greeting", name = "banner-enabled", matchIfMissing = true)
     GreetingBanner greetingBanner(GreetingProperties properties) {
         return new GreetingBanner("[" + properties.getMessage() + "]");
     }
@@ -332,15 +332,15 @@ Why each piece is there:
   ([ConditionalOnMissingBean Javadoc](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/autoconfigure/condition/ConditionalOnMissingBean.html)).
 - `@ConditionalOnBooleanProperty(..., matchIfMissing = true)` keeps the banner bean
   enabled when the property is absent and disables it when
-  `bible.greeting.banner-enabled=false`
+  `atlas.greeting.banner-enabled=false`
   ([ConditionalOnBooleanProperty Javadoc](https://docs.spring.io/spring-boot/4.2.1/api/java/org/springframework/boot/autoconfigure/condition/ConditionalOnBooleanProperty.html)).
 - `@EnableConfigurationProperties(GreetingProperties.class)` registers the bound
   properties bean used by both bean methods. The property class uses the dedicated
-  `bible.greeting` namespace and plain-text field Javadoc for metadata
+  `atlas.greeting` namespace and plain-text field Javadoc for metadata
   ([Creating Your Own Starter](https://docs.spring.io/spring-boot/4.2/reference/features/developing-auto-configuration.html)):
 
 ```java
-@ConfigurationProperties(prefix = "bible.greeting")
+@ConfigurationProperties(prefix = "atlas.greeting")
 public class GreetingProperties {
 
     /**
@@ -366,7 +366,7 @@ example module ships
 with:
 
 ```text
-bible.autoconfig.autoconfigure.GreetingAutoConfiguration
+atlas.autoconfig.autoconfigure.GreetingAutoConfiguration
 ```
 
 The imports file must be on the published jar's classpath; classes are listed one per
@@ -374,8 +374,8 @@ line, comments start with `#`, and nested classes use `$`
 ([Creating Your Own Auto-configuration](https://docs.spring.io/spring-boot/4.2/reference/features/developing-auto-configuration.html);
 Book: Pro Spring Boot 4, 4th ed., 2026, Ch. 17 PDF pp. 499-500). Keep the
 auto-configuration package out of the application's component scan; in this module the
-demo application lives in `bible.autoconfig.demo`, auto-configuration lives in
-`bible.autoconfig.autoconfigure`, and the public API lives in `bible.autoconfig.api`.
+demo application lives in `atlas.autoconfig.demo`, auto-configuration lives in
+`atlas.autoconfig.autoconfigure`, and the public API lives in `atlas.autoconfig.api`.
 
 For Gradle, add the auto-configuration metadata processor to `annotationProcessor` so
 Spring Boot can build `META-INF/spring-autoconfigure-metadata.properties` and eagerly
@@ -401,9 +401,9 @@ The generated metadata in the verified build contains the auto-configuration cla
 its nested class condition, for example:
 
 ```properties
-bible.autoconfig.autoconfigure.GreetingAutoConfiguration=
-bible.autoconfig.autoconfigure.GreetingAutoConfiguration$GreetingServiceConfiguration=
-bible.autoconfig.autoconfigure.GreetingAutoConfiguration$GreetingServiceConfiguration.ConditionalOnClass=bible.autoconfig.api.GreetingService
+atlas.autoconfig.autoconfigure.GreetingAutoConfiguration=
+atlas.autoconfig.autoconfigure.GreetingAutoConfiguration$GreetingServiceConfiguration=
+atlas.autoconfig.autoconfigure.GreetingAutoConfiguration$GreetingServiceConfiguration.ConditionalOnClass=atlas.autoconfig.api.GreetingService
 ```
 
 ### 3.3 Starter structure, naming, and configuration keys
@@ -639,19 +639,19 @@ Path: `code/java-auto-configuration-and-starters/`
 
 Main files:
 
-- `src/main/java/bible/autoconfig/autoconfigure/GreetingAutoConfiguration.java` —
+- `src/main/java/atlas/autoconfig/autoconfigure/GreetingAutoConfiguration.java` —
   `@AutoConfiguration`, nested `@ConditionalOnClass` configuration,
   `@ConditionalOnMissingBean`, `@ConditionalOnBooleanProperty`.
-- `src/main/java/bible/autoconfig/autoconfigure/GreetingProperties.java` —
-  `@ConfigurationProperties(prefix = "bible.greeting")` with `message` defaulting to
+- `src/main/java/atlas/autoconfig/autoconfigure/GreetingProperties.java` —
+  `@ConfigurationProperties(prefix = "atlas.greeting")` with `message` defaulting to
   `Hello`.
-- `src/main/java/bible/autoconfig/api/GreetingService.java`,
+- `src/main/java/atlas/autoconfig/api/GreetingService.java`,
   `GreetingBanner.java` — public API beans.
-- `src/main/java/bible/autoconfig/demo/AutoConfigurationDemoApplication.java` —
-  `@SpringBootApplication` in a separate `bible.autoconfig.demo` package, so the
+- `src/main/java/atlas/autoconfig/demo/AutoConfigurationDemoApplication.java` —
+  `@SpringBootApplication` in a separate `atlas.autoconfig.demo` package, so the
   auto-configuration package is not component-scanned.
 - `src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports` —
-  lists `bible.autoconfig.autoconfigure.GreetingAutoConfiguration`.
+  lists `atlas.autoconfig.autoconfigure.GreetingAutoConfiguration`.
 - `build.gradle.kts` — Boot 4.2.1 BOM, `spring-boot-starter`,
   `spring-boot-autoconfigure-processor`, test starter; Java 27 toolchain.
 
@@ -659,11 +659,11 @@ Tests (`GreetingAutoConfigurationTest.java`, 9 total):
 
 1. `createsDefaultServiceAndBanner` — default back-off produces one
    `GreetingService` and one `GreetingBanner`.
-2. `bindsMessageProperty` — `bible.greeting.message=Hola` changes both beans' output.
+2. `bindsMessageProperty` — `atlas.greeting.message=Hola` changes both beans' output.
 3. `backsOffWhenUserDefinesGreetingService` — a user `@Bean` wins and only one
    `GreetingService` exists.
 4. `disablesBannerWhenBooleanPropertyIsFalse` —
-   `bible.greeting.banner-enabled=false` removes the banner bean.
+   `atlas.greeting.banner-enabled=false` removes the banner bean.
 5. `backsOffWhenGreetingServiceClassIsMissing` — `FilteredClassLoader` hides
    `GreetingService`; the context starts and only the banner remains.
 6. `isDiscoveredThroughImportsFileWithEnableAutoConfiguration` — real

@@ -188,7 +188,7 @@ Learning outcomes:
 
 Path: `code/java-observability/`.
 
-- `jvm/IncidentMarker.java` defines a custom event `bible.observability.Incident` with incident and step fields.
+- `jvm/IncidentMarker.java` defines a custom event `atlas.observability.Incident` with incident and step fields.
 - `jvm/JfrRecorderTest` (3 tests) verifies event metadata registration, records a `.jfr` file with marker and diagnostic events, reads it back with `RecordingFile`, and confirms default Java 27 redaction hides a test system-property secret while still recording the `db.password` initial property key.
 - `jvm/DeadlockDetector.java` and `DeadlockDetectorTest` (2 tests) detect a real `ReentrantLock` deadlock between two named threads, assert both IDs and names are reported, then interrupt the threads and verify detection clears.
 - `jvm/GcDiagnosticsTest` (4 tests) and `jvm/GcLogParserTest` (3 tests) cover GC state and pause-log evidence for troubleshooting.

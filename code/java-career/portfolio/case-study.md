@@ -56,15 +56,15 @@ lives in Java and is tested directly. The templates then use those rules in real
 
 ## Evidence
 
-- [PromotionPacket.java](../src/main/java/bible/career/levels/PromotionPacket.java) and
-  [`CareerLevelsTest.java`](../src/test/java/bible/career/levels/CareerLevelsTest.java).
-- [CapacityEstimator.java](../src/main/java/bible/career/interview/CapacityEstimator.java) and
-  [`SystemDesignInterviewTest.java`](../src/test/java/bible/career/interview/SystemDesignInterviewTest.java).
-- [PortfolioValidator.java](../src/main/java/bible/career/portfolio/PortfolioValidator.java) and
-  [`PortfolioAndCommunicationTest.java`](../src/test/java/bible/career/portfolio/PortfolioAndCommunicationTest.java).
-- [SourceQualityPolicy.java](../src/main/java/bible/career/learning/SourceQualityPolicy.java) and
-  [`ContinuousLearningTest.java`](../src/test/java/bible/career/learning/ContinuousLearningTest.java).
-- [CareerArtifactsTest.java](../src/test/java/bible/career/CareerArtifactsTest.java) verifies the
+- [PromotionPacket.java](../src/main/java/atlas/career/levels/PromotionPacket.java) and
+  [`CareerLevelsTest.java`](../src/test/java/atlas/career/levels/CareerLevelsTest.java).
+- [CapacityEstimator.java](../src/main/java/atlas/career/interview/CapacityEstimator.java) and
+  [`SystemDesignInterviewTest.java`](../src/test/java/atlas/career/interview/SystemDesignInterviewTest.java).
+- [PortfolioValidator.java](../src/main/java/atlas/career/portfolio/PortfolioValidator.java) and
+  [`PortfolioAndCommunicationTest.java`](../src/test/java/atlas/career/portfolio/PortfolioAndCommunicationTest.java).
+- [SourceQualityPolicy.java](../src/main/java/atlas/career/learning/SourceQualityPolicy.java) and
+  [`ContinuousLearningTest.java`](../src/test/java/atlas/career/learning/ContinuousLearningTest.java).
+- [CareerArtifactsTest.java](../src/test/java/atlas/career/CareerArtifactsTest.java) verifies the
   artifact set, section coverage, relative links, public-artifact hygiene, and artifact-level policy rules.
 
 ## Results

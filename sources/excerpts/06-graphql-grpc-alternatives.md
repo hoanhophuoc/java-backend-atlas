@@ -45,7 +45,7 @@ status: complete
 - `BookGraphQlController` uses `@QueryMapping`, `@Argument`, and `@BatchMapping(typeName = "Book", field = "author")` returning `Map<BookNode, Author>`.
 - `GraphQlApiTest` (2 tests): `HttpGraphQlTester` over a live random-port server with `X-API-Version: 1.1` queries selected fields and asserts authors for multiple books cause exactly one batch call; a variable query fetches `book-2`.
   - Note: with global MVC API versioning requiring a version header, the GraphQL HTTP request includes `X-API-Version: 1.1` in this lab; GraphQL has its own schema contract.
-- `src/main/proto/catalog.proto`: `CatalogService` with unary `GetBook`, server-streaming `WatchBooks`, and unary `SlowBook`; generated Java package `bible.apidesign.proto`.
+- `src/main/proto/catalog.proto`: `CatalogService` with unary `GetBook`, server-streaming `WatchBooks`, and unary `SlowBook`; generated Java package `atlas.apidesign.proto`.
 - `CatalogGrpcService` extends `CatalogServiceGrpc.CatalogServiceImplBase` and is annotated `@GrpcService`.
 - `GrpcCatalogTest` (3 tests): `@AutoConfigureTestGrpcTransport` + `@ImportGrpcClients` injected blocking stub; unary `GetBook` returns typed `BookReply`; `WatchBooks` streams two replies in order; `SlowBook` with a 100 ms deadline throws `DEADLINE_EXCEEDED`.
 

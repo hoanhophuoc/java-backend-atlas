@@ -25,4 +25,4 @@ Kafka and mentoring are next-quarter candidates; keep them in the brag doc as ev
 - Link each gap to a goal in the [90-day plan](90-day-plan.md).
 - Review the map every quarter and record the reason for every change.
 
-Related: [`Skill.java`](../src/main/java/bible/career/learning/Skill.java)
+Related: [`Skill.java`](../src/main/java/atlas/career/learning/Skill.java)

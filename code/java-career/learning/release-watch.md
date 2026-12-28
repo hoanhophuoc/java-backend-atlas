@@ -3,7 +3,7 @@
 A low-noise watch uses at most five primary feeds, each with an explicit cadence and last-checked
 date. Check the feed, read release notes and advisories, and only then decide whether a learning
 goal or lab needs an update. The executable schedule is `ReleaseWatch` in
-[`ReleaseWatch.java`](../src/main/java/bible/career/learning/ReleaseWatch.java).
+[`ReleaseWatch.java`](../src/main/java/atlas/career/learning/ReleaseWatch.java).
 
 Last checked for all feeds: 2026-12-26.
 

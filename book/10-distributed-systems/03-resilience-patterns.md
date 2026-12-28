@@ -137,7 +137,7 @@ Learning outcomes:
 The lab keeps Resilience4j explicit and uses the 2.4.0 core modules (version verified from Maven metadata; the documentation pages are not version-labelled 2.4.0) instead of hiding policy in annotations:
 
 ```text
-bible.distributed.resilience
+atlas.distributed.resilience
   ResilienceDecorators.java     retry, circuitBreaker, bulkhead, rateLimiter, timeLimiter
   ResilienceConfig.java         catalogCircuitBreaker, catalogRetry, catalogTimeLimiter beans
   ResilientCatalogClient.java   breaker + retry + fallback composition

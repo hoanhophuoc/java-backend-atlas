@@ -55,7 +55,7 @@ tags:
 
 > **TL;DR** — Spring Boot 4.2.1 (18 December 2026) manages Spring Framework 7.1.1
 > (17 December 2026). The stack requires Java 17 or later and supports Java 17 through
-> 27; this Bible pins Java 27. Build services with `spring-boot-starter-webmvc`,
+> 27; this Atlas pins Java 27. Build services with `spring-boot-starter-webmvc`,
 > `RestClient`, `RestTestClient`, RFC 9457 problem details, HTTP `QUERY`, Jackson 3,
 > and Jakarta EE 11. Spring Boot 4.2.1 also provides generic AMQP 1.0 through
 > `spring-boot-starter-amqp`, opt-in OpenTelemetry semantic conventions, shared OTLP
@@ -84,7 +84,7 @@ so a team can run on Java 27 without changing the Boot line
 |---|---|---|
 | Spring Boot | 4.2.1 (18 December 2026) | [GitHub release](https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1) |
 | Spring Framework | 7.1.1 (17 December 2026), managed by Boot 4.2.1 | [System Requirements](https://docs.spring.io/spring-boot/system-requirements.html), [GitHub release](https://github.com/spring-projects/spring-framework/releases/tag/v7.1.1) |
-| Java | 17 minimum, supported through 27; this Bible uses 27 | [System Requirements](https://docs.spring.io/spring-boot/system-requirements.html) |
+| Java | 17 minimum, supported through 27; this Atlas uses 27 | [System Requirements](https://docs.spring.io/spring-boot/system-requirements.html) |
 | Build tools | Gradle 8.14+ / 9.x; Maven 3.6.3+ | [System Requirements](https://docs.spring.io/spring-boot/system-requirements.html) |
 | Servlet containers | Tomcat 11.0.x, Jetty 12.1.x (Servlet 6.1) | [System Requirements](https://docs.spring.io/spring-boot/system-requirements.html) |
 | Native images | GraalVM 25 or above | [System Requirements](https://docs.spring.io/spring-boot/system-requirements.html) |
@@ -356,7 +356,7 @@ management:
 
 Path: `code/spring-boot-4-2-overview/`
 
-- `BibleApplication.java` — `@SpringBootApplication` entry point.
+- `AtlasApplication.java` — `@SpringBootApplication` entry point.
 - `GreetingController.java` — `@RestController` with a record return value and
   `@GetMapping("/api/hello/{name}")`.
 - `GreetingControllerTest.java` — standalone `MockMvc` test asserting JSON fields.

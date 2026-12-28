@@ -15,7 +15,7 @@ modified or moved by the audit scripts.**
 | `books/archive-applied.md` | manual | Record of the approved 42-book move (2026-12-17) and the observed 45-book off-stack move (2026-12-20) to `/home/phuochoan/BOOKS/_Archive` |
 | `sources/registry/books-archived.json` | `scripts/audit_books.py` | Inventory of the 87 PDF/EPUB books under `_Archive` (45 off-stack + 42 historic), not counted as active |
 | `books/BOOK_VERIFICATION.md` | independent web verification (2026-12-17) | Re-verified 69 non-default book verdicts against live publisher/author sources; gap candidate facts |
-| `books/BOOK_COVERAGE.md` | manual/generated | Active in-scope books mapped to Bible volumes |
+| `books/BOOK_COVERAGE.md` | manual/generated | Active in-scope books mapped to Atlas volumes |
 | `books/BOOK_RATINGS.md` | Goodreads `book/auto_complete` snapshot (2026-12-21) | Active in-scope book reputation: Goodreads average rating, ratings count, evidence URLs, thin/low flags; `sources/registry/book-ratings.json` is the ledger |
 | `gaps/GAP_ANALYSIS.md` | manual (evidence-linked) | Library gaps, gap-filling recommendations, verification queue |
 

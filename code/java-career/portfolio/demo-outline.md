@@ -18,12 +18,12 @@ Engineering hiring manager and one senior engineer (interview panel).
 
 1. Open [README.md](../README.md) and point to the four folders, the run command, and the 44-test
    suite. State the pinned toolchain: Java 27, Gradle 9.9.4, Spring Boot 4.2.1.
-2. Open [PromotionPacket.java](../src/main/java/bible/career/levels/PromotionPacket.java). Explain
+2. Open [PromotionPacket.java](../src/main/java/atlas/career/levels/PromotionPacket.java). Explain
    the three-item, four-competency, senior+ scope rule and the STAR validator.
-3. Open [CapacityEstimator.java](../src/main/java/bible/career/interview/CapacityEstimator.java).
+3. Open [CapacityEstimator.java](../src/main/java/atlas/career/interview/CapacityEstimator.java).
    Walk through the URL shortener example: 10M DAU -> 231.5 average QPS -> 694.4 peak QPS -> 4.98
    TiB replicated storage.
-4. Open [PortfolioValidator.java](../src/main/java/bible/career/portfolio/PortfolioValidator.java).
+4. Open [PortfolioValidator.java](../src/main/java/atlas/career/portfolio/PortfolioValidator.java).
    Point out the six required README sections, secret patterns, and placeholder checks.
 5. Run `./gradlew --no-daemon test` from `code/java-career/` and show the passing report.
 

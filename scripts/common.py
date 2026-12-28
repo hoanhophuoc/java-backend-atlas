@@ -1,4 +1,4 @@
-"""Shared helpers for java-backend-bible scripts (stdlib only)."""
+"""Shared helpers for java-backend-atlas scripts (stdlib only)."""
 
 from __future__ import annotations
 

@@ -546,7 +546,7 @@ case-insensitive author lookup sorted by title, and a `TestEntityManager` persis
 flush / clear round trip. The ordered pair makes rollback executable:
 
 ```java
-// code/java-spring-boot-test-slices/src/test/java/bible/testing/book/BookRepositoryTest.java (excerpt)
+// code/java-spring-boot-test-slices/src/test/java/atlas/testing/book/BookRepositoryTest.java (excerpt)
 @Test
 @Order(1)
 void savesBookInsideTestMethodTransaction() {
@@ -777,7 +777,7 @@ verification did not depend on a registry pull.
 The lab's container setup is deliberately small and ownership-safe:
 
 ```java
-// code/java-spring-boot-test-slices/src/test/java/bible/testing/PostgresIntegrationTest.java (excerpt)
+// code/java-spring-boot-test-slices/src/test/java/atlas/testing/PostgresIntegrationTest.java (excerpt)
 @TestConfiguration(proxyBeanMethods = false)
 static class PostgresTestConfiguration {
 
@@ -812,7 +812,7 @@ plugins {
     id("org.springframework.boot") version "4.2.1"
 }
 
-group = "bible.springboot"
+group = "atlas.springboot"
 version = "0.1.0"
 
 java {
@@ -872,8 +872,8 @@ extends `JpaRepository`; `BookService` applies transaction boundaries and throws
 three routes. `CreateBookRequest` looks like this:
 
 ```java
-// code/java-spring-boot-test-slices/src/main/java/bible/testing/book/CreateBookRequest.java
-package bible.testing.book;
+// code/java-spring-boot-test-slices/src/main/java/atlas/testing/book/CreateBookRequest.java
+package atlas.testing.book;
 
 import jakarta.validation.constraints.Max;
 import jakarta.validation.constraints.Min;
@@ -892,8 +892,8 @@ The controller returns `BookResponse` records, uses a relative-URL builder for t
 201 `Location`, and delegates all business decisions to the service:
 
 ```java
-// code/java-spring-boot-test-slices/src/main/java/bible/testing/book/BookController.java
-package bible.testing.book;
+// code/java-spring-boot-test-slices/src/main/java/atlas/testing/book/BookController.java
+package atlas.testing.book;
 
 import jakarta.validation.Valid;
 import java.net.URI;
@@ -945,8 +945,8 @@ The exception handler gives the API one consistent error contract. It extends
 explicit handlers for domain errors:
 
 ```java
-// code/java-spring-boot-test-slices/src/main/java/bible/testing/book/ApiExceptionHandler.java
-package bible.testing.book;
+// code/java-spring-boot-test-slices/src/main/java/atlas/testing/book/ApiExceptionHandler.java
+package atlas.testing.book;
 
 import java.util.Map;
 import java.util.Optional;
@@ -1026,7 +1026,7 @@ The web slice is where most API contract mistakes are caught cheaply.
 `BookService` with `@MockitoBean`. Two representative tests show the contract style:
 
 ```java
-// code/java-spring-boot-test-slices/src/test/java/bible/testing/book/BookControllerTest.java (excerpt)
+// code/java-spring-boot-test-slices/src/test/java/atlas/testing/book/BookControllerTest.java (excerpt)
 @Test
 void createInvalidBookReturns400ProblemDetail() throws Exception {
     mvc.perform(post("/api/books")
@@ -1111,7 +1111,7 @@ exception-advice bean that is not registered, or a repository qualifier typo.
 The PostgreSQL test verifies the production-path infrastructure:
 
 ```java
-// code/java-spring-boot-test-slices/src/test/java/bible/testing/PostgresIntegrationTest.java (excerpt)
+// code/java-spring-boot-test-slices/src/test/java/atlas/testing/PostgresIntegrationTest.java (excerpt)
 @Test
 void serviceConnectionPointsApplicationAtPostgresContainer() throws Exception {
     try (Connection connection = dataSource.getConnection()) {
@@ -1164,7 +1164,7 @@ diagnostic:
 | PostgreSQL test fails at startup or shutdown | container not ready, wrong image/credentials, port binding, or container stopped before cached context closes | read Testcontainers logs in test XML/HTML; increase `withStartupTimeout` if genuinely needed; use a Spring-managed container bean |
 
 Gradle gives several layers of evidence. Run one test class with
-`./gradlew test --tests bible.testing.book.BookControllerTest`; add `--info` to see
+`./gradlew test --tests atlas.testing.book.BookControllerTest`; add `--info` to see
 more lifecycle output; inspect `build/reports/tests/test/index.html` for the HTML
 report and `build/test-results/test/TEST-*.xml` for machine-readable counts and
 captured stdout/stderr. The lab's PostgreSQL XML report includes container startup
@@ -1493,12 +1493,12 @@ Test inventory from `build/test-results/test/TEST-*.xml`:
 
 | Test class | Mechanism | Tests | Time (s) |
 |---|---|---|---|
-| `bible.testing.book.BookControllerTest` | `@WebMvcTest` + `MockMvc` + `@MockitoBean` | 8 | 0.680 |
-| `bible.testing.book.BookRepositoryTest` | `@DataJpaTest` + `TestEntityManager` | 4 | 0.455 |
-| `bible.testing.book.BookJsonTest` | `@JsonTest` + `JacksonTester` | 3 | 0.186 |
-| `bible.testing.catalog.CatalogClientTest` | `@RestClientTest` + `MockRestServiceServer` | 2 | 0.127 |
-| `bible.testing.BookApiIntegrationTest` | `@SpringBootTest` + `@AutoConfigureMockMvc` | 2 | 4.576 |
-| `bible.testing.PostgresIntegrationTest` | `@SpringBootTest(RANDOM_PORT)` + `RestTestClient` + `@ServiceConnection` | 2 | 3.585 |
+| `atlas.testing.book.BookControllerTest` | `@WebMvcTest` + `MockMvc` + `@MockitoBean` | 8 | 0.680 |
+| `atlas.testing.book.BookRepositoryTest` | `@DataJpaTest` + `TestEntityManager` | 4 | 0.455 |
+| `atlas.testing.book.BookJsonTest` | `@JsonTest` + `JacksonTester` | 3 | 0.186 |
+| `atlas.testing.catalog.CatalogClientTest` | `@RestClientTest` + `MockRestServiceServer` | 2 | 0.127 |
+| `atlas.testing.BookApiIntegrationTest` | `@SpringBootTest` + `@AutoConfigureMockMvc` | 2 | 4.576 |
+| `atlas.testing.PostgresIntegrationTest` | `@SpringBootTest(RANDOM_PORT)` + `RestTestClient` + `@ServiceConnection` | 2 | 3.585 |
 | **Total** | | **21** | |
 
 What the lab proves with real execution:

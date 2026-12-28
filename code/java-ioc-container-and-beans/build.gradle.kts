@@ -3,7 +3,7 @@ plugins {
     id("org.springframework.boot") version "4.2.1"
 }
 
-group = "bible.springboot"
+group = "atlas.springboot"
 version = "0.1.0"
 
 java {

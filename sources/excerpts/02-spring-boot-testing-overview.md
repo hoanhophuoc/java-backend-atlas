@@ -914,8 +914,8 @@ status: complete
 - Module: `code/java-spring-boot-test-slices/` (Gradle 9.9.4 wrapper, Java 27
   toolchain, Spring Boot 4.2.1 plugin and BOM).
 - Main code:
-  - `bible.testing.BookApiApplication` — `@SpringBootApplication`.
-  - `bible.testing.book.Book` — JPA entity (`books` table, `isbn` unique,
+  - `atlas.testing.BookApiApplication` — `@SpringBootApplication`.
+  - `atlas.testing.book.Book` — JPA entity (`books` table, `isbn` unique,
     `id` identity).
   - `BookRepository` — `JpaRepository<Book, Long>` with
     `findByAuthorIgnoreCaseOrderByTitleAsc`, `findByIsbn`, `existsByIsbn`.
@@ -931,7 +931,7 @@ status: complete
     ResponseEntityExceptionHandler`; custom 404/409 `ProblemDetail` handlers and
     overridden `handleMethodArgumentNotValid` returning 400
     `application/problem+json` with `title=Validation failed` and `errors` list.
-  - `bible.testing.catalog.CatalogClient` — `@Component` using
+  - `atlas.testing.catalog.CatalogClient` — `@Component` using
     `RestClient.Builder` + `@Value("${app.catalog.base-url:http://localhost:8081}")`.
   - Main `application.properties`: `spring.application.name`,
     `spring.jpa.open-in-view=false`.

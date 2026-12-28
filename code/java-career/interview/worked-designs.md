@@ -167,5 +167,5 @@ available. Storing request/response history simplifies audits but increases stor
 projections for reconciliation dashboards. Archive old orders while keeping audit indexes. Add
 contract tests for provider webhooks and chaos tests for worker crashes mid-charge.
 
-Related: [`CapacityEstimator.java`](../src/main/java/bible/career/interview/CapacityEstimator.java),
-[`DesignAnswer.java`](../src/main/java/bible/career/interview/DesignAnswer.java)
+Related: [`CapacityEstimator.java`](../src/main/java/atlas/career/interview/CapacityEstimator.java),
+[`DesignAnswer.java`](../src/main/java/atlas/career/interview/DesignAnswer.java)

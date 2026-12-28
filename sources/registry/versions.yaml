@@ -1,4 +1,4 @@
-# Verified version matrix for the living Bible.
+# Verified version matrix for the living Atlas.
 # Rule: never state a version from memory. Update a row only after checking its source_url;
 # bump verified_at, and list affected chapter ids (or volume dirs) under `affects`.
 schema_version: 1

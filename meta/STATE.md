@@ -2,6 +2,8 @@
 
 **Last updated:** 2026-12-28
 **Branch:** `phase-0-foundation`
+**Repository:** renamed to `hoanhophuoc/java-backend-atlas` (`origin` updated); book title is now **Java Backend Atlas**; local folder name unchanged.
+**Book standard (2026-12-28):** every technical chapter needs ≥10 tier-1 official sources (reference docs + API/Javadoc + release notes/JEP/spec where they exist), book voice with a running example, Mermaid only when it clarifies, ≥10,000 words technical / ≥6,000 conceptual, no hard cap. Official docs are fetched with `scripts/official_docs.py` into gitignored `sources/official-cache/`. Curriculum proposal for hyperscale + full-stack is at `audits/gaps/CURRICULUM_PROPOSAL_2026-12.md` (pending owner approval).
 **Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (85 verified chapters; latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework 7.1.1 completed on 2026-12-23; the Boot 3-to-4 migration outline is deleted; orientation chapters 01–04, Persistence volume 03 chapters 01–05, Data Stores volume 04 chapters 01–06, Messaging & EDA volume 05 chapters 01–05, API Design volume 06 chapters 01–06, Security volume 07 chapters 01–06, Testing volume 08 chapters 01–05, Architecture volume 09 chapters 01–05, Distributed Systems volume 10 chapters 01–05, Observability & JVM volume 11 chapters 01–05, Build & Delivery volume 12 chapters 01–06, Spring AI volume 13 chapters 01–05, Engineering Craft volume 14 chapters 01–05, and Career volume 15 chapters 01–04 authored and verified; 0 outlines and 26 labs exist).
 
 ## Verified snapshot (2026-12-26)
@@ -154,7 +156,7 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
   `02.spring-7-1-boot-4-2-overview`, `02.ioc-container-and-beans`,
   `02.auto-configuration-and-starters`, `02.web-mvc-and-rest`,
   `02.configuration-and-profiles`, `02.spring-boot-testing-overview`,
-  `00.how-to-use-this-bible`, `00.learning-paths`, `00.backend-mental-models`,
+  `00.how-to-use-this-atlas`, `00.learning-paths`, `00.backend-mental-models`,
   `00.source-tiers-and-verification`, `03.jpa-hibernate-7-basics`,
   `03.spring-data-jpa-repositories`, `03.transactions-and-locking`,
   `03.entity-mapping-and-performance`, `03.hibernate-7-query-and-schema-validation`,
@@ -286,7 +288,7 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
     `sources/excerpts/15-*.md` + verification records `meta/verifications/15-*.md`;
     code `code/java-career/` (44 tests; artifacts under `levels/`, `interview/`,
     `portfolio/`, `learning/`); verified 2026-12-26.
-  - `book/00-orientation/` chapters 01–04 (`00.how-to-use-this-bible`,
+  - `book/00-orientation/` chapters 01–04 (`00.how-to-use-this-atlas`,
     `00.learning-paths`, `00.backend-mental-models`,
     `00.source-tiers-and-verification`) + packets `sources/excerpts/00-*.md` +
     verification records `meta/verifications/00-*.md`; authored and verified
@@ -426,8 +428,16 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
     Spring Boot probes, pipeline supply-chain policy, DORA metrics, SLSA levels, AWS
     artifacts/logic, and native-image hints; authored and verified 2026-12-26).
 - **Tooling:** `scripts/` — audit_books, audit_bookmarks, check_links, diagnose_links,
-  apply_archive, verify_sources, verify_kb, kb_search, build_book_index; 70 unit tests
-  in `tests/`.
+  apply_archive, verify_sources, verify_kb, kb_search, build_book_index, official_docs;
+  79 unit tests in `tests/`.
+- **Rename (2026-12-28):** book renamed to **Java Backend Atlas**; GitHub repo renamed
+  to `java-backend-atlas`; all the old name text and Java legacy package paths packages renamed to
+  `atlas.*`; details in `meta/sessions/2026-12-28-rename-pipeline-curriculum.md`.
+- **Official-docs pipeline (2026-12-28):** `scripts/official_docs.py` (`fetch`,
+  `sections`, `search`, `read`); cache in gitignored `sources/official-cache/`.
+- **Curriculum proposal (2026-12-28):** `audits/gaps/CURRICULUM_PROPOSAL_2026-12.md`
+  proposes volumes 16–19 (React 19.3.1 frontend, hyperscale systems, platform/ops,
+  flagship project) and additions to existing volumes; pending owner approval.
 - **Search/site:** qmd 2.9.0 local install, collections in `.qmd/index.yml` (book,
   excerpts, official, registry, booktexts); Zensical 0.1.6 in `.venv`, `.site/` builds.
   **Book full-text index (updated 2026-12-21):** `scripts/build_book_index.py` rebuilt

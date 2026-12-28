@@ -65,7 +65,7 @@ status: complete
 
 ## Lab evidence (`code/java-career/`, 2026-12-26)
 
-- `src/main/java/bible/career/interview/`: `CapacityEstimator`, `CapacityPlan`, `DesignAnswer`, `DesignAnswerValidator`, `Dimension`, `Rating`, `HiringRecommendation`, `InterviewScorecard`, `ScorecardValidator`.
+- `src/main/java/atlas/career/interview/`: `CapacityEstimator`, `CapacityPlan`, `DesignAnswer`, `DesignAnswerValidator`, `Dimension`, `Rating`, `HiringRecommendation`, `InterviewScorecard`, `ScorecardValidator`.
 - `interview/framework.md`, `interview/estimation-cheatsheet.md`, `interview/scorecard.md`, `interview/worked-designs.md` (URL shortener, notification fan-out, order/payment idempotency).
 - `SystemDesignInterviewTest` (9 tests): URL shortener estimate (231.48 average QPS, 694.44 peak QPS, 625.0 read QPS, 5,099.0 GiB = 4.98 TiB replicated storage), invalid input rejection, write-only traffic, missing design sections, complete design answer, scorecard coverage/evidence, STRONG_HIRE consistency, POOR/NO_HIRE consistency, calibrated NO_HIRE flag.
 - `./gradlew --no-daemon clean test build`: 44 tests, 0 failures on Java 27, Gradle 9.9.4, Spring Boot 4.2.1.

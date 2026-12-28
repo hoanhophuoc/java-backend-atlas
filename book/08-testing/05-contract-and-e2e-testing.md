@@ -130,7 +130,7 @@ Checked-in schema and interaction used by `code/java-testing/`:
 ```json
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://bible.example.test/contracts/catalog-book-response.schema.json",
+  "$id": "https://atlas.example.test/contracts/catalog-book-response.schema.json",
   "title": "CatalogBookResponse",
   "type": "object",
   "required": ["isbn", "title", "pages"],

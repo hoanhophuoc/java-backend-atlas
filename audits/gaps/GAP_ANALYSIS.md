@@ -1,4 +1,4 @@
-# Gap Analysis (Books + Bookmarks vs. Java Backend Bible)
+# Gap Analysis (Books + Bookmarks vs. Java Backend Atlas)
 
 **Generated:** 2026-12-17
 **Updated:** 2026-12-28 (book registry 177 active + 87 archived; bookmark canonical
@@ -45,7 +45,7 @@ plus adjacent areas already present in the library.
 
 | Volume | Coverage | Existing books (examples) | Gap / action |
 |---|---|---|---|
-| 00 Orientation | n/a | — | Bible-authored learning paths |
+| 00 Orientation | n/a | — | Atlas-authored learning paths |
 | 01 Java 25 LTS | **Strong** | Core Java 14e (2026), Effective Java 3e, Modern Concurrency (2025), Java Concurrency in Practice, Java Performance 2e, Troubleshooting Java 2e | Java 25-specific features (JEP 444 virtual threads, structured concurrency, scoped values, compact source files, pattern matching) must come from **official JEPs/API docs**; Effective Java covers only to Java 9 |
 | 02 Spring Boot 4.2 | **Strong** | Pro Spring Boot 4 (2026), Learning Spring Boot 4 (2026), Spring Start Here, Cloud Native Spring in Action, Spring Security in Action 2e, Spring AI in Action (2026) | Spring Framework 7.1 / Boot 4.2 release notes + migration guides (official docs) are the primary source; books may lag 4.2.0 |
 | 03 Persistence (JPA/Hibernate 7) | **Good** | High-Performance Java Persistence, Java Persistence with Spring Data and Hibernate | Hibernate 7 / Spring Data 4 changes: use official docs + migration guide |
@@ -131,7 +131,7 @@ in-scope books; candidate purchases above are optional Phase 2+ items.
   Elasticsearch, Neo4j, SQLite. A newer raw Chrome export
   (`bookmarks_12_28_26.html`, 2,285 anchors) appeared on 2026-12-28 and was left
   untouched; it is not synced into the curated pipeline yet.
-- Personal folder (304) stays out of the Bible index.
+- Personal folder (304) stays out of the Atlas index.
 - The 2026-12-22 export (`bookmarks_12_22_26.html`: 2,121 anchors = 2,074 real + 47
   suggested) synced 2,111 old IDs and added 10 new `_Review` links: seven
   spec-driven development videos pinned to `AI & LLM / Coding Agents & Harnesses`,

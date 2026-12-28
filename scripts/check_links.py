@@ -20,7 +20,7 @@ DEFAULT_STATUS = REPO_ROOT / "sources/bookmarks/link-status.jsonl"
 DEFAULT_REGISTRY = REPO_ROOT / "sources/registry/bookmarks.json"
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
-    "Chrome/126.0 Safari/537.36 java-backend-bible-linkcheck/1.0"
+    "Chrome/126.0 Safari/537.36 java-backend-atlas-linkcheck/1.0"
 )
 
 

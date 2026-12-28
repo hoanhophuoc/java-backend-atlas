@@ -18,8 +18,22 @@ No step may be skipped. Chapters are authored in a scoped session (1–2 chapter
 
 Use `meta/templates/research-packet.md`. Collect **before writing prose**:
 
-- Official docs/JEPs/release notes/API reference, fetched live (Context7, webfetch, or
-  official site). Record URL, version/page title, accessed date, and verbatim excerpt.
+- Official docs/JEPs/release notes/API reference, fetched live. Use the local
+  docs pipeline instead of pasting whole pages into context:
+  - `python3 scripts/official_docs.py fetch <source-id>` downloads the page into
+    `sources/official-cache/<slug>/` (gitignored), converts it to text, and prints
+    the heading line numbers.
+  - `python3 scripts/official_docs.py sections <source-id>` lists headings.
+  - `python3 scripts/official_docs.py search <source-id> "<text>" --context 2`
+    searches with line numbers; `read <source-id> <start>-<end>` prints a range.
+  - Record URL, version/page title, accessed date, section/line locator, and a short
+    verbatim excerpt in the packet. Never dump the full page into a packet or chat.
+- **Minimum official coverage:** every technical chapter needs at least 10 tier-1
+  official sources in its frontmatter `sources` list (`type: official`). Include,
+  where they exist: the reference documentation, the API reference or Javadoc for
+  the types used, and release notes/upgrade notes/JEP/spec for version-sensitive
+  behavior. If the chapter instead has an official source gap, record it in the
+  packet and resolve it before verification.
 - In-scope books: book id, edition, page/chapter locator, short verbatim quote (fair
   use) or precise paraphrase with locator. Aim for at least two book locators where
   the volume has suitable books.
@@ -37,8 +51,16 @@ section instead of memory. If a required source cannot be found, the chapter sta
 ## Step 3 — Draft
 
 - Start from `meta/templates/chapter.md` and follow the depth standard in
-  `meta/style-guide.md`: core technical chapters target 6,000–10,000 words of prose;
-  conceptual, craft, and career chapters target 4,000–8,000 words.
+  `meta/style-guide.md`: core technical chapters target at least 10,000 words of
+  prose; conceptual, craft, and career chapters target at least 6,000 words. There is
+  no hard cap; split only when a topic exceeds about 20,000 words or mixes distinct
+  responsibilities.
+- Write in the **book voice** from `meta/style-guide.md`: one running example, a
+  narrative that moves from mental model and basics to internals and production at
+  scale, and best practices with their reasoning. Do not pad, and do not add
+  disconnected facts to reach a word target.
+- Use Mermaid diagrams only where a diagram clarifies architecture, lifecycle,
+  flow, state, or a decision. No diagram quota; a table or list is fine otherwise.
 - Implement every mandatory layer from the detailed outline, not only a summary:
   learning outcomes, mental model/diagram, internals, version-pinned usage, at least
   two runnable scenarios or one multi-case lab (or worked templates, checklists, and
@@ -67,9 +89,16 @@ section instead of memory. If a required source cannot be found, the chapter sta
 ## Step 5 — Independent verification
 
 - Use a fresh-context `reviewer` or `general` subagent with the packet + draft.
+- Fresh context required: drafting and verifying happen in separate agent contexts.
 - Verifier checks: every claim supported, citation correct (quote matches source),
   version facts and latest API claims correct, no legacy/deprecated/removed content,
   code compiles/tests, no invented APIs.
+- Verifier checks the official source count (at least 10 `type: official` entries)
+  and that reference docs, API reference/Javadoc, and release notes/JEP/spec are
+  present where they exist. Stale or missing official sources block verification.
+- Verifier checks book voice and depth: reading flow, running example, progressive
+  depth, no padding or bullet-only filler, no unnecessary diagrams, no missing
+  best-practice reasoning.
 - Verifier also checks depth: every detailed-outline bullet is covered, no empty
   headings or generic filler, technical chapters include runnable labs plus failure
   modes/debugging, and non-code chapters include concrete artifacts. Flag a
@@ -84,6 +113,29 @@ section instead of memory. If a required source cannot be found, the chapter sta
 - Update `meta/STATE.md` and write session log + `meta/sessions/NEXT-SESSION.md`.
 - Run `python3 scripts/verify_kb.py` and tests.
 - Commit with a Conventional Commit.
+
+## Upgrading an existing verified chapter to the Atlas book standard
+
+Owner direction (2026-12-28): keep the existing chapter and its lab as the base,
+then raise it to the book standard above. Do not rewrite from zero and do not add
+filler.
+
+1. Pick the next chapter in rollout order. Start with the pilot chapter
+   `02.ioc-container-and-beans`, then go volume by volume from `00` through `15`.
+   Later chapters (including the new volumes in the curriculum proposal) follow after
+   the owner approves them.
+2. Mark the chapter `status: draft` and keep `verified_at` until verification passes.
+   Other verified chapters stay `verified` until their turn; the chapter is
+   re-verified after the upgrade.
+3. Refresh the research packet: official docs fetched through
+   `scripts/official_docs.py`, at least 10 official sources including reference
+   docs, API reference/Javadoc, and release notes/JEP/spec where they exist. Keep
+   existing book locators that still apply; add new ones only with a locator.
+4. Rewrite the prose to the book standard. Keep the verified lab in `code/`; extend
+   it only when the new content needs a runnable example or test, and keep the tests
+   deterministic and passing on the pinned toolchain.
+5. Run the gates, run the independent verification, fix blocking findings, then set
+   `status: verified` with a new `verified_at` and add a Changelog line.
 
 ## Updating an existing verified chapter
 

@@ -188,10 +188,10 @@ Minimal dependencies reduce attack surface; remove unused libraries. Secret scan
 
 The lab is `code/java-engineering-craft/`. Relevant files:
 
-- `src/main/java/bible/craft/dependencies/DependencyPolicy.java` — version, license, repository, and conflict checks;
-- `src/main/java/bible/craft/dependencies/CveTriagePolicy.java` — KEV/CVSS/reachability SLA rules;
-- `src/main/java/bible/craft/dependencies/SbomGenerator.java` — deterministic CycloneDX 1.7 JSON generator and required-field validator;
-- `src/main/java/bible/craft/dependencies/DependencyVerificationPolicy.java` — Gradle verification metadata rules;
+- `src/main/java/atlas/craft/dependencies/DependencyPolicy.java` — version, license, repository, and conflict checks;
+- `src/main/java/atlas/craft/dependencies/CveTriagePolicy.java` — KEV/CVSS/reachability SLA rules;
+- `src/main/java/atlas/craft/dependencies/SbomGenerator.java` — deterministic CycloneDX 1.7 JSON generator and required-field validator;
+- `src/main/java/atlas/craft/dependencies/DependencyVerificationPolicy.java` — Gradle verification metadata rules;
 - `dependencies/sbom.json`, `dependencies/triage-table.md`, `dependencies/upgrade-policy.md`, `dependencies/license-policy.md`, `dependencies/verification-metadata-example.xml`.
 
 Run:

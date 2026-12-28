@@ -1,4 +1,4 @@
-# The Living Bible — Book Content
+# The Living Atlas — Book Content
 
 The site home page and volume map live in [`index.md`](index.md).
 

@@ -21,7 +21,7 @@
 - Built verified example `code/java-auto-configuration-and-starters/`:
   - `GreetingAutoConfiguration` with nested `@ConditionalOnClass` configuration,
     `@ConditionalOnMissingBean`, `@ConditionalOnBooleanProperty`;
-    `GreetingProperties` bound from `bible.greeting`; public API `GreetingService`
+    `GreetingProperties` bound from `atlas.greeting`; public API `GreetingService`
     and `GreetingBanner`; demo `@SpringBootApplication` in a separate package;
     imports file and `spring-boot-autoconfigure-processor` metadata resource.
   - `GreetingAutoConfigurationTest`: 9 tests; JUnit XML reports 9 tests, 0 failures,

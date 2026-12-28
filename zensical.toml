@@ -1,6 +1,6 @@
 [project]
-site_name = "Java Backend Bible"
-site_description = "A living, version-aware, source-cited knowledge base for Java 25 LTS + Spring Boot 4.2 backend development."
+site_name = "Java Backend Atlas"
+site_description = "A living, version-aware, source-cited knowledge base for Java 27 and Spring Boot 4.2.1 backend development."
 docs_dir = "book"
 site_dir = ".site"
 

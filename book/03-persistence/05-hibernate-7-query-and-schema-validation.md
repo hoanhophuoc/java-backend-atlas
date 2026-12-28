@@ -104,7 +104,7 @@ The SQL fixture creates `author`, `book`, and both sequences (`author_seq`, `boo
 Query examples in `BookRepository`:
 
 ```java
-@Query("select new bible.java27.persistence.BookSummary(b.id, b.title, b.author.name) "
+@Query("select new atlas.java27.persistence.BookSummary(b.id, b.title, b.author.name) "
         + "from Book b where b.author.id = :authorId order by b.title")
 List<BookSummary> findSummariesByAuthorId(@Param("authorId") Long authorId);
 

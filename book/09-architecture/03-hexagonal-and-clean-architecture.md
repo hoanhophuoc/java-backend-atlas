@@ -97,7 +97,7 @@ Learning outcomes:
 The lab's `hexagonal` module separates the core from adapters:
 
 ```text
-bible.architecture.hexagonal
+atlas.architecture.hexagonal
   domain/
     NotificationRequest.java   (record, validates recipient and message)
     NotificationReceipt.java   (record: id, recipient, status)
@@ -233,7 +233,7 @@ class HexagonalConfig {
 ArchUnit verifies the dependency direction:
 
 ```java
-@AnalyzeClasses(packages = "bible.architecture.hexagonal",
+@AnalyzeClasses(packages = "atlas.architecture.hexagonal",
         importOptions = ImportOption.DoNotIncludeTests.class)
 class HexagonalArchitectureTest {
 

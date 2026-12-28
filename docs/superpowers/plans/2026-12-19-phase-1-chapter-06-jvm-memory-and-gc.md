@@ -8,7 +8,7 @@
 
 **Tech Stack:** Markdown + YAML frontmatter, Python 3.14 scripts (`verify_kb.py`, `verify_sources.py`), `unittest`, Gradle wrapper 9.9.4, Java 25 (Temurin 25.0.5.1), JUnit Jupiter 6.1.3, Zensical 0.1.6, qmd 2.9.0.
 
-**Spec:** `docs/superpowers/specs/2026-12-17-java-backend-bible-design.md`, `AGENTS.md`, `meta/authoring-protocol.md`.
+**Spec:** `docs/superpowers/specs/2026-12-17-java-backend-atlas-design.md`, `AGENTS.md`, `meta/authoring-protocol.md`.
 
 ## Global Constraints
 
@@ -83,8 +83,8 @@
 
 **Files:**
 - Create: `code/java-jvm-memory-and-gc/` (Gradle wrapper 9.9.4 copied from `code/java-collections-streams/`, `build.gradle.kts`, `settings.gradle.kts`)
-- Create: `code/java-jvm-memory-and-gc/src/main/java/bible/java25/jvm/MemoryFacts.java`
-- Create: `code/java-jvm-memory-and-gc/src/test/java/bible/java25/jvm/MemoryFactsTest.java`
+- Create: `code/java-jvm-memory-and-gc/src/main/java/atlas/java25/jvm/MemoryFacts.java`
+- Create: `code/java-jvm-memory-and-gc/src/test/java/atlas/java25/jvm/MemoryFactsTest.java`
 - Modify: `meta/STATE.md` Gates block to add the new module once it passes
 
 **Interfaces:**

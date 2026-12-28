@@ -37,7 +37,7 @@ sources:
     type: internal
     locator: "sources/excerpts/00-backend-mental-models.md"
 prerequisites:
-  - 00.how-to-use-this-bible
+  - 00.how-to-use-this-atlas
 related:
   - 01.virtual-threads
   - 02.web-mvc-and-rest

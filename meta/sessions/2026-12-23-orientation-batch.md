@@ -12,7 +12,7 @@ old-related wording, and convert outlines into verified chapters.
   Framework 6.1 reference, old auto-configuration wording, raw-types/legacy phrasing,
   "no longer" historical phrasing, "previously" wording).
 - Authored and verified the 4 orientation chapters:
-  - `00.how-to-use-this-bible` — page anatomy, status lifecycle, gates, lab walkthrough.
+  - `00.how-to-use-this-atlas` — page anatomy, status lifecycle, gates, lab walkthrough.
   - `00.learning-paths` — layered junior-to-staff paths, project ladder, study loop.
   - `00.backend-mental-models` — request lifecycle, layers, state ownership,
     concurrency, failure/observability, security boundaries.

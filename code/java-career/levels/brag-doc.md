@@ -18,7 +18,7 @@ Action, Result, Metric, Scope, Competency, and Evidence Link. The `Scope` enum v
 - **Result:** Checkout clients received one error shape and support tickets about validation
   disappeared from the weekly report.
 - **Metric:** 38% fewer checkout support tickets over 4 weeks.
-- **Evidence:** [CareerArtifactsTest.java](../src/test/java/bible/career/CareerArtifactsTest.java)
+- **Evidence:** [CareerArtifactsTest.java](../src/test/java/atlas/career/CareerArtifactsTest.java)
 
 ## Entry 2: Made capacity assumptions explicit in design reviews
 
@@ -31,7 +31,7 @@ Action, Result, Metric, Scope, Competency, and Evidence Link. The `Scope` enum v
 - **Result:** Reviewers compared options against the same assumptions and rejected one design that
   had underestimated storage by a factor of ten.
 - **Metric:** 2 of 2 design reviews completed in 45 minutes; one design corrected before build.
-- **Evidence:** [CapacityEstimator.java](../src/main/java/bible/career/interview/CapacityEstimator.java)
+- **Evidence:** [CapacityEstimator.java](../src/main/java/atlas/career/interview/CapacityEstimator.java)
 
 ## Entry 3: Reduced onboarding time for the career lab
 

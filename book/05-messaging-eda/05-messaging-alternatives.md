@@ -165,7 +165,7 @@ admin.declareBinding(BindingBuilder.bind(created).to(exchange).with("orders.crea
 
 RabbitTemplate template = new RabbitTemplate(connectionFactory);
 JacksonJsonMessageConverter converter = new JacksonJsonMessageConverter();
-converter.getJavaTypeMapper().addTrustedPackages("bible.java27.messaging");
+converter.getJavaTypeMapper().addTrustedPackages("atlas.java27.messaging");
 template.setMessageConverter(converter);
 template.convertAndSend(exchangeName, "orders.created.eu", message);
 ```

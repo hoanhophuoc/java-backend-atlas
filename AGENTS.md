@@ -1,4 +1,4 @@
-# Agent rules for `java-backend-bible`
+# Agent rules for `java-backend-atlas`
 
 ## Mission
 
@@ -46,6 +46,20 @@ source and, for code, when it compiles and tests pass.
 6. Run `python3 scripts/verify_kb.py` and relevant tests.
 7. Update `meta/coverage-matrix.md`, `meta/STATE.md`, session log; commit
    (`docs(<volume>): ...` or `feat(...)` conventional commit).
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs live in this repo's GitHub Issues (`hoanhophuoc/java-backend-atlas`, private) via the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default five canonical triage labels: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context layout: `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
 
 ## Quality gates
 

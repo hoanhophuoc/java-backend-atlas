@@ -531,7 +531,7 @@ Define a custom event by extending `Event`. The verified example for this chapte
 in `code/java-jvm-performance-profiling/`:
 
 ```java
-package bible.java27.jfr;
+package atlas.java27.jfr;
 
 import jdk.jfr.Category;
 import jdk.jfr.Description;
@@ -542,7 +542,7 @@ import jdk.jfr.Name;
 @Name(JfrWorkload.EVENT_NAME)
 @Label("Workload")
 @Description("Application workload marker recorded by the verified example")
-@Category({"Bible", "Performance"})
+@Category({"Atlas", "Performance"})
 public final class WorkloadEvent extends Event {
 
     @Label("Task")
@@ -557,7 +557,7 @@ Record it with a programmatic `Recording`, then read the file with `RecordingFil
 stream it with `EventStream`:
 
 ```java
-package bible.java27.jfr;
+package atlas.java27.jfr;
 
 import java.io.IOException;
 import java.nio.file.Path;
@@ -572,7 +572,7 @@ import jdk.jfr.consumer.RecordingFile;
 
 public final class JfrWorkload {
 
-    public static final String EVENT_NAME = "bible.Workload";
+    public static final String EVENT_NAME = "atlas.Workload";
 
     public record WorkloadSample(String task, int items) {}
 
@@ -914,7 +914,7 @@ JUnit 6.1.3, no preview flags, compiler args `-Xlint:unchecked -Werror`.
 Observation: BUILD SUCCESSFUL on Temurin 27.0.1.1 — 3 tests pass, 0 failures/errors
 (`JfrWorkloadTest` 3). The tests assert:
 
-1. `WorkloadEvent` registers with JFR metadata under the name `bible.Workload` and label
+1. `WorkloadEvent` registers with JFR metadata under the name `atlas.Workload` and label
    `Workload`.
 2. `JfrWorkload.record` writes a `.jfr` file and `JfrWorkload.readAll` (backed by
    `RecordingFile.readAllEvents`) returns exactly the recorded task and item count.

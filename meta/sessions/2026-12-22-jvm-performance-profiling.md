@@ -18,7 +18,7 @@
     `jdk25-jcmd-man`, `jdk25-tools-index`, `openjdk-jmh` (79 -> 86 tier-1
     sources).
 - Built verified example `code/java-jvm-performance-profiling/` via TDD:
-  - `WorkloadEvent` custom `jdk.jfr.Event` (`@Name("bible.Workload")`) and
+  - `WorkloadEvent` custom `jdk.jfr.Event` (`@Name("atlas.Workload")`) and
     `JfrWorkload` (`Recording`, `RecordingFile.readAllEvents`,
     `EventStream.openFile`/`onEvent`/`startAsync`/`close`).
   - `JfrWorkloadTest` 3 tests; tests written first and confirmed failing to

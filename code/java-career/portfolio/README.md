@@ -69,9 +69,9 @@ source policy, retros, release watches, artifact links, and Spring Boot context 
 
 ## Evidence
 
-- Test suite: [`CareerArtifactsTest.java`](../src/test/java/bible/career/CareerArtifactsTest.java)
-  and the four package test classes under `src/test/java/bible/career/`.
-- Capacity model: [`CapacityEstimator.java`](../src/main/java/bible/career/interview/CapacityEstimator.java).
-- Promotion model: [`PromotionPacket.java`](../src/main/java/bible/career/levels/PromotionPacket.java).
+- Test suite: [`CareerArtifactsTest.java`](../src/test/java/atlas/career/CareerArtifactsTest.java)
+  and the four package test classes under `src/test/java/atlas/career/`.
+- Capacity model: [`CapacityEstimator.java`](../src/main/java/atlas/career/interview/CapacityEstimator.java).
+- Promotion model: [`PromotionPacket.java`](../src/main/java/atlas/career/levels/PromotionPacket.java).
 - Sanitized experiment: [case study](case-study.md) and [worked designs](../interview/worked-designs.md).
 - Build configuration: [`build.gradle.kts`](../build.gradle.kts).

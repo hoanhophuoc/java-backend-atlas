@@ -17,7 +17,7 @@ a local commit.
     `CatalogModuleIntegrationTest` (2), `LoanTest` (6), `LoanPersistenceTest` (2),
     `SendNotificationUseCaseTest` (3), `NotificationControllerTest` (2),
     `HexagonalArchitectureTest` (6 ArchUnit rules), and `ArchitectureArtifactsTest` (5).
-  - Private fixture `bible.archsample` demonstrates cycle and non-exposed-type
+  - Private fixture `atlas.archsample` demonstrates cycle and non-exposed-type
     violations; generated module docs land under `build/modulith-docs` (not committed).
   - Artifacts under `architecture/`: MADR-style ADRs `0001`–`0004` (ADR-0002
     superseded by ADR-0004), `trade-off-matrix.md` (QA-01–QA-04),

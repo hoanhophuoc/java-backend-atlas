@@ -66,7 +66,7 @@ Query methods come from three main sources:
 
 ## 3. Modern usage (Java 27 / Spring Boot 4.2.1 / Spring Data JPA 4.2.1)
 
-The lab repository combines several current styles (`code/java-jpa-hibernate/src/main/java/bible/java27/persistence/BookRepository.java`):
+The lab repository combines several current styles (`code/java-jpa-hibernate/src/main/java/atlas/java27/persistence/BookRepository.java`):
 
 ```java
 public interface BookRepository extends JpaRepository<Book, Long>, JpaSpecificationExecutor<Book> {
@@ -83,7 +83,7 @@ public interface BookRepository extends JpaRepository<Book, Long>, JpaSpecificat
     @EntityGraph(attributePaths = "author")
     List<Book> findGraphByAuthorIdOrderByTitleAsc(Long authorId);
 
-    @Query("select new bible.java27.persistence.BookSummary(b.id, b.title, b.author.name) "
+    @Query("select new atlas.java27.persistence.BookSummary(b.id, b.title, b.author.name) "
             + "from Book b where b.author.id = :authorId order by b.title")
     List<BookSummary> findSummariesByAuthorId(@Param("authorId") Long authorId);
 }

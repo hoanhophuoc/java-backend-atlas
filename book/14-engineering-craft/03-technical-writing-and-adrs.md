@@ -154,7 +154,7 @@ The lab is `code/java-engineering-craft/`. Relevant files:
 - `docs/adr/0001-pricing-seams-and-quality-gate.md` — accepted ADR with alternatives and consequences;
 - `docs/runbooks/pricing-quality-gate.md` — alert/diagnosis/mitigation/escalation runbook with commands;
 - `docs/rfc-template.md`, `docs/postmortem-template.md`, `docs/writing-checklist.md`;
-- `src/main/java/bible/craft/docs/` — `MarkdownDocument`, `AdrValidator`, `RunbookValidator`, `ReadmeValidator`, `MarkdownLinkChecker`.
+- `src/main/java/atlas/craft/docs/` — `MarkdownDocument`, `AdrValidator`, `RunbookValidator`, `ReadmeValidator`, `MarkdownLinkChecker`.
 
 Run the lab:
 
@@ -169,7 +169,7 @@ Useful docs-as-code checks:
 
 ```bash
 # Run the executable doc validators and link checks
-./gradlew --no-daemon test --tests 'bible.craft.docs.*' --tests 'bible.craft.CraftArtifactsTest'
+./gradlew --no-daemon test --tests 'atlas.craft.docs.*' --tests 'atlas.craft.CraftArtifactsTest'
 ```
 
 The lab checks repository-relative links only; external URLs live in `sources/registry/official-sources.yaml` and are checked by `scripts/verify_sources.py --check-links`.

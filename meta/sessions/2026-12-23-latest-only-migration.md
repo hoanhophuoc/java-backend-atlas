@@ -31,7 +31,7 @@ and authoring template.
 
 - Renamed `book/01-java-25-lts` -> `book/01-java-27`, chapter 01 file/id, packet,
   verification, and `code/java25-overview` -> `code/java27-overview`; packages renamed
-  `bible.java25` -> `bible.java27` across labs; all Gradle toolchains target Java 27.
+  `atlas.java25` -> `atlas.java27` across labs; all Gradle toolchains target Java 27.
 - Rewrote chapter 01 for Java 27 (JDK 26/27 JEPs 500, 516, 517, 522, 523, 527, 531,
   532, 533, 534, 536).
 - Updated chapters 02–07:

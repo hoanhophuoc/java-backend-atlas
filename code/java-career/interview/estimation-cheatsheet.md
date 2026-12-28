@@ -76,4 +76,4 @@ to the provider, and dead-letter failures. Ask whether the product needs 90 days
 - Compare storage in GiB/TiB and call out whether the number is raw or replicated.
 - State the headroom policy: 2x peak is a starting point, not a rule.
 
-Related: [`CapacityEstimator.java`](../src/main/java/bible/career/interview/CapacityEstimator.java)
+Related: [`CapacityEstimator.java`](../src/main/java/atlas/career/interview/CapacityEstimator.java)

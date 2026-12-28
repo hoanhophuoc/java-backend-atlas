@@ -181,9 +181,9 @@ gRPC contract (`src/main/proto/catalog.proto`):
 ```protobuf
 syntax = "proto3";
 
-package bible.apidesign.catalog;
+package atlas.apidesign.catalog;
 
-option java_package = "bible.apidesign.proto";
+option java_package = "atlas.apidesign.proto";
 option java_multiple_files = true;
 
 service CatalogService {

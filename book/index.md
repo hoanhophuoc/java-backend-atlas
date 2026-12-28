@@ -1,4 +1,4 @@
-# Java Backend Bible
+# Java Backend Atlas
 
 A living, version-aware, source-cited English knowledge base for backend development
 with **Java 27** and **Spring Boot 4.2.1**.
@@ -8,7 +8,7 @@ with **Java 27** and **Spring Boot 4.2.1**.
 > research-packet → draft → independent verification pipeline
 > (`meta/authoring-protocol.md`).
 
-## How to read the Bible
+## How to read the Atlas
 
 1. Start with [00 Orientation](00-orientation/index.md) for learning paths and mental models.
 2. Follow a volume in order, or jump to a chapter using search.
@@ -19,7 +19,7 @@ with **Java 27** and **Spring Boot 4.2.1**.
 
 | # | Volume | What it covers |
 |---|---|---|
-| 00 | [Orientation](00-orientation/index.md) | How to use the Bible, learning paths, mental models |
+| 00 | [Orientation](00-orientation/index.md) | How to use the Atlas, learning paths, mental models |
 | 01 | [Java 27](01-java-27/index.md) | Language, concurrency, JVM, memory, performance |
 | 02 | [Spring Boot 4.2.1](02-spring-boot-4-2/index.md) | Spring Framework 7.1.1, IoC, autoconfig, web, testing |
 | 03 | [Persistence](03-persistence/index.md) | JPA, Hibernate 7, Spring Data, transactions |

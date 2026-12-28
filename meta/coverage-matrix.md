@@ -12,7 +12,7 @@ _No dedicated book; orientation authored from official docs/workflow rules._
 
 | Ch | Title | ID | Level | Versions | Sources | Status |
 |---:|---|---|---|---|---|---|
-| 1 | How to Use This Bible | `00.how-to-use-this-bible` | junior | — | — | verified |
+| 1 | How to Use This Atlas | `00.how-to-use-this-atlas` | junior | — | — | verified |
 | 2 | Learning Paths: Junior to Staff | `00.learning-paths` | junior | — | — | verified |
 | 3 | Backend Mental Models | `00.backend-mental-models` | middle | — | — | verified |
 | 4 | Source Tiers and the Verification Workflow | `00.source-tiers-and-verification` | junior | — | — | verified |

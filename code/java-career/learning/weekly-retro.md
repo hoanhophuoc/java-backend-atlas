@@ -2,7 +2,7 @@
 
 Run this retro on Friday for 30 minutes. Keep it short and make the next experiment small enough to
 finish in one week. The executable check is `RetroValidator.actionable(...)` in
-[`RetroValidator.java`](../src/main/java/bible/career/learning/RetroValidator.java).
+[`RetroValidator.java`](../src/main/java/atlas/career/learning/RetroValidator.java).
 
 ## Week of 2026-12-21
 

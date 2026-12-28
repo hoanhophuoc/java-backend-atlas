@@ -136,7 +136,7 @@ RFC 6585 defines HTTP 429 for too many requests and allows a `Retry-After` heade
 The lab's failure-mode classes are small and deterministic:
 
 ```text
-bible.distributed.failure
+atlas.distributed.failure
   FailureClassifier.java      retryable vs non-retryable status/exception
   RetryBudget.java            sliding-window retry budget with injected clock
   ExponentialBackoff.java     capped exponential delay plus bounded jitter

@@ -89,10 +89,10 @@
 
 ## Topic notes
 
-- `java-spring` and `database` feed the Bible directly as tier-3 supplementary sources.
+- `java-spring` and `database` feed the Atlas directly as tier-3 supplementary sources.
 - `architecture-cs`, `devops-cloud`, `dev-tools` are in scope as supporting material.
-- `other-languages`, `learning`, `career` are adjacent; audited but not part of the Java/backend Bible.
-- `personal` links are excluded from the Bible; `_Review` is the owner's triage queue.
+- `other-languages`, `learning`, `career` are adjacent; audited but not part of the Java/backend Atlas.
+- `personal` links are excluded from the Atlas; `_Review` is the owner's triage queue.
 - Source-of-truth hierarchy: official docs > books > bookmarks/blogs/videos. A bookmark is never treated as authoritative when an official source exists.
 
 ## Link health (cached)

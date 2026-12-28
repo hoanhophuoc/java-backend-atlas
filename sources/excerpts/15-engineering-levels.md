@@ -43,7 +43,7 @@ status: complete
 
 ## Lab evidence (`code/java-career/`, 2026-12-26)
 
-- `src/main/java/bible/career/levels/`: `CareerLevel`, `Competency`, `LevelExpectation`, `LevelMatrix`, `EvidenceItem`, `StarEvidenceValidator`, `PromotionPacket`, `BragDoc`.
+- `src/main/java/atlas/career/levels/`: `CareerLevel`, `Competency`, `LevelExpectation`, `LevelMatrix`, `EvidenceItem`, `StarEvidenceValidator`, `PromotionPacket`, `BragDoc`.
 - `levels/level-matrix.md`, `levels/brag-doc.md`, `levels/growth-plan.md`, `levels/promotion-1on1.md`.
 - `CareerLevelsTest` (9 tests): matrix completeness (10 competencies per level), gap lists, STAR field validation, numeric-metric/action/result checks, promotion packet minimums (3 items, 4 competencies, team+ scope for senior+), brag-doc duplicate rejection, expectation validation.
 - `CareerArtifactsTest`: validates level artifact headings, metrics, links, and required sections.

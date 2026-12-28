@@ -141,7 +141,7 @@ Learning outcomes:
 The lab's caching package has explicit layers and a Spring Cache annotation path:
 
 ```text
-bible.distributed.caching
+atlas.distributed.caching
   ProductEntity / ProductRepository      PostgreSQL source of truth with @Version
   ProductView                            id, name, version
   CatalogSource / JpaCatalogSource       source abstraction and JPA adapter

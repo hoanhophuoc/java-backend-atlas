@@ -46,4 +46,4 @@ examples and agree on a follow-up date.
 - Send a short written recap within 24 hours.
 - Add the commitments to [the growth plan](growth-plan.md).
 
-Related: [`PromotionPacket.java`](../src/main/java/bible/career/levels/PromotionPacket.java)
+Related: [`PromotionPacket.java`](../src/main/java/atlas/career/levels/PromotionPacket.java)

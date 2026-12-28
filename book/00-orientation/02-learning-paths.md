@@ -36,7 +36,7 @@ sources:
     type: internal
     locator: "sources/excerpts/00-learning-paths.md"
 prerequisites:
-  - 00.how-to-use-this-bible
+  - 00.how-to-use-this-atlas
 related:
   - 00.backend-mental-models
   - 00.source-tiers-and-verification
@@ -58,7 +58,7 @@ tags:
 
 Backend skill is a graph, not a flat list. A learner who studies Kafka before
 transactions, or Spring Security before HTTP and servlet request flow, collects
-vocabulary without a working model. The path in this Bible follows dependencies:
+vocabulary without a working model. The path in this Atlas follows dependencies:
 
 ```text
 Java 27 language + concurrency + JVM

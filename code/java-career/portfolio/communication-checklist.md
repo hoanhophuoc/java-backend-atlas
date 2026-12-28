@@ -59,4 +59,4 @@ Ask a peer to review a README, case study, or update for one thing: whether the 
 within 60 seconds. Revise and re-check links before publishing. Never publish customer secrets,
 private URLs, unreleased roadmap details, or credentials. The executable checklist is
 `CommunicationValidator.findings(...)` in
-[`CommunicationValidator.java`](../src/main/java/bible/career/portfolio/CommunicationValidator.java).
+[`CommunicationValidator.java`](../src/main/java/atlas/career/portfolio/CommunicationValidator.java).

@@ -26,6 +26,9 @@ code/*/build/
 # Local YouTube caption cache (copyright)
 sources/bookmarks/youtube-transcripts.jsonl
 
+# Local cache of fetched official documentation pages
+sources/official-cache/
+
 # Local qmd source for extracted book text (copyright)
 sources/booktexts/
 

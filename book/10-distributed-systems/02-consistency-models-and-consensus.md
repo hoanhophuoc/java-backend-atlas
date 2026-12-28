@@ -123,7 +123,7 @@ Learning outcomes:
 The lab's consistency package combines pure logic with PostgreSQL integration:
 
 ```text
-bible.distributed.consistency
+atlas.distributed.consistency
   Quorum.java                  majority, read/write quorum, intersection
   SagaCoordinator.java         forward steps and reverse compensations
   AccountEntity / AccountRepository      @Version optimistic locking

@@ -184,10 +184,10 @@ Quality gates work when teams treat findings as review input and debt as owned w
 
 The working lab is `code/java-engineering-craft/`. Relevant files:
 
-- `src/main/java/bible/craft/quality/QualityGatePolicy.java` — executable new-code gate model;
-- `src/main/java/bible/craft/quality/SuppressionPolicy.java` — suppression justification/owner/expiry rules;
-- `src/main/java/bible/craft/quality/SourceComplexityAnalyzer.java` — complexity heuristic ignoring comments/literals;
-- `src/main/java/bible/craft/quality/SonarProperties.java` — scanner config loader and CI validation;
+- `src/main/java/atlas/craft/quality/QualityGatePolicy.java` — executable new-code gate model;
+- `src/main/java/atlas/craft/quality/SuppressionPolicy.java` — suppression justification/owner/expiry rules;
+- `src/main/java/atlas/craft/quality/SourceComplexityAnalyzer.java` — complexity heuristic ignoring comments/literals;
+- `src/main/java/atlas/craft/quality/SonarProperties.java` — scanner config loader and CI validation;
 - `quality/sonar-project.properties`, `quality/sonar-quality-gate.json`, `quality/quality-policy.md`, `quality/suppressions.md`.
 
 Run the lab:

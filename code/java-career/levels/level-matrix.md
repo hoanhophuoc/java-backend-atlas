@@ -40,4 +40,4 @@ Source anchors:
 4. Re-check the matrix every review cycle; ladders change.
 
 The executable reference is `LevelMatrix.referenceMatrix()` in
-[`LevelMatrix.java`](../src/main/java/bible/career/levels/LevelMatrix.java).
+[`LevelMatrix.java`](../src/main/java/atlas/career/levels/LevelMatrix.java).

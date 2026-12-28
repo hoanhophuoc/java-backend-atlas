@@ -65,7 +65,7 @@ The mental model has two feedback loops over the same contracts:
 1. **Offline gate (before release):** a versioned dataset → deterministic checks (schema, required facts, forbidden phrases, refusal, retrieval recall, tool outcomes) and optional rubric/LLM judges → report with pass rate and retrieval recall → compare baseline vs candidate → allow or block.
 2. **Online feedback (after release):** observations and metrics for chat client, advisor, tool, and vector operations → token usage and cost ledger per tenant/feature/model → guardrail refusals, latency, errors, budget alerts → sampled, redacted failures feed new offline cases.
 
-Both loops use the same evidence: prompt version, model name, retrieval source ids, tool audit outcomes, and token usage. The lab puts these in `bible.springai.eval`: `EvaluationHarness` for dataset checks and the regression gate, `RelevancyEvaluator` and `FactCheckingEvaluator` for judge evaluation, `AiUsageLedger` for cost and budgets, `PromptRedactor` for safe logging, and observation assertions in `AiObservabilityAndEvaluationTest`.
+Both loops use the same evidence: prompt version, model name, retrieval source ids, tool audit outcomes, and token usage. The lab puts these in `atlas.springai.eval`: `EvaluationHarness` for dataset checks and the regression gate, `RelevancyEvaluator` and `FactCheckingEvaluator` for judge evaluation, `AiUsageLedger` for cost and budgets, `PromptRedactor` for safe logging, and observation assertions in `AiObservabilityAndEvaluationTest`.
 
 Learning outcomes:
 

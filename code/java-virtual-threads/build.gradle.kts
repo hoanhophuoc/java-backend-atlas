@@ -2,7 +2,7 @@ plugins {
     java
 }
 
-group = "bible.java27"
+group = "atlas.java27"
 version = "0.1.0"
 
 java {

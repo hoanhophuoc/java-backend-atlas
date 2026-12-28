@@ -321,11 +321,11 @@ Sources: [JEP 444](https://openjdk.org/jeps/444), [JEP 491](https://openjdk.org/
 Path: `code/java-virtual-threads/` (Gradle 9.9.4 wrapper, Java toolchain 27, JUnit
 6.1.3).
 
-- `src/main/java/bible/java27/vthreads/RequestContext.java` — `ScopedValue<String>`
+- `src/main/java/atlas/java27/vthreads/RequestContext.java` — `ScopedValue<String>`
   definition and safe accessor.
-- `src/main/java/bible/java27/vthreads/VirtualThreadService.java` — virtual-thread
+- `src/main/java/atlas/java27/vthreads/VirtualThreadService.java` — virtual-thread
   fan-out, semaphore-limited concurrency, scoped-value binding, named virtual thread.
-- `src/test/java/bible/java27/vthreads/VirtualThreadServiceTest.java` — 6 tests:
+- `src/test/java/atlas/java27/vthreads/VirtualThreadServiceTest.java` — 6 tests:
   1. `runsManyBlockingTasksOnVirtualThreads`
   2. `startedVirtualThreadIsNamedVirtualAndDaemon`
   3. `scopedValueIsBoundOnlyInsideTheCall`

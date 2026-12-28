@@ -5,7 +5,7 @@
 
 ## Context
 
-We need a long-lived, version-aware, verifiable knowledge base ("Bible") covering Java
+We need a long-lived, version-aware, verifiable knowledge base ("Atlas") covering Java
 backend development, expandable later to broader Software Engineering. Requirements:
 every page sourced and updateable without duplication; no hallucinated facts; semantic
 search comparable to a DB/RAG system; low lock-in; context-safe authoring by agents.

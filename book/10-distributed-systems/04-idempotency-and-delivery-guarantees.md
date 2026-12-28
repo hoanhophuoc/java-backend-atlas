@@ -150,7 +150,7 @@ PostgreSQL's `INSERT ... ON CONFLICT` is another tool for deduplication tables: 
 The lab's idempotency package models HTTP and message deduplication with real PostgreSQL constraints:
 
 ```text
-bible.distributed.idempotency
+atlas.distributed.idempotency
   IdempotencyKeyEntity / IdempotencyKeyRepository   PK on idempotency_key
   PaymentEntity / PaymentRepository                  unique idempotency_key
   PaymentService.java         @Transactional charge or replay

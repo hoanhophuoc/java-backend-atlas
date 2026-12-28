@@ -33,7 +33,7 @@ status: complete
 
 ## Lab evidence (`code/java-engineering-craft/`, 2026-12-26)
 
-- `src/main/java/bible/craft/refactor/LegacyOrderPricing.java` is the unchanged nested-conditional oracle; `OrderPricingService.java` exposes seams `DiscountPolicy`, `CouponPolicy`, and `RushFeePolicy`; `StranglerRouter.java` provides deterministic percentage routing with legacy fallback.
+- `src/main/java/atlas/craft/refactor/LegacyOrderPricing.java` is the unchanged nested-conditional oracle; `OrderPricingService.java` exposes seams `DiscountPolicy`, `CouponPolicy`, and `RushFeePolicy`; `StranglerRouter.java` provides deterministic percentage routing with legacy fallback.
 - `refactor/golden-master.txt`, `refactor/characterization-plan.md`, `refactor/strangler-plan.md`.
 - `RefactorCharacterizationTest` (8 tests): legacy matches checked-in golden master; refactored service matches golden master; both agree across 4 tiers (`STANDARD`, `GOLD`, `VIP`, null) × 5 quantities × 6 coupons (`-5, 0, 5, 25, 30, 60`) × 2 rush values (240 combinations); invalid input/unknown tier; alternative policies injected via seams; strangler 0%/100%/50% determinism; fallback when modern throws; invalid router config. Pricing applies tier discount (VIP 15%, GOLD 10%), then quantity>=10 extra 5%, then coupon capped 0..30, then flat 1200 rush fee, rounding each percentage separately with `Math.round` (half-up for non-negative amounts).
 - `./gradlew --no-daemon clean test build`: 51 tests, 0 failures.

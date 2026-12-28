@@ -43,4 +43,4 @@ Checkpoint: biweekly on Fridays; formal review after 90 days.
 - [ ] Brag doc has three senior-scope stories.
 - [ ] Manager confirms readiness or names the next gap.
 
-Related: [`LevelMatrix.java`](../src/main/java/bible/career/levels/LevelMatrix.java)
+Related: [`LevelMatrix.java`](../src/main/java/atlas/career/levels/LevelMatrix.java)

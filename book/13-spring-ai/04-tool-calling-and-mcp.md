@@ -68,7 +68,7 @@ The mental model is a controlled loop:
 5. The result is appended as a tool response; the loop repeats until the model returns a final answer or a call limit is reached.
 6. Tool output is data, never instructions; the final answer is validated like any other model output.
 
-The lab implements this in `bible.springai.tools`: `CatalogService` holds tenant-owned books, `CatalogTools` defines `@Tool` methods, `AuthorizedToolCallback` wraps every callback with security checks, `SecureToolCallbacks` maps roles and policies, `ToolAuditLog` records outcomes, and `McpCatalogTools` exposes the MCP annotation surface.
+The lab implements this in `atlas.springai.tools`: `CatalogService` holds tenant-owned books, `CatalogTools` defines `@Tool` methods, `AuthorizedToolCallback` wraps every callback with security checks, `SecureToolCallbacks` maps roles and policies, `ToolAuditLog` records outcomes, and `McpCatalogTools` exposes the MCP annotation surface.
 
 Learning outcomes:
 

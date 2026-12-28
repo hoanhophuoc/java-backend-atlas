@@ -5,7 +5,7 @@ This proposal lists groups that could be split/cleaned into a new export after a
 
 ## 1. Personal links to move out of the technical export (304)
 
-Folder: `Cá nhân (Life & Media)`. Keep in a separate personal export; exclude from the Bible index.
+Folder: `Cá nhân (Life & Media)`. Keep in a separate personal export; exclude from the Atlas index.
 
 ## 2. `_Review` triage queue (15)
 

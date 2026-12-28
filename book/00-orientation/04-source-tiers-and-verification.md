@@ -37,9 +37,9 @@ sources:
     type: internal
     locator: "sources/excerpts/00-source-tiers-and-verification.md"
 prerequisites:
-  - 00.how-to-use-this-bible
+  - 00.how-to-use-this-atlas
 related:
-  - 00.how-to-use-this-bible
+  - 00.how-to-use-this-atlas
   - 00.backend-mental-models
 tags:
   - meta
@@ -59,7 +59,7 @@ tags:
 
 An answer can be plausible, well written, and wrong for the pinned version. Version
 numbers, default flags, API signatures, and dependency behavior change; memory and
-blog posts drift. This Bible treats knowledge as an evidence pipeline:
+blog posts drift. This Atlas treats knowledge as an evidence pipeline:
 
 ```text
 question -> primary sources -> research packet -> draft

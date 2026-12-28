@@ -165,9 +165,9 @@ Automate anything objective: formatting, static analysis, tests, build, commit-m
 
 The lab is `code/java-engineering-craft/`. Relevant files:
 
-- `src/main/java/bible/craft/review/ConventionalCommit.java` — Conventional Commits parser and SemVer impact;
-- `src/main/java/bible/craft/review/PullRequestPolicy.java` — size, description, issue, and test guards;
-- `src/main/java/bible/craft/review/ReviewChecklist.java` — blocking review categories and branch naming;
+- `src/main/java/atlas/craft/review/ConventionalCommit.java` — Conventional Commits parser and SemVer impact;
+- `src/main/java/atlas/craft/review/PullRequestPolicy.java` — size, description, issue, and test guards;
+- `src/main/java/atlas/craft/review/ReviewChecklist.java` — blocking review categories and branch naming;
 - `review/pull_request_template.md`, `review/review-checklist.md`, `review/git-workflow-policy.md`, `review/commit-examples.md`.
 
 Run:
@@ -203,7 +203,7 @@ Git hygiene commands (run locally; the lab does not push or rewrite repository h
 
 ```bash
 git switch -c feat/pricing-policy
-git add src/main/java/bible/craft/refactor/OrderPricingService.java
+git add src/main/java/atlas/craft/refactor/OrderPricingService.java
 git commit -m "feat(pricing): add VIP tier discount policy"
 git log --oneline --graph --decorate -10
 git reflog

@@ -180,7 +180,7 @@ The lab's `book-api-threat-model.md` has DFD/TRUST BOUNDARY, STRIDE analysis, an
 - `ThreatModelTest` (3 tests):
   - `modelHasScopeTrustBoundaryAndStrideCategories`: file contains `Scope`, `TRUST BOUNDARY`, and all six STRIDE categories (`Spoofing`, `Tampering`, `Repudiation`, `Information Disclosure`, `Denial of Service`, `Elevation of Privileges`).
   - `everyRiskRowHasCompleteFields`: risk rows R-01–R-07 have at least 9 columns and non-blank ID/threat/likelihood/impact/response/mitigation/owner/verification.
-  - `referencedVerificationTestsExist`: each backticked test class in the verification column exists as `src/test/java/bible/security/<Name>.java`; the model references `SecurityArchitectureTest`, `AuthenticationTest`, `AuthorizationTest`, `OwaspChecklistTest`, `CryptographyTest`, and `ThreatModelTest`.
+  - `referencedVerificationTestsExist`: each backticked test class in the verification column exists as `src/test/java/atlas/security/<Name>.java`; the model references `SecurityArchitectureTest`, `AuthenticationTest`, `AuthorizationTest`, `OwaspChecklistTest`, `CryptographyTest`, and `ThreatModelTest`.
 - Risk register items:
   - R-01 token forgery/replay -> JWT validation and tests.
   - R-02 cross-tenant data access -> tenant-scoped store/controller and tests.

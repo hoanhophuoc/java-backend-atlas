@@ -93,7 +93,7 @@ Optional<Author> findWithBooks(@Param("id") Long id);
 @Query("select a from Author a where a.id = :id")
 Optional<Author> findWithBooksGraph(@Param("id") Long id);
 
-@Query("select new bible.java27.persistence.BookSummary(b.id, b.title, b.author.name) "
+@Query("select new atlas.java27.persistence.BookSummary(b.id, b.title, b.author.name) "
         + "from Book b where b.author.id = :authorId order by b.title")
 List<BookSummary> findSummariesByAuthorId(@Param("authorId") Long authorId);
 ```

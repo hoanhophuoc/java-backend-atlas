@@ -48,4 +48,4 @@ Does it change a decision? Which one?
 ```
 
 The executable policy is `SourceQualityPolicy.evaluate(...)` in
-[`SourceQualityPolicy.java`](../src/main/java/bible/career/learning/SourceQualityPolicy.java).
+[`SourceQualityPolicy.java`](../src/main/java/atlas/career/learning/SourceQualityPolicy.java).

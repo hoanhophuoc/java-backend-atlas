@@ -66,7 +66,7 @@ PostgreSQL 19.0 (released 2026-11-19) highlights [Release Notes](https://www.pos
 
 ## 3. Modern usage (Java 27 / Spring Boot 4.2.1 / PostgreSQL 19.0)
 
-Schema from the lab (`code/java-data-stores/src/test/java/bible/java27/datastores/PostgresEssentialsTest.java`):
+Schema from the lab (`code/java-data-stores/src/test/java/atlas/java27/datastores/PostgresEssentialsTest.java`):
 
 ```sql
 create table catalog_item (

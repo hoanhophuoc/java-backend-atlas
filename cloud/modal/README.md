@@ -18,7 +18,7 @@ Kaggle/Colab/AWS are unsuitable and you accept the billing risk.
 ```python
 import modal
 
-app = modal.App("bible-batch")
+app = modal.App("atlas-batch")
 image = modal.Image.debian_slim().pip_install("faster-whisper", "sentence-transformers")
 
 

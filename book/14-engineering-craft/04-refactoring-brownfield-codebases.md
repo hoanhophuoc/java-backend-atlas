@@ -72,7 +72,7 @@ Learning outcomes:
 - plan a strangler migration with coexistence, canary routing, fallback, and rollback;
 - decide when incremental refactoring is better than a rewrite, and avoid mixing feature and refactor changes.
 
-Prerequisites: testing and basic refactoring concepts. Lab artifacts are in `code/java-engineering-craft/refactor/` and `src/main/java/bible/craft/refactor/`.
+Prerequisites: testing and basic refactoring concepts. Lab artifacts are in `code/java-engineering-craft/refactor/` and `src/main/java/atlas/craft/refactor/`.
 
 ## 2. How it works (deep dive)
 
@@ -152,10 +152,10 @@ Brownfield modernization is as much organizational as technical. Keep changes sm
 
 The lab is `code/java-engineering-craft/`. Relevant files:
 
-- `src/main/java/bible/craft/refactor/LegacyOrderPricing.java` — unchanged oracle with nested conditionals;
-- `src/main/java/bible/craft/refactor/OrderPricingService.java` — seam-based implementation with `DiscountPolicy`, `CouponPolicy`, `RushFeePolicy`, and `Request` record;
-- `src/main/java/bible/craft/refactor/GoldenMaster.java` — deterministic golden-master renderer;
-- `src/main/java/bible/craft/refactor/StranglerRouter.java` — percentage canary router with legacy fallback;
+- `src/main/java/atlas/craft/refactor/LegacyOrderPricing.java` — unchanged oracle with nested conditionals;
+- `src/main/java/atlas/craft/refactor/OrderPricingService.java` — seam-based implementation with `DiscountPolicy`, `CouponPolicy`, `RushFeePolicy`, and `Request` record;
+- `src/main/java/atlas/craft/refactor/GoldenMaster.java` — deterministic golden-master renderer;
+- `src/main/java/atlas/craft/refactor/StranglerRouter.java` — percentage canary router with legacy fallback;
 - `refactor/golden-master.txt`, `refactor/characterization-plan.md`, `refactor/strangler-plan.md`.
 
 Run:

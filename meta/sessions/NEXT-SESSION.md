@@ -1,33 +1,44 @@
 # Next Session — Resume Prompt
 
 Current state: **85 verified / 0 outline chapters, 26 labs, 638 lab tests,
-55 version rows, 493 official sources**. Latest batch: Volume 15 Career
-completed at local commit (not pushed). Review fixes and lab cuts are recorded in
-`meta/sessions/2026-12-28-career-review-fixes.md` and
-`meta/sessions/2026-12-28-career-lab-cuts.md`; the original batch log is
-`meta/sessions/2026-12-26-career-batch.md`.
+55 version rows, 493 official sources, 79 script tests**. The repo and book are
+renamed to **Java Backend Atlas** (`java-backend-atlas`); local folder path is
+unchanged. Record of the rename, pipeline, and style updates:
+`meta/sessions/2026-12-28-rename-pipeline-curriculum.md`.
 
 You are working in `/home/phuochoan/Projects/Learning-Java-Spring Boot-Backend`
 on branch `phase-0-foundation`, after a clean local commit. Raw Chrome exports and
-`/home/phuochoan/BOOKS` are read-only.
+`/home/phuochoan/BOOKS` are read-only. Chat in Vietnamese; repo files in English.
+Do not push unless the owner asks.
+
+Agreed standard (`meta/style-guide.md`, `meta/authoring-protocol.md`): technical
+chapters ≥10,000 words with ≥10 tier-1 official sources (reference docs, API/Javadoc,
+release notes/JEP/spec); conceptual/craft/career chapters ≥6,000 words; book voice with
+a running example; Mermaid only where it clarifies; official docs fetched with
+`python3 scripts/official_docs.py fetch|sections|search|read <source-id>` (cache in
+gitignored `sources/official-cache/`). No Graphify/RTK/Context Mode.
 
 Tasks this session, in order:
-1. All 85 planned chapters are now verified and no outlines remain. Check for version
-   bumps or broken sources that require the update workflow in `meta/authoring-protocol.md`;
-   keep verified content latest-only (Java 27, Spring Boot 4.2.1, Spring Framework 7.1.1,
-   Spring AI 2.1.1, current APIs).
-2. Bookmark backlog: the 47 `_Review/Suggested` links were triaged on 2026-12-28
-   (33 approved and pinned to existing topic leaves; 14 left with no matching leaf).
-   A newer raw Chrome export `bookmarks_12_28_26.html` (2,285 anchors) appeared that day
-   and was not synced; review/sync it with the curated pipeline only after owner
-   direction, and never modify raw exports.
-3. Review whether to add new volumes/chapters; only do so with owner direction and the
-   full packet -> draft -> lab -> independent verifier -> verification record workflow.
-4. Update `meta/STATE.md`, `meta/coverage-matrix.md`, session log, NEXT-SESSION; run
-   `python3 scripts/verify_kb.py`, `python3 scripts/verify_sources.py`,
-   `python3 -m unittest discover -s tests -v`, `.venv/bin/zensical build`, and
-   affected `./gradlew --no-daemon test build`; commit locally (no push unless asked).
+1. Check the owner's answers to the open decisions in
+   `audits/gaps/CURRICULUM_PROPOSAL_2026-12.md` §6 (new volumes 16–19, work order,
+   flagship domain, stack scope, version pins).
+2. Pilot rewrite of `book/02-spring-boot-4-2/02-ioc-container-and-beans.md` to the
+   new standard: refresh `sources/excerpts/02-ioc-container-and-beans.md` with the
+   official-docs pipeline (≥10 official sources incl. reference, Javadoc, release
+   notes), rewrite in book voice with a running example and Mermaid only where it
+   helps, keep `code/java-ioc-container-and-beans/` green, mark `draft`, run an
+   independent verifier, then set `verified`.
+3. Then rewrite existing chapters volume by volume (00 → 15), one scoped batch per
+   session, applying the §3 additions of the curriculum proposal as each volume is
+   rewritten. Keep labs passing; update `meta/coverage-matrix.md`, `meta/STATE.md`,
+   session log, NEXT-SESSION.
+4. New volumes 16–19 only after owner approval and per the chosen order.
+5. Optional: `npx qmd embed` to refresh embeddings; the raw Chrome export
+   `bookmarks_12_28_26.html` is still unsynced and needs owner direction first.
+
+Gates: `python3 scripts/verify_kb.py`, `python3 scripts/verify_sources.py`,
+`python3 -m unittest discover -s tests -v`, `.venv/bin/zensical build`, affected
+`./gradlew --no-daemon test build`, `git diff --check`.
 
 Never modify `/home/phuochoan/BOOKS` or the raw Chrome bookmark exports.
 Never unstar without owner approval of a manifest.
-Reply to the owner in Vietnamese. Keep repo files in English.

@@ -576,7 +576,7 @@ status: complete
 
 - Module: `code/java-jvm-performance-profiling/` (Gradle wrapper 9.9.4, Java 27
   toolchain, JUnit 6.1.3, `-Xlint:unchecked -Werror`, no preview flags).
-- Files: `WorkloadEvent` (custom `jdk.jfr.Event` subclass named `bible.Workload`) and
+- Files: `WorkloadEvent` (custom `jdk.jfr.Event` subclass named `atlas.Workload`) and
   `JfrWorkload` (`Recording`, `RecordingFile.readAllEvents`, `EventStream.openFile`
   with `onEvent`/`startAsync`/`close`); tests in `JfrWorkloadTest` (3 tests).
 - Command: `(cd code/java-jvm-performance-profiling && ./gradlew build)` on Temurin

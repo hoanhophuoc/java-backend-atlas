@@ -8,7 +8,7 @@ Site overview: [`index.md`](index.md)
 
 | # | Chapter | ID | Level | Status |
 |---:|---|---|---|---|
-| 1 | [How to Use This Bible](01-how-to-use-this-bible.md) | `00.how-to-use-this-bible` | junior | verified |
+| 1 | [How to Use This Atlas](01-how-to-use-this-atlas.md) | `00.how-to-use-this-atlas` | junior | verified |
 | 2 | [Learning Paths: Junior to Staff](02-learning-paths.md) | `00.learning-paths` | junior | verified |
 | 3 | [Backend Mental Models](03-backend-mental-models.md) | `00.backend-mental-models` | middle | verified |
 | 4 | [Source Tiers and the Verification Workflow](04-source-tiers-and-verification.md) | `00.source-tiers-and-verification` | junior | verified |

@@ -600,8 +600,8 @@ status: complete
   SUCCESSFUL on Temurin 25.0.5.1; 34 tests, 0 failures/errors/skipped
   (`CollectionPatternsTest` 10, `GenericPatternsTest` 5, `GathererPatternsTest` 8,
   `StreamPatternsTest` 11).
-- Main classes mirror the chapter: `bible.java27.collections.CollectionPatterns`,
-  `GenericPatterns`, `bible.java27.streams.StreamPatterns`, `GathererPatterns`.
+- Main classes mirror the chapter: `atlas.java27.collections.CollectionPatterns`,
+  `GenericPatterns`, `atlas.java27.streams.StreamPatterns`, `GathererPatterns`.
 - Sequenced collections (verified by tests):
   - `LinkedHashSet.addFirst`/`addLast` reposition existing elements: `[a,b,c]` ->
     `addFirst(c)` -> `[c,a,b]`; `addLast(a)` -> `[c,b,a]`.

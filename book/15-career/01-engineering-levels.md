@@ -259,7 +259,7 @@ components, and the chapter artifacts are Markdown templates checked by tests.
 
 Relevant files:
 
-- `src/main/java/bible/career/levels/LevelMatrix.java` — reference expectations for four levels
+- `src/main/java/atlas/career/levels/LevelMatrix.java` — reference expectations for four levels
   across ten competencies;
 - `EvidenceItem.java` and `StarEvidenceValidator.java` — STAR validation and evidence link rules;
 - `PromotionPacket.java` and `BragDoc.java` — packet coverage/readiness and running log;

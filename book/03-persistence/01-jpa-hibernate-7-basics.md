@@ -71,7 +71,7 @@ spring.jpa.properties.hibernate.order_inserts=true
 spring.jpa.properties.hibernate.order_updates=true
 ```
 
-Mapping in the lab (`code/java-jpa-hibernate/src/main/java/bible/java27/persistence/Book.java`):
+Mapping in the lab (`code/java-jpa-hibernate/src/main/java/atlas/java27/persistence/Book.java`):
 
 ```java
 @Id

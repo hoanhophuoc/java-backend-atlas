@@ -17,7 +17,7 @@ Error breakdown: IpBlocked: 93, TranscriptsDisabled: 4, VideoUnplayable: 1
 
 Retry 2026-12-18 over IPv4: **+46 transcripts fetched** (55 → 101); 93 videos remain IP-rate-limited (HTTP 429). These are tier-3 sources; retry later or use a caption API.
 
-Policy: captions stay local and are used only as tier-3 discovery notes; every technical claim in the Bible still cites official docs (tier 1) or books (tier 2).
+Policy: captions stay local and are used only as tier-3 discovery notes; every technical claim in the Atlas still cites official docs (tier 1) or books (tier 2).
 
 ## Transcripts fetched
 

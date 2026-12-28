@@ -47,7 +47,7 @@ status: complete
 
 - Package-based modules: `catalog`, `order`, `inventory`, `lending`, `hexagonal`; public API in each base package, implementation in `internal` sub-packages (and `domain`/`application`/`adapter` for hexagonal).
 - `ModularMonolithTest` (5 tests): `ApplicationModules.of(ArchitectureApplication.class).verify()`, expected module names, `inventory` allowed dependency on `order`, listened-to event model, and generated PlantUML/canvas files under `build/modulith-docs`.
-- `ModulithViolationTest` (2 tests): fixture in `bible.archsample` produces `Cycle detected` and `non-exposed type` violations; `verify()` throws `Violations`.
+- `ModulithViolationTest` (2 tests): fixture in `atlas.archsample` produces `Cycle detected` and `non-exposed type` violations; `verify()` throws `Violations`.
 - `ModuleEventsIntegrationTest` (2 tests): `@ApplicationModuleTest` + `Scenario` verifies stock reservation state and `OrderPlaced` arrival.
 - `ModuleEventsRegistryTest` (1 test): with completion mode `update`, `OrderPlaced` is persisted as a completed `EventPublication` in the JPA registry.
 - `ModuleEventsCleanupTest` (1 test): default lab completion mode `delete` removes completed publications after listener success.

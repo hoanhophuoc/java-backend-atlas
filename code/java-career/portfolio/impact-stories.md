@@ -17,7 +17,7 @@ Action, Result, Metric, Audience.
   and the platform team reused the tests for two other services.
 - **Metric:** 38% fewer checkout support tickets over 4 weeks; 2 additional services adopted the
   same error contract.
-- **Evidence:** [CareerArtifactsTest.java](../src/test/java/bible/career/CareerArtifactsTest.java)
+- **Evidence:** [CareerArtifactsTest.java](../src/test/java/atlas/career/CareerArtifactsTest.java)
 
 ## Story 2: A shared estimation sheet for design reviews
 
@@ -35,7 +35,7 @@ Action, Result, Metric, Audience.
   assumptions.
 - **Metric:** 2 reviews completed in 45 minutes; 1 design corrected before build; 10x storage error
   caught before implementation.
-- **Evidence:** [CapacityEstimator.java](../src/main/java/bible/career/interview/CapacityEstimator.java)
+- **Evidence:** [CapacityEstimator.java](../src/main/java/atlas/career/interview/CapacityEstimator.java)
 
 ## Writing rules
 

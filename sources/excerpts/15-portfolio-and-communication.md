@@ -44,7 +44,7 @@ status: complete
 
 ## Lab evidence (`code/java-career/`, 2026-12-26)
 
-- `src/main/java/bible/career/portfolio/`: `PortfolioProject`, `PortfolioValidator`, `CaseStudy`, `CaseStudyValidator`, `ImpactStory`, `ImpactStoryValidator`, `Audience`, `StatusUpdate`, `CommunicationValidator`, `DemoOutline`, `DemoValidator`; `support/MarkdownLinkChecker`.
+- `src/main/java/atlas/career/portfolio/`: `PortfolioProject`, `PortfolioValidator`, `CaseStudy`, `CaseStudyValidator`, `ImpactStory`, `ImpactStoryValidator`, `Audience`, `StatusUpdate`, `CommunicationValidator`, `DemoOutline`, `DemoValidator`; `support/MarkdownLinkChecker`.
 - `portfolio/README.md`, `portfolio/case-study.md`, `portfolio/impact-stories.md`, `portfolio/demo-outline.md`, `portfolio/communication-checklist.md`.
 - `PortfolioAndCommunicationTest` (10 tests): valid project publish-ready, missing README sections, secret patterns (cloud keys, GitHub tokens, private keys, assignments), placeholders and weak summary, HTTPS repo URL, case-study constraints/options/evidence/metric, impact story metric/action/link, manager vs engineer status updates, demo duration/steps/proof/fallback, customer internal-detail rejection.
 - `CareerArtifactsTest`: validates portfolio README through `PortfolioValidator`, runs artifact-level policy validators, checks the exact 19-file artifact set, required sections, public-artifact hygiene, and links.

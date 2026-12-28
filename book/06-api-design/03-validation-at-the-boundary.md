@@ -163,7 +163,7 @@ BookPageResponse list(
         @RequestParam(required = false) String sort) { ... }
 ```
 
-Map both validation exceptions in the advice; for `HandlerMethodValidationException`, collect `getParameterValidationResults()` and `getResolvableErrors()` into `errors[]` (see `code/java-api-design/src/main/java/bible/apidesign/ApiExceptionHandler.java`).
+Map both validation exceptions in the advice; for `HandlerMethodValidationException`, collect `getParameterValidationResults()` and `getResolvableErrors()` into `errors[]` (see `code/java-api-design/src/main/java/atlas/apidesign/ApiExceptionHandler.java`).
 
 ## 4. Latest capabilities in the pinned version (current APIs only)
 

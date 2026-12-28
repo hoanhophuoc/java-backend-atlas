@@ -64,7 +64,7 @@
 ## Open / notes
 
 - `.qmd/index.yml` points at the old absolute path
-  `/home/phuochoan/Centralized Knowledge/java-backend-bible/...` (path not found),
+  `/home/phuochoan/Centralized Knowledge/java-backend-atlas/...` (path not found),
   so `npx qmd update` skipped all collections; qmd index/embeddings still reflect
   the 2026-12-19 run (244 files, booktexts 115). Needs path fix + `qmd trust` as a
   separate maintenance task; 13 stale `sources/booktexts/*.md` from off-stack

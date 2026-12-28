@@ -2,13 +2,13 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Establish the `java-backend-bible` repository, governance, tested audit tooling, complete book/bookmark audit ledgers and archive proposals, verified source registries, local hybrid search/site setup, cloud runbooks, and an initial book outline without touching original books/bookmarks.
+**Goal:** Establish the `java-backend-atlas` repository, governance, tested audit tooling, complete book/bookmark audit ledgers and archive proposals, verified source registries, local hybrid search/site setup, cloud runbooks, and an initial book outline without touching original books/bookmarks.
 
 **Architecture:** Docs-as-code Markdown + Git as canonical source of truth; Python 3.14 stdlib scripts for deterministic audits; qmd for local hybrid retrieval; Zensical for browsing; cloud compute as ephemeral batch workers. All claims and version facts carry sources and verification dates.
 
 **Tech Stack:** Python 3.14 stdlib + unittest, Node 26 + npm (`@tobilu/qmd` 2.9.0), `uv` (Zensical optional), git, existing pdftotext/pdfinfo/pandoc/sqlite3, Markdown/YAML.
 
-**Spec:** `docs/superpowers/specs/2026-12-17-java-backend-bible-design.md`
+**Spec:** `docs/superpowers/specs/2026-12-17-java-backend-atlas-design.md`
 
 ## Global Constraints
 
@@ -36,7 +36,7 @@
 - Dirs: `sources/registry`, `sources/books`, `sources/official`, `sources/excerpts`, `sources/bookmarks`, `audits/books`, `audits/bookmarks`, `audits/gaps`, `code`, `cloud/{kaggle,colab,aws,modal}`, `scripts`, `tests`, `book/*`
 
 **Steps:**
-- [ ] `git init -b phase-0-foundation` in `java-backend-bible/`.
+- [ ] `git init -b phase-0-foundation` in `java-backend-atlas/`.
 - [ ] Write governance/docs/templates listed above.
 - [ ] Verify directory tree and markdown files exist; `git status` shows expected files only.
 

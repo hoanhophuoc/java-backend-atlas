@@ -48,4 +48,4 @@ Candidate: senior backend role. Prompt: URL shortener with analytics.
 4. Would you trust this candidate with the target level's scope after onboarding?
 5. What evidence is missing if the group disagrees?
 
-Related: [`ScorecardValidator.java`](../src/main/java/bible/career/interview/ScorecardValidator.java)
+Related: [`ScorecardValidator.java`](../src/main/java/atlas/career/interview/ScorecardValidator.java)

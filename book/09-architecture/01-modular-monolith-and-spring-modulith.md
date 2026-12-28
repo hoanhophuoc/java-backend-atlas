@@ -170,7 +170,7 @@ The order module publishes `OrderPlaced` inside its transaction. The inventory m
 
 ```java
 @ApplicationModule(allowedDependencies = "order")
-package bible.architecture.inventory;
+package atlas.architecture.inventory;
 
 @Component
 class OrderPlacedListener {
@@ -202,7 +202,7 @@ modules.verify();
 assertThat(modules.detectViolations().hasViolations()).isFalse();
 ```
 
-An illegal-dependency fixture in a separate root package (`bible.archsample`) demonstrates that verification catches real mistakes: two modules call each other through internal types, and `detectViolations()` reports both a cycle and a `non-exposed type` access. `ConsumerBoundaryTest` adds ArchUnit rules that no class outside a module accesses that module's `internal` package.
+An illegal-dependency fixture in a separate root package (`atlas.archsample`) demonstrates that verification catches real mistakes: two modules call each other through internal types, and `detectViolations()` reports both a cycle and a `non-exposed type` access. `ConsumerBoundaryTest` adds ArchUnit rules that no class outside a module accesses that module's `internal` package.
 
 Asynchronous integration tests use `@ApplicationModuleTest` with `Scenario`:
 
@@ -303,7 +303,7 @@ The test reads the generated files and checks that diagrams/canvases exist and m
 Path: `code/java-architecture/` — run `./gradlew --no-daemon test build`.
 
 - `ModularMonolithTest` (5 tests): verifies the module arrangement, checks the five modules (`catalog`, `inventory`, `lending`, `order`, `hexagonal`), asserts `inventory` allows only `order`, checks the listened-to event model, and generates/asserts PlantUML and canvas files under `build/modulith-docs`.
-- `ModulithViolationTest` (2 tests): the `bible.archsample` fixture produces `Cycle detected` and `non-exposed type` violations; `verify()` throws `Violations`.
+- `ModulithViolationTest` (2 tests): the `atlas.archsample` fixture produces `Cycle detected` and `non-exposed type` violations; `verify()` throws `Violations`.
 - `ConsumerBoundaryTest` (4 ArchUnit rules): no class outside each module accesses that module's `internal` package.
 - `ModuleEventsIntegrationTest` (2 tests): `@ApplicationModuleTest` + `Scenario` verifies stock reservation and `OrderPlaced` arrival.
 - `ModuleEventsRegistryTest` (1 test): with `completion-mode=update`, `OrderPlaced` is recorded and completed in the JPA publication registry.

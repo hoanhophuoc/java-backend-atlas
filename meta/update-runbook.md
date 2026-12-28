@@ -1,4 +1,4 @@
-# Update Runbook (Keeping the Bible Fresh)
+# Update Runbook (Keeping the Atlas Fresh)
 
 ## When to run
 

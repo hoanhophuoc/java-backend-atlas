@@ -57,4 +57,4 @@ Review rhythm: Friday retro for 30 minutes; quarterly plan review on 2027-04-02.
 - At the 90-day review, keep one goal, archive one, and replace one with a new gap.
 
 The executable rule is `LearningPlanValidator.balanced(...)` in
-[`LearningPlanValidator.java`](../src/main/java/bible/career/learning/LearningPlanValidator.java).
+[`LearningPlanValidator.java`](../src/main/java/atlas/career/learning/LearningPlanValidator.java).

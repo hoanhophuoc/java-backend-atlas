@@ -34,7 +34,7 @@
   `*.bak-2026-12-20`. Verified MCP server starts and CLI search returns notes.
 - **Tools installed + smoke-tested:** Vale 3.32.0 and lychee 0.24.2 via mise (global
   config); markdownlint-cli2 0.25.0 added as devDependency. Configs: `.vale.ini` +
-  `.vale/styles/config/vocabularies/Bible/accept.txt` (Vale.Terms off, technical
+  `.vale/styles/config/vocabularies/Atlas/accept.txt` (Vale.Terms off, technical
   vocabulary added), `.markdownlint-cli2.jsonc` (MD013/MD033/MD060 off, MD025
   front-matter title ignored), `lychee.toml`. Smoke checks passed on
   `book/01-java-25-lts/01-java-25-overview.md` (Vale 0 errors, markdownlint 0 issues)

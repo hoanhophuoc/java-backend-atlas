@@ -1,4 +1,4 @@
-# Java Backend Bible
+# Java Backend Atlas
 
 A living, version-aware, source-cited English knowledge base for backend development
 with **Java 27** and **Spring Boot 4.2.1**, designed to grow into a wider Software
@@ -11,7 +11,7 @@ Engineering reference without restructuring.
 
 | Path | Purpose |
 |---|---|
-| `book/` | The Bible itself (result). Volumes -> chapters. English Markdown. |
+| `book/` | The Atlas itself (result). Volumes -> chapters. English Markdown. |
 | `sources/` | Provenance: version matrix, official-source catalog, book/bookmark registries, research packets, excerpts. |
 | `audits/` | Audit reports and proposals (books, bookmarks, gaps, archive). |
 | `code/` | Compile/test-verified Java 27 + Spring Boot 4.2.1 examples. |

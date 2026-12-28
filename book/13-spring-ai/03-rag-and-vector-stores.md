@@ -73,7 +73,7 @@ The mental model has two loops:
 1. **Ingestion:** `DocumentReader` → clean text and metadata → `TokenTextSplitter` (chunk size, overlap, metadata copy) → `EmbeddingModel` → `VectorStore`. Re-run ingestion when the source changes or the embedding model/version changes.
 2. **Query:** embed the question → `VectorStoreDocumentRetriever` with tenant/ACL filter and top-K/threshold → `DocumentPostProcessor` drops suspicious chunks → `ContextualQueryAugmenter` builds the prompt or refuses when empty → model answers with source ids → evaluation records retrieval recall and groundedness.
 
-The lab implements both loops in `bible.springai.rag`: `KnowledgeBase` owns ingestion and filtered search, `PromptInjectionFilter` is a `DocumentPostProcessor`, `RagService` composes `RetrievalAugmentationAdvisor`, and `DeterministicEmbeddingModel` keeps tests offline.
+The lab implements both loops in `atlas.springai.rag`: `KnowledgeBase` owns ingestion and filtered search, `PromptInjectionFilter` is a `DocumentPostProcessor`, `RagService` composes `RetrievalAugmentationAdvisor`, and `DeterministicEmbeddingModel` keeps tests offline.
 
 Learning outcomes:
 

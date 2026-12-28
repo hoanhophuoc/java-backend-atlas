@@ -63,4 +63,4 @@ Sources:
 - Claiming exactly-once delivery without an idempotency mechanism.
 - Skipping failure, security, and cost trade-offs.
 
-Related: [`DesignAnswerValidator.java`](../src/main/java/bible/career/interview/DesignAnswerValidator.java)
+Related: [`DesignAnswerValidator.java`](../src/main/java/atlas/career/interview/DesignAnswerValidator.java)

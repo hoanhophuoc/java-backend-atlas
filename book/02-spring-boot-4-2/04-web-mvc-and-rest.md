@@ -518,7 +518,7 @@ The controller keeps HTTP concerns in the web layer and delegates to
 `BookService`:
 
 ```java
-// code/java-web-mvc-and-rest/src/main/java/bible/webmvc/BookController.java
+// code/java-web-mvc-and-rest/src/main/java/atlas/webmvc/BookController.java
 @RestController
 @RequestMapping("/api/books")
 public class BookController {
@@ -575,7 +575,7 @@ The request DTO records Jakarta Bean Validation constraints; Jackson 3 binds the
 body to this record before validation runs:
 
 ```java
-// code/java-web-mvc-and-rest/src/main/java/bible/webmvc/CreateBookRequest.java
+// code/java-web-mvc-and-rest/src/main/java/atlas/webmvc/CreateBookRequest.java
 public record CreateBookRequest(
         @NotBlank(message = "title must not be blank") String title,
         @NotBlank(message = "author must not be blank") String author,
@@ -595,7 +595,7 @@ exceptions such as malformed JSON still fall through to Boot's handler because
 ([Error Responses](https://docs.spring.io/spring-framework/reference/7.1/web/webmvc/mvc-ann-rest-exceptions.html)):
 
 ```java
-// code/java-web-mvc-and-rest/src/main/java/bible/webmvc/ApiExceptionHandler.java
+// code/java-web-mvc-and-rest/src/main/java/atlas/webmvc/ApiExceptionHandler.java
 @RestControllerAdvice
 @Order(Ordered.HIGHEST_PRECEDENCE)
 public class ApiExceptionHandler {
@@ -635,7 +635,7 @@ the service collaborator
 Book: Learning Spring Boot 4, 4th ed., 2026, Ch. 5 PDF pp. 187-188):
 
 ```java
-// code/java-web-mvc-and-rest/src/test/java/bible/webmvc/BookControllerTest.java (excerpt)
+// code/java-web-mvc-and-rest/src/test/java/atlas/webmvc/BookControllerTest.java (excerpt)
 @WebMvcTest(BookController.class)
 class BookControllerTest {
 
@@ -905,20 +905,20 @@ Path: `code/java-web-mvc-and-rest/`
 
 Main files:
 
-- `src/main/java/bible/webmvc/BookApiApplication.java` — `@SpringBootApplication`.
-- `src/main/java/bible/webmvc/Book.java` — `record Book(id, title, author, year, isbn)`.
-- `src/main/java/bible/webmvc/CreateBookRequest.java` — request DTO with Jakarta
+- `src/main/java/atlas/webmvc/BookApiApplication.java` — `@SpringBootApplication`.
+- `src/main/java/atlas/webmvc/Book.java` — `record Book(id, title, author, year, isbn)`.
+- `src/main/java/atlas/webmvc/CreateBookRequest.java` — request DTO with Jakarta
   validation constraints (`@NotBlank`, `@Min`, `@Max`, `@Pattern`).
-- `src/main/java/bible/webmvc/BookController.java` — `@RestController` with
+- `src/main/java/atlas/webmvc/BookController.java` — `@RestController` with
   `@RequestMapping("/api/books")`, `@GetMapping`, `@PostMapping`, `@DeleteMapping`,
   `@PathVariable`, `@RequestParam`, `@RequestBody`, `@Valid`, `ResponseEntity`,
   `produces`, and `consumes`.
-- `src/main/java/bible/webmvc/BookService.java` and
+- `src/main/java/atlas/webmvc/BookService.java` and
   `InMemoryBookService.java` — service boundary and a thread-safe in-memory demo
   implementation (not a production persistence layer).
-- `src/main/java/bible/webmvc/BookNotFoundException.java` — domain error translated to
+- `src/main/java/atlas/webmvc/BookNotFoundException.java` — domain error translated to
   a 404 ProblemDetail.
-- `src/main/java/bible/webmvc/ApiExceptionHandler.java` — `@RestControllerAdvice` with
+- `src/main/java/atlas/webmvc/ApiExceptionHandler.java` — `@RestControllerAdvice` with
   `@Order(Ordered.HIGHEST_PRECEDENCE)` handling `BookNotFoundException` and
   `MethodArgumentNotValidException` with `ProblemDetail`.
 - `src/main/resources/application.properties` — sets

@@ -27,7 +27,7 @@ result: pass
 
 ## Code checks
 
-- [x] Snippets correspond to `code/java-spring-ai/src/main/java/bible/springai/{chat,support,config,web}`.
+- [x] Snippets correspond to `code/java-spring-ai/src/main/java/atlas/springai/{chat,support,config,web}`.
 - [x] `cd code/java-spring-ai && ./gradlew --no-daemon clean test build` — 52 tests, 0 failures.
 - [x] `AiBasicsTest` (8 tests) covers prompts, entity mapping, schema retry, Bean Validation, streaming, guardrail refusal, `GuardrailRefusalException`, and usage; `AiWebIntegrationTest` (6 tests) covers HTTP paths.
 

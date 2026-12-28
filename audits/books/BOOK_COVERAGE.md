@@ -1,4 +1,4 @@
-# Book Coverage Sheet — In-Scope Books to Bible Volumes
+# Book Coverage Sheet — In-Scope Books to Atlas Volumes
 
 Generated 2026-12-17; updated 2026-12-20 after reconciling the registry with the
 current library: **104 active in-scope books — 83 core-backend + 21 foundational-se**

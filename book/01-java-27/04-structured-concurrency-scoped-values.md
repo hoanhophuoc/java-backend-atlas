@@ -408,17 +408,17 @@ immutable and few? Does any work run where inheritance will not happen?
 Path: `code/java-structured-concurrency/` (Gradle 9.9.4 wrapper, Java toolchain 27, JUnit
 6.1.3, preview flags in `build.gradle.kts`).
 
-- `src/main/java/bible/java27/scoped/RequestContext.java` — only final JEP 506 APIs:
+- `src/main/java/atlas/java27/scoped/RequestContext.java` — only final JEP 506 APIs:
   private keys, chained `where`, a `call` helper, and guarded accessors. Compiles with
   plain `javac --release 27` without `--enable-preview` to class-file minor version 0.
-- `src/main/java/bible/java27/structured/StructuredFanOut.java` — JEP 533 preview APIs:
+- `src/main/java/atlas/java27/structured/StructuredFanOut.java` — JEP 533 preview APIs:
   default `open()` with `Subtask` handles, `allSuccessfulOrThrow`, first-success racing,
   custom `CollectingJoiner`, named scope/thread factory/timeout configuration, and
   `RequestContext` inheritance into forked subtasks.
-- `src/test/java/bible/java27/scoped/RequestContextTest.java` — 3 tests: chained binding
+- `src/test/java/atlas/java27/scoped/RequestContextTest.java` — 3 tests: chained binding
   and nested rebinding restore; unbound/null `ScopedValue` contract including
   `orElse(null)`; plain virtual thread does not inherit the binding.
-- `src/test/java/bible/java27/structured/StructuredFanOutTest.java` — 8 tests: default
+- `src/test/java/atlas/java27/structured/StructuredFanOutTest.java` — 8 tests: default
   joiner on virtual threads; sibling cancellation with `ExecutionException` cause; first
   success cancels the loser; all-failed; collecting joiner; named thread factory;
   timeout + interrupt; scoped-value inheritance into forked subtasks.

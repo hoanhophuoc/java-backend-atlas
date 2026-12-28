@@ -4,7 +4,7 @@ plugins {
     id("com.google.protobuf") version "0.10.1"
 }
 
-group = "bible.java27"
+group = "atlas.java27"
 version = "0.1.0"
 
 java {

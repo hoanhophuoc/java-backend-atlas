@@ -71,7 +71,7 @@ The mental model is a short pipeline:
 4. **Client layer:** `ChatClient` adds fluent prompt building, advisors, structured-output conversion, and streaming.
 5. **Result handling:** the application validates the response, records `Usage`, enforces guardrails, and maps failures to API errors.
 
-The lab puts these in `bible.springai`: `AiChatService` owns the application-facing methods, `LocalChatModel` is the offline `ChatModel`, `StructuredOutputValidator` enforces Bean Validation, and `AiController` exposes chat, structured output, and SSE endpoints. The important rule is that application code talks to `ChatClient` and a small service, not directly to provider JSON.
+The lab puts these in `atlas.springai`: `AiChatService` owns the application-facing methods, `LocalChatModel` is the offline `ChatModel`, `StructuredOutputValidator` enforces Bean Validation, and `AiController` exposes chat, structured output, and SSE endpoints. The important rule is that application code talks to `ChatClient` and a small service, not directly to provider JSON.
 
 Learning outcomes:
 

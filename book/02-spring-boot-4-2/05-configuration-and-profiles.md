@@ -603,7 +603,7 @@ dependencies {
 The application class opts into scanning for `@ConfigurationProperties` types:
 
 ```java
-// code/java-configuration-and-profiles/src/main/java/bible/config/ConfigLabApplication.java (excerpt)
+// code/java-configuration-and-profiles/src/main/java/atlas/config/ConfigLabApplication.java (excerpt)
 @SpringBootApplication
 @ConfigurationPropertiesScan
 public class ConfigLabApplication {
@@ -620,7 +620,7 @@ The record below is the center of the lab. It deliberately combines defaults, re
 name binding, a list, a map, a `Duration`, a nested record, and Bean Validation:
 
 ```java
-// code/java-configuration-and-profiles/src/main/java/bible/config/NotificationProperties.java (excerpt)
+// code/java-configuration-and-profiles/src/main/java/atlas/config/NotificationProperties.java (excerpt)
 @ConfigurationProperties(prefix = "app.notification")
 @Validated
 public record NotificationProperties(
@@ -656,7 +656,7 @@ Profile selection is tested separately from property binding so failures have on
 cause. `AuditConfiguration` declares two alternative `AuditSink` beans:
 
 ```java
-// code/java-configuration-and-profiles/src/main/java/bible/config/AuditConfiguration.java (excerpt)
+// code/java-configuration-and-profiles/src/main/java/atlas/config/AuditConfiguration.java (excerpt)
 @Configuration(proxyBeanMethods = false)
 public class AuditConfiguration {
 
@@ -733,7 +733,7 @@ The binding test registers only `NotificationProperties` through
 `@EnableConfigurationProperties`, then drives it with test properties:
 
 ```java
-// code/java-configuration-and-profiles/src/test/java/bible/config/NotificationPropertiesBindingTest.java (excerpt)
+// code/java-configuration-and-profiles/src/test/java/atlas/config/NotificationPropertiesBindingTest.java (excerpt)
 private final ApplicationContextRunner runner = new ApplicationContextRunner()
         .withUserConfiguration(PropertiesTestConfiguration.class);
 
@@ -799,7 +799,7 @@ with `WebApplicationType.NONE` so the full Boot config-data lifecycle runs witho
 starting a web server:
 
 ```java
-// code/java-configuration-and-profiles/src/test/java/bible/config/ConfigDataAndPrecedenceTest.java (excerpt)
+// code/java-configuration-and-profiles/src/test/java/atlas/config/ConfigDataAndPrecedenceTest.java (excerpt)
 class ConfigDataAndPrecedenceTest {
 
     @Test
@@ -1079,17 +1079,17 @@ Path: `code/java-configuration-and-profiles/`
 
 Main files:
 
-- `src/main/java/bible/config/ConfigLabApplication.java` —
+- `src/main/java/atlas/config/ConfigLabApplication.java` —
   `@SpringBootApplication` plus `@ConfigurationPropertiesScan`.
-- `src/main/java/bible/config/NotificationProperties.java` — immutable record bound
+- `src/main/java/atlas/config/NotificationProperties.java` — immutable record bound
   from `app.notification`; nested `Retry` record; `@Validated`; `@NotBlank`,
   `@Min`, `@Max`, `@DecimalMin`, `@Valid`; `@DefaultValue` for `enabled`,
   `maxRetries`, `timeout`, `channels`, and nested retry defaults; `List<String>`
   channels and `Map<String, String>` headers.
-- `src/main/java/bible/config/AuditConfiguration.java` — `@Configuration` with
+- `src/main/java/atlas/config/AuditConfiguration.java` — `@Configuration` with
   `@Profile("dev | default")` console sink and `@Profile("prod & !staging")`
   durable sink.
-- `src/main/java/bible/config/AuditSink.java` — `record AuditSink(String name)`.
+- `src/main/java/atlas/config/AuditSink.java` — `record AuditSink(String name)`.
 - `src/main/resources/application.properties` — base defaults, list, map, nested
   retry values, and the `production` profile group (`prod`, `metrics`).
 - `src/main/resources/application-prod.properties` — overrides welcome message and

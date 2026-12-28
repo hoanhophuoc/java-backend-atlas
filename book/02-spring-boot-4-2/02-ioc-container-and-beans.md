@@ -495,8 +495,8 @@ public class IocDemoApplication {
 }
 ```
 
-With the application class in the root package (`bible.ioc`), `@SpringBootApplication`
-covers `bible.ioc.app` components and configuration classes automatically, as verified
+With the application class in the root package (`atlas.ioc`), `@SpringBootApplication`
+covers `atlas.ioc.app` components and configuration classes automatically, as verified
 by `BootContextTest` ([Using `@SpringBootApplication`](https://docs.spring.io/spring-boot/4.2/reference/using/using-the-springbootapplication-annotation.html)).
 
 ### 3.3 Prototype lookup with `ObjectProvider`
@@ -529,7 +529,7 @@ class GreetingRegistrar implements BeanRegistrar {
         if (!registry.containsBean("registeredGreeting")) {
             registry.registerBean("registeredGreeting", String.class, spec -> spec
                     .description("Registered programmatically")
-                    .supplier(context -> "registered:" + env.getProperty("bible.ioc.tag", "default")));
+                    .supplier(context -> "registered:" + env.getProperty("atlas.ioc.tag", "default")));
         }
         registry.registerBean("counter", AtomicInteger.class, spec -> spec
                 .prototype()
