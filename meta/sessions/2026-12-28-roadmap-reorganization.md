@@ -22,7 +22,19 @@ be reordered before any rewrite, instead of appending volumes 16–19 at the end
   labs stay in `code/`), and two open decisions (§8 of the roadmap).
 - Updated `audits/gaps/CURRICULUM_PROPOSAL_2026-12.md` status and §6.
 
-**Next:** owner approves the new order and the two structural moves (Gradle → vol 02;
-`02.06` + `08.04` merge). Then: structural renumber commit (mechanical, no content
-rewrite), pilot rewrite of `03-ioc-container-and-beans` (was `02-...`), then rewrites
-in the new volume order, then new chapters in their new volumes.
+**Revision 2 (same day, owner asked about database and SQL):** audit found the book
+has no SQL-language or data-modeling chapter (no JOIN/GROUP BY/window functions/CTEs/
+normalization/ER) and JPA came before SQL and PostgreSQL. Roadmap updated to 21
+volumes / 153 chapters: new volume 05 SQL and Relational Data Modeling (7 new
+chapters: SQL foundations, joins/aggregates/subqueries, advanced SQL, SQL/JSON and
+JSONB, data modeling/normalization, schema design patterns, query design for
+performance); PostgreSQL and Data Stores becomes volume 06 (9 chapters: adds
+internals, partitioning/replication/HA, search/vector); Persistence JPA becomes
+volume 07; volumes 08–20 shift by one. Existing SQL chapters are 1,288–1,680 words
+(outline depth), pending the 10k-word upgrade.
+
+**Next:** owner approves the 21-volume/153-chapter order, the SQL volume, the data
+reorder, and the two structural moves (Gradle → vol 02; `02.06` + `08.04` merge).
+Then: structural renumber commit (mechanical, no content rewrite), pilot rewrite of
+`03-ioc-container-and-beans` (was `02-...`), then rewrites in the new volume order,
+then new chapters in their new volumes.

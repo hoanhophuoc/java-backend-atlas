@@ -7,8 +7,9 @@ Java 27 + Spring Boot 4.2.1 on the backend and React 19.3.1 on the frontend.
 
 **Status:** approved under Q12–Q15 (2026-12-28), with one change: the volume and
 chapter **order** is superseded by `audits/gaps/ROADMAP_REORGANIZATION_2026-12.md`
-(reorder before any rewrite; 20 volumes, 144 chapters). Topic lists, lab keep rules,
-and version pins in this document still apply. No chapter in this document is drafted
+(reorder before any rewrite; revision 2: 21 volumes, 153 chapters, including the new
+SQL and Relational Data Modeling volume). Topic lists, lab keep rules, and version
+pins in this document still apply. No chapter in this document is drafted
 yet; every version and source below is a research pointer and must be verified again
 when the chapter is authored (`meta/authoring-protocol.md`).
 

@@ -19,13 +19,14 @@ a running example; Mermaid only where it clarifies; official docs fetched with
 gitignored `sources/official-cache/`). No Graphify/RTK/Context Mode.
 
 Q12–Q15 approved (`ok`). The owner requires a full roadmap reorder before any
-rewrite. Proposal: `audits/gaps/ROADMAP_REORGANIZATION_2026-12.md` (20 volumes,
-144 chapters, see `meta/sessions/2026-12-28-roadmap-reorganization.md`).
+rewrite. Proposal: `audits/gaps/ROADMAP_REORGANIZATION_2026-12.md` (revision 2: 21 volumes,
+153 chapters, see `meta/sessions/2026-12-28-roadmap-reorganization.md`). It adds a
+new volume 05 SQL and Relational Data Modeling and moves PostgreSQL before JPA.
 
 Tasks this session, in order:
-1. Check the owner's approval of the new 20-volume/144-chapter order and the two
-   structural moves (Gradle chapter → volume 02; `02.06` testing slices merges into
-   `07 Testing`), roadmap §8.
+1. Check the owner's approval of the new 21-volume/153-chapter order, the new SQL
+   volume 05, the data reorder, and the two structural moves (Gradle chapter →
+   volume 02; `02.06` testing slices merges into `08 Testing`), roadmap §9.
 2. After approval: structural renumber commit (pure move, no content rewrite; keep
    all 85 chapters `verified`, keep labs in `code/`, update ids, links, excerpts,
    verifications, READMEs, coverage matrix, index, learning paths; gates green).
@@ -35,7 +36,7 @@ Tasks this session, in order:
    running example and Mermaid only where it helps, keep
    `code/java-ioc-container-and-beans/` green, mark `draft`, run an independent
    verifier, then set `verified`.
-4. Then rewrite existing chapters in the new volume order (00 → 19), one scoped
+4. Then rewrite existing chapters in the new volume order (00 → 20), one scoped
    batch per session, placing new chapters inside their new volumes and applying the
    §3 additions of the curriculum proposal as each volume is rewritten. Keep labs
    passing; update `meta/coverage-matrix.md`, `meta/STATE.md`, session log,

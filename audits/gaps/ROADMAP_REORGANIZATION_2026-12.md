@@ -11,6 +11,12 @@ No chapter is renamed, moved, or rewritten until the owner approves this order.
 `audits/gaps/CURRICULUM_PROPOSAL_2026-12.md` §2, §4, and §5. Topic lists, lab keep
 rules, and the version pins stay from that proposal.
 
+**Revision 2 (2026-12-28):** added the database and SQL audit (§3). The book had no
+chapter on the SQL language or on data modeling, and JPA stood before SQL and
+PostgreSQL. This revision adds a new volume 05 **SQL and Relational Data Modeling**,
+moves PostgreSQL before JPA, and expands the data-store volume. Totals are now
+**21 volumes, 153 chapters**.
+
 ## 1. Answer: appending volumes 16–19 at the end is not good enough
 
 The current order follows the order in which the chapters were authored, not the
@@ -31,6 +37,11 @@ order in which a reader learns. If the new volumes stay at the end:
 - **Hyperscale (17)** and **Platform (18)** land after the project would need them.
   The flagship milestones (Kafka, caching, chaos, operations) would cite volumes
   that are printed after the milestone.
+- **JPA/Hibernate (03) stands before SQL and PostgreSQL (04).** The reader meets
+  entities and persistence contexts before learning `SELECT`, joins, or data
+  modeling.
+- **No chapter teaches the SQL language.** Joins, aggregates, window functions,
+  CTEs, and data modeling are assumed, not taught (§3).
 
 So yes: the roadmap must be reordered first, in one pass, before any rewrite.
 
@@ -42,56 +53,158 @@ So yes: the roadmap must be reordered first, in one pass, before any rewrite.
 2. **Toolchain at the start.** A reader must be able to build, test, review, and
    document code from the first lab onward. Git, Gradle, and quality gates belong
    near the beginning, not in volume 14.
-3. **Correctness before distribution.** Transactions, locking, idempotency, and
+3. **SQL and data before ORM.** The reader learns the relational model, SQL, and
+   PostgreSQL before JPA/Hibernate hides them. The ORM is a mapping, not a
+   substitute for the database.
+4. **Correctness before distribution.** Transactions, locking, idempotency, and
    contracts come before messaging and distributed systems.
-4. **Measure before scale.** Observability comes before hyperscale; the reader
+5. **Measure before scale.** Observability comes before hyperscale; the reader
    must see latency, load, and failure before reasoning about billion users.
-5. **Ship before platform depth.** Containers, Kubernetes basics, and CI/CD come
+6. **Ship before platform depth.** Containers, Kubernetes basics, and CI/CD come
    before cloud networking, IaC, GitOps, and incident command.
-6. **Full-stack after a secure, tested API.** The frontend volume assumes REST,
+7. **Full-stack after a secure, tested API.** The frontend volume assumes REST,
    validation, error format, security, testing, and basic observability.
-7. **Capstone after all building blocks.** The flagship project quotes every
+8. **Capstone after all building blocks.** The flagship project quotes every
    volume, so it comes after scale and platform. Career and interviews close the
    book because they use the flagship as evidence.
-8. **No topic is left orphaned.** Any chapter whose volume is dissolved (the
+9. **No topic is left orphaned.** Any chapter whose volume is dissolved (the
    Gradle chapter, the duplicate test-slices chapter) gets an explicit new home.
 
-## 3. New volume map (20 volumes, 144 chapters)
+## 3. Database and SQL audit (revision 2)
+
+### 3.1 What exists today
+
+| Old chapter | Words | Covers | Missing at book depth |
+|---|---:|---|---|
+| 03.01–03.05 Persistence (JPA, Spring Data, transactions/locking, mapping/N+1, Hibernate query) | 1,360–1,680 | ORM mapping, persistence context, repository queries, isolation/locking from Java | SQL language, data modeling, query plans, PostgreSQL internals |
+| 04.01 PostgreSQL 19 Essentials | 1,288 | cluster/schema model, constraints, types, JSONB, `JdbcClient`, pool config | SQL `SELECT`/joins/aggregates, normalization, schema design |
+| 04.02 Indexing and EXPLAIN | 1,405 | index types, `EXPLAIN` basics, index selection | planner statistics, join strategies, tuning workflow |
+| 04.03 MVCC and Vacuum | 1,453 | MVCC, vacuum, visibility | isolation anomalies table, WAL/checkpoint relationship, autovacuum tuning |
+| 04.04–04.06 Redis, MongoDB, SQL vs NoSQL | 1,531–1,616 | caching, document model, selection | OLAP/time-series/columnar choice |
+| Planned 06.7 Partitioning, replication, selection at scale | — | shard keys, replicas | — |
+| Platform 15.7 Database operations at production scale | — | migrations, PgBouncer, PITR, zero-downtime DDL | — |
+| Hyperscale 16.2/3/10 | — | sharding, multi-region, storage engines | — |
+
+Verified search of `book/03-persistence/` and `book/04-data-stores/`: zero chapter
+teaches `JOIN`, `GROUP BY`, window functions, CTEs, subqueries, normalization
+scales, ER modeling, or DDL/DML as a topic. Every chapter is 1,288–1,680 words,
+which is the pre-upgrade outline depth; the 10,000-word book standard is not met
+yet.
+
+### 3.2 Verdict on the two questions
+
+1. **Do we have database and SQL chapters from basic to advanced?** Partly.
+   PostgreSQL basics, indexing, MVCC, Redis, MongoDB, and datastore selection
+   exist. The **SQL language and data modeling are absent**: no foundations, no
+   joins/aggregates, no window functions/CTEs, no ER/normalization. PostgreSQL
+   internals and advanced features (planner, WAL, partitioning, full-text,
+   pgvector) are not at book depth.
+2. **Are they in the right order?** No. In the reordered map, Persistence (JPA)
+   came before Data Stores, so JPA was taught before SQL. SQL and PostgreSQL must
+   come **before** JPA, and SQL foundations must come **before** PostgreSQL
+   specifics.
+
+### 3.3 New data sequence (three volumes)
+
+**05 — SQL and Relational Data Modeling** (new, 7 chapters, all new):
+
+1. SQL foundations: `SELECT`, filtering, sorting, `NULL` semantics, data types,
+   DDL, DML, constraints, transactions at the statement level.
+2. Joins, aggregates, and subqueries: inner/outer/anti joins, `GROUP BY`/`HAVING`,
+   set operations, correlated subqueries, `EXISTS`, `IN`.
+3. Advanced SQL: CTEs, window functions (`OVER`, `PARTITION BY`, frames, ranking),
+   recursive CTEs, `LATERAL`, upserts (`INSERT ... ON CONFLICT`, `MERGE`).
+4. SQL/JSON and JSONB: JSON path, containment, `jsonb` operators, GIN indexes,
+   when semi-structured data is justified.
+5. Data modeling and normalization: ER modeling, keys, functional dependencies,
+   1NF–BCNF, denormalization trade-offs, when to break the rules.
+6. Schema design patterns: audit/history tables, soft deletes, money and time
+   types, multi-tenant keys, surrogate vs natural keys, migration-friendly schema.
+7. Query design for performance: sargability, join order, pagination (keyset vs
+   offset), bulk operations, avoiding N+1 at the SQL level.
+
+**06 — PostgreSQL and Data Stores** (was 04; 9 chapters, 4 new):
+
+1. PostgreSQL 19 Essentials and New Features (was 04.01)
+2. Indexing and EXPLAIN Analysis (was 04.02)
+3. Transactions, Isolation, MVCC, and Vacuum (was 04.03; add the isolation
+   anomaly table and write-skew/lost-update cases)
+4. PostgreSQL Internals: Process Model, Storage, WAL, Planner Statistics, and
+   Autovacuum Tuning [new]
+5. Partitioning, Replication, and High Availability [new; replaces planned 06.7]
+6. Redis 8 Caching Patterns (was 04.04)
+7. MongoDB 9 Essentials and the Java Driver (was 04.05)
+8. SQL vs NoSQL, OLAP, Time-Series, and Datastore Selection (was 04.06; expand
+   with columnar/warehouse choices such as ClickHouse and DuckDB overview)
+9. PostgreSQL for Search and Vectors: Full-Text, pg_trgm, and pgvector [new]
+
+**07 — Persistence: JPA and Hibernate** (was 03; 6 chapters, unchanged list):
+
+1. JPA and Hibernate 7 Fundamentals (was 03.01)
+2. Spring Data JPA Repositories (was 03.02)
+3. Transactions, Isolation Levels, and Locking (was 03.03)
+4. Entity Mapping and Performance: N+1, Fetching, Batching (was 03.04)
+5. Hibernate 7 Query and Schema Validation (was 03.05)
+6. Multi-Tenancy, Row-Level Security, and Pooling at Scale [new]
+
+Database operations stay in 16.7; sharding, multi-region, and storage engines stay
+in 17.2, 17.3, and 17.10; SQL drills join the interview chapter 20.4.
+
+### 3.4 Research pointers to verify at authoring time
+
+[PostgreSQL 19 SQL reference](https://www.postgresql.org/docs/19/sql.html),
+[PostgreSQL queries](https://www.postgresql.org/docs/19/queries.html),
+[Advanced features](https://www.postgresql.org/docs/19/tutorial-advanced.html),
+[Window functions](https://www.postgresql.org/docs/19/functions-window.html),
+[CTEs](https://www.postgresql.org/docs/19/queries-with.html),
+[Diagram of access methods (WAL)](https://www.postgresql.org/docs/19/wal-internals.html),
+[Planner/optimizer](https://www.postgresql.org/docs/19/planner-optimizer.html),
+[Monitoring statistics](https://www.postgresql.org/docs/19/monitoring-stats.html),
+[Table partitioning](https://www.postgresql.org/docs/19/ddl-partitioning.html),
+[Logical replication](https://www.postgresql.org/docs/19/logical-replication.html),
+[Full-text search](https://www.postgresql.org/docs/19/textsearch.html),
+[pgvector](https://github.com/pgvector/pgvector),
+[SQL:2023 standard](https://www.iso.org/standard/76583.html),
+[ClickHouse docs](https://clickhouse.com/docs),
+[DuckDB docs](https://duckdb.org/docs).
+
+## 4. New volume map (21 volumes, 153 chapters)
 
 | New # | Volume | Chapters | Built from | Main change |
 |---:|---|---:|---|---|
 | 00 | Orientation | 4 | 00 | unchanged order; new full-stack and hyperscale paths |
 | 01 | Java 27 | 7 | 01 | reorder: collections before concurrency |
 | 02 | Engineering Craft and Toolchain | 6 | 14 + 12.01 | moved early; Gradle chapter joins here |
-| 03 | Spring Boot 4.2.1 | 7 | 02 | new HTTP client/SSE/WebSocket and reactive-vs-virtual-threads chapters; test-slices chapter merges into 07 |
+| 03 | Spring Boot 4.2.1 | 7 | 02 | new HTTP client/SSE/WebSocket and reactive-vs-virtual-threads chapters; test-slices chapter merges into 08 |
 | 04 | API Design | 7 | 06 | new webhooks, async APIs, gateway contract chapter |
-| 05 | Persistence | 6 | 03 | new multi-tenancy and pooling-at-scale chapter |
-| 06 | Data Stores | 7 | 04 | new partitioning, replication, and selection-at-scale chapter |
-| 07 | Testing | 6 | 08 (+ 02.06) | new load, chaos, property-based testing chapter; Boot slices merged in |
-| 08 | Security | 6 | 07 | upgrade only |
-| 09 | Architecture | 5 | 09 | upgrade only |
-| 10 | Messaging and Event-Driven Architecture | 6 | 05 | new CDC, schema evolution, stream-operations chapter |
-| 11 | Distributed Systems | 5 | 10 | upgrade only |
-| 12 | Observability and JVM | 6 | 11 | new sampling, cardinality, continuous profiling chapter |
-| 13 | Modern Frontend for Backend Engineers | 12 | new (16) | new; TypeScript before React |
-| 14 | Delivery and Cloud | 5 | 12 − 12.01 | Docker, Kubernetes, CI/CD, AWS, GraalVM |
-| 15 | Platform, Cloud, and Operations | 12 | new (18) | new |
-| 16 | Hyperscale Systems Engineering | 15 | new (17) | new |
-| 17 | Spring AI | 6 | 13 | new production AI chapter |
-| 18 | Flagship Project: HoldFast | 11 | new (19) | new; capstone |
-| 19 | Career | 5 | 15 | new top-company interview loop chapter; last volume |
-| **Total** | | **144** | 85 existing + 10 upgrades + 49 new | |
+| 05 | SQL and Relational Data Modeling | 7 | new | all new; SQL language and data modeling from foundations to advanced |
+| 06 | PostgreSQL and Data Stores | 9 | 04 + 2 new | PG before JPA; new internals, partitioning/HA, search/vector chapters |
+| 07 | Persistence: JPA and Hibernate | 6 | 03 | now after SQL and PostgreSQL; new multi-tenancy/RLS/pooling chapter |
+| 08 | Testing | 6 | 08 (+ 02.06) | new load, chaos, property-based testing chapter; Boot slices merged in |
+| 09 | Security | 6 | 07 | upgrade only |
+| 10 | Architecture | 5 | 09 | upgrade only |
+| 11 | Messaging and Event-Driven Architecture | 6 | 05 | new CDC, schema evolution, stream-operations chapter |
+| 12 | Distributed Systems | 5 | 10 | upgrade only |
+| 13 | Observability and JVM | 6 | 11 | new sampling, cardinality, continuous profiling chapter |
+| 14 | Modern Frontend for Backend Engineers | 12 | new (16) | new; TypeScript before React |
+| 15 | Delivery and Cloud | 5 | 12 − 12.01 | Docker, Kubernetes, CI/CD, AWS, GraalVM |
+| 16 | Platform, Cloud, and Operations | 12 | new (18) | new |
+| 17 | Hyperscale Systems Engineering | 15 | new (17) | new |
+| 18 | Spring AI | 6 | 13 | new production AI chapter |
+| 19 | Flagship Project: HoldFast | 11 | new (19) | new; capstone |
+| 20 | Career | 5 | 15 | new top-company interview loop chapter; last volume |
+| **Total** | | **153** | 85 existing + 10 upgrades + 58 new | |
 
-Count note: the earlier proposal listed 146. It added one chapter twice and kept a
-duplicate testing-slices chapter. The corrected total is **144** (existing
-`02.06 Spring Boot Testing Slices` merges into `07 Testing`), and the earlier
-proposal's count is corrected to match.
+Count note: revision 1 listed 144; this revision adds the 7-chapter SQL volume and
+2 PostgreSQL chapters (old vol 06 grew 7 → 9) for **153**. The original proposal's
+"146" was corrected to 145 in revision 1 and is moot now; the authoritative total
+is this table.
 
 Deleted/merged items: none of the 85 existing chapters is dropped;
 `02.spring-boot-testing-overview` is merged into the deeper Testing chapter
 instead of existing twice.
 
-## 4. Chapter order in every new volume
+## 5. Chapter order in every new volume
 
 `[new]` marks a chapter not yet authored. `(was NN.MM)` gives the origin chapter.
 
@@ -141,7 +254,29 @@ instead of existing twice.
 6. GraphQL and gRPC Alternatives (was 06.06)
 7. Webhooks, Async APIs (202 + SSE), and Gateway Contracts [new]
 
-### 05 Persistence (6)
+### 05 SQL and Relational Data Modeling (7, all new)
+
+1. SQL foundations: SELECT, types, NULL semantics, DDL, DML, constraints
+2. Joins, aggregates, and subqueries
+3. Advanced SQL: CTEs, window functions, recursive queries, LATERAL, upserts
+4. SQL/JSON and JSONB: JSON path, containment, GIN indexes
+5. Data modeling and normalization: ER, keys, 1NF–BCNF, denormalization
+6. Schema design patterns: audit/history, soft deletes, money/time, tenant keys
+7. Query design for performance: sargability, joins, pagination, bulk operations
+
+### 06 PostgreSQL and Data Stores (9)
+
+1. PostgreSQL 19 Essentials and New Features (was 04.01)
+2. Indexing and EXPLAIN Analysis (was 04.02)
+3. Transactions, Isolation, MVCC, and Vacuum (was 04.03, expanded)
+4. PostgreSQL Internals: Storage, WAL, Planner Statistics, Autovacuum [new]
+5. Partitioning, Replication, and High Availability [new]
+6. Redis 8 Caching Patterns (was 04.04)
+7. MongoDB 9 Essentials and the Java Driver (was 04.05)
+8. SQL vs NoSQL, OLAP, Time-Series, and Datastore Selection (was 04.06, expanded)
+9. PostgreSQL for Search and Vectors: Full-Text, pg_trgm, pgvector [new]
+
+### 07 Persistence: JPA and Hibernate (6)
 
 1. JPA and Hibernate 7 Fundamentals (was 03.01)
 2. Spring Data JPA Repositories (was 03.02)
@@ -150,17 +285,7 @@ instead of existing twice.
 5. Hibernate 7 Query and Schema Validation (was 03.05)
 6. Multi-Tenancy, Row-Level Security, and Pooling at Scale [new]
 
-### 06 Data Stores (7)
-
-1. PostgreSQL 19 Essentials (was 04.01)
-2. Indexing and EXPLAIN Analysis (was 04.02)
-3. Transactions, MVCC, and Vacuum (was 04.03)
-4. Redis 8 Caching Patterns (was 04.04)
-5. MongoDB 9 Essentials and the Java Driver (was 04.05)
-6. SQL vs NoSQL Decision Guide (was 04.06)
-7. Partitioning, Replication, and Datastore Selection at Scale [new]
-
-### 07 Testing (6)
+### 08 Testing (6)
 
 1. Testing Strategy (was 08.01)
 2. JUnit 6 and AssertJ (was 08.02)
@@ -169,7 +294,7 @@ instead of existing twice.
 5. Contract and End-to-End Testing (was 08.05)
 6. Load, Chaos, and Property-Based Testing [new]
 
-### 08 Security (6)
+### 09 Security (6)
 
 1. Spring Security 7 Architecture (was 07.01)
 2. Authentication, Sessions, JWT, OIDC (was 07.02)
@@ -178,7 +303,7 @@ instead of existing twice.
 5. Cryptography and Secrets (was 07.05)
 6. Threat Modeling (was 07.06)
 
-### 09 Architecture (5)
+### 10 Architecture (5)
 
 1. Modular Monolith and Spring Modulith (was 09.01)
 2. DDD Strategic and Tactical (was 09.02)
@@ -186,7 +311,7 @@ instead of existing twice.
 4. Architecture Trade-offs and ADRs (was 09.04)
 5. Microservices Boundaries (was 09.05)
 
-### 10 Messaging and Event-Driven Architecture (6)
+### 11 Messaging and Event-Driven Architecture (6)
 
 1. Kafka 4 Fundamentals (was 05.01)
 2. Spring Kafka (was 05.02)
@@ -195,7 +320,7 @@ instead of existing twice.
 5. Event-Driven Patterns: Outbox, Saga, Transactions (was 05.04)
 6. Messaging Alternatives: RabbitMQ, SQS, Pulsar (was 05.05)
 
-### 11 Distributed Systems (5)
+### 12 Distributed Systems (5)
 
 1. Failure Modes and Partial Failure (was 10.01)
 2. Consistency Models and Consensus (was 10.02)
@@ -203,7 +328,7 @@ instead of existing twice.
 4. Idempotency and Delivery Guarantees (was 10.04)
 5. Distributed Caching and Invalidation (was 10.05)
 
-### 12 Observability and JVM (6)
+### 13 Observability and JVM (6)
 
 1. Observability Pillars (was 11.01)
 2. Micrometer and OpenTelemetry (was 11.02)
@@ -212,7 +337,7 @@ instead of existing twice.
 5. Profiling and Troubleshooting (was 11.04)
 6. SLOs, Alerting, and Runbooks (was 11.05)
 
-### 13 Modern Frontend for Backend Engineers (12, all new)
+### 14 Modern Frontend for Backend Engineers (12, all new)
 
 1. Frontend architecture and the rendering model
 2. TypeScript 7 for Java engineers
@@ -227,7 +352,7 @@ instead of existing twice.
 11. Edge, CDN, and frontend deployment
 12. Full-stack integration playbook
 
-### 14 Delivery and Cloud (5)
+### 15 Delivery and Cloud (5)
 
 1. Containerizing Java Applications (was 12.02)
 2. Kubernetes for Backend Engineers (was 12.03)
@@ -235,7 +360,7 @@ instead of existing twice.
 4. Cloud Strategy and AWS for Java Backends (was 12.05)
 5. GraalVM Native Images with Spring Boot (was 12.06)
 
-### 15 Platform, Cloud, and Operations (12, all new)
+### 16 Platform, Cloud, and Operations (12, all new)
 
 1. Cloud networking for backend engineers
 2. Linux performance and networking diagnostics
@@ -250,7 +375,7 @@ instead of existing twice.
 11. Compliance, privacy, and data governance
 12. Mobile and multi-client backends
 
-### 16 Hyperscale Systems Engineering (15, all new)
+### 17 Hyperscale Systems Engineering (15, all new)
 
 1. Scale fundamentals: estimation, capacity, load testing
 2. Partitioning, sharding, and hot keys
@@ -268,7 +393,7 @@ instead of existing twice.
 14. FinOps and unit economics
 15. Hyperscale interview mastery
 
-### 17 Spring AI (6)
+### 18 Spring AI (6)
 
 1. Spring AI 2.1 Fundamentals (was 13.01)
 2. Chat Clients and Model Configuration (was 13.02)
@@ -277,7 +402,7 @@ instead of existing twice.
 5. AI Observability and Evaluation (was 13.05)
 6. Production AI: Guardrails, Token Budgets, and Agents [new]
 
-### 18 Flagship Project: HoldFast (11, all new)
+### 19 Flagship Project: HoldFast (11, all new)
 
 1. Project charter and architecture vision
 2. M0 — Modular monolith skeleton
@@ -291,7 +416,7 @@ instead of existing twice.
 10. M8 — Chaos, region simulation, operations
 11. Portfolio and interview packaging
 
-### 19 Career (5)
+### 20 Career (5)
 
 1. Junior to Staff: Expectations at Each Level (was 15.01)
 2. System Design Interviews (was 15.02)
@@ -299,52 +424,58 @@ instead of existing twice.
 4. Top-Company Interview Loops: Coding, Concurrency, Machine-Coding, Behavioral [new]
 5. Continuous Learning (was 15.04)
 
-## 5. Learning tracks on the new map
+## 6. Learning tracks on the new map
 
 The volume order is the default path. Tracks give shorter routes for specific goals.
 
 | Track | Volume sequence | Goal |
 |---|---|---|
-| Backend core | 00 → 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 | One secured, tested Spring service with SQL and caching |
-| Backend professional | Backend core → 09 → 10 → 11 → 12 → 14 | A service with modules, events, failure handling, telemetry, and delivery |
-| Full-stack | Backend core → 12 → 13 → 18 | React 19.3.1 frontend over the Java API, then HoldFast |
-| Scale and platform | Backend professional → 15 → 16 → 17 | Platform operations, hyperscale design, production AI |
-| Interview sprint | Backend professional → 09 → 16 (ch. 1, 6, 12, 15) → 19 | System-design and behavioral preparation with the flagship as evidence |
+| Backend core | 00 → 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 | One secured, tested Spring service with SQL, PostgreSQL, and caching |
+| Data engineering | 05 → 06 (all) → 16.7 → 17.2/17.3/17.10 | SQL, data modeling, PostgreSQL internals, and data at scale |
+| Backend professional | Backend core → 09 → 10 → 11 → 12 → 13 → 15 | A service with modules, events, failure handling, telemetry, and delivery |
+| Full-stack | Backend core → 13 → 14 → 19 | React 19.3.1 frontend over the Java API, then HoldFast |
+| Scale and platform | Backend professional → 16 → 17 → 18 | Platform operations, hyperscale design, production AI |
+| Interview sprint | Backend professional → 10 → 17 (ch. 1, 6, 12, 15) → 20 | System-design, SQL, and behavioral preparation with the flagship as evidence |
 
 Prerequisite shortcuts are explicit: a reader who takes the full-stack track
-after 08 already knows REST, validation, ProblemDetail, security, and testing, so
-volume 13 assumes no Java topics beyond volume 08.
+after 08 already knows REST, validation, ProblemDetail, SQL, security, and testing,
+so volume 14 assumes no Java topics beyond volume 08.
 
-## 6. Hard dependency checks
+## 7. Hard dependency checks
 
 - `02.01` Gradle is a prerequisite for every lab from volume 03 on. It is now in
   volume 02.
 - `03.06` HTTP clients and `03.07` WebFlux/virtual threads must come after
-  `01.03 Virtual Threads` and `03.05 MVC`; both are in place.
-- `04.07` webhooks/async APIs depends on `03.06` (SSE/WebSocket) and on `07.05`
+  `01.04 Virtual Threads` and `03.05 MVC`; both are in place.
+- `04.07` webhooks/async APIs depends on `03.06` (SSE/WebSocket) and on `08.05`
   contract testing; it sits at the end of volume 04 and links forward, as the
   current chapters already link forward.
-- `05.06` multi-tenancy depends on `05.03` transactions/RLS concepts and on
-  `08.03` authorization modeling; the chapter covers enforcement at the database
-  layer and links forward to security.
-- `07.06` load/chaos testing depends on `07.04` Testcontainers and forward-links to
-  `15.04` progressive delivery and `18` chaos milestone.
-- `10.04` CDC/schema registry depends on `05` Kafka basics and forward-links to
-  `16.09` streaming at scale.
-- `12.03` sampling/cardinality depends on `12.02` Micrometer/OTel, and is the
-  bridge to `16.13` observability at scale.
-- `13.06` browser identity depends on `08` Security; `13.09` frontend testing
-  depends on `07.05` contract tests; `13.12` integration playbook ties to `12`.
-- `15.01`/`15.07` cloud networking and database operations depend on `14.01–14.04`.
-- `16` hyperscale assumes `15` platform and `11` distributed systems; `16.11`
-  search/vector retrieval precedes `17.03` RAG links.
-- `18` flagship cites `09` (modulith), `05` (locking), `10` (outbox), `12`
-  (telemetry), `13` (React), `15` (operations), `16` (scale).
-- `19` career closes the book and cites the flagship as portfolio evidence.
+- `05` SQL assumes no prior database knowledge and teaches the query language used
+  by every later data chapter. `06.2` indexing references `05.3` (window/CTE
+  shapes), `05.7` (sargability), and `05.5` (keys). `06.4` internals references
+  `06.1–06.3`.
+- `07` JPA/Hibernate references `05` (SQL and modeling) and `06.1–06.3`; SQL
+  executes under the ORM. `07.6` multi-tenancy depends on `05.6` (tenant keys) and
+  `09.3` authorization modeling; it covers enforcement at the database layer and
+  links forward to security.
+- `08.06` load/chaos testing depends on `08.04` Testcontainers and forward-links
+  to `16.4` progressive delivery and `19` chaos milestone.
+- `11.4` CDC/schema registry depends on `11.1–11.3` Kafka basics and forward-links
+  to `17.9` streaming at scale.
+- `13.3` sampling/cardinality depends on `13.2` Micrometer/OTel, and is the bridge
+  to `17.13` observability at scale.
+- `14.6` browser identity depends on `09` Security; `14.9` frontend testing
+  depends on `08.5` contract tests; `14.12` integration playbook ties to `13`.
+- `16.1`/`16.7` cloud networking and database operations depend on `15.1–15.4`.
+- `17` hyperscale assumes `16` platform and `12` distributed systems; `17.11`
+  search/vector retrieval precedes `18.3` RAG links.
+- `19` flagship cites `10` (modulith), `06`/`07` (locking), `11` (outbox), `13`
+  (telemetry), `14` (React), `16` (operations), `17` (scale).
+- `20` career closes the book and cites the flagship as portfolio evidence.
 
-## 7. Migration mechanics (after approval only)
+## 8. Migration mechanics (after approval only)
 
-1. **Approve this map.** The owner answers the two questions in §8.
+1. **Approve this map.** The owner answers the decisions in §9.
 2. **Structural renumber commit.** Pure move, no content rewrite: rename volume
    folders, chapter files, frontmatter `id` (`NN.MM`), `part`, `related` links,
    `sources/excerpts/NN-*.md`, `meta/verifications/NN-*.md`, README tables,
@@ -352,26 +483,29 @@ volume 13 assumes no Java topics beyond volume 08.
    Labs stay in `code/` unchanged. All 85 chapters stay `verified`; the two moved
    chapters (Gradle, refactoring) keep their verification records under the new
    prefix. `scripts/verify_kb.py` and `scripts/verify_sources.py` must stay green.
-3. **Pilot rewrite.** `02-ioc-container-and-beans` (now in volume 03) becomes the
-   style and depth pilot, as agreed under Q7.
-4. **Backbone upgrade.** Rewrite existing chapters in the new volume order
-   (02 → 19), applying the §3 additions of the curriculum proposal as each
-   volume is rewritten; each rewrite is a draft until independently verified.
+3. **Pilot rewrite.** `03-ioc-container-and-beans` (was `02-…`) becomes the style
+   and depth pilot, as agreed under Q7.
+4. **Backbone upgrade.** Rewrite existing chapters in the new volume order,
+   applying the additions in the curriculum proposal and §3 of this document as
+   each volume is rewritten; each rewrite is a draft until independently verified.
 5. **New volumes in place.** Author the new chapters inside their new volumes
-   (03 ch. 6–7, 04 ch. 7, 05 ch. 6, 06 ch. 7, 07 ch. 6, 10 ch. 4, 12 ch. 3,
-   13, 15, 16, 17 ch. 6, 18, 19 ch. 4), not as a separate block at the end.
+   (03 ch. 6–7, 04 ch. 7, 05 ch. 1–7, 06 ch. 4/5/9, 07 ch. 6, 08 ch. 6, 11 ch. 4,
+   13 ch. 3, 14, 16, 17, 18 ch. 6, 19, 20 ch. 4), not as a separate block at the
+   end.
 6. **Re-verify and commit** per volume; update STATE, coverage matrix, session
    log, NEXT-SESSION.
 
 Site URLs change after step 2 because folder names carry the volume number. This
 is acceptable before publication. No external links are known to depend on them.
 
-## 8. Decisions needed
+## 9. Decisions needed
 
-1. Approve this new 20-volume, 144-chapter order (or name the volumes/chapters to
-   move). The default track order is the table in §3.
-2. Approve the two structural moves inside existing volumes: Gradle chapter from
+1. Approve this new 21-volume, 153-chapter order (or name the volumes/chapters to
+   move). The default track order is the table in §4.
+2. Approve the new volume 05 **SQL and Relational Data Modeling** (7 new chapters)
+   and the data reorder: SQL → PostgreSQL/Data Stores → JPA/Hibernate.
+3. Approve the structural moves inside existing volumes: Gradle chapter from
    volume 12 into volume 02, and the `02.06`/`08.04` testing-slices merge into
-   volume 07. If not approved, say which alternative you prefer.
-3. After approval, the first work item is the structural renumber commit (step 2),
+   volume 08.
+4. After approval, the first work item is the structural renumber commit (step 2),
    then the pilot rewrite (step 3), then volume-by-volume rewrites in the new order.
