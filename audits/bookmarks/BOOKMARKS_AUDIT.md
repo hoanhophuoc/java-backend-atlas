@@ -1,26 +1,26 @@
 # Bookmarks Audit Report
 
 - Source: `/home/phuochoan/Projects/Bookmark/bookmarks_organized.html` (read-only curated pipeline output; the owner's bookmark repo in `Projects/Bookmark` owns sync, classification and link status; the original Chrome export is never modified by this repository)
-- Parsed anchors: **2119** = **2072** real bookmarks + **47** `_Review/Suggested` candidates
+- Parsed anchors: **2119** = **2105** real bookmarks + **14** `_Review/Suggested` candidates
 - Unique URLs: **2119** | unique titles: 2090
 - Folders used: **237**
-- Personal links (`Cá nhân (Life & Media)`): **304** | `_Review`: **48** (suggested 47 + archive 1 + dead archive 0)
+- Personal links (`Cá nhân (Life & Media)`): **304** | `_Review`: **15** (suggested 14 + archive 1 + dead archive 0)
 - YouTube links: 259 | GitHub links: 220
 
 ## By topic
 
 | Topic | Links | Share |
 |---|---:|---:|
-| architecture-cs | 466 | 22.0% |
+| architecture-cs | 476 | 22.5% |
 | other-languages | 351 | 16.6% |
 | personal | 304 | 14.3% |
+| java-spring | 229 | 10.8% |
 | dev-tools | 229 | 10.8% |
-| java-spring | 217 | 10.2% |
-| devops-cloud | 210 | 9.9% |
+| devops-cloud | 219 | 10.3% |
 | learning | 119 | 5.6% |
 | career | 106 | 5.0% |
-| database | 69 | 3.3% |
-| review | 48 | 2.3% |
+| database | 71 | 3.4% |
+| review | 15 | 0.7% |
 
 ## Top 25 domains
 
@@ -56,25 +56,25 @@
 
 | Folder | Links |
 |---|---:|
-| _Review/Suggested/Architecture & System Design | 34 |
+| Architecture & CS/AI & LLM/Agent Frameworks & Tooling | 20 |
 | Dev Tools & Repos/Community/Developer Surveys & Reports | 19 |
+| Cloud & DevOps/AWS/Core Infrastructure | 19 |
 | Architecture & CS/AI & LLM/AI Coding Agents & IDEs | 18 |
 | Architecture & CS/AI & LLM/Coding Agents & Harnesses | 18 |
 | Career & Interview/Job Search/Company Career Pages | 18 |
 | Other Languages/C & C++/C Programming & Fundamentals | 18 |
 | Java & Spring Boot/Community/News & Ecosystem | 17 |
 | Dev Tools & Repos/Community/Engineering & Company Blogs | 17 |
-| Cloud & DevOps/AWS/Core Infrastructure | 17 |
-| Architecture & CS/AI & LLM/Agent Frameworks & Tooling | 17 |
 | Architecture & CS/CS Fundamentals/Data Structures & Visualizations | 17 |
+| Architecture & CS/Security & Cryptography/Authentication & Auth Protocols | 17 |
 | Career & Interview/Technology & Skill Roadmaps | 17 |
 | Other Languages/Go/Docs, Blog & Reference | 17 |
 | Other Languages/Go/Talks, Videos & Courses | 17 |
 | Learning/English & IELTS/Video bài giảng & Live | 17 |
 | Cá nhân (Life & Media)/Phim & TV/Phim Trung Quốc (Cổ trang & Lịch sử) | 17 |
 | Cá nhân (Life & Media)/Phim & TV/Truy vấn phim lẻ Âu Mỹ | 17 |
+| Architecture & CS/AI & LLM/LLM Learning & Courses | 16 |
 | Architecture & CS/CS Fundamentals/Problem Solving & LeetCode | 16 |
-| Architecture & CS/Security & Cryptography/Authentication & Auth Protocols | 16 |
 | Architecture & CS/Software Design/Clean Architecture & SOLID | 16 |
 | Architecture & CS/System Design/Truy vấn kiến trúc & patterns | 16 |
 | Other Languages/Web & Frontend/CSS & UI Styling | 16 |

@@ -86,11 +86,11 @@ class BookmarkParserTests(unittest.TestCase):
         links = parse_bookmarks(real)
         self.assertEqual(len(links), 2119)
         self.assertEqual(len({l["url"] for l in links}), 2119)
-        self.assertEqual(sum(1 for l in links if l["top_folder"] == "_Review"), 48)
+        self.assertEqual(sum(1 for l in links if l["top_folder"] == "_Review"), 15)
         records = build_registry(links)
-        self.assertEqual(sum(1 for r in records if r["is_suggested"]), 47)
+        self.assertEqual(sum(1 for r in records if r["is_suggested"]), 14)
         self.assertEqual(sum(1 for r in records if r["is_dead_archive"]), 0)
-        self.assertEqual(sum(1 for r in records if not r["is_suggested"]), 2072)
+        self.assertEqual(sum(1 for r in records if not r["is_suggested"]), 2105)
 
 
 if __name__ == "__main__":

@@ -1,9 +1,9 @@
 # Gap Analysis (Books + Bookmarks vs. Java Backend Bible)
 
 **Generated:** 2026-12-17
-**Updated:** 2026-12-22 (book registry 177 active + 87 archived; bookmark canonical
+**Updated:** 2026-12-28 (book registry 177 active + 87 archived; bookmark canonical
 source in `Projects/Bookmark`; KB registry refreshed to 2,119 anchors after the
-2026-12-22 bookmark triage)
+2026-12-28 `_Review/Suggested` triage)
 **Scope:** Java 25 LTS + Spring Boot 4.2 backend engineering, foundational CS for backend,
 plus adjacent areas already present in the library.
 **Evidence:** `sources/registry/books.json` (177 active) +
@@ -115,14 +115,22 @@ in-scope books; candidate purchases above are optional Phase 2+ items.
 
 ### 3.3 Bookmarks coverage
 
-- 2,071 categorized bookmarks + 1 `_Review/Archive` + 47 `_Review/Suggested`
-  (2,119 parsed anchors; curated pipeline output after the 2026-12-22 triage);
-  topics: `architecture-cs` 466, `other-languages` 351, `personal` 304, `dev-tools` 229,
-  `java-spring` 217, `devops-cloud` 210, `learning` 119, `career` 106,
-  `database` 69, `review` 48.
-- `java-spring` (217) + `database` (69) are directly usable as tier-3 sources; the
-  `_Review` folder (47 suggested + 1 off-stack archive + 0 dead archive) is the owner's
+- 2,104 categorized bookmarks + 1 `_Review/Archive` + 14 `_Review/Suggested`
+  (2,119 parsed anchors; curated pipeline output after the 2026-12-28 triage);
+  topics: `architecture-cs` 476, `other-languages` 351, `personal` 304, `dev-tools` 229,
+  `java-spring` 229, `devops-cloud` 219, `learning` 119, `career` 106,
+  `database` 71, `review` 15.
+- `java-spring` (229) + `database` (71) are directly usable as tier-3 sources; the
+  `_Review` folder (14 suggested + 1 off-stack archive + 0 dead archive) is the owner's
   triage queue; no untriaged `_Review` link remains except the 1 archived C++ video.
+- The 2026-12-28 triage approved 33 of the 47 `_Review/Suggested` links and pinned them
+  to existing topic leaves (Java/Spring references, Testing, Kafka, Observability,
+  AWS, AI/LLM, Security, MongoDB). The 14 links with no matching leaf stay in
+  `_Review/Suggested`: Airflow, ClickHouse, CNCF Curriculum, dbt, DuckDB, Made With ML,
+  Azure Architecture Center, Cloudflare Developers, Google Cloud, Istio, Terraform,
+  Elasticsearch, Neo4j, SQLite. A newer raw Chrome export
+  (`bookmarks_12_28_26.html`, 2,285 anchors) appeared on 2026-12-28 and was left
+  untouched; it is not synced into the curated pipeline yet.
 - Personal folder (304) stays out of the Bible index.
 - The 2026-12-22 export (`bookmarks_12_22_26.html`: 2,121 anchors = 2,074 real + 47
   suggested) synced 2,111 old IDs and added 10 new `_Review` links: seven

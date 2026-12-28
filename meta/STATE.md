@@ -1,6 +1,6 @@
 # STATE
 
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-28
 **Branch:** `phase-0-foundation`
 **Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (85 verified chapters; latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework 7.1.1 completed on 2026-12-23; the Boot 3-to-4 migration outline is deleted; orientation chapters 01–04, Persistence volume 03 chapters 01–05, Data Stores volume 04 chapters 01–06, Messaging & EDA volume 05 chapters 01–05, API Design volume 06 chapters 01–06, Security volume 07 chapters 01–06, Testing volume 08 chapters 01–05, Architecture volume 09 chapters 01–05, Distributed Systems volume 10 chapters 01–05, Observability & JVM volume 11 chapters 01–05, Build & Delivery volume 12 chapters 01–06, Spring AI volume 13 chapters 01–05, Engineering Craft volume 14 chapters 01–05, and Career volume 15 chapters 01–04 authored and verified; 0 outlines and 26 labs exist).
 
@@ -70,13 +70,29 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
   25 Study Guide (Wiley, Feb 2027). `audits/gaps/GAP_ANALYSIS.md` §3.2 re-checked
   2026-12-21: Packt Learn PostgreSQL 3e (Nov 2026, PG 19) verified; no
   established-publisher Java 27 or Boot 4.2.1-specific book found.
-- **Bookmark audit:** raw canonical Chrome exports are read-only; latest synced export
-  is `/home/phuochoan/Projects/Bookmark/bookmarks_12_22_26.html` (2026-12-22;
+- **Bookmark audit:** raw canonical Chrome exports are read-only; the last export
+  synced into the curated pipeline was
+  `/home/phuochoan/Projects/Bookmark/bookmarks_12_22_26.html` (2026-12-22;
   post-import Chrome export, 2,121 anchors = 2,074 real + 47 `_Review/Suggested`);
-  older `bookmarks.html` (2026-12-20) and dated copies are untouched. KB
-  registry/report audit the curated pipeline output
+  older `bookmarks.html` (2026-12-20) and dated copies are untouched. A newer raw
+  export `/home/phuochoan/Projects/Bookmark/bookmarks_12_28_26.html` (2,285 anchors)
+  appeared on 2026-12-28 and was not modified or synced. KB registry/report audit
+  the curated pipeline output
   `/home/phuochoan/Projects/Bookmark/bookmarks_organized.html`
-  (read-only; pipeline repo commit `e657c56`).
+  (read-only; pipeline repo commit `65beaf0`).
+  **Track C 2026-12-28:** triaged the 47 `_Review/Suggested` links in the curated
+  pipeline: approved 33 official docs and pinned them by exact URL to existing topic
+  leaves (Java/Spring references, Testing, Kafka, Observability, AWS, AI/LLM,
+  Security, MongoDB); 14 remain in `_Review/Suggested` with no matching leaf
+  (Airflow, ClickHouse, CNCF Curriculum, dbt, DuckDB, Made With ML, Azure
+  Architecture Center, Cloudflare Developers, Google Cloud, Istio, Terraform,
+  Elasticsearch, Neo4j, SQLite). `pre_import_check.py` now accepts approved
+  suggestions moving to real leaves. Bookmark repo commit `65beaf0` (not pushed);
+  raw exports were not modified. KB registry: **2,119 anchors = 2,104 categorized +
+  1 `_Review/Archive` + 14 `_Review/Suggested`**; 237 folders; personal 304;
+  `_Review/Dead links (Archive)` empty. Topics: `architecture-cs` 476,
+  `other-languages` 351, `personal` 304, `dev-tools` 229, `java-spring` 229,
+  `devops-cloud` 219, `learning` 119, `career` 106, `database` 71, `review` 15.
   **Track C 2026-12-22:** synced the 22/12 export (2,111 old IDs matched, 10 new
   links added, 4 prior items IDs 531, 600, 1164, 1637 absent from export); 2
   deletion-list IDs (1184, 83) remain in the raw export and are dropped at build.
@@ -86,15 +102,11 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
   shopping, and `claude.com/contact-sales/claude-for-oss` to `AI & LLM /
   Conversational Assistants`. 1Password, Claude and the seven videos returned HTTP
   200; Best Buy timed out from this machine but its country-selector page answered
-  via the web reader. KB registry: **2,119 anchors = 2,071 categorized + 1
-  `_Review/Archive` + 47 `_Review/Suggested`**; 237 folders; personal 304;
-  `_Review/Dead links (Archive)` empty. Removed via `deletions.csv` on
+  via the web reader. Removed via `deletions.csv` on
   2026-12-21: dead personal 404 ID 312, broken IDs 531, 600, 1164, 1637, and
   browser-confirmed stale IDs 1184 (Cloudflare 524 timeout) and 83 (IELTS PDF
   redirects to a generic page) (Bookmark repo commits `4db7ea4`, `7c12552`,
-  `89cc506`). Topics: `architecture-cs` 466, `other-languages` 351, `personal`
-  304, `dev-tools` 229, `java-spring` 217, `devops-cloud` 210, `learning` 119,
-  `career` 106, `database` 69, `review` 48. Superseded path
+  `89cc506`). Superseded path
   `/home/phuochoan/Downloads/Bookmark/` no longer exists. 2026-12-19: Hindi
   YouTube course (KB id `b5fd75050733`) removed via the pipeline.
   Link-health cache refreshed 2026-12-22 for all 2,119 registry URLs — 1,990 ok,
@@ -450,12 +462,14 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
    (devDependency), graphifyy CLI (code graph trial passed; docs graph needs a model
    backend). Track B book ratings/gap audit done 2026-12-21 (104 books rated/reviewed;
   no new archive candidates; 2 new books extracted/indexed). Track C bookmark triage
-  done 2026-12-21 and refreshed 2026-12-22 (23 `_Review` links triaged from the
+  done 2026-12-21, refreshed 2026-12-22, and the 47 `_Review/Suggested` links
+  triaged 2026-12-28 (33 moved, 14 left; 23 `_Review` links triaged from the
   20/12–21/12 exports; 10 new `_Review` links from the 22/12 export pinned, 2,119
-  anchors, 53/53 pipeline verify). See
+  anchors, 53/53 pipeline verify; Bookmark repo commit `65beaf0`). See
   `meta/sessions/2026-12-20-audit-refresh-stars-memory.md`,
   `meta/sessions/2026-12-21-bookmark-triage.md`,
   `meta/sessions/2026-12-22-bookmark-triage.md`,
+  `meta/sessions/2026-12-28-bookmark-suggested-triage.md`,
   `meta/sessions/2026-12-21-track-b-book-ratings.md`, and
   `meta/sessions/2026-12-22-track-d-stars-review.md`.
 1. **Latest-only and outline authoring (owner direction 2026-12-23):** old-version

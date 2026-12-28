@@ -8,7 +8,7 @@ modified or moved by the audit scripts.**
 | `books/BOOKS_AUDIT.md` | `scripts/audit_books.py` | Inventory and verdicts for the 177 active PDF/EPUB books (87 archived under `_Archive` reported separately) |
 | `books/archive-proposal.md` | `scripts/audit_books.py` | Proposed archive groups with reasons; nothing moved |
 | `books/archive-manifest.json` | manual from audit | Approved-by-owner manifest consumed by `scripts/apply_archive.py` |
-| `bookmarks/BOOKMARKS_AUDIT.md` | `scripts/audit_bookmarks.py` | Topic/domain/folder breakdown of 2,119 parsed anchors (2,071 categorized + 1 archive + 47 suggested) + link health |
+| `bookmarks/BOOKMARKS_AUDIT.md` | `scripts/audit_bookmarks.py` | Topic/domain/folder breakdown of 2,119 parsed anchors (2,104 categorized + 1 archive + 14 suggested) + link health |
 | `bookmarks/link-issues.md` | `scripts/diagnose_links.py` | Per-link specific issue for non-OK bookmark links (bot/WAF challenge, DNS, TLS, 404…) |
 | `bookmarks/link-issues.json` | `scripts/diagnose_links.py` | Machine-readable diagnosis records behind `link-issues.md` |
 | `bookmarks/archive-proposal.md` | `scripts/audit_bookmarks.py` | Personal split, `_Review` queue, dead-link proposals |
@@ -21,22 +21,29 @@ modified or moved by the audit scripts.**
 
 ## Bookmark source
 
-Canonical raw Chrome exports are read-only: the latest synced export is
-`/home/phuochoan/Projects/Bookmark/bookmarks_12_22_26.html` (2026-12-22; post-import
-Chrome export with 2,121 anchors = 2,074 real + 47 `_Review/Suggested`); older
-`bookmarks.html` (2026-12-20) and dated copies are untouched. The 2026-12-22 sync
-matched 2,111 old IDs, added 10 new links, and saw 4 prior items (IDs 531, 600,
-1164, 1637) leave the export. The pipeline in `/home/phuochoan/Projects/Bookmark/`
-owns sync, classification, build and its own link recheck; audits here are read-only
-and never modify it. KB registry/report read the curated pipeline output
-`/home/phuochoan/Projects/Bookmark/bookmarks_organized.html` (read-only; pipeline
-repo commit `e657c56`). Current curated output (2026-12-22): **2,119 anchors =
-2,072 real bookmarks (2,071 categorized + 1 `_Review/Archive`) + 47
-`_Review/Suggested` candidates**; 237 folders; personal 304; `_Review/Archive` holds
-1 off-stack technical link (C++ concurrency) and `_Review/Dead links (Archive)` is
-empty. The 10 new `_Review` links were pinned in the pipeline: seven spec-driven
-development videos to `AI & LLM / Coding Agents & Harnesses`, 1Password to personal
-account security, Best Buy to personal shopping, and Claude for Open Source to
+Canonical raw Chrome exports are read-only: the last export synced into the
+curated pipeline was `/home/phuochoan/Projects/Bookmark/bookmarks_12_22_26.html`
+(2026-12-22; post-import Chrome export with 2,121 anchors = 2,074 real + 47
+`_Review/Suggested`); older `bookmarks.html` (2026-12-20) and dated copies are
+untouched. A newer raw export `/home/phuochoan/Projects/Bookmark/bookmarks_12_28_26.html`
+(2,285 anchors) appeared on 2026-12-28 and was not modified or synced in this
+session. The 2026-12-22 sync matched 2,111 old IDs, added 10 new links, and saw 4
+prior items (IDs 531, 600, 1164, 1637) leave the export. The pipeline in
+`/home/phuochoan/Projects/Bookmark/` owns sync, classification, build and its own
+link recheck; audits here are read-only and never modify it. KB registry/report read
+the curated pipeline output `/home/phuochoan/Projects/Bookmark/bookmarks_organized.html`
+(read-only; pipeline repo commit `65beaf0`). Current curated output (2026-12-28):
+**2,119 anchors = 2,105 real bookmarks (2,104 categorized + 1 `_Review/Archive`) +
+14 `_Review/Suggested` candidates**; 237 folders; personal 304; `_Review/Archive`
+holds 1 off-stack technical link (C++ concurrency) and `_Review/Dead links (Archive)`
+is empty. The 2026-12-28 triage approved 33 of the 47 `_Review/Suggested` links and
+pinned them by exact URL to existing topic leaves; the 14 links with no matching
+leaf stay in `_Review/Suggested` (Airflow, ClickHouse, CNCF Curriculum, dbt, DuckDB,
+Made With ML, Azure Architecture Center, Cloudflare Developers, Google Cloud,
+Istio, Terraform, Elasticsearch, Neo4j, SQLite). The 10 new `_Review` links from
+2026-12-22 were pinned earlier: seven spec-driven development videos to
+`AI & LLM / Coding Agents & Harnesses`, 1Password to personal account security,
+Best Buy to personal shopping, and Claude for Open Source to
 `AI & LLM / Conversational Assistants`. Dead personal 404 bookmark ID 312, four
 broken links (IDs 531, 600, 1164, 1637), and browser-confirmed stale links ID 1184
 (Cloudflare 524 timeout) and ID 83 (IELTS PDF redirect) were removed via the

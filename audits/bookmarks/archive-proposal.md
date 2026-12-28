@@ -7,57 +7,24 @@ This proposal lists groups that could be split/cleaned into a new export after a
 
 Folder: `Cá nhân (Life & Media)`. Keep in a separate personal export; exclude from the Bible index.
 
-## 2. `_Review` triage queue (48)
+## 2. `_Review` triage queue (15)
 
-Contains 47 `_Suggested` candidates (not imported), 1 off-stack technical links in `_Review/Archive`, and 0 quarantined dead links.
+Contains 14 `_Suggested` candidates (not imported), 1 off-stack technical links in `_Review/Archive`, and 0 quarantined dead links.
 Owner decides keep/delete/recategorize; nothing done automatically.
 
 - C++ Multithreading & Concurrency: Beginner to Advanced — https://www.youtube.com/watch?v=HDLnfhe_g_g
-- Amazon Bedrock User Guide — https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html
-- Anthropic — Prompt Engineering — https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
 - Apache Airflow Documentation — https://airflow.apache.org/docs/
-- Apache Kafka Documentation — https://kafka.apache.org/documentation/
 - ClickHouse Documentation — https://clickhouse.com/docs
 - CNCF Curriculum — https://github.com/cncf/curriculum
 - dbt Documentation — https://docs.getdbt.com/
 - DuckDB Documentation — https://duckdb.org/docs/stable/
-- Gemini API Docs — https://aistudio.google.com/docs
-- GitHub Actions Documentation — https://docs.github.com/en/actions
-- Gradle User Manual — https://docs.gradle.org/current/userguide/userguide.html
-- Helm Documentation — https://helm.sh/docs/
-- Hibernate ORM Documentation — https://hibernate.org/orm/documentation/
-- Hugging Face LLM Course — https://huggingface.co/learn/llm-course/chapter1/1
-- Jakarta EE Specifications — https://jakarta.ee/specifications/
-- JUnit User Guide — https://docs.junit.org/6.1.3/overview.html
-- LangChain Docs — https://docs.langchain.com/oss/python/langchain/overview
-- LlamaIndex Docs — https://developers.llamaindex.ai/python/framework/
 - Made With ML (MLOps) — https://madewithml.com/
-- Micrometer Reference — https://docs.micrometer.io/micrometer/reference/
-- Model Context Protocol — https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro
-- OpenAI Cookbook — https://github.com/openai/openai-cookbook
-- OpenAI Evals Guide — https://developers.openai.com/api/docs/guides/evals
-- OpenID Connect Core — https://openid.net/specs/openid-connect-core-1_0.html
-- OpenJDK JEP Index — https://openjdk.org/jeps/
-- OpenTelemetry Java — https://opentelemetry.io/docs/languages/java/
-- Prompt Engineering Guide — https://www.promptingguide.ai/
-- Spring Authorization Server Reference — https://docs.spring.io/spring-authorization-server/reference/
-- Spring Boot Reference — https://docs.spring.io/spring-boot/reference/
-- Spring Data JPA Reference — https://docs.spring.io/spring-data/jpa/reference/
-- Spring Framework Reference — https://docs.spring.io/spring-framework/reference/
-- Spring Initializr — https://start.spring.io/
-- Spring Security Reference — https://docs.spring.io/spring-security/reference/
-- Testcontainers for Java — https://java.testcontainers.org/
-- Amazon EKS User Guide — https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html
-- AWS Well-Architected Framework — https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html
 - Azure Architecture Center — https://learn.microsoft.com/en-us/azure/architecture/
 - Cloudflare Developers — https://developers.cloudflare.com/
 - Google Cloud Documentation — https://docs.cloud.google.com/docs
-- Grafana Documentation — https://grafana.com/docs/
 - Istio Documentation — https://istio.io/latest/docs/
-- Prometheus Documentation — https://prometheus.io/docs/introduction/overview/
 - Terraform Documentation — https://developer.hashicorp.com/terraform/docs
 - Elasticsearch Guide — https://www.elastic.co/docs/reference/elasticsearch
-- MongoDB Manual — https://www.mongodb.com/docs/manual/
 - Neo4j Cypher Manual — https://neo4j.com/docs/cypher-manual/current/introduction/
 - SQLite Documentation — https://www.sqlite.org/docs.html
 
