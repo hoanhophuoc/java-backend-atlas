@@ -18,21 +18,28 @@ a running example; Mermaid only where it clarifies; official docs fetched with
 `python3 scripts/official_docs.py fetch|sections|search|read <source-id>` (cache in
 gitignored `sources/official-cache/`). No Graphify/RTK/Context Mode.
 
+Q12–Q15 approved (`ok`). The owner requires a full roadmap reorder before any
+rewrite. Proposal: `audits/gaps/ROADMAP_REORGANIZATION_2026-12.md` (20 volumes,
+144 chapters, see `meta/sessions/2026-12-28-roadmap-reorganization.md`).
+
 Tasks this session, in order:
-1. Check the owner's answers to the open decisions in
-   `audits/gaps/CURRICULUM_PROPOSAL_2026-12.md` §6 (new volumes 16–19, work order,
-   flagship domain, stack scope, version pins).
-2. Pilot rewrite of `book/02-spring-boot-4-2/02-ioc-container-and-beans.md` to the
-   new standard: refresh `sources/excerpts/02-ioc-container-and-beans.md` with the
-   official-docs pipeline (≥10 official sources incl. reference, Javadoc, release
-   notes), rewrite in book voice with a running example and Mermaid only where it
-   helps, keep `code/java-ioc-container-and-beans/` green, mark `draft`, run an
-   independent verifier, then set `verified`.
-3. Then rewrite existing chapters volume by volume (00 → 15), one scoped batch per
-   session, applying the §3 additions of the curriculum proposal as each volume is
-   rewritten. Keep labs passing; update `meta/coverage-matrix.md`, `meta/STATE.md`,
-   session log, NEXT-SESSION.
-4. New volumes 16–19 only after owner approval and per the chosen order.
+1. Check the owner's approval of the new 20-volume/144-chapter order and the two
+   structural moves (Gradle chapter → volume 02; `02.06` testing slices merges into
+   `07 Testing`), roadmap §8.
+2. After approval: structural renumber commit (pure move, no content rewrite; keep
+   all 85 chapters `verified`, keep labs in `code/`, update ids, links, excerpts,
+   verifications, READMEs, coverage matrix, index, learning paths; gates green).
+3. Pilot rewrite of the IoC chapter (now volume 03, `03-ioc-container-and-beans`) to
+   the new standard: refresh packet with the official-docs pipeline (≥10 official
+   sources incl. reference, Javadoc, release notes), rewrite in book voice with a
+   running example and Mermaid only where it helps, keep
+   `code/java-ioc-container-and-beans/` green, mark `draft`, run an independent
+   verifier, then set `verified`.
+4. Then rewrite existing chapters in the new volume order (00 → 19), one scoped
+   batch per session, placing new chapters inside their new volumes and applying the
+   §3 additions of the curriculum proposal as each volume is rewritten. Keep labs
+   passing; update `meta/coverage-matrix.md`, `meta/STATE.md`, session log,
+   NEXT-SESSION.
 5. Optional: `npx qmd embed` to refresh embeddings; the raw Chrome export
    `bookmarks_12_28_26.html` is still unsynced and needs owner direction first.
 

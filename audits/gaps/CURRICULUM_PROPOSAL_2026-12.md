@@ -5,9 +5,12 @@ against the knowledge needed to work on production systems at hyperscale compani
 (billion-user scale), and to build and present a full-stack flagship project with
 Java 27 + Spring Boot 4.2.1 on the backend and React 19.3.1 on the frontend.
 
-**Status:** proposal for owner approval. No chapter in this document is drafted yet;
-every version and source below is a research pointer and must be verified again when
-the chapter is authored (`meta/authoring-protocol.md`).
+**Status:** approved under Q12–Q15 (2026-12-28), with one change: the volume and
+chapter **order** is superseded by `audits/gaps/ROADMAP_REORGANIZATION_2026-12.md`
+(reorder before any rewrite; 20 volumes, 144 chapters). Topic lists, lab keep rules,
+and version pins in this document still apply. No chapter in this document is drafted
+yet; every version and source below is a research pointer and must be verified again
+when the chapter is authored (`meta/authoring-protocol.md`).
 
 **Method:** full inventory of the 85 chapter titles, comparison with
 `audits/gaps/GAP_ANALYSIS.md`, and web research against official documentation,
@@ -279,7 +282,7 @@ official sources, no padding.
 | 17 | Hyperscale Systems Engineering | — | 15 | new |
 | 18 | Platform, Cloud, and Operations | — | 12 | new |
 | 19 | Flagship Project: HoldFast | — | 11 | new |
-| **Total** | | **85** | **146** | +61 chapters |
+| **Total** | | **85** | **144** | +59 chapters; order and final count in `ROADMAP_REORGANIZATION_2026-12.md` |
 
 Version pins to add to `sources/registry/versions.yaml` after verification:
 React 19.3.1, TypeScript 7.1.x, Next.js 16.5.x, Vite 8.4.x, Node.js 26.x,
@@ -314,17 +317,16 @@ all to the ≥10,000-word book standard (frontend/hyperscale technical chapters)
 ≥6,000-word conceptual standard, each with official research packets, labs where
 code applies, and independent verification.
 
-## 6. Open decisions for the owner
+## 6. Decisions (resolved 2026-12-28)
 
-1. Approve the new volume structure (16–19) and topic lists, or mark chapters to add,
-   remove, or merge.
-2. Choose the order: upgrade existing volumes first, new frontend/hyperscale volumes
-   first, or flagship project in parallel.
-3. Choose the flagship domain: HoldFast (ticketing holds + double-entry ledger +
-   React seat map) or an alternative (e.g., real-time collaboration, multi-tenant
-   SaaS billing, chat/feed).
-4. Confirm the scope of "full-stack": React 19.3.1 + TypeScript + Next.js 16.5 as
-   the default stack (with Vite SPA as an alternative), and whether mobile (native
-   or React Native) needs its own volume or stays one chapter in Volume 18.
-5. Confirm the version pins above when each volume starts (record in
-   `versions.yaml` only after verifying the official release pages).
+Q12–Q15 all answered "ok". Approved: volumes 16–19 with their topic lists, the
+flagship domain HoldFast, and the stack scope React 19.3.1 + TypeScript 7 +
+Next.js 16.5 (Vite SPA as alternative; mobile stays one chapter).
+Version pins are confirmed when each volume starts and only after verifying the
+official release pages.
+
+The owner also required a full roadmap reorder **before** any rewrite. The approved
+order, chapter placement, tracks, and migration steps are in
+`audits/gaps/ROADMAP_REORGANIZATION_2026-12.md`. Section §2 (topic lists), §3
+(additions), and §4 (version pins) stay valid; §2 volume numbers, §4 volume
+numbers, and §5 work order are read through the roadmap document.

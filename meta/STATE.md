@@ -3,7 +3,7 @@
 **Last updated:** 2026-12-28
 **Branch:** `phase-0-foundation`
 **Repository:** renamed to `hoanhophuoc/java-backend-atlas` (`origin` updated); book title is now **Java Backend Atlas**; local folder name unchanged.
-**Book standard (2026-12-28):** every technical chapter needs ≥10 tier-1 official sources (reference docs + API/Javadoc + release notes/JEP/spec where they exist), book voice with a running example, Mermaid only when it clarifies, ≥10,000 words technical / ≥6,000 conceptual, no hard cap. Official docs are fetched with `scripts/official_docs.py` into gitignored `sources/official-cache/`. Curriculum proposal for hyperscale + full-stack is at `audits/gaps/CURRICULUM_PROPOSAL_2026-12.md` (pending owner approval).
+**Book standard (2026-12-28):** every technical chapter needs ≥10 tier-1 official sources (reference docs + API/Javadoc + release notes/JEP/spec where they exist), book voice with a running example, Mermaid only when it clarifies, ≥10,000 words technical / ≥6,000 conceptual, no hard cap. Official docs are fetched with `scripts/official_docs.py` into gitignored `sources/official-cache/`. Curriculum proposal for hyperscale + full-stack is at `audits/gaps/CURRICULUM_PROPOSAL_2026-12.md` (Q12–Q15 approved 2026-12-28). Roadmap reorder before any rewrite is at `audits/gaps/ROADMAP_REORGANIZATION_2026-12.md` (20 volumes, 144 chapters; pending owner approval of the order).
 **Phase:** Phase 0 complete; foundation data closed; Phase 1 in progress (85 verified chapters; latest-only migration to Java 27 and Spring Boot 4.2.1 / Framework 7.1.1 completed on 2026-12-23; the Boot 3-to-4 migration outline is deleted; orientation chapters 01–04, Persistence volume 03 chapters 01–05, Data Stores volume 04 chapters 01–06, Messaging & EDA volume 05 chapters 01–05, API Design volume 06 chapters 01–06, Security volume 07 chapters 01–06, Testing volume 08 chapters 01–05, Architecture volume 09 chapters 01–05, Distributed Systems volume 10 chapters 01–05, Observability & JVM volume 11 chapters 01–05, Build & Delivery volume 12 chapters 01–06, Spring AI volume 13 chapters 01–05, Engineering Craft volume 14 chapters 01–05, and Career volume 15 chapters 01–04 authored and verified; 0 outlines and 26 labs exist).
 
 ## Verified snapshot (2026-12-26)
@@ -437,7 +437,16 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
   `sections`, `search`, `read`); cache in gitignored `sources/official-cache/`.
 - **Curriculum proposal (2026-12-28):** `audits/gaps/CURRICULUM_PROPOSAL_2026-12.md`
   proposes volumes 16–19 (React 19.3.1 frontend, hyperscale systems, platform/ops,
-  flagship project) and additions to existing volumes; pending owner approval.
+  flagship project) and additions to existing volumes; Q12–Q15 approved.
+- **Roadmap reorganization (2026-12-28):** `audits/gaps/ROADMAP_REORGANIZATION_2026-12.md`
+  reorders the whole book into 20 volumes / 144 chapters (00 Orientation → 01 Java 27 →
+  02 Engineering Craft and Toolchain → 03 Spring Boot → 04 API Design → 05 Persistence →
+  06 Data Stores → 07 Testing → 08 Security → 09 Architecture → 10 Messaging & EDA →
+  11 Distributed Systems → 12 Observability & JVM → 13 Modern Frontend → 14 Delivery
+  and Cloud → 15 Platform, Cloud, and Operations → 16 Hyperscale → 17 Spring AI →
+  18 Flagship Project: HoldFast → 19 Career); pending owner approval before the
+  structural renumber commit and any rewrite. See
+  `meta/sessions/2026-12-28-roadmap-reorganization.md`.
 - **Search/site:** qmd 2.9.0 local install, collections in `.qmd/index.yml` (book,
   excerpts, official, registry, booktexts); Zensical 0.1.6 in `.venv`, `.site/` builds.
   **Book full-text index (updated 2026-12-21):** `scripts/build_book_index.py` rebuilt
