@@ -187,7 +187,7 @@ class CareerArtifactsTest {
         String caseStudy = read("portfolio", "case-study.md");
         assertTrue(caseStudy.contains("## Constraints"));
         assertTrue(caseStudy.contains("## Results"));
-        assertTrue(caseStudy.contains("47 deterministic tests"));
+        assertTrue(caseStudy.contains("44 deterministic tests"));
         assertTrue(caseStudy.contains(markdownCount), "case study must state " + markdownCount);
         CaseStudy parsedCaseStudy = new CaseStudy(
                 "Case Study: Turning Career Advice into Tested Artifacts",

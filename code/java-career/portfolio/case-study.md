@@ -69,7 +69,7 @@ lives in Java and is tested directly. The templates then use those rules in real
 
 ## Results
 
-- 47 deterministic tests pass with 0 failures in `./gradlew --no-daemon clean test build`.
+- 44 deterministic tests pass with 0 failures in `./gradlew --no-daemon clean test build`.
 - 19 Markdown artifacts are checked for relative links, required sections, and public-artifact hygiene.
 - The capacity model reproduces the worked example: 10M DAU at 2 requests/day and 3x peak yields
   231.5 average QPS, 694.4 peak QPS, and 4.98 TiB replicated five-year storage.

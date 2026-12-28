@@ -82,13 +82,6 @@ class SystemDesignInterviewTest {
     }
 
     @Test
-    void formatsStorageUnits() {
-        assertEquals("512.0 MiB", CapacityEstimator.formatGiB(0.5));
-        assertEquals("2.5 GiB", CapacityEstimator.formatGiB(2.5));
-        assertEquals("2.00 TiB", CapacityEstimator.formatGiB(2048.0));
-    }
-
-    @Test
     void designAnswerValidatorFindsMissingSections() {
         DesignAnswer empty = new DesignAnswer(
                 "Design a feed", List.of(), List.of(), List.of(), List.of(), List.of(),

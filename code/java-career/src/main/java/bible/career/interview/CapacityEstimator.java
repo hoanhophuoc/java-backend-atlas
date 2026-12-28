@@ -57,14 +57,4 @@ public final class CapacityEstimator {
                 dailyWrites,
                 storageBytes);
     }
-
-    public static String formatGiB(double gib) {
-        if (gib < 1.0) {
-            return String.format(java.util.Locale.ROOT, "%.1f MiB", gib * 1024.0);
-        }
-        if (gib < 1024.0) {
-            return String.format(java.util.Locale.ROOT, "%.1f GiB", gib);
-        }
-        return String.format(java.util.Locale.ROOT, "%.2f TiB", gib / 1024.0);
-    }
 }

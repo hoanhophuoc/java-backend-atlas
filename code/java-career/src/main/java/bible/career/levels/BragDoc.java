@@ -34,15 +34,4 @@ public final class BragDoc {
         }
         return Map.copyOf(counts);
     }
-
-    public List<Competency> weakestCompetencies(int minimumCount) {
-        List<Competency> weak = new ArrayList<>();
-        Map<Competency, Long> counts = countByCompetency();
-        for (Competency competency : Competency.values()) {
-            if (counts.getOrDefault(competency, 0L) < minimumCount) {
-                weak.add(competency);
-            }
-        }
-        return weak;
-    }
 }

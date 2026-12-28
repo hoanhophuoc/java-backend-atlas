@@ -16,7 +16,7 @@ Engineering hiring manager and one senior engineer (interview panel).
 
 ## Live steps
 
-1. Open [README.md](../README.md) and point to the four folders, the run command, and the 47-test
+1. Open [README.md](../README.md) and point to the four folders, the run command, and the 44-test
    suite. State the pinned toolchain: Java 27, Gradle 9.9.4, Spring Boot 4.2.1.
 2. Open [PromotionPacket.java](../src/main/java/bible/career/levels/PromotionPacket.java). Explain
    the three-item, four-competency, senior+ scope rule and the STAR validator.
@@ -29,7 +29,7 @@ Engineering hiring manager and one senior engineer (interview panel).
 
 ## Proof points
 
-- 47 deterministic tests, 0 failures; 19 Markdown artifacts checked for relative links and public-artifact hygiene.
+- 44 deterministic tests, 0 failures; 19 Markdown artifacts checked for relative links and public-artifact hygiene.
 - A promotion packet fails until it has three valid STAR stories, four competencies, and team+ scope.
 - The README validator rejects missing sections, credential patterns, and placeholders.
 - A 90-day plan is rejected if it exceeds three goals or eight weekly hours.

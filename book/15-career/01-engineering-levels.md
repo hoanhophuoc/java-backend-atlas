@@ -60,7 +60,7 @@ tags:
 > behaviors [Dropbox framework](https://dropbox.github.io/dbx-career-framework/). Both are
 > examples: your company's calibrated rubric is the authority. The lab `code/java-career/` turns
 > the matrix, STAR validator, promotion packet, brag doc, and 1:1 template into deterministic
-> checks on Java 27, Gradle 9.9.4, and Spring Boot 4.2.1 (47 tests).
+> checks on Java 27, Gradle 9.9.4, and Spring Boot 4.2.1 (44 tests).
 
 ## 1. Why it matters / mental model
 
@@ -179,8 +179,8 @@ prevent the most common failure in promotion packets: activity disguised as impa
 checkout upgrade" is activity. "Added contract tests and `ProblemDetail` error handling for checkout
 validation, reducing support tickets by 38% over four weeks" is evidence.
 
-Use a **brag doc** to collect entries while details are fresh. `BragDoc` rejects duplicate titles,
-counts entries by competency, and lists weak competencies below a threshold. Review it monthly and
+Use a **brag doc** to collect entries while details are fresh. `BragDoc` rejects duplicate titles
+and counts entries by competency. Review it monthly and
 before every 1:1. The lab template `levels/brag-doc.md` shows three entries with metrics and links.
 
 ### Promotion packet and calibration
@@ -272,11 +272,11 @@ cd code/java-career
 ./gradlew --no-daemon clean test build
 ```
 
-The verified run executes 47 tests with 0 failures on Java 27, Gradle 9.9.4, and Spring Boot
-4.2.1. The level-specific tests are in `CareerLevelsTest` (11 tests): matrix completeness, level
-progression, gap lists, STAR field validation, weak metric/action/result findings, promotion packet
-minimums, brag-doc duplicate rejection, weak-competency counting, and expectation validation.
-`CareerArtifactsTest` checks headings, metrics, links, and required sections in the Markdown
+The verified run executes 44 tests with 0 failures on Java 27, Gradle 9.9.4, and Spring Boot
+4.2.1. The level-specific tests are in `CareerLevelsTest` (9 tests): matrix completeness, gap
+lists, STAR field validation, numeric-metric/action/result findings, promotion packet minimums,
+brag-doc duplicate rejection, and expectation validation. `CareerArtifactsTest` checks headings,
+metrics, links, required sections, policy rules, and public-artifact hygiene in the Markdown
 artifacts.
 
 A short code example from the verified lab:
@@ -382,9 +382,9 @@ Path: `code/java-career/`.
 
 Verified commands and results (2026-12-26):
 
-- `cd code/java-career && ./gradlew --no-daemon clean test build` — 47 tests, 0 failures on
+- `cd code/java-career && ./gradlew --no-daemon clean test build` — 44 tests, 0 failures on
   Java 27, Gradle 9.9.4, Spring Boot 4.2.1.
-- `CareerLevelsTest` proves the reference matrix, progression, gap analysis, STAR validation,
+- `CareerLevelsTest` proves the reference matrix, gap analysis, STAR validation,
   promotion packet rules, and brag-doc behavior.
 - `levels/level-matrix.md` maps four levels across ten competencies with GitLab and Dropbox source
   anchors and a company-calibration warning.
@@ -422,5 +422,5 @@ Verified commands and results (2026-12-26):
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added.
 - 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.
-- 2026-12-26: authored from research packet, lab verified (47 tests), independently verified in
+- 2026-12-26: authored from research packet, lab verified (44 tests), independently verified in
   `meta/verifications/15-01-engineering-levels.md`.

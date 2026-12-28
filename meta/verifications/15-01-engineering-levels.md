@@ -17,7 +17,7 @@ result: pass
 | 4 | Dropbox IC4: autonomous delivery across team/product capability/system; owns semi-annual/annual goals; solves ambiguous problems; defines technical solutions/operational processes; influence extends outside team and drives cross-team/discipline work; levers include technical strategy, project leadership, product expertise, mentorship; proactively asks for feedback | Dropbox IC4 | yes | All points confirmed. |
 | 5 | OpenJDK JDK 27 reached GA on 15 September 2026 | OpenJDK JDK 27 | yes | Confirmed. |
 | 6 | Spring Boot 4.2.1 published 18 December 2026; gRPC reflection disabled by default and requires `spring.grpc.server.reflection.enabled=true` | Spring Boot 4.2.1 release | yes | Confirmed. |
-| 7 | Lab: 47 tests total; `CareerLevelsTest` 11 tests; matrix/packet/brag policies and artifacts | Local build `./gradlew --no-daemon clean test build` | yes (local) | Verifier could not access repository files; local build gate confirms 47 tests, 0 failures. |
+| 7 | Lab: 44 tests total; `CareerLevelsTest` 9 tests; matrix/packet/brag policies and artifacts | Local build `./gradlew --no-daemon clean test build` | yes (local) | Verifier could not access repository files; local build gate confirms 44 tests, 0 failures. |
 
 ## Version-specific checks
 
@@ -27,9 +27,9 @@ result: pass
 
 ## Code checks
 
-- [x] `LevelMatrix` covers four levels × ten competencies; `StarEvidenceValidator` checks numeric metric, action/result length, and evidence link; `PromotionPacket` checks three items/four competencies/senior+ scope; `BragDoc` checks duplicates and weak counts.
+- [x] `LevelMatrix` covers four levels × ten competencies; `StarEvidenceValidator` checks numeric metric, action/result length, and evidence link; `PromotionPacket` checks three items/four competencies/senior+ scope; `BragDoc` checks duplicates and counts entries by competency.
 - [x] Artifacts `levels/level-matrix.md`, `brag-doc.md`, `growth-plan.md`, `promotion-1on1.md` exist and are checked by `CareerArtifactsTest`.
-- [x] `cd code/java-career && ./gradlew --no-daemon clean test build` — 47 tests, 0 failures on Java 27, Gradle 9.9.4, Spring Boot 4.2.1.
+- [x] `cd code/java-career && ./gradlew --no-daemon clean test build` — 44 tests, 0 failures on Java 27, Gradle 9.9.4, Spring Boot 4.2.1.
 
 ## Findings
 
@@ -39,4 +39,4 @@ result: pass
 
 ## Verdict
 
-pass — all externally checkable claims match the official GitLab, Dropbox, OpenJDK, and Spring Boot sources; local gate confirms 47 tests with 0 failures.
+pass — all externally checkable claims match the official GitLab, Dropbox, OpenJDK, and Spring Boot sources; local gate confirms 44 tests with 0 failures.

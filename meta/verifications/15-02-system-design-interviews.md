@@ -20,7 +20,7 @@ result: pass
 | 7 | PostgreSQL 19 released 2026-11-19; REPACK and REPACK (CONCURRENTLY); WAIT standby read-your-writes; logical sequence replication; pg_plan_advice/pg_stash_advice | PostgreSQL 19 release notes | yes | Confirmed. |
 | 8 | Kafka 4.4.0 released 2026-10-22 with 25 KIPs and 963 commits since 4.3.0; KIP-1191 share-group DLQ after max delivery count/rejection once share.version is 2 | Kafka 4.4 announcement | yes | Confirmed. KRaft-only came from the upgrade guide, not the announcement; removed from chapter/packet table wording to attribute exactly. |
 | 9 | Capacity arithmetic: URL shortener example yields 231.5 average QPS, 694.4 peak QPS, 1,388.9 headroom QPS, 625.0 read QPS, 69.4 write QPS, 5.475e12 bytes = 5,099.0 GiB = 4.98 TiB | Local formula and verifier recomputation | yes (fixed) | Read/write split applies to peak before headroom; GiB corrected from 5,098.9 to 5,099.0. |
-| 10 | Lab: 47 tests total; `SystemDesignInterviewTest` 10 tests; artifacts framework/cheatsheet/scorecard/worked designs | Local build | yes (local) | Verifier could not access repository files; local build gate confirms 47 tests, 0 failures. |
+| 10 | Lab: 44 tests total; `SystemDesignInterviewTest` 9 tests; artifacts framework/cheatsheet/scorecard/worked designs | Local build | yes (local) | Verifier could not access repository files; local build gate confirms 44 tests, 0 failures. |
 
 ## Version-specific checks
 
@@ -32,7 +32,7 @@ result: pass
 
 - [x] `CapacityEstimator` models average/peak/read/write/headroom and replicated retention storage; `DesignAnswerValidator` requires all 11 design sections and two trade-offs; `ScorecardValidator` enforces all 7 dimensions, notes, and recommendation consistency.
 - [x] Worked designs cover URL shortener, notification fan-out, and order/payment idempotency with assumptions, failures, security, trade-offs, and evolution.
-- [x] `cd code/java-career && ./gradlew --no-daemon clean test build` — 47 tests, 0 failures.
+- [x] `cd code/java-career && ./gradlew --no-daemon clean test build` — 44 tests, 0 failures.
 
 ## Findings
 
@@ -42,4 +42,4 @@ result: pass
 
 ## Verdict
 
-pass — all externally checkable claims match official AWS, Azure, Google SRE/re:Work, PostgreSQL 19, and Kafka 4.4 sources; precision fixes applied; local gate confirms 47 tests with 0 failures.
+pass — all externally checkable claims match official AWS, Azure, Google SRE/re:Work, PostgreSQL 19, and Kafka 4.4 sources; precision fixes applied; local gate confirms 44 tests with 0 failures.

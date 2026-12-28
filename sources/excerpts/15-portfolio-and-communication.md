@@ -46,9 +46,9 @@ status: complete
 
 - `src/main/java/bible/career/portfolio/`: `PortfolioProject`, `PortfolioValidator`, `CaseStudy`, `CaseStudyValidator`, `ImpactStory`, `ImpactStoryValidator`, `Audience`, `StatusUpdate`, `CommunicationValidator`, `DemoOutline`, `DemoValidator`; `support/MarkdownLinkChecker`.
 - `portfolio/README.md`, `portfolio/case-study.md`, `portfolio/impact-stories.md`, `portfolio/demo-outline.md`, `portfolio/communication-checklist.md`.
-- `PortfolioAndCommunicationTest` (10 tests): valid project publish-ready, missing README sections, secret patterns (`AKIA...`), placeholders and weak summary, HTTPS repo URL, case-study constraints/options/evidence/metric, impact story metric/action/link, manager vs engineer status updates, demo duration/steps/proof/fallback, customer internal-detail rejection.
-- `CareerArtifactsTest`: validates portfolio README through `PortfolioValidator`, required sections, case-study results, impact-story counts, and links.
-- `./gradlew --no-daemon clean test build`: 47 tests, 0 failures on Java 27, Gradle 9.9.4, Spring Boot 4.2.1.
+- `PortfolioAndCommunicationTest` (10 tests): valid project publish-ready, missing README sections, secret patterns (cloud keys, GitHub tokens, private keys, assignments), placeholders and weak summary, HTTPS repo URL, case-study constraints/options/evidence/metric, impact story metric/action/link, manager vs engineer status updates, demo duration/steps/proof/fallback, customer internal-detail rejection.
+- `CareerArtifactsTest`: validates portfolio README through `PortfolioValidator`, runs artifact-level policy validators, checks the exact 19-file artifact set, required sections, public-artifact hygiene, and links.
+- `./gradlew --no-daemon clean test build`: 44 tests, 0 failures on Java 27, Gradle 9.9.4, Spring Boot 4.2.1.
 
 ## Coverage gaps / open questions
 

@@ -35,15 +35,6 @@ class CareerLevelsTest {
     }
 
     @Test
-    void levelProgressionReachesStaffAndCapsAtStaff() {
-        assertEquals(CareerLevel.MID, CareerLevel.next(CareerLevel.JUNIOR));
-        assertEquals(CareerLevel.SENIOR, CareerLevel.next(CareerLevel.MID));
-        assertEquals(CareerLevel.STAFF, CareerLevel.next(CareerLevel.SENIOR));
-        assertEquals(CareerLevel.STAFF, CareerLevel.next(CareerLevel.STAFF));
-        assertThrows(IllegalArgumentException.class, () -> CareerLevel.next(null));
-    }
-
-    @Test
     void matrixGapsListMissingCompetencies() {
         LevelMatrix matrix = LevelMatrix.referenceMatrix();
         List<Competency> gaps = matrix.gaps(
@@ -121,15 +112,6 @@ class CareerLevelsTest {
         assertEquals(1L, doc.countByCompetency().get(Competency.QUALITY));
         assertThrows(IllegalArgumentException.class, () -> doc.add(
                 evidence("Checkout contract", Competency.DELIVERY, Scope.TEAM, "10% faster")));
-    }
-
-    @Test
-    void bragDocListsWeakCompetencies() {
-        BragDoc doc = new BragDoc();
-        doc.add(evidence("Checkout contract", Competency.QUALITY, Scope.TEAM, "38% fewer tickets"));
-        List<Competency> weak = doc.weakestCompetencies(1);
-        assertEquals(9, weak.size());
-        assertFalse(weak.contains(Competency.QUALITY));
     }
 
     @Test

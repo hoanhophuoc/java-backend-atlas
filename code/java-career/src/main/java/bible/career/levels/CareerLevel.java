@@ -42,15 +42,4 @@ public enum CareerLevel {
     public String leverage() {
         return leverage;
     }
-
-    public static CareerLevel next(CareerLevel current) {
-        if (current == null) {
-            throw new IllegalArgumentException("current level is required");
-        }
-        return switch (current) {
-            case JUNIOR -> MID;
-            case MID -> SENIOR;
-            case SENIOR, STAFF -> STAFF;
-        };
-    }
 }

@@ -54,7 +54,7 @@ status: complete
 - `src/main/java/bible/career/learning/`: `SkillLevel`, `Skill`, `LearningGoal`, `LearningPlan`, `LearningPlanValidator`, `SourceKind`, `SourceEvaluation`, `SourceDecision`, `SourceQualityPolicy`, `ReviewRhythm`, `WeeklyRetro`, `RetroValidator`, `WatchCadence`, `ReleaseWatchItem`, `ReleaseWatch`.
 - `learning/90-day-plan.md`, `learning/skills-map.md`, `learning/source-checklist.md`, `learning/weekly-retro.md`, `learning/release-watch.md`.
 - `ContinuousLearningTest` (10 tests): skill gaps/reject regression, balanced 3-goal plan, overload/more than 3 goals/late review, duplicate skills and invalid goal hours, accept current primary versioned source, verify secondary/unpinned sources, reject stale secondary/future source, review rhythm validation, weekly retro actionable checks, release watch cap/duplicate/due date.
-- `./gradlew --no-daemon clean test build`: 47 tests, 0 failures on Java 27, Gradle 9.9.4, Spring Boot 4.2.1.
+- `./gradlew --no-daemon clean test build`: 44 tests, 0 failures on Java 27, Gradle 9.9.4, Spring Boot 4.2.1.
 
 ## Coverage gaps / open questions
 

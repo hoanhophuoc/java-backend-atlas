@@ -69,7 +69,7 @@ tags:
 > poor/borderline/solid/outstanding examples
 > [Google re:Work](https://rework.withgoogle.com/intl/en/guides/a-guide-to-structured-interviewing-for-better-hiring-practices).
 > The lab `code/java-career/` models capacity estimation, answer completeness, worked designs, and
-> scorecard consistency on Java 27 / Spring Boot 4.2.1 (47 tests).
+> scorecard consistency on Java 27 / Spring Boot 4.2.1 (44 tests).
 
 ## 1. Why it matters / mental model
 
@@ -317,13 +317,13 @@ cd code/java-career
 ./gradlew --no-daemon clean test build
 ```
 
-The verified run executes 47 tests with 0 failures on Java 27, Gradle 9.9.4, and Spring Boot
-4.2.1. `SystemDesignInterviewTest` (10 tests) proves the URL shortener estimate (231.48 average QPS,
+The verified run executes 44 tests with 0 failures on Java 27, Gradle 9.9.4, and Spring Boot
+4.2.1. `SystemDesignInterviewTest` (9 tests) proves the URL shortener estimate (231.48 average QPS,
 694.44 peak QPS, 625.0 read QPS, 4.98 TiB replicated storage), rejects invalid estimator inputs,
-handles write-only traffic, formats storage units, detects missing design sections, accepts a
-complete answer, enforces scorecard coverage/evidence, and catches `STRONG_HIRE`, `POOR`, `HIRE`,
-and `NO_HIRE` inconsistencies. `CareerArtifactsTest` verifies the framework, estimates, scorecard
-anchors, worked designs, and relative links.
+handles write-only traffic, detects missing design sections, accepts a complete answer, enforces
+scorecard coverage/evidence, and catches `STRONG_HIRE`, `POOR`, and `NO_HIRE` inconsistencies.
+`CareerArtifactsTest` verifies the framework, estimates, scorecard, worked designs, policy rules,
+and public-artifact hygiene.
 
 Use the lab like a mock interview workbook:
 
@@ -425,10 +425,10 @@ Path: `code/java-career/`.
 
 Verified commands and results (2026-12-26):
 
-- `cd code/java-career && ./gradlew --no-daemon clean test build` — 47 tests, 0 failures on
+- `cd code/java-career && ./gradlew --no-daemon clean test build` — 44 tests, 0 failures on
   Java 27, Gradle 9.9.4, Spring Boot 4.2.1.
-- `SystemDesignInterviewTest` (10 tests) verifies the capacity model, invalid input rejection,
-  write-only traffic, unit formatting, design completeness, and scorecard consistency rules.
+- `SystemDesignInterviewTest` (9 tests) verifies the capacity model, invalid input rejection,
+  write-only traffic, design completeness, and scorecard consistency rules.
 - `interview/framework.md` provides the 45-minute timeboxed sequence and deep-dive prompts.
 - `interview/estimation-cheatsheet.md` reproduces the URL shortener and notification fan-out
   calculations with formulas and sanity checks.
@@ -470,5 +470,5 @@ Verified commands and results (2026-12-26):
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added.
 - 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.
-- 2026-12-26: authored from research packet, lab verified (47 tests), independently verified in
+- 2026-12-26: authored from research packet, lab verified (44 tests), independently verified in
   `meta/verifications/15-02-system-design-interviews.md`.

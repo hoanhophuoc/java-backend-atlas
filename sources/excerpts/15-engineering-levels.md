@@ -45,9 +45,9 @@ status: complete
 
 - `src/main/java/bible/career/levels/`: `CareerLevel`, `Competency`, `LevelExpectation`, `LevelMatrix`, `EvidenceItem`, `StarEvidenceValidator`, `PromotionPacket`, `BragDoc`.
 - `levels/level-matrix.md`, `levels/brag-doc.md`, `levels/growth-plan.md`, `levels/promotion-1on1.md`.
-- `CareerLevelsTest` (11 tests): matrix completeness (10 competencies per level), next-level progression, gap lists, STAR field validation, numeric-metric/action/result checks, promotion packet minimums (3 items, 4 competencies, team+ scope for senior+), brag-doc duplicate rejection and weak-competency counts, expectation validation.
+- `CareerLevelsTest` (9 tests): matrix completeness (10 competencies per level), gap lists, STAR field validation, numeric-metric/action/result checks, promotion packet minimums (3 items, 4 competencies, team+ scope for senior+), brag-doc duplicate rejection, expectation validation.
 - `CareerArtifactsTest`: validates level artifact headings, metrics, links, and required sections.
-- `./gradlew --no-daemon clean test build`: 47 tests, 0 failures on Java 27, Gradle 9.9.4, Spring Boot 4.2.1.
+- `./gradlew --no-daemon clean test build`: 44 tests, 0 failures on Java 27, Gradle 9.9.4, Spring Boot 4.2.1.
 
 ## Coverage gaps / open questions
 

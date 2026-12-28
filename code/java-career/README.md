@@ -19,7 +19,7 @@ remain company-specific; this lab checks the evidence and consistency rules.
 ./gradlew --no-daemon test
 ```
 
-The 47-test suite checks level expectations, STAR evidence, promotion packets, brag docs,
+The 44-test suite checks level expectations, STAR evidence, promotion packets, brag docs,
 capacity estimates, design answer completeness, interview scorecards, portfolio README and
 public-artifact hygiene, case studies, impact stories, status updates, demo outlines, learning
 plans, source evaluation, weekly retros, release watches, artifact-level policy checks,

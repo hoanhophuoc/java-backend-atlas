@@ -64,7 +64,7 @@ tags:
 > plus the current pinned ecosystem (Java 27, Spring Boot 4.2.1, PostgreSQL 19, Kafka 4.4), verify
 > sources against primary docs and release notes, and learn by producing a reviewable artifact. The
 > lab `code/java-career/` validates a 90-day plan, skill gaps, source quality, weekly retros, and a
-> low-noise release watch on Java 27 / Spring Boot 4.2.1 (47 tests).
+> low-noise release watch on Java 27 / Spring Boot 4.2.1 (44 tests).
 
 ## 1. Why it matters / mental model
 
@@ -290,12 +290,13 @@ cd code/java-career
 ./gradlew --no-daemon clean test build
 ```
 
-The verified run executes 47 tests with 0 failures on Java 27, Gradle 9.9.4, and Spring Boot
+The verified run executes 44 tests with 0 failures on Java 27, Gradle 9.9.4, and Spring Boot
 4.2.1. `ContinuousLearningTest` (10 tests) proves skill gap and target validation, a balanced
 3-goal/7-hour plan, rejection of too many goals/overload/late reviews, duplicate-skill detection,
 source policy acceptance/verification/rejection, review rhythm validation, retro actionability, and
 release watch feed limits/duplicates/due dates. `CareerArtifactsTest` checks plan, skills map,
-source checklist, retro, release watch headings, dates, and relative links.
+source checklist, retro, release watch headings, dates, policy rules, public-artifact hygiene, and
+relative links.
 
 A short plan-validation example:
 
@@ -390,7 +391,7 @@ Path: `code/java-career/`.
 
 Verified commands and results (2026-12-26):
 
-- `cd code/java-career && ./gradlew --no-daemon clean test build` — 47 tests, 0 failures on
+- `cd code/java-career && ./gradlew --no-daemon clean test build` — 44 tests, 0 failures on
   Java 27, Gradle 9.9.4, Spring Boot 4.2.1.
 - `ContinuousLearningTest` (10 tests) verifies the learning plan limits, source policy, review
   rhythm, weekly retro, and release watch.
@@ -433,5 +434,5 @@ Verified commands and results (2026-12-26):
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added.
 - 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.
-- 2026-12-26: authored from research packet, lab verified (47 tests), independently verified in
+- 2026-12-26: authored from research packet, lab verified (44 tests), independently verified in
   `meta/verifications/15-04-continuous-learning.md`.

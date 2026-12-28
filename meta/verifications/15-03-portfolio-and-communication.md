@@ -16,7 +16,7 @@ result: pass
 | 3 | Profile resume tutorial: bio one or two sentences; profile README can include introduction, skills, professional experience, best projects, achievements/awards; pin 3-5 projects including owned/open-source where possible; reviewers may look for a couple minutes; helpful README has key features, setup/run, demo, test instructions; repo about description/demo/topics; readable code, tests, Dependabot dependency updates | GitHub profile resume tutorial | yes | Confirmed; "open-source where possible" is conditional in chapter too. |
 | 4 | Google Technical Writing: courses aimed at software engineers, CS students, engineering-adjacent roles; Technical Writing One/Two; accessibility and helpful error messages; technical writing not general English/business writing | Google Technical Writing | yes | "Every engineer is also a writer" is on the root landing page `/tech-writing`; packet cites the root URL, chapter cites `/overview` for courses. |
 | 5 | OpenJDK JDK 27 reached GA on 15 September 2026 | OpenJDK JDK 27 | yes | Confirmed. |
-| 6 | Lab: 47 tests total; `PortfolioAndCommunicationTest` 10 tests; portfolio README passes `PortfolioValidator`; artifacts and links checked | Local build | yes (local) | Verifier could not access repository files; local build gate confirms 47 tests, 0 failures. |
+| 6 | Lab: 44 tests total; `PortfolioAndCommunicationTest` 10 tests; portfolio README passes `PortfolioValidator`; artifact validators, public-artifact hygiene, and links checked | Local build | yes (local) | Verifier could not access repository files; local build gate confirms 44 tests, 0 failures. |
 
 ## Version-specific checks
 
@@ -28,7 +28,7 @@ result: pass
 
 - [x] `PortfolioValidator` checks six README sections, summary length, run/test commands, placeholders, and credential patterns; `CaseStudyValidator`, `ImpactStoryValidator`, `CommunicationValidator`, and `DemoValidator` enforce evidence and audience rules.
 - [x] Artifacts `portfolio/README.md`, `case-study.md`, `impact-stories.md`, `demo-outline.md`, `communication-checklist.md` exist; `CareerArtifactsTest` runs the portfolio README through `PortfolioValidator` and checks all relative links.
-- [x] `cd code/java-career && ./gradlew --no-daemon clean test build` — 47 tests, 0 failures.
+- [x] `cd code/java-career && ./gradlew --no-daemon clean test build` — 44 tests, 0 failures.
 
 ## Findings
 
@@ -39,4 +39,4 @@ result: pass
 
 ## Verdict
 
-pass — all externally checkable claims match current GitHub Docs, Google Technical Writing, and OpenJDK sources; local gate confirms 47 tests with 0 failures.
+pass — all externally checkable claims match current GitHub Docs, Google Technical Writing, and OpenJDK sources; local gate confirms 44 tests with 0 failures.

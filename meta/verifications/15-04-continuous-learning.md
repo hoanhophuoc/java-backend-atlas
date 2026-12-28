@@ -19,7 +19,7 @@ result: pass
 | 6 | GitHub Advisory Database publishes OSV JSON; sources include GitHub-reported, NVD, ecosystem databases, community contributions; reviewed/unreviewed/malware; severity CVSS Low/Medium/High/Critical; EPSS from FIRST; may include affected package/versions, patched versions, impact, references, workarounds, credits | GitHub Advisory Database docs | yes | Packet severity list was already Low, Medium/Moderate, High, Critical; chapter only says severity and patched versions. |
 | 7 | GitLab Talent Development purpose/vision/principles; adult learning theory includes transformative, self-directed, experiential learning; quote "Adults learn through experiences and by doing"; training principles include know audience, define two to three broad statements of learner outcomes, break down complex info, engage learner, blended learning | GitLab Talent Development | yes (fixed) | Packet wording corrected from "learning objectives" to "broad overall statements of learner outcomes". |
 | 8 | Google Technical Writing: "Every engineer is also a writer"; courses and resources | Google Technical Writing | yes | Quote is on the root landing page, which the packet cites. |
-| 9 | Lab: 47 tests total; `ContinuousLearningTest` 10 tests; plan/source/retro/release-watch artifacts | Local build | yes (local) | Verifier could not access repository files; local build gate confirms 47 tests, 0 failures. |
+| 9 | Lab: 44 tests total; `ContinuousLearningTest` 10 tests; plan/source/retro/release-watch artifacts | Local build | yes (local) | Verifier could not access repository files; local build gate confirms 44 tests, 0 failures. |
 
 ## Version-specific checks
 
@@ -32,7 +32,7 @@ result: pass
 - [x] `LearningPlanValidator` enforces 1-3 goals, <=8 weekly hours, unique skills, review dates within 90 days, and reviewable evidence; `SourceQualityPolicy` accepts current primary versioned sources, verifies secondary/unpinned sources, and rejects stale secondary or future-dated sources.
 - [x] `ReviewRhythm`, `WeeklyRetro`/`RetroValidator`, and `ReleaseWatch` enforce cadence, actionable retros, five-feed cap, duplicates, and due dates.
 - [x] Artifacts `learning/90-day-plan.md`, `skills-map.md`, `source-checklist.md`, `weekly-retro.md`, `release-watch.md` exist and are checked by `CareerArtifactsTest`.
-- [x] `cd code/java-career && ./gradlew --no-daemon clean test build` — 47 tests, 0 failures.
+- [x] `cd code/java-career && ./gradlew --no-daemon clean test build` — 44 tests, 0 failures.
 
 ## Findings
 
@@ -43,4 +43,4 @@ result: pass
 
 ## Verdict
 
-pass — all externally checkable claims match official OpenJDK, Spring Boot, Kafka, PostgreSQL, GitHub, GitLab, and Google sources; precision fixes applied; local gate confirms 47 tests with 0 failures.
+pass — all externally checkable claims match official OpenJDK, Spring Boot, Kafka, PostgreSQL, GitHub, GitLab, and Google sources; precision fixes applied; local gate confirms 44 tests with 0 failures.

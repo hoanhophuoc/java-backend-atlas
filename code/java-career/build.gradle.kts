@@ -18,12 +18,9 @@ repositories {
 
 dependencies {
     implementation(platform(libs.spring.boot.bom))
-    implementation(libs.spring.boot.webmvc)
-    implementation(libs.spring.boot.actuator)
-    implementation(libs.spring.boot.validation)
+    implementation(libs.spring.boot.starter)
 
     testImplementation(libs.spring.boot.test)
-    testImplementation(libs.spring.boot.webmvc.test)
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 

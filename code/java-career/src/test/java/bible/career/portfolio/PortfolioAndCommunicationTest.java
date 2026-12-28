@@ -52,7 +52,7 @@ class PortfolioAndCommunicationTest {
                 "Policy components plus artifacts",
                 "Four packages and Markdown artifacts checked by tests.",
                 List.of("CareerArtifactsTest.java"),
-                "47 tests pass with 0 failures.",
+                "44 tests pass with 0 failures.",
                 "Executable artifacts make review conversations concrete and testable.",
                 List.of("Add a salary comparison worksheet"));
 
@@ -212,7 +212,7 @@ class PortfolioAndCommunicationTest {
                 10,
                 "Career advice is prose and hard to verify in a review.",
                 List.of("Show README", "Walk a policy", "Run tests"),
-                List.of("47 tests pass", "Validator catches bad README"),
+                List.of("44 tests pass", "Validator catches bad README"),
                 "Open the committed test report if Gradle cannot run.",
                 List.of("Why not a web app?", "How do secrets leak?"));
         assertTrue(new DemoValidator().presentable(valid));

@@ -13,6 +13,6 @@ Site overview: [`index.md`](index.md)
 | 3 | [Portfolio, Writing, and Communication](03-portfolio-and-communication.md) | `15.portfolio-and-communication` | middle | verified |
 | 4 | [Continuous Learning and Staying Current](04-continuous-learning.md) | `15.continuous-learning` | junior | verified |
 
-Shared lab: [`code/java-career/`](../../code/java-career/) — 47 tests on Java 27, Gradle 9.9.4, Spring Boot 4.2.1.
+Shared lab: [`code/java-career/`](../../code/java-career/) — 44 tests on Java 27, Gradle 9.9.4, Spring Boot 4.2.1.
 
 Authoring workflow: `meta/authoring-protocol.md`. Live status: `meta/STATE.md`.

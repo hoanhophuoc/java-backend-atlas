@@ -54,7 +54,7 @@ tags:
 > testing instructions, and that hiring managers may look at a project for only a couple of minutes
 > [GitHub profile resume](https://docs.github.com/en/account-and-profile/tutorials/using-your-github-profile-to-enhance-your-resume).
 > The lab `code/java-career/` validates portfolio README hygiene, secret patterns, case studies,
-> impact stories, status updates, and demo outlines on Java 27 / Spring Boot 4.2.1 (47 tests).
+> impact stories, status updates, and demo outlines on Java 27 / Spring Boot 4.2.1 (44 tests).
 
 ## 1. Why it matters / mental model
 
@@ -283,13 +283,14 @@ cd code/java-career
 ./gradlew --no-daemon clean test build
 ```
 
-The verified run executes 47 tests with 0 failures on Java 27, Gradle 9.9.4, and Spring Boot
+The verified run executes 44 tests with 0 failures on Java 27, Gradle 9.9.4, and Spring Boot
 4.2.1. `PortfolioAndCommunicationTest` (10 tests) proves a valid project is publish-ready, missing
 README sections are caught, secret patterns and placeholders are flagged, repo URLs must use HTTPS,
 case studies/impact stories enforce evidence, updates adapt to manager vs engineer audiences,
 demos enforce the 5-10 minute structure, and customer updates reject internal details.
-`CareerArtifactsTest` feeds `portfolio/README.md` through the validator and checks the case study,
-impact stories, demo outline, checklist, and relative links.
+`CareerArtifactsTest` feeds `portfolio/README.md` through the validator, runs policy validators on
+the other portfolio artifacts, scans all 19 public Markdown artifacts for secrets and placeholders,
+and checks relative links.
 
 A small verification example:
 
@@ -394,7 +395,7 @@ Path: `code/java-career/`.
 
 Verified commands and results (2026-12-26):
 
-- `cd code/java-career && ./gradlew --no-daemon clean test build` — 47 tests, 0 failures on
+- `cd code/java-career && ./gradlew --no-daemon clean test build` — 44 tests, 0 failures on
   Java 27, Gradle 9.9.4, Spring Boot 4.2.1.
 - `PortfolioAndCommunicationTest` (10 tests) checks the README validator, secret/placeholder
   detection, case study, impact story, audience-tailored updates, demo structure, and customer
@@ -402,7 +403,7 @@ Verified commands and results (2026-12-26):
 - `portfolio/README.md` passes `PortfolioValidator` and includes what it does, why it matters,
   run/test commands, trade-offs, and evidence.
 - `portfolio/case-study.md` records context, constraints, three options, decision, architecture,
-  evidence, results (47 tests, 0 failures), lessons, and next steps.
+  evidence, results (44 tests, 0 failures), lessons, and next steps.
 - `portfolio/impact-stories.md` contains two STAR stories with metrics and evidence links.
 - `portfolio/demo-outline.md` defines a 10-minute demo with five live steps, proof points,
   fallback, and Q&A topics.
@@ -436,5 +437,5 @@ Verified commands and results (2026-12-26):
 - 2026-12-17: created (outline).
 - 2026-12-22: detailed chapter-specific outline added.
 - 2026-12-23: migrated outline to Java 27 / Spring Boot 4.2.1 latest-only coverage.
-- 2026-12-26: authored from research packet, lab verified (47 tests), independently verified in
+- 2026-12-26: authored from research packet, lab verified (44 tests), independently verified in
   `meta/verifications/15-03-portfolio-and-communication.md`.
