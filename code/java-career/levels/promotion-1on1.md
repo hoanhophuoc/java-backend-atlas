@@ -13,7 +13,7 @@ two days before the meeting.
 
 Discuss three stories from [the brag doc](brag-doc.md). For each story, cover:
 
-- Scope: task, feature, system, team, or cross-team.
+- Scope: task, feature, system, team, cross-team, or org.
 - Result: the outcome and how it was measured.
 - Your contribution: the decisions you personally made.
 - Evidence: a test, dashboard, decision record, or review note.

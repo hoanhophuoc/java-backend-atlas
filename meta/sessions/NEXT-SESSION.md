@@ -2,7 +2,8 @@
 
 Current state: **85 verified / 0 outline chapters, 26 labs, 641 lab tests,
 55 version rows, 493 official sources**. Latest batch: Volume 15 Career
-completed at local commit (not pushed). See
+completed at local commit (not pushed). Review fixes are recorded in
+`meta/sessions/2026-12-28-career-review-fixes.md`; the original batch log is
 `meta/sessions/2026-12-26-career-batch.md`.
 
 You are working in `/home/phuochoan/Projects/Learning-Java-Spring Boot-Backend`

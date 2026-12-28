@@ -12,7 +12,7 @@ import org.junit.jupiter.api.Test;
 class CareerLevelsTest {
 
     private static EvidenceItem evidence(
-            String title, Competency competency, String scope, String metric) {
+            String title, Competency competency, Scope scope, String metric) {
         return new EvidenceItem(
                 title,
                 competency,
@@ -58,9 +58,11 @@ class CareerLevelsTest {
     @Test
     void evidenceRequiresAllStarFields() {
         assertThrows(IllegalArgumentException.class, () -> new EvidenceItem(
-                "Title", Competency.DELIVERY, "s", "t", "a", "r", "m", "scope", " "));
+                "Title", Competency.DELIVERY, "s", "t", "a", "r", "m", Scope.TEAM, " "));
         assertThrows(IllegalArgumentException.class, () -> new EvidenceItem(
-                "Title", null, "s", "t", "a", "r", "m", "scope", "link"));
+                "Title", null, "s", "t", "a", "r", "m", Scope.TEAM, "link"));
+        assertThrows(IllegalArgumentException.class, () -> new EvidenceItem(
+                "Title", Competency.DELIVERY, "s", "t", "a", "r", "m", null, "link"));
     }
 
     @Test
@@ -73,7 +75,7 @@ class CareerLevelsTest {
                 "did work",
                 "faster",
                 "improved latency",
-                "Team",
+                Scope.TEAM,
                 "https://example.org/evidence/weak");
         List<String> findings = new StarEvidenceValidator().findings(weak);
         assertEquals(3, findings.size());
@@ -85,7 +87,7 @@ class CareerLevelsTest {
     @Test
     void starValidatorAcceptsCompleteEvidence() {
         assertTrue(new StarEvidenceValidator().isValid(
-                evidence("Checkout contract", Competency.QUALITY, "Team", "38% fewer tickets")));
+                evidence("Checkout contract", Competency.QUALITY, Scope.TEAM, "38% fewer tickets")));
     }
 
     @Test
@@ -102,10 +104,10 @@ class CareerLevelsTest {
     @Test
     void promotionPacketReadyForSeniorWithCompleteEvidence() {
         PromotionPacket packet = new PromotionPacket(CareerLevel.SENIOR, List.of(
-                evidence("Checkout contract", Competency.QUALITY, "Team", "38% fewer tickets"),
-                evidence("Capacity model", Competency.DESIGN, "Cross-team", "4.98 TiB estimate"),
-                evidence("Onboarding path", Competency.MENTORING, "Cross-team", "2 of 2 engineers"),
-                evidence("Incident follow-up", Competency.OPERATIONS, "Team", "99.9% SLO")));
+                evidence("Checkout contract", Competency.QUALITY, Scope.TEAM, "38% fewer tickets"),
+                evidence("Capacity model", Competency.DESIGN, Scope.CROSS_TEAM, "4.98 TiB estimate"),
+                evidence("Onboarding path", Competency.MENTORING, Scope.CROSS_TEAM, "2 of 2 engineers"),
+                evidence("Incident follow-up", Competency.OPERATIONS, Scope.TEAM, "99.9% SLO")));
         assertTrue(packet.readyForReview(), () -> packet.reviewFindings().toString());
         assertEquals(4, packet.competenciesCovered().size());
     }
@@ -113,18 +115,18 @@ class CareerLevelsTest {
     @Test
     void bragDocRejectsDuplicatesAndCountsByCompetency() {
         BragDoc doc = new BragDoc();
-        doc.add(evidence("Checkout contract", Competency.QUALITY, "Team", "38% fewer tickets"));
-        doc.add(evidence("Capacity model", Competency.DESIGN, "Cross-team", "4.98 TiB estimate"));
+        doc.add(evidence("Checkout contract", Competency.QUALITY, Scope.TEAM, "38% fewer tickets"));
+        doc.add(evidence("Capacity model", Competency.DESIGN, Scope.CROSS_TEAM, "4.98 TiB estimate"));
         assertEquals(2, doc.entries().size());
         assertEquals(1L, doc.countByCompetency().get(Competency.QUALITY));
         assertThrows(IllegalArgumentException.class, () -> doc.add(
-                evidence("Checkout contract", Competency.DELIVERY, "Team", "10% faster")));
+                evidence("Checkout contract", Competency.DELIVERY, Scope.TEAM, "10% faster")));
     }
 
     @Test
     void bragDocListsWeakCompetencies() {
         BragDoc doc = new BragDoc();
-        doc.add(evidence("Checkout contract", Competency.QUALITY, "Team", "38% fewer tickets"));
+        doc.add(evidence("Checkout contract", Competency.QUALITY, Scope.TEAM, "38% fewer tickets"));
         List<Competency> weak = doc.weakestCompetencies(1);
         assertEquals(9, weak.size());
         assertFalse(weak.contains(Competency.QUALITY));

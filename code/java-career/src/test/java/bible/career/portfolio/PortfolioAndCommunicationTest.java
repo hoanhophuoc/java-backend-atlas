@@ -82,16 +82,24 @@ class PortfolioAndCommunicationTest {
 
     @Test
     void secretPatternsInReadmeAreFlagged() {
-        String readme = VALID_README + "\nUse AKIAABCDEFGHIJKLMNOP for the demo.\n";
-        PortfolioProject project = new PortfolioProject(
-                "java-career",
-                "https://github.com/example/java-career",
-                "Deterministic career evidence lab built with Java 27 and Spring Boot 4.2.1.",
-                readme,
-                "./gradlew --no-daemon clean test build",
-                "./gradlew --no-daemon test");
-        List<String> findings = new PortfolioValidator().findings(project);
-        assertTrue(findings.stream().anyMatch(f -> f.contains("possible secret")));
+        for (String sample : List.of(
+                "Use AKIAABCDEFGHIJKLMNOP for the demo.",
+                "GitHub token ghp_ABCDEFGHIJKLMNOPQRST1234.",
+                "-----BEGIN RSA PRIVATE KEY-----",
+                "password: hunter2",
+                "{\"api_key\": \"abc123\"}")) {
+            String readme = VALID_README + "\n" + sample + "\n";
+            PortfolioProject project = new PortfolioProject(
+                    "java-career",
+                    "https://github.com/example/java-career",
+                    "Deterministic career evidence lab built with Java 27 and Spring Boot 4.2.1.",
+                    readme,
+                    "./gradlew --no-daemon clean test build",
+                    "./gradlew --no-daemon test");
+            List<String> findings = new PortfolioValidator().findings(project);
+            assertTrue(findings.stream().anyMatch(f -> f.contains("possible secret")),
+                    "expected secret finding for: " + sample);
+        }
     }
 
     @Test

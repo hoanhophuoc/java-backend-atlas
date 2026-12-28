@@ -2,7 +2,9 @@
 
 A brag doc is a running log of impact with evidence. Record entries while the details are fresh,
 then select the strongest stories for a promotion packet or 1:1. Each entry uses Situation, Task,
-Action, Result, Metric, Scope, Competency, and Evidence Link.
+Action, Result, Metric, Scope, Competency, and Evidence Link. The `Scope` enum values are `TASK`,
+`FEATURE`, `SYSTEM`, `TEAM`, `CROSS_TEAM`, and `ORG`; the template labels below map to `TEAM` and
+`CROSS_TEAM`.
 
 ## Entry 1: Cut checkout validation failures after a Spring Boot 4.2.1 upgrade
 

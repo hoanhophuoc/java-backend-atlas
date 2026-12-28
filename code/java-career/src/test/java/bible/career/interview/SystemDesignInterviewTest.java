@@ -138,9 +138,9 @@ class SystemDesignInterviewTest {
                 "Interviewer A", "URL shortener", ratings, evidenceNotes(),
                 HiringRecommendation.HIRE, "Hire despite design gap");
         List<String> findings = new ScorecardValidator().findings(scorecard);
-        assertEquals(2, findings.size());
-        assertTrue(findings.stream().anyMatch(f -> f.contains("POOR dimension requires NO_HIRE")));
-        assertTrue(findings.stream().anyMatch(f -> f.contains("HIRE is inconsistent")));
+        assertEquals(1, findings.size());
+        assertTrue(findings.getFirst().contains("POOR dimension requires NO_HIRE"));
+        assertFalse(new ScorecardValidator().consistent(scorecard));
     }
 
     @Test

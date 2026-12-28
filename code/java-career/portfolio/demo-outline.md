@@ -29,7 +29,7 @@ Engineering hiring manager and one senior engineer (interview panel).
 
 ## Proof points
 
-- 47 deterministic tests, 0 failures; 22 Markdown artifacts checked for relative links.
+- 47 deterministic tests, 0 failures; 19 Markdown artifacts checked for relative links and public-artifact hygiene.
 - A promotion packet fails until it has three valid STAR stories, four competencies, and team+ scope.
 - The README validator rejects missing sections, credential patterns, and placeholders.
 - A 90-day plan is rejected if it exceeds three goals or eight weekly hours.

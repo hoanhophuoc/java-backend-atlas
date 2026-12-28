@@ -2,7 +2,6 @@ package bible.career.levels;
 
 import java.util.EnumSet;
 import java.util.List;
-import java.util.Locale;
 import java.util.Set;
 
 /**
@@ -53,10 +52,7 @@ public record PromotionPacket(CareerLevel targetLevel, List<EvidenceItem> eviden
             boolean hasBeyondTeamScope = evidence.stream()
                     .filter(java.util.Objects::nonNull)
                     .map(EvidenceItem::scope)
-                    .map(scope -> scope.toLowerCase(Locale.ROOT))
-                    .anyMatch(scope -> scope.contains("team")
-                            || scope.contains("cross-team")
-                            || scope.contains("org"));
+                    .anyMatch(scope -> scope.atLeast(Scope.TEAM));
             if (!hasBeyondTeamScope) {
                 findings.add("senior+ packet needs at least one team, cross-team, or org-scoped item");
             }

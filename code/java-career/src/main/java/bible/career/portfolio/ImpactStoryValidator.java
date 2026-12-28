@@ -1,5 +1,6 @@
 package bible.career.portfolio;
 
+import bible.career.support.EvidenceLinks;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -22,8 +23,8 @@ public final class ImpactStoryValidator {
         if (story.result().length() < 25) {
             findings.add("result must describe the outcome");
         }
-        if (!(story.evidenceLink().startsWith("https://") || story.evidenceLink().contains(".md"))) {
-            findings.add("evidenceLink must be an https URL or markdown link");
+        if (!EvidenceLinks.isValid(story.evidenceLink())) {
+            findings.add("evidenceLink must be an https URL or repository artifact link");
         }
         return List.copyOf(findings);
     }

@@ -170,7 +170,7 @@ The lab's `EvidenceItem` record captures:
 - **Action:** what you personally did (decisions, trade-offs, collaboration);
 - **Result:** what changed for the team, customer, or business;
 - **Metric:** a number with a measurement window;
-- **Scope and competency:** where the impact landed;
+- **Scope and competency:** where the impact landed; `Scope` is an enum from `TASK` to `ORG`;
 - **Evidence link:** a test, dashboard, decision record, ticket, or review note.
 
 `StarEvidenceValidator` rejects a non-numeric metric, a short action that does not describe your
@@ -187,7 +187,7 @@ before every 1:1. The lab template `levels/brag-doc.md` shows three entries with
 
 A promotion packet is a reviewable argument, not a self-assessment essay. The lab's
 `PromotionPacket` requires at least three complete STAR items covering at least four competencies.
-For Senior and Staff targets, at least one item must have team, cross-team, or org scope. The
+For Senior and Staff targets, at least one item must have team, cross-team, or org scope (`Scope.TEAM` or broader). The
 findings are shown as a checklist, so a manager and engineer can see what is missing before the
 calibration meeting.
 

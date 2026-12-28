@@ -47,9 +47,9 @@ and does not call external services.
 ```
 
 The 47 deterministic tests cover level matrices, STAR evidence, promotion packets, capacity
-estimates, design completeness, scorecard rules, README and secret hygiene, case studies, impact
-stories, status updates, demo outlines, learning plans, source policy, retros, release watches,
-artifact links, and Spring Boot context startup.
+estimates, design completeness, scorecard rules, README and public-artifact hygiene, artifact-level
+policy validation, case studies, impact stories, status updates, demo outlines, learning plans,
+source policy, retros, release watches, artifact links, and Spring Boot context startup.
 
 ## Trade-offs
 

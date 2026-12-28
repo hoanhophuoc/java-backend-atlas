@@ -37,10 +37,6 @@ public final class ScorecardValidator {
                 && !allAtLeastSolid) {
             findings.add("STRONG_HIRE requires every dimension at SOLID or better");
         }
-        if (scorecard.recommendation() == HiringRecommendation.HIRE
-                && anyPoor) {
-            findings.add("HIRE is inconsistent with a POOR rating");
-        }
         if (allAtLeastSolid && scorecard.recommendation() == HiringRecommendation.NO_HIRE) {
             findings.add("NO_HIRE is inconsistent with all dimensions at SOLID or better; recalibrate");
         }

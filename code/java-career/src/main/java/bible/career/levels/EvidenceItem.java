@@ -1,5 +1,7 @@
 package bible.career.levels;
 
+import bible.career.support.EvidenceLinks;
+
 public record EvidenceItem(
         String title,
         Competency competency,
@@ -8,7 +10,7 @@ public record EvidenceItem(
         String action,
         String result,
         String metric,
-        String scope,
+        Scope scope,
         String evidenceLink) {
 
     public EvidenceItem {
@@ -21,7 +23,9 @@ public record EvidenceItem(
         requireText(action, "action");
         requireText(result, "result");
         requireText(metric, "metric");
-        requireText(scope, "scope");
+        if (scope == null) {
+            throw new IllegalArgumentException("scope is required");
+        }
         requireText(evidenceLink, "evidenceLink");
     }
 
@@ -36,8 +40,6 @@ public record EvidenceItem(
     }
 
     public boolean hasEvidenceLink() {
-        return evidenceLink.startsWith("https://")
-                || evidenceLink.endsWith(".md")
-                || evidenceLink.contains(".md#");
+        return EvidenceLinks.isValid(evidenceLink);
     }
 }

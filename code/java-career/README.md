@@ -20,9 +20,10 @@ remain company-specific; this lab checks the evidence and consistency rules.
 ```
 
 The 47-test suite checks level expectations, STAR evidence, promotion packets, brag docs,
-capacity estimates, design answer completeness, interview scorecards, portfolio README
-hygiene, case studies, impact stories, status updates, demo outlines, learning plans,
-source evaluation, weekly retros, release watches, Markdown links, and the artifact set.
+capacity estimates, design answer completeness, interview scorecards, portfolio README and
+public-artifact hygiene, case studies, impact stories, status updates, demo outlines, learning
+plans, source evaluation, weekly retros, release watches, artifact-level policy checks,
+Markdown links, and the expected 19-file artifact set.
 
 ## Architecture
 

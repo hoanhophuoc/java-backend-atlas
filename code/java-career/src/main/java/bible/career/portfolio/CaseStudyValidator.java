@@ -22,7 +22,7 @@ public final class CaseStudyValidator {
         if (study.evidence().isEmpty()) {
             findings.add("link at least one piece of implementation evidence");
         }
-        if (!study.results().matches(".*\\d.*")) {
+        if (study.results().chars().noneMatch(Character::isDigit)) {
             findings.add("results must include a measured outcome");
         }
         if (study.lessons().length() < 40) {

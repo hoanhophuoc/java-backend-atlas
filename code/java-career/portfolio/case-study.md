@@ -65,12 +65,12 @@ lives in Java and is tested directly. The templates then use those rules in real
 - [SourceQualityPolicy.java](../src/main/java/bible/career/learning/SourceQualityPolicy.java) and
   [`ContinuousLearningTest.java`](../src/test/java/bible/career/learning/ContinuousLearningTest.java).
 - [CareerArtifactsTest.java](../src/test/java/bible/career/CareerArtifactsTest.java) verifies the
-  artifact set, section coverage, relative links, and README hygiene.
+  artifact set, section coverage, relative links, public-artifact hygiene, and artifact-level policy rules.
 
 ## Results
 
 - 47 deterministic tests pass with 0 failures in `./gradlew --no-daemon clean test build`.
-- 19 Markdown artifacts are checked for relative links and required sections.
+- 19 Markdown artifacts are checked for relative links, required sections, and public-artifact hygiene.
 - The capacity model reproduces the worked example: 10M DAU at 2 requests/day and 3x peak yields
   231.5 average QPS, 694.4 peak QPS, and 4.98 TiB replicated five-year storage.
 - The portfolio validator rejects a README that misses required sections, contains a credential
