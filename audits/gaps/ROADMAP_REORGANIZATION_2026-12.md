@@ -180,6 +180,8 @@ splits into two chapters; `01.05 Collections/generics/streams` splits into three
 
 `[new]` marks a chapter not yet authored. `[new, rev 4]` marks a chapter added by
 the revision-4 completeness review (§5A). `(was NN.MM)` gives the origin chapter.
+The rendered reader-facing copy of this list is `book/curriculum.md` (linked from
+the site home page); keep it in sync when this section changes.
 
 ### 00 Orientation (4)
 

@@ -8,6 +8,13 @@ with **Java 27** and **Spring Boot 4.2.1**.
 > research-packet → draft → independent verification pipeline
 > (`meta/authoring-protocol.md`).
 
+## Full curriculum
+
+See **[Full Curriculum (Approved, Revision 4)](curriculum.md)** for the complete
+24-volume, 213-chapter zero-to-master outline (all volumes, all chapters, and
+learning tracks). The volume table below lists the current book files, which still
+use the old 16-volume layout until the structural renumber commit.
+
 ## How to read the Atlas
 
 1. Start with [00 Orientation](00-orientation/index.md) for learning paths and mental models.
@@ -15,7 +22,7 @@ with **Java 27** and **Spring Boot 4.2.1**.
 3. Every chapter states pinned versions and links its sources; `verified` means an
    independent verifier checked the claims against a research packet.
 
-## Volumes
+## Volumes (current files)
 
 | # | Volume | What it covers |
 |---|---|---|

@@ -461,7 +461,9 @@ re-verified 2026-12-22; Maven verified 2026-12-18; Kafka, Kafka Streams, Spring 
   distributed coordination/workflow, 17.4 frontend toolchain, 22.10 HoldFast delivery
   milestone, 23.6 offers/negotiation, and the 23.4 → 23.4/23.5 split — and records
   scope expansions inside existing chapters. Next: structural renumber commit, pilot
-  rewrite of 05.2, then volume-by-volume rewrites. See
+  rewrite of 05.2, then volume-by-volume rewrites. The reader-facing copy of the
+  full curriculum is `book/curriculum.md` (24 volumes, 213 chapters, linked from
+  the site home page). See
   `meta/sessions/2026-12-28-roadmap-reorganization.md`.
 - **Search/site:** qmd 2.9.0 local install, collections in `.qmd/index.yml` (book,
   excerpts, official, registry, booktexts); Zensical 0.1.6 in `.venv`, `.site/` builds.

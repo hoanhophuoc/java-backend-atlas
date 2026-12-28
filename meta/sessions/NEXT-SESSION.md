@@ -28,7 +28,9 @@ adds foundation chapters to every domain; all 85 existing chapters have a mapped
 new home (roadmap §6). Revision 4 added 9 net chapters: 02.2 Maven, 03.10
 annotations/reflection/proxies, 08.7 database objects, 08.8 SQL transactions, 15.9
 distributed coordination/workflow, 17.4 frontend toolchain, 22.10 HoldFast delivery
-milestone, 23.6 offers/negotiation, and the 23.4 → 23.4/23.5 split.
+milestone, 23.6 offers/negotiation, and the 23.4 → 23.4/23.5 split. The
+reader-facing copy of the full curriculum is `book/curriculum.md` (24 volumes, 213
+chapters, linked from the site home page; keep it in sync with roadmap §5).
 
 Tasks this session, in order:
 1. ~~Check the owner's approval~~ Done 2026-12-28: the 24-volume order, volume 01,

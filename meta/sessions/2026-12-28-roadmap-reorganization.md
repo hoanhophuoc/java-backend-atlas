@@ -76,6 +76,12 @@ existing chapters were written into §5 and listed per volume in §5A. Updated �
 table and counts, §6 mapping (01.01 → 03.12, 15.04 → 23.7), §7 interview track, §8
 dependency numbers, §9 approved, §10 resolved, STATE, NEXT-SESSION.
 
+**Reader-facing curriculum (same day):** the owner asked where the new curriculum
+is shown; added `book/curriculum.md` — all 24 volumes / 213 chapters with
+*existing* / *new* / *new (rev 4)* labels, the volume summary, and the learning
+tracks — linked from `book/index.md` and `book/README.md` and rendered by
+Zensical at `/curriculum/`. Roadmap §5 notes that the page mirrors §5.
+
 **Next:** structural renumber commit (mechanical, no content rewrite), pilot
 rewrite of `05-ioc-container-and-beans` (05.2, was `02-...`), then rewrites in the
 new volume order, then new chapters in their new volumes.
